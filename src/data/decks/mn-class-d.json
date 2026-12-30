@@ -3594,7 +3594,7 @@
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
       "question": "At an all-way stop, who must yield when two drivers arrive at the same time?",
-      "answer": "The driver on the left must yield to the driver on the right.",
+      "answer": "Whoever is on the left gives way to whoever is on the right.",
       "explanation": "At intersections with all-way stop signs or flashing red lights, the left-yields-to-right rule applies. This is the same rule that applies at uncontrolled intersections. Always make eye contact with the other driver to confirm they see you.",
       "cite": {
         "edition": "2026-06",
@@ -3616,8 +3616,8 @@
       "id": "school-bus-emergency-pedestrians-019",
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
-      "question": "When making a left turn at an intersection, who must you yield to?",
-      "answer": "Vehicles approaching from the opposite direction that are close enough to pose a hazard.",
+      "question": "You are turning left at a junction. Whose vehicle must you yield to?",
+      "answer": "Cars coming the other way that are already in the junction or near enough to be a crash risk.",
       "explanation": "Left-turning drivers must yield to oncoming traffic that is already in the intersection or near enough to create a crash risk. This applies with or without traffic signals. Wait for a safe gap before completing your turn.",
       "cite": {
         "edition": "2026-06",
@@ -3626,7 +3626,7 @@
       "tags": ["left-turn", "yield"],
       "quiz": {
         "type": "tf",
-        "statement": "When making a left turn, you must yield to oncoming vehicles that are close enough to be a hazard.",
+        "statement": "Before turning left, give way to approaching vehicles that are near enough to be a danger.",
         "answer": true
       }
     },
@@ -3635,7 +3635,7 @@
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
       "question": "At an uncontrolled T-intersection, who must yield?",
-      "answer": "The driver who is turning must yield to all cross traffic.",
+      "answer": "Whoever is turning has to give way to vehicles on the through road.",
       "explanation": "At a T-intersection with no signs or signals, the driver on the road that ends must yield to vehicles on the through road. Cross traffic has the right of way because they are continuing straight and are not required to stop.",
       "cite": {
         "edition": "2026-06",
@@ -3657,9 +3657,9 @@
       "id": "school-bus-emergency-pedestrians-021",
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
-      "question": "When entering a public road from a private driveway or alley, what must you do?",
+      "question": "What must you do when leaving a private driveway or alley to go onto a public street?",
       "answer": "Stop before the crosswalk or sidewalk, then yield to pedestrians and all traffic before proceeding.",
-      "explanation": "You must come to a complete stop when leaving a private driveway, alley, parking lot, or parking ramp to enter a public road. Stop before crossing any sidewalk or crosswalk, check for pedestrians and vehicles, and proceed only when safe.",
+      "explanation": "Before leaving a driveway, alley, parking lot, or parking ramp for a public road, halt completely. Stop short of any sidewalk or crosswalk, look for people on foot and vehicles, and go only when it is safe.",
       "cite": {
         "edition": "2026-06",
         "page": 41
@@ -3667,7 +3667,7 @@
       "tags": ["driveway", "yield", "stop"],
       "quiz": {
         "type": "tf",
-        "statement": "When entering a public road from a private driveway, you must stop and yield to pedestrians and traffic.",
+        "statement": "Leaving a private driveway for a public road, you have to halt and give way to people on foot and to traffic.",
         "answer": true
       }
     },
@@ -3677,7 +3677,7 @@
       "kind": "recall",
       "question": "What must you do when a transit bus or metro mobility bus merges from a bus stop into your lane?",
       "answer": "Yield to the bus and let it enter the lane. This also applies to school buses merging after loading or unloading passengers.",
-      "explanation": "Minnesota law requires drivers in the right lane to yield to transit and metro mobility buses merging from a bus stop or shoulder. This includes any school bus using its left turn signal to indicate it is re-entering traffic after a stop.",
+      "explanation": "Minnesota law says drivers in the right lane have to give way when transit and Metro Mobility buses pull out from a stop or shoulder. The same applies to any school bus that signals left to re-enter traffic after loading or unloading.",
       "cite": {
         "edition": "2026-06",
         "page": 43
@@ -3699,8 +3699,8 @@
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
       "question": "What must you do on a one-way road when an emergency vehicle approaches with lights and siren?",
-      "answer": "Pull to the nearest side of the road and stop.",
-      "explanation": "On a two-way road, pull to the right and stop. On a one-way road, pull to whichever side is nearest. If you are in an intersection when an emergency vehicle approaches, proceed through the intersection before pulling over. Remain stopped until all emergency vehicles have passed.",
+      "answer": "Move to whichever edge is closest to you, then halt.",
+      "explanation": "On a two-way street, haul over to the right and halt. On a one-way street, pick the closer edge instead. If you are partway through a junction when the emergency vehicle comes, clear the junction before stopping. Stay put until every emergency vehicle has gone by.",
       "cite": {
         "edition": "2026-06",
         "page": 44
@@ -3709,7 +3709,7 @@
       "quiz": {
         "type": "mc",
         "options": [
-          "Pull to the nearest side and stop",
+          "Move to the closer edge, then halt",
           "Pull to the right curb only",
           "Speed up to clear the way",
           "Stop in the middle of the road"
@@ -3721,7 +3721,7 @@
       "id": "school-bus-emergency-pedestrians-024",
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
-      "question": "If you are in an intersection when an emergency vehicle approaches with lights and siren, what should you do?",
+      "question": "What should you do if an emergency vehicle approaches while you are partway through an intersection?",
       "answer": "Proceed through the intersection, then pull over and stop.",
       "explanation": "Do not stop in the middle of an intersection. Clear the intersection first, then pull to the side and stop. Remaining in the intersection can block the emergency vehicle's path and create additional hazards.",
       "cite": {
@@ -3740,7 +3740,7 @@
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
       "question": "Do you need to pull over for an emergency vehicle if a physical barrier separates you from it?",
-      "answer": "No. If a fence, wall, or median separates your lane from the emergency vehicle, you do not need to stop.",
+      "answer": "No. When a fence, wall, or median keeps your lane apart from the emergency vehicle, halting is not required.",
       "explanation": "The physical-barrier exception recognizes that an emergency vehicle on the opposite side of a divided highway, wall, or fence is not a threat to your lane. You only need to pull over if the emergency vehicle is on your side of the barrier or could enter your path.",
       "cite": {
         "edition": "2026-06",
@@ -3762,9 +3762,9 @@
       "id": "school-bus-emergency-pedestrians-026",
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
-      "question": "What is the minimum distance you must maintain when following a firefighting vehicle on an emergency run?",
+      "question": "How far back must you stay when you follow a fire truck that is responding to an emergency?",
       "answer": "At least 500 feet.",
-      "explanation": "Only vehicles on official emergency business are allowed to follow a firefighting vehicle within 500 feet when it is responding to an emergency. Additionally, do not drive over an unprotected fire hose unless directed by an officer or fire official.",
+      "explanation": "Just official emergency vehicles may trail a fire engine within 500 feet while it responds to a call. Also, never drive across an unprotected fire hose unless a police officer or fire official tells you to.",
       "cite": {
         "edition": "2026-06",
         "page": 44
@@ -3772,7 +3772,7 @@
       "tags": ["firefighting", "following-distance"],
       "quiz": {
         "type": "tf",
-        "statement": "You must maintain at least 500 feet of distance when following a firefighting vehicle on an emergency run.",
+        "statement": "When a fire truck responds to an emergency, you have to keep at least 500 feet behind it.",
         "answer": true
       }
     },
@@ -3782,7 +3782,7 @@
       "kind": "recall",
       "question": "Which types of parked vehicles require you to follow the Move Over Law in Minnesota?",
       "answer": "Emergency vehicles, tow trucks, service patrol, utility, construction, postal, and solid waste vehicles with activated warning lights.",
-      "explanation": "The Move Over Law applies broadly. For any of these vehicles stopped with flashing lights on a road with two or more lanes in your direction, you must move to the farthest lane away. If you cannot change lanes, slow down and pass with caution.",
+      "explanation": "The Move Over Law casts a wide net. When any of those vehicles sits stopped with warning lights flashing on a road where your direction has at least two lanes, shift to the lane farthest from it. If a lane change is not possible, ease off the gas and go by carefully.",
       "cite": {
         "edition": "2026-06",
         "page": 44
@@ -3804,7 +3804,7 @@
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
       "question": "What is the legal definition of careless driving in Minnesota?",
-      "answer": "Driving or stopping a vehicle in a way that endangers the lives and safety of people or property.",
+      "answer": "Operating or halting a car in a manner that puts people's lives, safety, or property at risk.",
       "explanation": "Careless driving is a broad standard. It includes any driving behavior that creates an unreasonable risk, even if no crash occurs. It is charged as a misdemeanor and tried in court.",
       "cite": {
         "edition": "2026-06",
@@ -3827,7 +3827,7 @@
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
       "question": "How does reckless driving differ from careless driving?",
-      "answer": "Reckless driving means knowingly disregarding a substantial and unjustifiable risk, including racing.",
+      "answer": "Reckless driving means consciously ignoring a serious and unjustified danger, including racing.",
       "explanation": "Reckless driving is a more serious charge than careless driving because it involves conscious disregard of safety. Racing, defined as comparing or contesting speeds whether or not the speed limit is exceeded, is specifically classified as reckless driving.",
       "cite": {
         "edition": "2026-06",
@@ -3845,7 +3845,7 @@
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
       "question": "What is the minimum safe following distance you must maintain behind another vehicle?",
-      "answer": "A distance that allows you to stop or turn to avoid a collision, adjusted for weather, traffic, and road conditions.",
+      "answer": "Enough room to halt or steer clear before hitting the car ahead, adjusted for weather, traffic, and road conditions.",
       "explanation": "The law requires a safe following distance without giving a fixed number. The three-second rule (described in Chapter 6) is a practical method: pick a fixed point, and when the vehicle ahead passes it, count three seconds before you reach the same point.",
       "cite": {
         "edition": "2026-06",
@@ -3867,9 +3867,9 @@
       "id": "school-bus-emergency-pedestrians-031",
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
-      "question": "What is the first thing you should do when you see emergency lights behind you during a traffic stop?",
-      "answer": "Stay calm, activate your turn signal, and pull to the right shoulder as soon as safely possible.",
-      "explanation": "When pulled over, signal your intention and move to the right shoulder. If on a multi-lane road closer to the left shoulder and there is a full lane to park, you may move left. Avoid stopping on bridges, curves, or within the travel lane.",
+      "question": "What is the first thing you should do when a police car's flashing lights appear in your mirror?",
+      "answer": "Stay calm, switch on your turn signal, and move onto the right shoulder at the first safe chance.",
+      "explanation": "Once signaled to stop, show your intent with the blinker and move onto the right shoulder. On a multi-lane road where you are nearer the left shoulder and a whole lane is free, you may go left instead. Do not stop on a bridge, in a curve, or inside a travel lane.",
       "cite": {
         "edition": "2026-06",
         "page": 45
@@ -3891,8 +3891,8 @@
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
       "question": "What should you do with your hands during a traffic stop?",
-      "answer": "Keep them on the steering wheel so they are easily visible to the officer.",
-      "explanation": "Keeping your hands visible helps the officer see that you are not reaching for a weapon. If you need to retrieve documents, tell the officer where they are located before reaching for them. Do not make sudden movements.",
+      "answer": "Rest them on the wheel where the officer can see them.",
+      "explanation": "Visible hands show the officer you are not going for a weapon. If your documents are out of reach, say where they are before you move to get them. Avoid sudden motions.",
       "cite": {
         "edition": "2026-06",
         "page": 45
@@ -3900,7 +3900,7 @@
       "tags": ["traffic-stop", "hands"],
       "quiz": {
         "type": "tf",
-        "statement": "During a traffic stop, you should keep your hands on the steering wheel so the officer can see them.",
+        "statement": "During a traffic stop, rest your hands on the wheel where the officer can see them.",
         "answer": true
       }
     },
