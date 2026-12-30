@@ -17,6 +17,7 @@ import {
   buildQueue,
   newSessionId,
   isNewSession,
+  resurfaceRetired,
 } from "../kernel/sessionManager.ts";
 import { applyKnow, applyDontKnow, defaultProgress } from "../kernel/progress.ts";
 import type { CardProgress } from "../kernel/progress.ts";
@@ -104,10 +105,27 @@ export function Study({ deckId }: { deckId: string }) {
 
     const deckCardIds = deck.cards.map((c) => c.id);
     const resume = !!meta.queue && meta.queue.length > 0 && mode === "normal";
-    const q = resume ? meta.queue! : buildQueue(storedProgress, deckCardIds, seed, mode, idsList);
+    let stored = storedProgress;
+    let q = resume ? meta.queue! : buildQueue(stored, deckCardIds, seed, mode, idsList);
+
+    // M3: PLAN §4.2 — auto new cycle when every card is retired.
+    // If a normal study pass starts and the queue is empty because every
+    // card is retired, resurface them automatically so the deck starts a
+    // fresh cycle (the user can still use Resurface later).
+    if (q.length === 0 && mode === "normal") {
+      const allRetired = deckCardIds.every(
+        (id) => (stored[id] ?? defaultProgress()).status === "retired",
+      );
+      if (allRetired) {
+        stored = resurfaceRetired(stored);
+        saveProgress(storage, deckId, stored);
+        q = buildQueue(stored, deckCardIds, seed, mode, idsList);
+      }
+    }
+
     const startCursor = resume ? (meta.cursor ?? 0) : 0;
 
-    setProgress(storedProgress);
+    setProgress(stored);
     setQueue(q);
     setSessionId(sid);
     setSessionStartedAt(now);
@@ -123,8 +141,8 @@ export function Study({ deckId }: { deckId: string }) {
       sessionId: sid,
       sessionStartedAt: now,
       lastSessionAt: now,
-      queue: q,
-      cursor: startCursor,
+      queue: mode === "normal" ? q : undefined,
+      cursor: mode === "normal" ? startCursor : undefined,
     });
   }, [deck, deckId, storage, mode, idsList]);
 
@@ -144,6 +162,9 @@ export function Study({ deckId }: { deckId: string }) {
 
   const persistCursor = useCallback(
     (q: string[], c: number) => {
+      // Only persist queue/cursor for normal mode so a half-finished
+      // Still-learning or ?ids= pass doesn't leak into the next normal study.
+      if (mode !== "normal") return;
       saveMeta(storage, deckId, {
         sessionId,
         sessionStartedAt,
@@ -152,7 +173,7 @@ export function Study({ deckId }: { deckId: string }) {
         cursor: c,
       });
     },
-    [storage, deckId, sessionId, sessionStartedAt],
+    [storage, deckId, sessionId, sessionStartedAt, mode],
   );
 
   const endSession = useCallback(() => {
