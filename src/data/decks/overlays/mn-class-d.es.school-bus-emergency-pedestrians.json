@@ -1,0 +1,544 @@
+{
+  "schemaVersion": 1,
+  "deckId": "mn-class-d",
+  "locale": "es",
+  "topic": "school-bus-emergency-pedestrians",
+  "sourceHash": "0dbf149a",
+  "cards": {
+    "school-bus-emergency-pedestrians-001": {
+      "question": "¿A qué distancia mínima puede detenerse de un autobús escolar que tiene las luces rojas parpadeantes y el brazo de parada extendido?",
+      "answer": "A no menos de 20 pies del autobús.",
+      "explanation": "Cuando un autobús escolar activa sus luces rojas parpadeantes, todo el tráfico en la misma carretera debe detenerse a por lo menos 20 pies de distancia. Esto se aplica aunque el brazo de parada no se extienda. La zona protege a los niños que cruzan la carretera.",
+      "quiz": {
+        "type": "mc",
+        "options": ["Al menos 20 pies", "Al menos 10 pies", "Al menos 50 pies", "Al menos 100 pies"]
+      }
+    },
+    "school-bus-emergency-pedestrians-002": {
+      "question": "En una carretera dividida detrás de una barrera física, ¿debe detenerse cuando un autobús escolar está del otro lado?",
+      "answer": "No. Solo los vehículos que viajan en la misma dirección que el autobús deben detenerse.",
+      "explanation": "Cuando un autobús escolar se detiene en una carretera dividida por un camellón o una barrera física, el tráfico del lado opuesto no está obligado a detenerse. En carreteras sin división, todos los carriles en ambas direcciones deben detenerse.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "No, solo el tráfico en la misma dirección debe detenerse",
+          "Sí, todo el tráfico debe detenerse",
+          "Solo si hay peatones presentes",
+          "Solo durante el horario escolar"
+        ]
+      }
+    },
+    "school-bus-emergency-pedestrians-003": {
+      "question": "¿Se aplica la regla de detenerse por el autobús escolar aunque el brazo de parada no se extienda?",
+      "answer": "Sí. Debe detenerse a 20 pies de distancia de todos modos.",
+      "explanation": "La ley exige que los conductores se detengan ante las luces rojas parpadeantes. El brazo de parada físico puede fallar, pero las luces rojas por sí solas activan la obligación legal de detenerse y permanecer detenido.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un autobús con luces rojas parpadeantes significa que debe detenerse, aun cuando el brazo de parada no se extienda."
+      }
+    },
+    "school-bus-emergency-pedestrians-004": {
+      "question": "¿Qué exige la ley Move-Over de Minnesota que hagan los conductores?",
+      "answer": "Cambiar al carril contiguo o, si no es posible, reducir la velocidad.",
+      "explanation": "La Ley Ted Foss Move-Over exige que los conductores que se acerquen a un vehículo de emergencia, un camión de remolque o un vehículo de mantenimiento detenido con luces parpadeantes cambien de carril para alejarse de él. Si el cambio de carril no es seguro, el conductor debe reducir la velocidad.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Cambiar de carril o reducir la velocidad",
+          "Detenerse por completo hasta que el vehículo se vaya",
+          "Tocar la bocina y avanzar con precaución",
+          "Acelerar para pasar rápido"
+        ]
+      }
+    },
+    "school-bus-emergency-pedestrians-005": {
+      "question": "¿A qué distancia activa un autobús escolar las luces amarillas parpadeantes antes de detenerse?",
+      "answer": "Al menos 100 pies en zonas con un límite de velocidad de 35 mph o menos.",
+      "explanation": "Los conductores de autobuses escolares activan las luces ámbar para advertir a otros conductores que el autobús está a punto de detenerse. En zonas de mayor velocidad, la distancia de activación aumenta a 300 pies.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Al menos 100 pies en zonas de 35 mph",
+          "Al menos 50 pies siempre",
+          "Al menos 200 pies en todas las zonas",
+          "Solo cuando los niños son visibles"
+        ]
+      }
+    },
+    "school-bus-emergency-pedestrians-006": {
+      "question": "Ya sea que el cruce peatonal esté pintado o no marcado, ¿a quién debe ceder el paso?",
+      "answer": "A los peatones que cruzan la carretera.",
+      "explanation": "Los conductores deben detenerse y ceder el paso a cualquier persona a pie en todo cruce peatonal, esté pintado o no. Una intersección donde se unen las aceras cuenta como cruce peatonal no marcado, aunque no haya líneas pintadas.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Los peatones que cruzan la carretera",
+          "Solo los peatones con señal de caminar",
+          "Solo los peatones en un cruce peatonal marcado",
+          "Solo los niños y las personas mayores"
+        ]
+      }
+    },
+    "school-bus-emergency-pedestrians-007": {
+      "question": "¿A qué distancia debe un autobús escolar activar sus luces amarillas parpadeantes en una zona de velocidad superior a 35 mph?",
+      "answer": "Al menos 300 pies antes de detenerse.",
+      "explanation": "Los conductores de autobuses encienden las luces ámbar 100 pies antes de la parada en zonas de 35 mph o menos, y 300 pies en zonas más rápidas. Estas luces advierten a otros conductores que el autobús está a punto de detenerse. Rebasar un autobús escolar por su lado derecho mientras las luces amarillas o rojas parpadean es ilegal.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Al menos 300 pies",
+          "Al menos 100 pies",
+          "Al menos 500 pies",
+          "Al menos 200 pies"
+        ]
+      }
+    },
+    "school-bus-emergency-pedestrians-008": {
+      "question": "¿Es legal rebasar un autobús escolar por su lado derecho mientras sus luces amarillas parpadean?",
+      "answer": "No. Rebasar un autobús escolar por su lado derecho mientras las luces rojas o amarillas parpadean infringe la ley.",
+      "explanation": "La ley prohíbe rebasar un autobús escolar por la derecha cuando sus luces parpadean, ya sean amarillas (a punto de detenerse) o rojas (ya detenido). Esto protege a los niños que pueden estar caminando por el lado derecho del autobús.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Es legal rebasar un autobús escolar por el lado derecho mientras sus luces amarillas parpadean."
+      }
+    },
+    "school-bus-emergency-pedestrians-009": {
+      "question": "¿Cuál es la multa mínima por una primera condena por rebasar ilegalmente un autobús escolar cuyas luces rojas parpadean?",
+      "answer": "Al menos 500 dólares, además de la pérdida de los privilegios de conducir.",
+      "explanation": "Infringir la regla de detenerse por el autobús escolar es un delito menor. Al ser condenado, la multa mínima es de $500 y su licencia queda suspendida. Si existe causa probable, un oficial tiene cuatro horas desde la infracción para efectuar un arresto.",
+      "quiz": {
+        "type": "mc",
+        "options": ["Al menos $500", "Al menos $200", "Al menos $100", "Al menos $1,000"]
+      }
+    },
+    "school-bus-emergency-pedestrians-010": {
+      "question": "¿Dentro de cuántas horas puede un oficial de la ley arrestarlo por rebasar ilegalmente un autobús escolar?",
+      "answer": "Dentro de un plazo de cuatro horas después de la infracción, si existe causa probable.",
+      "explanation": "Este plazo de cuatro horas para arrestar permite a los oficiales actuar según informes de testigos o evidencia de video. El mismo plazo de cuatro horas se aplica a las infracciones por no ceder el paso a vehículos de emergencia.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Después de que un conductor rebasa ilegalmente un autobús escolar detenido, un oficial tiene cuatro horas para efectuar un arresto."
+      }
+    },
+    "school-bus-emergency-pedestrians-011": {
+      "question": "En una carretera con varios carriles y sin barrera física en el centro, ¿debe detenerse el tráfico de todos los carriles por un autobús escolar cuyas luces rojas están encendidas?",
+      "answer": "Sí. Todos los carriles en ambas direcciones deben detenerse en una carretera no dividida.",
+      "explanation": "En cualquier carretera que no esté dividida, sin importar cuántos carriles tenga, el tráfico que circula en AMBAS direcciones debe detenerse por un autobús escolar cuyas luces rojas parpadean. La excepción para autopistas divididas se aplica solo donde un camellón o una barrera separa físicamente el tráfico en sentido contrario.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Sí, todos los carriles en ambas direcciones deben detenerse",
+          "No, solo el carril más cercano al autobús debe detenerse",
+          "Sí, pero solo los carriles en la misma dirección",
+          "No, solo las zonas escolares exigen detenerse"
+        ]
+      }
+    },
+    "school-bus-emergency-pedestrians-012": {
+      "question": "¿Cuánto tiempo debe permanecer detenido después de que un autobús escolar apaga sus luces rojas parpadeantes?",
+      "answer": "Espere hasta que el autobús apague sus luces rojas, luego avance con precaución.",
+      "explanation": "Debe permanecer detenido y sin moverse hasta que el autobús desactive sus luces rojas parpadeantes y repliegue el brazo de parada. Avance solo cuando sea seguro y esté atento a los niños que todavía puedan estar en el área.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Puede avanzar tan pronto como el autobús escolar repliegue el brazo de parada, aunque sus luces rojas sigan parpadeando."
+      }
+    },
+    "school-bus-emergency-pedestrians-013": {
+      "question": "Si su vehículo se usa para rebasar ilegalmente un autobús escolar pero usted no iba conduciendo, ¿a quién se acusa?",
+      "answer": "Se acusa al conductor si usted puede probar que otra persona conducía. De lo contrario, el propietario enfrenta una infracción menor.",
+      "explanation": "La sección 169.444 de los estatutos de Minnesota hace responsable al propietario del vehículo por las infracciones al brazo de parada del autobús escolar. Si el propietario prueba que otra persona conducía, se acusa a ese conductor. Cuando solicita una licencia, usted certifica que entiende la ley de detenerse por el autobús escolar y sus sanciones.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Se acusa al conductor si el propietario prueba quién conducía",
+          "El propietario siempre es responsable",
+          "Solo se puede acusar a quien presentó la denuncia",
+          "No se acusa a nadie si el propietario no estaba presente"
+        ]
+      }
+    },
+    "school-bus-emergency-pedestrians-014": {
+      "question": "¿Qué se le exige hacer cuando miembros de la patrulla de seguridad estudiantil guían a sus compañeros a cruzar la carretera?",
+      "answer": "Detenerse por completo y permanecer allí hasta que terminen de cruzar.",
+      "explanation": "Debe detenerse por los miembros de la patrulla de seguridad estudiantil y por los guardias de cruce adultos que sostienen un letrero de ALTO o una bandera. Pasar junto a una fila de niños en la carretera es un delito menor, aunque no haya una patrulla presente. Una reincidencia dentro de doce meses es un delito menor grave.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Debe detenerse por la patrulla de seguridad estudiantil que ayuda a los niños a cruzar la carretera."
+      }
+    },
+    "school-bus-emergency-pedestrians-015": {
+      "question": "¿Qué sanción se aplica a un conductor condenado dos veces en un año por ignorar a una patrulla de seguridad escolar?",
+      "answer": "Un delito menor grave.",
+      "explanation": "La primera infracción a la regla de detenerse por la patrulla de seguridad escolar es un delito menor. Ser sorprendido dos veces en doce meses lo eleva a delito menor grave, que conlleva castigos más severos, incluida la posible cárcel y multas mayores.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Un delito menor grave",
+          "Una infracción menor",
+          "Un delito grave",
+          "Una infracción civil"
+        ]
+      }
+    },
+    "school-bus-emergency-pedestrians-016": {
+      "question": "Un banderillero de autobús escolar dirige el tráfico para que los autobuses puedan salir del predio escolar. ¿Qué significa eso para usted?",
+      "answer": "Detenerse y permanecer allí hasta que un banderillero o un oficial le indique que avance.",
+      "explanation": "Los banderilleros que trabajan para los autobuses escolares dirigen el tráfico para que los autobuses puedan salir del predio escolar con seguridad. Obedézcalos: después de detenerse, quédese donde está hasta que un banderillero o un oficial le indique que avance.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Puede avanzar junto a un banderillero de autobús escolar tan pronto como el autobús haya despejado su camino."
+      }
+    },
+    "school-bus-emergency-pedestrians-017": {
+      "question": "¿Qué certifica usted al firmar su solicitud de licencia de conducir de Minnesota?",
+      "answer": "Que conoce la regla de detenerse por un autobús escolar y entiende lo que sucede si la infringe.",
+      "explanation": "Firmar la solicitud de su licencia es una certificación de que comprende la ley de detenerse por el autobús escolar. Eso lo hace legalmente responsable de conocer estas reglas antes de siquiera sentarse al volante.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Que entiende la ley de detenerse por el autobús escolar y sus sanciones",
+          "Que completó la educación vial",
+          "Que nunca ha recibido una citación de tránsito",
+          "Que posee un vehículo registrado"
+        ]
+      }
+    },
+    "school-bus-emergency-pedestrians-018": {
+      "question": "En una parada de cuatro sentidos, ¿quién debe ceder el paso cuando dos conductores llegan al mismo tiempo?",
+      "answer": "Quien esté a la izquierda cede el paso a quien esté a la derecha.",
+      "explanation": "En las intersecciones con letreros de ALTO en los cuatro sentidos o luces rojas parpadeantes, se aplica la regla de que el de la izquierda cede el paso al de la derecha. Es la misma regla que se aplica en las intersecciones sin control. Siempre haga contacto visual con el otro conductor para confirmar que lo ve.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "El conductor de la izquierda cede el paso al de la derecha",
+          "El conductor de la derecha cede el paso al de la izquierda",
+          "El conductor que va de frente cede el paso",
+          "El vehículo más grande pasa primero"
+        ]
+      }
+    },
+    "school-bus-emergency-pedestrians-019": {
+      "question": "Está girando a la izquierda en una intersección. ¿A los vehículos de quién debe ceder el paso?",
+      "answer": "A los automóviles que vienen en sentido contrario y que ya están en la intersección o lo bastante cerca como para ser un riesgo de choque.",
+      "explanation": "Los conductores que giran a la izquierda deben ceder el paso al tráfico en sentido contrario que ya está en la intersección o lo bastante cerca como para crear un riesgo de choque. Esto se aplica con o sin semáforos. Espere a un espacio seguro antes de completar su giro.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Antes de girar a la izquierda, ceda el paso a los vehículos que se acercan y están lo bastante cerca como para ser un peligro."
+      }
+    },
+    "school-bus-emergency-pedestrians-020": {
+      "question": "En una intersección en T sin control, ¿quién debe ceder el paso?",
+      "answer": "Quien esté girando debe ceder el paso a los vehículos en la carretera que continúa.",
+      "explanation": "En una intersección en T sin letreros ni semáforos, el conductor que está en la carretera que termina debe ceder el paso a los vehículos de la carretera que continúa. El tráfico transversal tiene el derecho de paso porque sigue de frente y no está obligado a detenerse.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "El conductor que gira cede el paso al tráfico transversal",
+          "El conductor que va de frente debe detenerse",
+          "El tamaño del vehículo determina el derecho de paso",
+          "El conductor que llegó primero pasa primero"
+        ]
+      }
+    },
+    "school-bus-emergency-pedestrians-021": {
+      "question": "¿Qué debe hacer al salir de una entrada privada o de un callejón hacia una calle pública?",
+      "answer": "Detenerse antes del cruce peatonal o de la acera, luego ceder el paso a los peatones y a todo el tráfico antes de avanzar.",
+      "explanation": "Antes de salir de una entrada, un callejón, un estacionamiento o una rampa de estacionamiento hacia una carretera pública, deténgase por completo. Deténgase antes de cualquier acera o cruce peatonal, mire si hay personas a pie y vehículos, y avance solo cuando sea seguro.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Al salir de una entrada privada hacia una carretera pública, debe detenerse y ceder el paso a las personas a pie y al tráfico."
+      }
+    },
+    "school-bus-emergency-pedestrians-022": {
+      "question": "¿Qué debe hacer cuando un autobús de tránsito o un autobús de Metro Mobility se incorpora desde una parada a su carril?",
+      "answer": "Ceder el paso al autobús y dejarlo entrar al carril. Esto también se aplica a los autobuses escolares que se incorporan después de subir o bajar pasajeros.",
+      "explanation": "La ley de Minnesota dice que los conductores en el carril derecho deben ceder el paso cuando los autobuses de tránsito y Metro Mobility salen de una parada o del acotamiento. Lo mismo se aplica a cualquier autobús escolar que indique a la izquierda con el direccional que vuelve a entrar al tráfico tras subir o bajar pasajeros.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Ceder el paso y dejar que el autobús entre a su carril",
+          "Acelerar para pasar antes de que se incorpore",
+          "Tocar la bocina para advertir al conductor del autobús",
+          "Ceder el paso solo si el autobús es más grande que su vehículo"
+        ]
+      }
+    },
+    "school-bus-emergency-pedestrians-023": {
+      "question": "¿Qué debe hacer en una carretera de un solo sentido cuando se acerca un vehículo de emergencia con luces y sirena?",
+      "answer": "Moverse al borde que le quede más cerca, luego detenerse.",
+      "explanation": "En una calle de dos sentidos, arrímese a la derecha y deténgase. En una calle de un solo sentido, elija el borde más cercano. Si está a mitad de una intersección cuando llega el vehículo de emergencia, despeje la intersección antes de detenerse. Quédese quieto hasta que todos los vehículos de emergencia hayan pasado.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Moverse al borde más cercano, luego detenerse",
+          "Solo orillarse a la derecha",
+          "Acelerar para despejar el camino",
+          "Detenerse en el medio de la carretera"
+        ]
+      }
+    },
+    "school-bus-emergency-pedestrians-024": {
+      "question": "¿Qué debe hacer si un vehículo de emergencia se acerca mientras está a mitad de una intersección?",
+      "answer": "Avanzar a través de la intersección, luego orillarse y detenerse.",
+      "explanation": "No se detenga en el medio de una intersección. Despeje primero la intersección, luego oríllese a un lado y deténgase. Permanecer en la intersección puede bloquear el paso del vehículo de emergencia y crear peligros adicionales.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Cuando un vehículo de emergencia se acerca mientras usted está en una intersección, debe detenerse de inmediato en la intersección."
+      }
+    },
+    "school-bus-emergency-pedestrians-025": {
+      "question": "¿Necesita orillarse para un vehículo de emergencia si una barrera física lo separa de él?",
+      "answer": "No. Cuando una cerca, un muro o un camellón mantiene su carril apartado del vehículo de emergencia, no se exige detenerse.",
+      "explanation": "La excepción de la barrera física reconoce que un vehículo de emergencia en el lado opuesto de una autopista dividida, un muro o una cerca no representa una amenaza para su carril. Solo necesita orillarse si el vehículo de emergencia está en su lado de la barrera o podría entrar en su trayectoria.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "No, si una barrera física lo separa del vehículo de emergencia",
+          "Sí, siempre debe orillarse para los vehículos de emergencia",
+          "Solo si el vehículo de emergencia es un camión de bomberos",
+          "Solo durante las horas de luz diurna"
+        ]
+      }
+    },
+    "school-bus-emergency-pedestrians-026": {
+      "question": "¿A qué distancia debe quedarse cuando sigue a un camión de bomberos que responde a una emergencia?",
+      "answer": "Al menos 500 pies.",
+      "explanation": "Solo las unidades de emergencia en servicio oficial pueden seguir a un camión de bomberos a menos de 500 pies mientras responde a una llamada. Además, nunca conduzca sobre una manguera de bomberos sin protección, a menos que un oficial de policía o un oficial de bomberos se lo indique.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Cuando un camión de bomberos responde a una emergencia, debe mantenerse al menos 500 pies detrás de él."
+      }
+    },
+    "school-bus-emergency-pedestrians-027": {
+      "question": "¿Qué tipos de vehículos estacionados le exigen cumplir la Ley Move-Over en Minnesota?",
+      "answer": "Vehículos de emergencia, camiones de remolque, patrullas de servicio, vehículos de servicios públicos, de construcción, postales y de recolección de basura con luces de advertencia activadas.",
+      "explanation": "La Ley Move-Over abarca mucho. Cuando cualquiera de esos vehículos está detenido con luces de advertencia parpadeantes en una carretera donde su dirección tiene al menos dos carriles, cámbiese al carril más alejado de él. Si no es posible cambiar de carril, disminuya la velocidad y pase con precaución.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Todos los vehículos de emergencia, servicio, mantenimiento, servicios públicos, postales y de basura con luces de advertencia",
+          "Solo las patrullas y los camiones de bomberos",
+          "Solo las ambulancias y los camiones de remolque",
+          "Solo los vehículos con registro del estado de Minnesota"
+        ]
+      }
+    },
+    "school-bus-emergency-pedestrians-028": {
+      "question": "¿Cuál es la definición legal de conducción descuidada en Minnesota?",
+      "answer": "Operar o detener un automóvil de manera que ponga en riesgo la vida, la seguridad o la propiedad de las personas.",
+      "explanation": "La conducción descuidada es un estándar amplio. Incluye cualquier comportamiento al conducir que cree un riesgo irrazonable, aunque no ocurra un choque. Se acusa como delito menor y se juzga en un tribunal.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Conducir de manera que pone en peligro a las personas o la propiedad",
+          "Conducir por encima del límite de velocidad publicado",
+          "Conducir sin una licencia válida",
+          "Conducir con un contenido de alcohol en la sangre superior a 0.08"
+        ]
+      }
+    },
+    "school-bus-emergency-pedestrians-029": {
+      "question": "¿En qué se diferencia la conducción imprudente de la conducción descuidada?",
+      "answer": "La conducción imprudente significa ignorar conscientemente un peligro grave e injustificado, incluidas las carreras.",
+      "explanation": "La conducción imprudente es un cargo más grave que la conducción descuidada porque implica un desprecio consciente por la seguridad. Las carreras, definidas como comparar o competir velocidades se exceda o no el límite de velocidad, se clasifican específicamente como conducción imprudente.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Competir con otro vehículo se considera conducción imprudente, aunque ambos vehículos se mantengan por debajo del límite de velocidad."
+      }
+    },
+    "school-bus-emergency-pedestrians-030": {
+      "question": "¿Cuál es la distancia de seguimiento segura mínima que debe mantener detrás de otro vehículo?",
+      "answer": "Suficiente espacio para detenerse o esquivar antes de chocar con el automóvil de adelante, ajustado según el clima, el tráfico y las condiciones de la carretera.",
+      "explanation": "La ley exige una distancia de seguimiento segura sin dar una cifra fija. La regla de tres segundos (descrita en el Capítulo 6) es un método práctico: elija un punto fijo y, cuando el vehículo de adelante pase ese punto, cuente tres segundos antes de que usted llegue al mismo punto.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Una distancia que le permita detenerse o evitar una colisión",
+          "Al menos 100 pies en todo momento",
+          "Dos longitudes de automóvil sin importar la velocidad",
+          "Al menos 10 pies por cada 10 mph de velocidad"
+        ]
+      }
+    },
+    "school-bus-emergency-pedestrians-031": {
+      "question": "¿Qué es lo primero que debe hacer cuando las luces parpadeantes de una patrulla aparecen en su espejo retrovisor?",
+      "answer": "Mantener la calma, encender el direccional y orillarse en el acotamiento derecho en la primera oportunidad segura.",
+      "explanation": "Una vez que le indican que se detenga, muestre su intención con el direccional y muévase al acotamiento derecho. En una carretera de varios carriles donde usted está más cerca del acotamiento izquierdo y todo un carril está libre, puede irse a la izquierda. No se detenga en un puente, en una curva ni dentro de un carril de circulación.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Indicar con el direccional y orillarse al acotamiento derecho de forma segura",
+          "Detenerse de inmediato en su carril",
+          "Acelerar y buscar un estacionamiento bien iluminado",
+          "Apagar el motor y salir del vehículo"
+        ]
+      }
+    },
+    "school-bus-emergency-pedestrians-032": {
+      "question": "¿Qué debe hacer con las manos durante una parada de tránsito?",
+      "answer": "Apoyarlas en el volante donde el oficial pueda verlas.",
+      "explanation": "Las manos visibles le muestran al oficial que usted no está buscando un arma. Si sus documentos están fuera de su alcance, diga dónde están antes de moverse para tomarlos. Evite los movimientos repentinos.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Durante una parada de tránsito, apoye las manos en el volante donde el oficial pueda verlas."
+      }
+    },
+    "school-bus-emergency-pedestrians-033": {
+      "question": "Hay un arma de fuego en su vehículo cuando un oficial lo detiene. ¿Qué debe hacer?",
+      "answer": "Decírselo de inmediato, con ambas manos en el volante. Nunca haga ademán de tomar el arma.",
+      "explanation": "Tan pronto como el oficial se acerque, mencione el arma y dónde está. Por seguridad, el oficial puede retenerla hasta que termine la parada. Mantenga las manos visibles, evite los movimientos bruscos y nunca se incline hacia ella.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Decirle al oficial dónde está el arma de fuego y mantener las manos en el volante",
+          "Entregar el arma de fuego al oficial de inmediato",
+          "Sacar el arma de fuego del vehículo antes de que el oficial se acerque",
+          "No mencionar el arma de fuego a menos que se lo pregunten"
+        ]
+      }
+    },
+    "school-bus-emergency-pedestrians-034": {
+      "question": "¿Aceptar una citación de tránsito significa que usted se declara culpable?",
+      "answer": "No. Firmar una citación solo confirma que la recibió y lo compromete a presentarse en el tribunal cuando se le indique, no a admitir la infracción.",
+      "explanation": "Su firma en una citación reconoce que la recibió, no que es culpable. Usted es libre de impugnar la citación en el tribunal. Si no está de acuerdo, guarde su argumento para el juez en lugar de discutir con el oficial al borde de la carretera.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Aceptar una citación de tránsito significa que se declara culpable y renuncia a su derecho a impugnarla."
+      }
+    },
+    "school-bus-emergency-pedestrians-035": {
+      "question": "¿Cuál es la pena de prisión más larga posible por huir de la policía en un vehículo?",
+      "answer": "Un máximo de tres años y un día de prisión, una multa de hasta 5,000 dólares, o ambos.",
+      "explanation": "Huir de un oficial en un vehículo es un delito grave. Si la persecución provoca una muerte, la condena puede llegar a 10 años de prisión y una multa de $20,000. Las lesiones corporales graves elevan el máximo a 7 años y $14,000.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Hasta 3 años y 1 día, más hasta $5,000",
+          "Hasta 1 año, más hasta $1,000",
+          "Hasta 5 años, más hasta $10,000",
+          "Solo servicio comunitario"
+        ]
+      }
+    },
+    "school-bus-emergency-pedestrians-036": {
+      "question": "¿Cuál es la sanción máxima si alguien muere mientras un conductor huye de un oficial de policía?",
+      "answer": "Una pena de prisión de no más de 10 años, una multa de hasta 20,000 dólares, o ambos.",
+      "explanation": "Las sanciones por huir aumentan drásticamente cuando hay lesiones o muerte. La muerte conlleva hasta 10 años y $20,000; las lesiones corporales graves, hasta 7 años y $14,000; las lesiones corporales sustanciales, hasta 5 años y $10,000.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Hasta 10 años y $20,000",
+          "Hasta 5 años y $10,000",
+          "Hasta 15 años y $30,000",
+          "Cadena perpetua"
+        ]
+      }
+    },
+    "school-bus-emergency-pedestrians-037": {
+      "question": "¿Qué debe hacer después de que oscurece cuando un oficial de la ley lo detiene?",
+      "answer": "Encender la luz interior y apoyar las manos en el volante donde puedan verlas.",
+      "explanation": "Encender la luz interior del vehículo de noche ayuda al oficial a ver dentro de su vehículo y confirma que no hay amenaza. Junto con mantener las manos visibles, esta es una de las cosas más importantes que puede hacer para que la parada sea más segura para usted y para el oficial.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Cuando lo detienen después de que oscurece, encienda la luz interior de su automóvil."
+      }
+    },
+    "school-bus-emergency-pedestrians-038": {
+      "question": "¿Qué debe hacer si el vehículo de adelante se detiene por un peatón en un cruce peatonal?",
+      "answer": "Detenerse y esperar. Rebasar un automóvil que se detuvo para dejar cruzar a una persona a pie es contra la ley.",
+      "explanation": "Nunca rodee un automóvil detenido en un cruce peatonal. Su conductor puede ver a una persona a pie que usted no ve, y podría atropellarla. Esté atento a los peatones y prepárese para detenerse.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Detenerse y no rebasar; un peatón podría estar cruzando",
+          "Tocar la bocina y rodear con cuidado",
+          "Rebasar solo si puede ver que el cruce peatonal está vacío",
+          "Destellar las luces para advertir al peatón"
+        ]
+      }
+    },
+    "school-bus-emergency-pedestrians-039": {
+      "question": "¿Cómo debe identificar a un peatón ciego en la carretera?",
+      "answer": "Puede llevar un bastón blanco o de metal, o desplazarse con un perro guía.",
+      "explanation": "Los peatones ciegos suelen llevar un bastón blanco o usar un perro guía. Cuando note estas señales, tenga especial cuidado. No toque la bocina ni acelere el motor cerca de ellos, ya que el ruido puede confundirlos y hacer que no logren ubicar su vehículo.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Debe tocar la bocina para alertar a un peatón ciego de su presencia."
+      }
+    },
+    "school-bus-emergency-pedestrians-040": {
+      "question": "¿Cuál es la diferencia entre un cruce peatonal marcado y un cruce peatonal no marcado?",
+      "answer": "Un cruce peatonal marcado tiene líneas blancas sólidas pintadas en la carretera. Un cruce peatonal no marcado existe dondequiera que una acera se une a una carretera, aun sin líneas pintadas.",
+      "explanation": "Tanto los cruces peatonales marcados como los no marcados tienen la misma fuerza legal. Los conductores deben ceder el paso a los peatones en ambos tipos. Al detenerse en cualquier cruce peatonal, no lo bloquee con su vehículo: deténgase detrás de la línea de detención o antes de que comience el cruce peatonal.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "El marcado tiene líneas pintadas; el no marcado existe donde una acera se une a la carretera",
+          "El marcado es solo para zonas escolares; el no marcado está en todos los demás lugares",
+          "Los cruces peatonales no marcados no tienen validez legal",
+          "Los cruces peatonales marcados solo se encuentran en los semáforos"
+        ]
+      }
+    },
+    "school-bus-emergency-pedestrians-041": {
+      "question": "¿Cuándo debe un peatón ceder el paso a los vehículos?",
+      "answer": "Al cruzar una carretera sin cruce peatonal o cuando la señal CAMINE no está activada.",
+      "explanation": "Los peatones deben obedecer las señales de control del tráfico. Cuando la señal CAMINE está activa, pueden cruzar, pero deben procurar el contacto visual con los conductores. Al cruzar fuera de un cruce peatonal, los peatones deben ceder el paso a los vehículos en la carretera. Además, deben caminar por el lado izquierdo de frente al tráfico cuando no hay aceras disponibles.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Los peatones deben ceder el paso a los vehículos al cruzar una carretera sin cruce peatonal."
+      }
+    },
+    "school-bus-emergency-pedestrians-042": {
+      "question": "¿Qué sanción establece Minnesota por infringir una ley que otorga el derecho de paso a los peatones?",
+      "answer": "Un delito menor. Repetir la infracción dentro de un año lo convierte en delito menor grave.",
+      "explanation": "No ceder el paso a los peatones en los cruces peatonales es una infracción grave. La ley considera una segunda violación dentro de un período de 12 meses como un delito menor grave, que conlleva sanciones más severas que un delito menor estándar.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Delito menor; delito menor grave si es la segunda dentro de un año",
+          "Solo infracción menor",
+          "Infracción civil con una multa de $50",
+          "Sin sanción; es solo una guía"
+        ]
+      }
+    },
+    "school-bus-emergency-pedestrians-043": {
+      "question": "¿Cuándo es legal conducir un vehículo de motor por un carril para bicicletas?",
+      "answer": "Solo en tres casos: estacionarse donde se permite, entrar o salir de la carretera, o prepararse para girar después de ceder el paso a los ciclistas.",
+      "explanation": "Los carriles para bicicletas son para las bicicletas. Un vehículo de motor solo puede usarlos por las razones específicas indicadas. Antes de cruzar un carril para bicicletas para girar, verifique que sea seguro, indique con el direccional, ceda el paso a los ciclistas que se acerquen y luego deslícese al carril antes del giro.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Solo para estacionarse, entrar o salir de la carretera, o prepararse para girar",
+          "Nunca; los vehículos de motor siempre están prohibidos",
+          "En cualquier momento, siempre que conduzca despacio",
+          "Solo durante las horas pico"
+        ]
+      }
+    },
+    "school-bus-emergency-pedestrians-044": {
+      "question": "¿Cuál es la distancia mínima que debe mantener al rebasar a un ciclista en la carretera?",
+      "answer": "Un espacio de 3 pies o más desde el costado de su automóvil hasta el ciclista.",
+      "explanation": "La ley de Minnesota establece 3 pies como el espacio mínimo cuando rebasa a alguien en bicicleta. Puede cruzar la línea central para hacerlo, incluso donde rebasar está prohibido de otro modo, siempre que las condiciones sean seguras. Primero verifique que el ciclista no esté indicando un giro a la izquierda.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Deje un espacio de al menos 3 pies cuando su automóvil rebase a un ciclista."
+      }
+    },
+    "school-bus-emergency-pedestrians-045": {
+      "question": "¿Cuándo puede cruzar legalmente la línea central de la carretera en una zona de no rebasar?",
+      "answer": "Solo mientras rebasa a un ciclista, y solo donde la carretera esté lo bastante despejada para hacerlo con seguridad.",
+      "explanation": "La ley hace una excepción a la regla de no rebasar para rebasar a los ciclistas. Puede cruzar la línea central para dar los 3 pies de espacio requeridos al rebasar, pero solo si es seguro y no hay tráfico en sentido contrario.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Al rebasar a un ciclista con el espacio suficiente",
+          "Al rebasar cualquier vehículo lento",
+          "Solo con escolta policial",
+          "Nunca; siempre es ilegal en una zona de no rebasar"
+        ]
+      }
+    }
+  }
+}
