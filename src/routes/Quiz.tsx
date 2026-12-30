@@ -226,10 +226,12 @@ export function Quiz({ deckId }: { deckId: string }) {
     const seed = Date.now();
     const rng = mulberry32(seed);
     const items = drawQuiz(deck.cards, storedProgress, cfg, rng);
-    // FP-9-05: shuffle MC item options so correct answer is not always A
-    const shuffled = items.map((d) =>
+    // FP-9-05: shuffle MC item options so correct answer is not always A.
+    // Seed per item by index (items are already shuffled by drawQuiz) so
+    // every card gets an independent permutation — not gated on id length.
+    const shuffled = items.map((d, i) =>
       d.item.type === "mc"
-        ? { ...d, item: shuffleQuizItem(d.item, mulberry32(seed + d.cardId.length)) }
+        ? { ...d, item: shuffleQuizItem(d.item, mulberry32(seed + i * 7919)) }
         : d,
     );
     setDrawn(shuffled);

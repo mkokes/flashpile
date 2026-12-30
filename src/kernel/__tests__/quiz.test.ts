@@ -363,3 +363,42 @@ describe("short pool", () => {
     expect(s.passed).toBe(false);
   });
 });
+
+import { shuffleQuizItem } from "../../data/quizItem.ts";
+
+describe("FP-9-05: option shuffling", () => {
+  it("produces independent permutations per item (not gated on id length)", () => {
+    // 40 MC items, all with same-length card ids
+    const items = Array.from({ length: 40 }, (_, i) => ({
+      cardId: `signs-${String(i + 1).padStart(3, "0")}`,
+      item: {
+        type: "mc" as const,
+        options: ["A", "B", "C", "D"] as [string, string, string, string],
+        correct: 0 as 0 | 1 | 2 | 3,
+      },
+      topic: "signs",
+    }));
+
+    const seed = 42;
+    const shuffled = items.map((d, i) => ({
+      ...d,
+      item: shuffleQuizItem(d.item, mulberry32(seed + i * 7919)),
+    }));
+
+    const positions = shuffled.map((d) => (d.item as { type: "mc"; correct: number }).correct);
+    // All correct positions should NOT be the same constant
+    const unique = new Set(positions);
+    expect(unique.size).toBeGreaterThan(1);
+  });
+
+  it("shuffle is deterministic for same seed+index", () => {
+    const item = {
+      type: "mc" as const,
+      options: ["one", "two", "three", "four"] as [string, string, string, string],
+      correct: 2 as 0 | 1 | 2 | 3,
+    };
+    const a = shuffleQuizItem(item, mulberry32(123));
+    const b = shuffleQuizItem(item, mulberry32(123));
+    expect(a).toEqual(b);
+  });
+});
