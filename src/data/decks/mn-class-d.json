@@ -8746,6 +8746,275 @@
         "options": ["About 10 minutes", "About 30 minutes", "About 45 minutes", "About 60 minutes"],
         "correct": 0
       }
+    },
+    {
+      "id": "emergencies-001",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "How often does Minnesota suggest stopping on a long trip to stay alert?",
+      "answer": "At least every 100 miles or two hours.",
+      "explanation": "Step out, walk a bit, stretch your legs and grab a bite or a drink. Leaving the seat and moving around is what refreshes a tired driver.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 82
+      },
+      "tags": ["drowsy-driving", "breaks"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "At least every 100 miles or two hours.",
+          "At least every 50 miles or one hour",
+          "At least every 150 miles or three hours",
+          "At least every 200 miles or four hours"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "emergencies-002",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "Do sing-alongs, the radio and a cracked window keep a sleepy driver sharp for the rest of a trip?",
+      "answer": "No. Those tricks help for a moment but have no lasting effect.",
+      "explanation": "They are only short-term pick-me-ups, so plan on real rest instead. Stay-awake pills are not a fix either; if none of it works, call it a day or pull well off the road to sleep.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 82
+      },
+      "tags": ["drowsy-driving", "alertness"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Listening to the radio or cracking a window gives a drowsy driver lasting relief.",
+        "answer": false
+      }
+    },
+    {
+      "id": "emergencies-003",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "Your car begins to skid on a wet road. What should you do?",
+      "answer": "Lift your foot from the gas and brake until the car points where you want it.",
+      "explanation": "Overreacting or stomping on the brake is how a skid becomes a crash. Shed speed smoothly first, then steer once the tires have found their grip again.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 82
+      },
+      "tags": ["skidding", "recovery"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Lift your foot from the gas and brake until the car points where you want it.",
+          "Slam the brakes and keep the wheel straight",
+          "Steer hard the other way and accelerate",
+          "Shift to neutral and pump the brake pedal"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "emergencies-004",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "Is a skid caused by the tires losing their grip on the road?",
+      "answer": "Yes. A skid happens when the tires let go of the road surface.",
+      "explanation": "Once the rubber stops gripping, steering and braking stop answering the way you expect. The right reaction is a smooth one: no panic, no stomping on the pedal.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 82
+      },
+      "tags": ["skidding", "traction"],
+      "quiz": {
+        "type": "tf",
+        "statement": "A skid happens when the rubber stops holding the pavement.",
+        "answer": true
+      }
+    },
+    {
+      "id": "emergencies-005",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "How should you brake in a car with anti-lock brakes?",
+      "answer": "Press down on the pedal and steer until you regain control.",
+      "explanation": "Anti-lock brakes are built to be held down hard; the system pulses them for you, so a pumping foot fights it. If you do not know whether your car has them, look in the owner's manual before you drive.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 83
+      },
+      "tags": ["anti-lock-brakes", "braking"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Press down on the pedal and steer until you regain control.",
+          "Pump the pedal with quick jabs, as with ordinary brakes",
+          "Press and release the pedal in a steady rhythm",
+          "Steer first, then brake only once the car is straight"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "emergencies-006",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "What speed and following gap are right when thunderstorms or fog roll in?",
+      "answer": "Slow down, open a bigger gap ahead, and be ready to stop.",
+      "explanation": "Storms and fog cut both your view and the room you need to halt. Ease off the gas, add following space, and use extra caution.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 83
+      },
+      "tags": ["rain", "fog"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Slow down, open a bigger gap ahead, and be ready to stop.",
+          "Keep your speed and close the gap so nobody cuts in",
+          "Speed up to get through the storm sooner",
+          "Hold your speed and switch on the hazard lights"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "emergencies-007",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "Headlights are required in which of these situations?",
+      "answer": "Whenever visibility drops below 500 feet, or during rain, snow, sleet or hail.",
+      "explanation": "Keep the beams on low so the glare does not bounce back at you. When the view ahead is too short to be safe, leave the road and wait for it to improve.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 83
+      },
+      "tags": ["headlights", "visibility"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Whenever visibility drops below 500 feet, or during rain, snow, sleet or hail.",
+          "When visibility is under 100 feet, or rain or snow falls",
+          "At sunset, or any time the pavement is wet",
+          "Only on nights with no street lighting at all"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "emergencies-008",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "Should you keep creeping forward when the view ahead is too short to be safe?",
+      "answer": "No. Leave the roadway and wait for the weather to clear.",
+      "explanation": "Crawling through fog or a downpour risks running into a car or a pedestrian you never saw. Getting off the road until the air clears is the safer choice.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 83
+      },
+      "tags": ["fog", "visibility"],
+      "quiz": {
+        "type": "tf",
+        "statement": "When visibility is too poor to see a safe distance ahead, keep driving slowly rather than stopping.",
+        "answer": false
+      }
+    },
+    {
+      "id": "emergencies-009",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "In heavy rain, at roughly what speed can an ordinary car begin to hydroplane?",
+      "answer": "About 35 mph.",
+      "explanation": "Below that, most tires wipe the water away; above it water can collect under the rubber and lift the tires off the pavement. With no contact you cannot brake, accelerate or steer, so lift off the gas and wait for the tires to bite again. Deep treads help at highway speeds.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 83
+      },
+      "tags": ["hydroplaning", "speed"],
+      "quiz": {
+        "type": "mc",
+        "options": ["About 35 mph.", "About 15 mph", "About 55 mph", "About 70 mph"],
+        "correct": 0
+      }
+    },
+    {
+      "id": "emergencies-010",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "On a narrow road with a curve hidden by brush, is a tap on the horn sensible?",
+      "answer": "Yes. It warns other drivers and walkers that you are coming.",
+      "explanation": "Hidden bends on slim roads leave no room to pass and no time to react, so a short horn tap announces you before anyone can see you coming.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 83
+      },
+      "tags": ["narrow-roads", "horn"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Sounding the horn on a narrow road with a blind curve is a reasonable way to warn others you are there.",
+        "answer": true
+      }
+    },
+    {
+      "id": "emergencies-011",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "What should you never do on a long downhill grade?",
+      "answer": "Coast downhill with the transmission in neutral.",
+      "explanation": "On a steep grade the car gains speed even with your foot off the gas, so glance at the speedometer often. Neutral takes away engine braking and costs you control.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 83
+      },
+      "tags": ["hills", "neutral"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Coast downhill with the transmission in neutral.",
+          "Check the speedometer every so often",
+          "Shift down to help hold your speed",
+          "Tap the brakes lightly to stay slow"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "emergencies-012",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "A front tire blows out at highway speed. What should you do?",
+      "answer": "Grip the wheel tightly, aim straight ahead and ease off the gas.",
+      "explanation": "Hold the line until the car settles, then slow gently. Braking while the wheel is still fighting you can pull the car sideways; wait until it is under control, then get the whole car out of the traffic lane at the first safe place. A blowout may first show up as a thump or as the wheel pulling to one side.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 83
+      },
+      "tags": ["blowout", "recovery"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Grip the wheel tightly, aim straight ahead and ease off the gas.",
+          "Brake hard and pull for the shoulder at once",
+          "Turn sharply onto the shoulder to get off the road",
+          "Speed up briefly to steady the car"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "emergencies-013",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "Is it enough to stop with half the car on the shoulder after a blowout?",
+      "answer": "No. Move the whole car to the first safe place clear of the lanes.",
+      "explanation": "A damaged car sticking into the lane is a second crash waiting to happen. Get the entire vehicle out of the traffic path before you stop to deal with the tire.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 83
+      },
+      "tags": ["blowout", "shoulder"],
+      "quiz": {
+        "type": "tf",
+        "statement": "After a blowout, stopping with part of the car still in the travel lane is acceptable.",
+        "answer": false
+      }
     }
   ]
 }
