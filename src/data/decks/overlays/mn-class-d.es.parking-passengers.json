@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "deckId": "mn-class-d",
+  "locale": "es",
+  "topic": "parking-passengers",
+  "sourceHash": "0cc99ee5",
+  "cards": {
+    "parking-passengers-001": {
+      "question": "¿A qué distancia mínima de un cruce peatonal en una intersección se puede estacionar legalmente?",
+      "answer": "A 20 pies.",
+      "explanation": "La zona donde no se puede estacionar se extiende 20 pies hacia atrás desde el cruce peatonal, para que un automóvil estacionado no bloquee a quienes cruzan ni los oculte de los conductores que giran.",
+      "quiz": {
+        "type": "mc",
+        "options": ["20 pies", "10 pies", "30 pies", "50 pies"]
+      }
+    },
+    "parking-passengers-002": {
+      "question": "¿A qué distancia de un letrero de ALTO, una luz parpadeante o un semáforo debe quedar un vehículo estacionado?",
+      "answer": "Al menos 30 pies.",
+      "explanation": "Ese margen de 30 pies se aplica a esos dispositivos junto a una carretera pública y evita que un automóvil estacionado oculte el letrero o la señal a los conductores que se acercan.",
+      "quiz": {
+        "type": "mc",
+        "options": ["30 pies", "20 pies", "50 pies", "10 pies"]
+      }
+    },
+    "parking-passengers-003": {
+      "question": "¿Qué distancia de estacionamiento se exige cerca de un cruce de vías del tren?",
+      "answer": "Mantenga el vehículo a al menos 50 pies del riel más cercano.",
+      "explanation": "Un automóvil estacionado más cerca de las vías podría ser golpeado por un tren o bloquear la vista en el cruce.",
+      "quiz": {
+        "type": "mc",
+        "options": ["50 pies", "25 pies", "30 pies", "100 pies"]
+      }
+    },
+    "parking-passengers-004": {
+      "question": "¿A qué distancia mínima de un hidrante puede estacionar?",
+      "answer": "A no menos de 10 pies.",
+      "explanation": "Los bomberos necesitan espacio para conectar mangueras, así que la ley mantiene los vehículos estacionados a 10 pies del hidrante.",
+      "quiz": {
+        "type": "mc",
+        "options": ["10 pies", "20 pies", "30 pies", "15 pies"]
+      }
+    },
+    "parking-passengers-005": {
+      "question": "¿Puede estacionar junto a un bordillo pintado de amarillo?",
+      "answer": "No. Estacionar junto a un bordillo amarillo está prohibido.",
+      "explanation": "La ley incluye los bordillos pintados de amarillo, junto con los letreros oficiales de No estacionar, entre los lugares donde no se puede dejar un vehículo.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Puede estacionar junto a un bordillo pintado de amarillo hasta por 15 minutos."
+      }
+    },
+    "parking-passengers-006": {
+      "question": "¿Qué es el estacionamiento doble?",
+      "answer": "Detenerse del lado del tráfico de un vehículo ya estacionado junto a un bordillo o al borde de la carretera.",
+      "explanation": "Ocupar el carril junto a un automóvil estacionado obliga al tráfico que pasa a rodearlo y puede bloquear autobuses o ciclistas.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Estacionar del lado del tráfico de un automóvil ya estacionado junto al bordillo",
+          "Estacionar a través de dos espacios marcados a la vez",
+          "Estacionar con dos ruedas sobre el bordillo",
+          "Estacionar en ambos lados de una calle dividida"
+        ]
+      }
+    },
+    "parking-passengers-007": {
+      "question": "¿Se permite estacionar en un puente?",
+      "answer": "No. Estacionar en cualquier puente está prohibido.",
+      "explanation": "Los puentes tienen carriles angostos y poco acotamiento, así que un automóvil detenido allí pone en peligro a sus ocupantes y al tráfico que pasa.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Estacionar en un puente está permitido si un carril queda abierto al tráfico."
+      }
+    },
+    "parking-passengers-008": {
+      "question": "Después del estacionamiento en paralelo, ¿a qué distancia del bordillo deben quedar las ruedas más cercanas a la carretera?",
+      "answer": "A no más de 12 pulgadas del bordillo.",
+      "explanation": "Mantenga las ruedas más cercanas al tráfico a menos de un pie del bordillo para que su automóvil no invada el carril de circulación; después gire las llantas delanteras hacia el bordillo y ponga el freno de estacionamiento.",
+      "quiz": {
+        "type": "mc",
+        "options": ["12 pulgadas", "6 pulgadas", "18 pulgadas", "24 pulgadas"]
+      }
+    },
+    "parking-passengers-009": {
+      "question": "En el estacionamiento en paralelo, ¿dónde alinea su automóvil antes de retroceder al espacio?",
+      "answer": "A la par del automóvil de adelante, a unas 1.5 pies de distancia.",
+      "explanation": "Empezar al lado del automóvil de adelante con una separación de más o menos pie y medio da espacio para girar el volante a la derecha y retroceder sin rozarlo.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "A la par del automóvil de adelante, a unas 1.5 pies de distancia",
+          "A la par del automóvil de adelante, a unas 3 pies de distancia",
+          "Aproximadamente a un largo de auto detrás del automóvil de adelante",
+          "A tope con el automóvil de adelante"
+        ]
+      }
+    },
+    "parking-passengers-010": {
+      "question": "Durante el estacionamiento en paralelo, ¿cuál es el primer movimiento del volante después de alinearse junto al automóvil de adelante?",
+      "answer": "Gire el volante por completo a la derecha y luego retroceda despacio.",
+      "explanation": "Retroceder con el volante a tope a la derecha dirige la parte trasera hacia el bordillo y abre el ángulo necesario para deslizarse en el espacio.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Girar el volante por completo a la derecha y retroceder despacio",
+          "Girar el volante por completo a la izquierda y retroceder despacio",
+          "Mantener el volante recto y retroceder rápido",
+          "Girar el volante por completo a la derecha y retroceder rápido"
+        ]
+      }
+    },
+    "parking-passengers-011": {
+      "question": "En el estacionamiento en paralelo, una vez que su automóvil ha librado el vehículo de adelante, ¿qué debe hacer?",
+      "answer": "Gire el volante a tope a la izquierda y siga retrocediendo despacio.",
+      "explanation": "Ese giro a la izquierda lleva la parte trasera de su automóvil hacia el bordillo mientras la delantera se abre, enderezándolo en el espacio.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Girar el volante a tope a la izquierda y seguir retrocediendo despacio",
+          "Girar el volante a tope a la derecha y seguir retrocediendo despacio",
+          "Enderezar el volante y avanzar",
+          "Girar el volante a tope a la izquierda y retroceder más rápido"
+        ]
+      }
+    },
+    "parking-passengers-012": {
+      "question": "¿Qué completa una maniobra de estacionamiento en paralelo?",
+      "answer": "Gire el volante por completo a la derecha y avance hacia el bordillo hasta quedar centrado en el espacio.",
+      "explanation": "El giro final a la derecha permite que la parte delantera del automóvil se abra para quedar a mitad de camino entre los dos vehículos estacionados.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Girar el volante por completo a la derecha y avanzar hasta el centro del espacio",
+          "Girar el volante por completo a la izquierda y avanzar hasta el bordillo",
+          "Dejar el volante recto y detenerse donde está",
+          "Girar el volante por completo a la derecha y seguir retrocediendo"
+        ]
+      }
+    },
+    "parking-passengers-013": {
+      "question": "¿Hacia dónde deben apuntar las ruedas delanteras cuando su automóvil está estacionado cuesta abajo?",
+      "answer": "Hacia el bordillo o el acotamiento.",
+      "explanation": "Si los frenos fallan, las ruedas apuntadas hacia el bordillo o el acotamiento dirigen el automóvil fuera de la carretera en vez de hacia un carril.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un automóvil estacionado cuesta abajo debe tener las llantas delanteras inclinadas hacia el bordillo o el acotamiento."
+      }
+    },
+    "parking-passengers-014": {
+      "question": "Cuando estaciona cuesta arriba junto a un bordillo, ¿hacia dónde deben apuntar las ruedas delanteras?",
+      "answer": "Lejos del bordillo.",
+      "explanation": "Girarlas hacia afuera permite que el bordillo impida que el automóvil retroceda hacia la calle si se sale de la posición de estacionamiento.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Con el automóvil mirando cuesta arriba junto a un bordillo, las llantas delanteras deben estar inclinadas hacia ese bordillo."
+      }
+    },
+    "parking-passengers-015": {
+      "question": "Si no puede mover su vehículo fuera de la parte principal de una carretera estatal o una autopista, ¿qué debe hacer?",
+      "answer": "Coloque marcadores o señales visibles para que otros conductores lo noten.",
+      "explanation": "Los marcadores y las señales advierten al tráfico que se acerca y evitan daños o lesiones cuando un vehículo tiene que quedarse cerca de la carretera.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Colocar marcadores o señales que otros conductores puedan ver",
+          "Dejarlo y confiar en que otros conductores lo vean",
+          "Encender solo la luz interior del techo",
+          "Pararse detrás del automóvil y hacer señas al tráfico para que pase"
+        ]
+      }
+    },
+    "parking-passengers-016": {
+      "question": "Cuando estaciona en una carretera de noche, ¿qué luces debe mostrar su vehículo?",
+      "answer": "Una luz blanca o ámbar al frente y una luz roja atrás.",
+      "explanation": "Esas lámparas, junto con las luces de estacionamiento o de emergencia, marcan la posición y el ancho del automóvil para los conductores que se acercan en la oscuridad.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Una lámpara blanca o ámbar al frente y una lámpara roja atrás",
+          "Una lámpara roja al frente y una lámpara blanca atrás",
+          "Solo las luces de emergencia, con todas las demás apagadas",
+          "Faros en luz alta y sin luces traseras"
+        ]
+      }
+    },
+    "parking-passengers-017": {
+      "question": "¿A qué distancia deben ser visibles las luces de un vehículo estacionado en una carretera de noche?",
+      "answer": "Al menos 500 pies.",
+      "explanation": "El mínimo de 500 pies da a los conductores tiempo para ver el vehículo estacionado y cambiar de carril o detenerse.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un vehículo dejado en una carretera de noche necesita luces delanteras y traseras que los conductores puedan ver a 500 pies."
+      }
+    },
+    "parking-passengers-018": {
+      "question": "Cuando deja un vehículo estacionado en una carretera de noche, ¿qué posición de los faros debe usar?",
+      "answer": "Luz baja.",
+      "explanation": "La luz alta deslumbraría al tráfico que viene de frente, así que los faros del vehículo estacionado deben ir atenuados; las luces de estacionamiento o de emergencia también alertan a los conductores.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Ponga los faros de un vehículo estacionado en una carretera de noche en luz alta para que otros conductores lo noten."
+      }
+    },
+    "parking-passengers-019": {
+      "question": "¿Quién es responsable de la seguridad de los pasajeros que viajan con usted?",
+      "answer": "Usted, el conductor.",
+      "explanation": "Ese deber significa insistir en que todos se abrochen el cinturón de seguridad y asegurarse de que los niños viajen en un sistema de retención infantil adecuado para su edad.",
+      "quiz": {
+        "type": "tf",
+        "statement": "El conductor es responsable de garantizar la seguridad de todos los que viajan en el vehículo."
+      }
+    },
+    "parking-passengers-020": {
+      "question": "¿Quién debe abrocharse el cinturón de seguridad cuando viaja en un vehículo de pasajeros de Minnesota?",
+      "answer": "El conductor y todos los pasajeros, incluidos los del asiento trasero.",
+      "explanation": "La ley cubre a todos en el vehículo, adelante y atrás, y cada cinturón debe quedar bien ajustado para cumplir su función.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "El conductor y todos los pasajeros, incluidos los del asiento trasero",
+          "Solo el conductor y el pasajero del asiento delantero",
+          "Solo los niños menores de 16",
+          "Solo el conductor"
+        ]
+      }
+    },
+    "parking-passengers-021": {
+      "question": "¿Puede la policía detenerlo solo porque alguien en el automóvil no lleva cinturón de seguridad?",
+      "answer": "Sí. Una infracción del cinturón de seguridad por sí sola justifica una parada de tráfico.",
+      "explanation": "Minnesota trata a un ocupante sin cinturón como una infracción primaria, así que un agente no necesita otra razón para detener el vehículo.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Los agentes del orden pueden detener a un conductor solo porque un ocupante no lleva cinturón de seguridad."
+      }
+    },
+    "parking-passengers-022": {
+      "question": "¿A qué velocidad tan baja puede morir un ocupante sin cinturón en una colisión?",
+      "answer": "12 millas por hora.",
+      "explanation": "Las fuerzas de una colisión aumentan rápido, así que incluso un impacto a baja velocidad puede ser mortal cuando nadie lleva el cinturón de seguridad.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "12 millas por hora",
+          "25 millas por hora",
+          "35 millas por hora",
+          "5 millas por hora"
+        ]
+      }
+    },
+    "parking-passengers-023": {
+      "question": "¿Qué trabajador está exento del requisito del cinturón de seguridad mientras trabaja?",
+      "answer": "Un cartero rural en una ruta de correo de USPS.",
+      "explanation": "La exención reconoce las paradas y los alcances constantes de una ruta de correo y está redactada de forma limitada para ese trabajo.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Un cartero rural en una ruta de correo de USPS",
+          "Un conductor de autobús urbano en una ruta programada",
+          "Un repartidor de pizza en un vecindario",
+          "Un taxista entre carreras"
+        ]
+      }
+    },
+    "parking-passengers-024": {
+      "question": "¿Qué comprobante por escrito exime a un ocupante de la ley del cinturón de seguridad por un motivo médico?",
+      "answer": "Un certificado de un médico.",
+      "explanation": "La excepción es limitada: la nota debe venir de un doctor y sirve como comprobante del ocupante.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Un certificado escrito de un médico",
+          "Una nota de cualquier familiar",
+          "Un recibo de farmacia por un medicamento",
+          "Una explicación verbal al agente"
+        ]
+      }
+    },
+    "parking-passengers-025": {
+      "question": "¿La exención laboral por paradas frecuentes permite que un conductor omita el cinturón de seguridad a velocidad de carretera?",
+      "answer": "No. Esa exención se aplica solo hasta 25 mph.",
+      "explanation": "Los trabajadores que suben y bajan del vehículo con frecuencia pueden ir sin cinturón solo mientras se mantengan a 25 mph o menos.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un conductor cuyo trabajo implica subir y bajar del vehículo con frecuencia puede ir sin cinturón de seguridad a cualquier velocidad."
+      }
+    },
+    "parking-passengers-026": {
+      "question": "¿Dónde debe viajar un niño menor de 13 años cuando hay un asiento trasero disponible?",
+      "answer": "En el asiento trasero.",
+      "explanation": "Viajar atrás es más seguro en la mayoría de los vehículos y mantiene a los pasajeros pequeños lejos de las bolsas de aire delanteras.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "En el asiento trasero",
+          "En el asiento del pasajero delantero",
+          "En el centro del asiento delantero",
+          "En cualquier asiento que el niño elija"
+        ]
+      }
+    },
+    "parking-passengers-027": {
+      "question": "¿Cómo debe ir sentado un niño menor de 2 años en un vehículo?",
+      "answer": "En un asiento orientado hacia atrás hasta que el niño supere el límite de estatura o peso.",
+      "explanation": "Los asientos orientados hacia atrás protegen la cabeza y el cuello de un bebé; solo después de superar los límites del asiento puede el niño pasar a uno orientado hacia adelante.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Los niños menores de 2 años deben ir en un asiento orientado hacia atrás hasta superar su límite de estatura o peso."
+      }
+    },
+    "parking-passengers-028": {
+      "question": "Después de que un niño supera un asiento orientado hacia atrás, ¿cuál es el siguiente paso?",
+      "answer": "Un asiento de seguridad infantil orientado hacia adelante, que se usa hasta que el niño lo supera, normalmente entre 40 y 60 libras.",
+      "explanation": "Un niño de más de 2 años que supera los límites del asiento orientado hacia atrás pasa primero a uno orientado hacia adelante; el asiento elevado llega después, normalmente entre los 4 y los 9 años.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un niño de más de 2 años que supera un asiento orientado hacia atrás pasa directamente a un asiento elevado."
+      }
+    },
+    "parking-passengers-029": {
+      "question": "¿Cuándo necesita un asiento elevado un niño de 4 a 9 años?",
+      "answer": "Cuando el niño ha superado el asiento de seguridad infantil por estatura o peso.",
+      "explanation": "Un asiento elevado eleva al niño para que el cinturón del regazo y del torso del vehículo le quede bien, algo que no ocurriría con un cuerpo pequeño.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Cuando el niño supera el límite de estatura o peso del asiento de seguridad infantil",
+          "Hasta que el niño cumpla 9 años, sin importar su tamaño",
+          "Solo en viajes por autopista",
+          "Solo en el asiento del pasajero delantero"
+        ]
+      }
+    },
+    "parking-passengers-030": {
+      "question": "¿Cuánto tiempo se puede usar un asiento de seguridad infantil desde la fecha de fabricación?",
+      "answer": "Seis años.",
+      "explanation": "Algunos asientos traen impresa una fecha de caducidad específica; cuando no hay ninguna impresa, se aplica la regla de seis años desde la fecha de fabricación.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Los sistemas de retención infantil caducan diez años después de la fecha de fabricación."
+      }
+    },
+    "parking-passengers-031": {
+      "question": "¿Es seguro colocar un asiento infantil orientado hacia atrás donde podría desplegarse una bolsa de aire delantera activa?",
+      "answer": "No. Esa colocación nunca está permitida.",
+      "explanation": "Una bolsa de aire delantera que se infla contra la parte posterior de un asiento orientado hacia atrás puede lesionar o matar al bebé, así que mantenga esos asientos fuera de ese lugar.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un asiento infantil orientado hacia atrás nunca debe colocarse donde una bolsa de aire activa pueda desplegarse."
+      }
+    },
+    "parking-passengers-032": {
+      "question": "¿Se debe dejar a niños o adultos vulnerables sin supervisión dentro de un vehículo?",
+      "answer": "No. Nunca los deje solos en un vehículo, ni siquiera por poco tiempo.",
+      "explanation": "Los peligros incluyen que un niño ponga el automóvil en marcha, calor o frío extremos en el interior, el robo del vehículo y el secuestro.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Los niños y los adultos vulnerables nunca deben quedarse solos en un vehículo de motor."
+      }
+    },
+    "parking-passengers-033": {
+      "question": "¿Qué debe hacer cuando deja su vehículo estacionado?",
+      "answer": "Cierre las puertas con llave y lleve sus llaves consigo.",
+      "explanation": "Evitar dejar el motor encendido, las llaves en el encendido o objetos de valor a la vista también reduce la posibilidad de robo.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Cerrar las puertas con llave y llevar sus llaves consigo",
+          "Dejar el motor encendido para mantener la calefacción",
+          "Dejar las llaves adentro para un pasajero",
+          "Dejar las puertas sin llave para volver a entrar rápido"
+        ]
+      }
+    },
+    "parking-passengers-034": {
+      "question": "En la escena de una colisión, ¿qué debe hacer primero con su vehículo?",
+      "answer": "Detenerse, orillarse al acotamiento si es posible y apagar el encendido.",
+      "explanation": "Despejar el carril de circulación y cortar el encendido reduce la posibilidad de incendio y evita que el tráfico que viene detrás choque contra los vehículos accidentados.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Detenerse, orillarse al acotamiento si es posible y apagar el encendido",
+          "Dejarlo en el carril con las luces de emergencia encendidas",
+          "Seguir hasta la siguiente salida antes de detenerse",
+          "Mantener el motor encendido para tener calor"
+        ]
+      }
+    },
+    "parking-passengers-035": {
+      "question": "¿Qué información debe dar a otros conductores después de una colisión?",
+      "answer": "Su nombre, dirección, fecha de nacimiento y número de registro del vehículo.",
+      "explanation": "También presenta su licencia a cualquier persona que la solicite, incluido el agente en la escena.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Su nombre, dirección, fecha de nacimiento y número de registro del vehículo",
+          "Solo su nombre y número de teléfono",
+          "Solo su número de póliza de seguro",
+          "Solo su número de licencia y su dirección particular"
+        ]
+      }
+    },
+    "parking-passengers-036": {
+      "question": "Si no tiene sus datos de seguro en una colisión, ¿cuándo debe proporcionarlos?",
+      "answer": "Dentro de 72 horas.",
+      "explanation": "Diga al agente que investiga el nombre y la dirección de su aseguradora y el nombre de su agente; si no cuenta con esos datos en la escena, el plazo es de 72 horas.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un conductor que no puede dar información del seguro en la escena de una colisión debe entregarla dentro de 72 horas."
+      }
+    },
+    "parking-passengers-037": {
+      "question": "¿Qué cobertura se exige para un automóvil que se conduce en calles públicas?",
+      "answer": "Seguro sin culpa y de responsabilidad civil, con un comprobante válido que se guarda en el vehículo.",
+      "explanation": "Los conductores deben mostrar el comprobante cuando un agente lo pida; no hacerlo puede llevar a la revocación de la licencia y del registro del vehículo.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Seguro sin culpa y de responsabilidad civil, con el comprobante en el vehículo",
+          "Solo seguro de responsabilidad civil",
+          "Solo seguro contra colisiones y robo",
+          "No se exige seguro en Minnesota"
+        ]
+      }
+    },
+    "parking-passengers-038": {
+      "question": "¿Cuánto tiempo tiene un nuevo residente de Minnesota para registrar un vehículo?",
+      "answer": "Hasta 60 días.",
+      "explanation": "Lleve el título de propiedad o la tarjeta de registro del vehículo, junto con su licencia u otra identificación válida, a una oficina del registrador adjunto.",
+      "quiz": {
+        "type": "mc",
+        "options": ["60 días", "30 días", "90 días", "6 meses"]
+      }
+    },
+    "parking-passengers-039": {
+      "question": "¿Qué no puede hacer con un teléfono celular mientras conduce?",
+      "answer": "Escribir, leer o enviar mensajes electrónicos, o navegar por internet.",
+      "explanation": "La prohibición cubre correos electrónicos, mensajes de texto y mensajes instantáneos, además del acceso a internet; el uso activado por voz o manos libres está permitido.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Redactar, leer o enviar mensajes, o acceder a internet",
+          "Hablar con un dispositivo de manos libres",
+          "Usar marcación activada por voz",
+          "Llamar al 911 para reportar una colisión"
+        ]
+      }
+    },
+    "parking-passengers-040": {
+      "question": "¿Qué multa adicional se aplica a un conductor condenado dos veces por infracciones de mensajes con el teléfono celular?",
+      "answer": "275 dólares adicionales además de la multa del tribunal.",
+      "explanation": "La sanción agregada entra en vigor a partir de la segunda condena o una posterior por redactar, leer o enviar mensajes al volante.",
+      "quiz": {
+        "type": "mc",
+        "options": ["275 dólares", "100 dólares", "500 dólares", "50 dólares"]
+      }
+    }
+  }
+}
