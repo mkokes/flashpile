@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flashpile — Visual Direction Picker</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #141517; color: #F4F4F5; }
+  header { padding: 18px 22px 14px; border-bottom: 1px solid #2C2D31; }
+  .top-row { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; margin-bottom: 14px; }
+  .brand { font-size: 20px; font-weight: 700; letter-spacing: -.02em; margin: 0; }
+  .brand span { font-weight: 400; color: #A1A1AA; font-size: 14px; margin-left: 10px; letter-spacing: 0; }
+  .hint { font-size: 12.5px; color: #A1A1AA; margin: 0; }
+  .tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .tab {
+    appearance: none; text-align: left; padding: 12px 14px; border-radius: 10px; border: 1.5px solid #35373D;
+    background: #1D1E22; color: #F4F4F5; cursor: pointer; min-height: 84px; display: flex; gap: 12px; align-items: flex-start;
+    font-family: inherit; transition: border-color .15s ease, background-color .15s ease;
+  }
+  .tab:hover { border-color: #71717A; }
+  .tab[aria-selected="true"] { border-color: #F4F4F5; background: #27282E; }
+  .tab:focus-visible, .open-link:focus-visible { outline: 3px solid #FBBF24; outline-offset: 2px; }
+  .badge { width: 30px; height: 30px; border-radius: 7px; display: grid; place-items: center; font-weight: 800; font-size: 14px; flex: none; color: #111; }
+  .tab-a .badge { background: #E8D9BE; }
+  .tab-b .badge { background: #FFD21F; }
+  .tab-c .badge { background: #D4D4D8; }
+  .tab-title { font-weight: 700; font-size: 14.5px; margin: 0 0 3px; }
+  .tab-pitch { font-size: 12px; line-height: 1.35; color: #C7C7CF; margin: 0 0 5px; }
+  .pick-note { font-size: 11.5px; color: #FBBF24; font-weight: 600; margin: 0; }
+  .viewer-bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 9px 22px; background: #1B1C1F; border-bottom: 1px solid #2C2D31; font-size: 12.5px; color: #A1A1AA; }
+  .open-link { color: #F4F4F5; text-decoration: underline; text-underline-offset: 3px; min-height: 32px; display: inline-flex; align-items: center; }
+  main { background: #0C0D0E; }
+  iframe { display: block; width: 100%; height: calc(100vh - 232px); min-height: 720px; border: 0; background: #fff; }
+  iframe[hidden] { display: none; }
+  @media (max-width: 860px) {
+    .tabs { display: flex; overflow-x: auto; padding-bottom: 4px; scroll-snap-type: x mandatory; }
+    .tab { flex: 0 0 285px; scroll-snap-align: start; }
+    iframe { height: 80vh; min-height: 680px; }
+    .viewer-bar { padding: 8px 16px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="top-row">
+    <h1 class="brand">Flashpile <span>Three visual directions · Class D mockups</span></h1>
+    <p class="hint">Tap a tile to switch previews · each direction has its own Light / Dark toggle in its header.</p>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Design directions">
+    <button class="tab tab-a" role="tab" id="tab-a" aria-selected="true" aria-controls="frame-a" type="button" data-target="a">
+      <span class="badge">A</span>
+      <div>
+        <p class="tab-title">Margin &amp; Ink</p>
+        <p class="tab-pitch">Editorial paper &amp; ink: serif questions, warm off-white and calm hairline rules.</p>
+        <p class="pick-note">Pick this if studying should feel like reading a book.</p>
+      </div>
+    </button>
+    <button class="tab tab-b" role="tab" id="tab-b" aria-selected="false" aria-controls="frame-b" type="button" data-target="b" tabindex="-1">
+      <span class="badge">B</span>
+      <div>
+        <p class="tab-title">Road Authority</p>
+        <p class="tab-pitch">Highway signage: bold grotesk type, signal yellow / green and heavy plate edges.</p>
+        <p class="pick-note">Pick this if you want punchy, unmistakable road-test energy.</p>
+      </div>
+    </button>
+    <button class="tab tab-c" role="tab" id="tab-c" aria-selected="false" aria-controls="frame-c" type="button" data-target="c" tabindex="-1">
+      <span class="badge">C</span>
+      <div>
+        <p class="tab-title">Quiet Focus</p>
+        <p class="tab-pitch">Calm focus: near-monochrome, dark-first, low chrome, colour only for grading.</p>
+        <p class="pick-note">Pick this if you want zero distraction on late-night phone sessions.</p>
+      </div>
+    </button>
+  </div>
+</header>
+<div class="viewer-bar">
+  <span id="viewerStatus">Showing Direction A — Margin &amp; Ink</span>
+  <a class="open-link" id="openFull" href="direction-a.html" target="_blank" rel="noopener">Open direction in its own tab ↗</a>
+</div>
+<main>
+  <iframe id="frame-a" title="Direction A — Margin &amp; Ink mockups" src="direction-a.html"></iframe>
+  <iframe id="frame-b" title="Direction B — Road Authority mockups" src="direction-b.html" hidden></iframe>
+  <iframe id="frame-c" title="Direction C — Quiet Focus mockups" src="direction-c.html" hidden></iframe>
+</main>
+<script>
+(function () {
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var names = { a: 'Direction A — Margin & Ink', b: 'Direction B — Road Authority', c: 'Direction C — Quiet Focus' };
+  function activate(key, focusTab) {
+    tabs.forEach(function (t) {
+      var on = t.getAttribute('data-target') === key;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      if (on && focusTab) t.focus();
+    });
+    ['a', 'b', 'c'].forEach(function (k) {
+      document.getElementById('frame-' + k).hidden = k !== key;
+    });
+    document.getElementById('viewerStatus').textContent = 'Showing ' + names[key];
+    document.getElementById('openFull').href = 'direction-' + key + '.html';
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { activate(t.getAttribute('data-target'), false); });
+    t.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+        e.preventDefault();
+        var next = (i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length;
+        activate(tabs[next].getAttribute('data-target'), true);
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>

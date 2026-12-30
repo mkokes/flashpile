@@ -76,3 +76,13 @@ Default stack: React + TypeScript + Vite + vite-plugin-pwa + lucide-react + Vite
 - Existing banks are reference only — qualityspace (terms grant nothing), DPS 25-question
   sampler (assume copyrighted), driving-tests.org (proprietary). GitHub `license-ready`
   (CC BY 4.0 + MUTCD SVGs) is an architectural precedent, not MN content.
+
+## Design
+- **Picked: Direction C — "Quiet Focus"** (Marty, 2026-12-30). Dark-first, near-monochrome,
+  colour reserved for grading. Obsidian `#101013`, paper `#FAFAFC`, sage `#7EE3AC`,
+  coral `#FF968E`; thin-weight system UI + mono counters.
+- Mockups committed for the record in `docs/design/` (mock-index.html + direction-a/b/c.html).
+  Direction A = "Margin & Ink" (editorial serif), B = "Road Authority" (highway signage).
+- Implementation notes from picasso: `font-weight: 350` needs a 400 fallback on
+  non-variable system fonts; all type is system UI + mono (no webfont to load);
+  real sign art is a separate SVG library (M4a), not per-sign CSS.

@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Direction A — Margin &amp; Ink · Flashpile</title>
+<style>
+  :root, [data-theme="light"] {
+    --board: #F2EDE3;
+    --phone: #FCFAF5;
+    --surface: #F6F1E7;
+    --ink: #231F1B;
+    --muted: #5A534A;
+    --faint: #756D62;
+    --rule: #D5CCBD;
+    --accent: #8C2B22;
+    --accent-soft: #F5E7E3;
+    --know: #1F5635;
+    --know-bg: #E7F1EA;
+    --dont: #8C2B22;
+    --dont-bg: #F7E8E5;
+    --btn-primary-bg: #231F1B;
+    --btn-primary-ink: #FCFAF5;
+    --paper-shadow: 4px 4px 0 #E5DECF, 4px 4px 0 1px var(--rule);
+  }
+  [data-theme="dark"] {
+    --board: #121110;
+    --phone: #1B1917;
+    --surface: #24211D;
+    --ink: #F2EDE3;
+    --muted: #C4BBAE;
+    --faint: #A89E90;
+    --rule: #3D3831;
+    --accent: #F2A79C;
+    --accent-soft: #34211E;
+    --know: #9FD8B6;
+    --know-bg: #1B2E23;
+    --dont: #F2A79C;
+    --dont-bg: #35211E;
+    --btn-primary-bg: #F2EDE3;
+    --btn-primary-ink: #1B1917;
+    --paper-shadow: 4px 4px 0 #0B0A09, 4px 4px 0 1px var(--rule);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--board); color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.5; -webkit-font-smoothing: antialiased;
+  }
+  .serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+  .masthead { max-width: 1320px; margin: 0 auto; padding: 28px 24px 22px; border-bottom: 1px solid var(--rule); }
+  .mast-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; flex-wrap: wrap; }
+  .eyebrow { font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); font-weight: 700; margin: 0 0 6px; }
+  h1 { font-size: 34px; font-weight: 400; line-height: 1.15; margin: 0 0 8px; letter-spacing: -.01em; }
+  .pitch { margin: 0 0 12px; font-size: 16px; color: var(--muted); max-width: 680px; }
+  .specs { font-size: 12.5px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; }
+  .swatches { display: inline-flex; gap: 5px; vertical-align: middle; }
+  .swatches i { width: 13px; height: 13px; border-radius: 50%; border: 1px solid var(--rule); display: inline-block; }
+  .theme-btn {
+    min-height: 46px; padding: 0 18px; border: 1px solid var(--ink); background: transparent; color: var(--ink);
+    font: 600 13px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; letter-spacing: .06em; cursor: pointer; border-radius: 2px;
+  }
+  .theme-btn:hover { background: var(--surface); }
+  button:focus-visible, summary:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+  .board { max-width: 1320px; margin: 0 auto; padding: 26px 24px 60px; display: flex; flex-wrap: wrap; gap: 32px 28px; align-items: flex-start; justify-content: center; }
+  .slot { width: 390px; max-width: 100%; flex: 0 0 390px; }
+  .slot-label { display: flex; justify-content: space-between; align-items: baseline; margin: 0 2px 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .slot-label span:last-child { text-transform: none; letter-spacing: 0; font-size: 11.5px; color: var(--faint); }
+  .phone {
+    width: 100%; background: var(--phone); border: 1px solid var(--rule); border-radius: 10px;
+    box-shadow: var(--paper-shadow); padding: 20px 20px 22px; min-height: 700px; display: flex; flex-direction: column;
+  }
+  .appbar { display: flex; justify-content: space-between; align-items: baseline; padding-bottom: 12px; border-bottom: 1px solid var(--rule); margin-bottom: 20px; }
+  .brand { font-size: 20px; letter-spacing: -.01em; font-weight: 700; }
+  .appbar-meta { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+  .folio { font-size: 11.5px; color: var(--faint); display: flex; justify-content: space-between; margin-bottom: 18px; letter-spacing: .04em; }
+  .chip { display: inline-block; font-size: 11.5px; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; color: var(--accent); background: var(--accent-soft); padding: 5px 9px; border-radius: 2px; }
+  .phone > .chip { align-self: flex-start; }
+  .muted { color: var(--muted); }
+  .small { font-size: 13px; }
+
+  /* Deck picker */
+  .root-title { font-size: 31px; font-weight: 400; margin: 2px 0 4px; letter-spacing: -.015em; }
+  .root-sub { margin: 0 0 24px; color: var(--muted); font-size: 14px; }
+  .deck-card { border: 1px solid var(--ink); padding: 20px; background: var(--phone); margin-bottom: 16px; position: relative; }
+  .deck-card::before { content: ""; position: absolute; inset: 4px -5px -5px 4px; border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); pointer-events: none; }
+  .deck-kicker { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); font-weight: 700; margin: 0 0 8px; }
+  .deck-title { font-size: 24px; line-height: 1.22; font-weight: 400; margin: 0 0 12px; }
+  .deck-meta { font-size: 13px; color: var(--muted); margin: 0 0 12px; }
+  .inside { font-size: 13.5px; line-height: 1.5; color: var(--ink); border-top: 1px solid var(--rule); padding-top: 12px; margin: 0 0 18px; }
+  .inside b { font-weight: 600; }
+  .progress-label { display: flex; justify-content: space-between; font-size: 12.5px; color: var(--muted); margin-bottom: 7px; }
+  .bar { height: 4px; background: var(--rule); position: relative; overflow: hidden; margin-bottom: 18px; }
+  .bar > i { display: block; height: 100%; background: var(--ink); }
+  .btn {
+    display: flex; align-items: center; justify-content: center; width: 100%; min-height: 50px; padding: 12px 16px;
+    font: 600 15px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; text-decoration: none; cursor: pointer; border-radius: 2px;
+    border: 1px solid var(--ink); background: var(--phone); color: var(--ink);
+  }
+  .btn-primary { background: var(--btn-primary-bg); color: var(--btn-primary-ink); border-color: var(--btn-primary-bg); }
+  .btn:hover { filter: brightness(.97); }
+  .deck-disabled { border: 1px dashed var(--rule); padding: 16px 18px; color: var(--faint); display: flex; justify-content: space-between; align-items: center; min-height: 68px; margin-top: auto; }
+  .deck-disabled strong { display: block; font-weight: 500; font-size: 14px; color: var(--muted); }
+  .deck-disabled small { font-size: 12px; }
+  .soon-tag { font-size: 11px; text-transform: uppercase; letter-spacing: .1em; border: 1px solid var(--rule); padding: 4px 8px; color: var(--muted); }
+
+  /* Deck home */
+  .page-title { font-size: 26px; font-weight: 400; line-height: 1.2; margin: 0 0 8px; }
+  .stat-rule { border-top: 1px solid var(--ink); border-bottom: 1px solid var(--rule); padding: 16px 0; margin: 18px 0 22px; }
+  .stat-rule .bar { background: var(--rule); height: 5px; }
+  .actions-stack { display: grid; gap: 12px; }
+  .action-note { font-size: 12px; color: var(--muted); font-weight: 400; margin-left: 6px; }
+  .btn-row { display: flex; justify-content: space-between; align-items: baseline; width: 100%; text-align: left; }
+  .btn-row small { font-size: 12px; opacity: .8; font-weight: 400; }
+  .study-foot { margin-top: auto; padding-top: 26px; font-size: 13px; color: var(--muted); font-style: italic; }
+
+  /* Flashcard */
+  .card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; font-size: 13px; color: var(--muted); }
+  .face { border-top: 2px solid var(--ink); border-bottom: 1px solid var(--rule); padding: 26px 2px 28px; flex: 1; display: flex; flex-direction: column; justify-content: center; }
+  .question-serif { font-size: 27px; line-height: 1.32; letter-spacing: -.01em; margin: 18px 0 0; font-weight: 400; text-wrap: pretty; }
+  .hint-bar { text-align: center; margin-top: 20px; font-size: 13px; color: var(--muted); }
+  kbd { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 11.5px; border: 1px solid var(--rule); border-bottom-width: 2px; padding: 2px 6px; border-radius: 3px; color: var(--ink); background: var(--surface); }
+  .answer-serif { font-size: 29px; line-height: 1.24; margin: 14px 0 18px; font-weight: 400; letter-spacing: -.01em; }
+  .explanation { font-size: 15px; line-height: 1.58; color: var(--ink); margin: 0 0 16px; }
+  .citation { font-size: 12px; color: var(--muted); border-top: 1px solid var(--rule); padding-top: 12px; margin: 0 0 18px; }
+  .know-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .btn-dont { color: var(--dont); border-color: var(--dont); background: var(--dont-bg); }
+  .btn-know { color: var(--know); border-color: var(--know); background: var(--know-bg); }
+  .key-hint { text-align: center; font-size: 12px; color: var(--muted); margin: 12px 0 0; }
+  .back-face { padding: 20px 2px 14px; justify-content: flex-start; flex: none; }
+
+  /* Quiz */
+  .quiz-head { display: flex; justify-content: space-between; align-items: center; font-size: 13px; font-weight: 600; margin-bottom: 12px; }
+  .timer-box { display: flex; justify-content: space-between; align-items: baseline; background: var(--surface); border: 1px solid var(--rule); padding: 10px 14px; margin-bottom: 14px; }
+  .timer-box span { font-size: 12px; color: var(--muted); }
+  .timer-box strong { font-family: Georgia, serif; font-size: 24px; font-variant-numeric: tabular-nums; font-weight: 400; }
+  .dots { display: flex; gap: 5px; margin-bottom: 22px; }
+  .dots i { height: 3px; flex: 1; background: var(--rule); }
+  .dots i.done { background: var(--accent); }
+  .quiz-q { font-size: 22px; line-height: 1.32; margin: 14px 0 20px; font-weight: 400; }
+  .options { display: grid; gap: 10px; }
+  .opt { display: flex; align-items: center; gap: 12px; min-height: 54px; border: 1px solid var(--rule); padding: 12px 14px; font-size: 17px; background: var(--phone); cursor: pointer; text-align: left; color: var(--ink); font-family: inherit; }
+  .opt .letter { width: 26px; height: 26px; border: 1px solid var(--rule); display: grid; place-items: center; font-size: 12px; font-weight: 700; flex: none; }
+  .opt.selected { border: 2px solid var(--ink); padding: 11px 13px; background: var(--surface); }
+  .opt.selected .letter { background: var(--ink); color: var(--phone); border-color: var(--ink); }
+  .tf-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 6px; }
+  .tf-btn { min-height: 64px; font-size: 19px; }
+  .format-note { margin-top: auto; padding-top: 22px; font-size: 12.5px; line-height: 1.5; color: var(--muted); }
+  .format-note summary { cursor: pointer; min-height: 32px; color: var(--ink); font-weight: 600; font-size: 13px; padding: 6px 0; }
+  .format-note p { margin: 8px 0 0; border-top: 1px solid var(--rule); padding-top: 10px; }
+
+  /* Results */
+  .score-block { border-top: 2px solid var(--ink); border-bottom: 1px solid var(--rule); padding: 18px 0; margin-bottom: 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .score-num { font-size: 48px; line-height: 1; font-weight: 400; letter-spacing: -.03em; }
+  .pass-pill { font-family: -apple-system, "Segoe UI", sans-serif; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; color: var(--know); background: var(--know-bg); border: 1px solid var(--know); padding: 5px 10px; display: inline-block; margin-bottom: 6px; }
+  .pass-sub { font-size: 12.5px; color: var(--muted); }
+  .pass-meter { position: relative; height: 5px; background: var(--rule); margin: 0 0 20px; }
+  .pass-meter i { display: block; width: 95%; height: 100%; background: var(--know); }
+  .pass-meter b { position: absolute; left: 80%; top: -4px; width: 2px; height: 13px; background: var(--ink); }
+  .section-h { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; font-weight: 700; }
+  .miss-item { border-top: 1px solid var(--rule); padding: 12px 0; font-size: 13px; }
+  .miss-item .q { font-family: Georgia, serif; font-size: 14.5px; line-height: 1.38; margin: 0 0 6px; }
+  .miss-item .a { color: var(--know); font-weight: 600; margin: 0 0 4px; font-size: 13px; }
+  .miss-item .cite { color: var(--muted); font-size: 11.5px; margin: 0; }
+  .miss-item details { margin-top: 6px; font-size: 12px; color: var(--muted); }
+  .miss-item summary { cursor: pointer; min-height: 28px; color: var(--accent); }
+  .miss-item details p { margin: 6px 0 0; }
+  .results-foot { margin-top: auto; padding-top: 16px; }
+  .sample-note { font-size: 11px; color: var(--faint); text-align: center; margin: 8px 0 0; }
+
+  /* Sign */
+  .sign-wrap { display: grid; place-items: center; padding: 22px 0 10px; }
+  .sign-wrap svg { width: 208px; height: auto; display: block; }
+  .sign-details { margin-top: auto; border-top: 1px solid var(--rule); padding-top: 10px; font-size: 13px; }
+  .sign-details summary { cursor: pointer; min-height: 40px; display: flex; align-items: center; justify-content: center; color: var(--accent); font-weight: 600; }
+  .sign-details p { margin: 8px 0; font-family: Georgia, serif; font-size: 16px; }
+  @media (max-width: 460px) {
+    .masthead { padding: 20px 16px; }
+    h1 { font-size: 28px; }
+    .board { padding: 20px 12px 40px; gap: 24px; }
+    .slot { flex: 1 1 100%; width: 100%; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .btn, .opt, .theme-btn { transition: background-color .15s ease, transform .1s ease; }
+    .btn:active, .opt:active { transform: translateY(1px); }
+  }
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="mast-top">
+    <div>
+      <p class="eyebrow">Direction A · Editorial paper &amp; ink</p>
+      <h1 class="serif">Margin &amp; Ink</h1>
+      <p class="pitch">Studying that feels like a well-set driver’s handbook — serif questions, warm paper, hairline rules, and almost no interface noise.</p>
+      <div class="specs">
+        <span><strong>Type:</strong> Georgia / Iowan Old Style (questions &amp; display) + system sans (controls)</span>
+        <span><strong>Palette:</strong> Warm paper #FCFAF5 · Ink #231F1B · Oxblood #8C2B22 · Forest #1F5635</span>
+        <span class="swatches" aria-hidden="true"><i style="background:#FCFAF5"></i><i style="background:#231F1B"></i><i style="background:#8C2B22"></i><i style="background:#1F5635"></i></span>
+      </div>
+    </div>
+    <button class="theme-btn" type="button" id="themeToggle" aria-label="Switch to dark theme">Dark theme</button>
+  </div>
+</header>
+
+<main class="board">
+
+  <!-- 1. Deck picker -->
+  <section class="slot" aria-label="Deck picker">
+    <div class="slot-label"><span>01 · Deck picker (root)</span><span>390px frame</span></div>
+    <div class="phone">
+      <div class="appbar"><span class="brand serif">Flashpile</span><span class="appbar-meta">Minnesota</span></div>
+      <h2 class="root-title serif">Your decks</h2>
+      <p class="root-sub">One subject at a time. Progress stays on this device.</p>
+      <article class="deck-card">
+        <p class="deck-kicker">Driver’s education</p>
+        <h3 class="deck-title serif">Minnesota Driver’s License — Class D</h3>
+        <p class="deck-meta">495 cards · 11 topics</p>
+        <p class="inside"><b>What’s inside:</b> Speed limits, right-of-way, school buses, signs, impaired driving and the rules of the road from the official manual.</p>
+        <div class="progress-label"><span>0 of 495 known</span><span>0%</span></div>
+        <div class="bar" role="progressbar" aria-label="Known cards" aria-valuemin="0" aria-valuemax="495" aria-valuenow="0"><i style="width:0%"></i></div>
+        <a class="btn btn-primary" href="#deck-home">Start studying</a>
+      </article>
+      <div class="deck-disabled" aria-disabled="true">
+        <div><strong>Second subject slot</strong><small>Another topic deck will live here</small></div>
+        <span class="soon-tag">More soon</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Deck home -->
+  <section class="slot" id="deck-home" aria-label="Deck home">
+    <div class="slot-label"><span>02 · Deck home / study</span><span>Sample progress state</span></div>
+    <div class="phone">
+      <div class="appbar"><span class="appbar-meta">‹ All decks</span><span class="appbar-meta">11 topics</span></div>
+      <p class="eyebrow">Deck overview</p>
+      <h2 class="page-title serif">Minnesota Driver’s License — Class D</h2>
+      <p class="muted small" style="margin:0">495 cards drawn from the June 2026 manual.</p>
+      <div class="stat-rule">
+        <div class="progress-label"><strong style="color:var(--ink)">64 of 495 known</strong><span>Sample progress</span></div>
+        <div class="bar" role="progressbar" aria-label="Sample known cards" aria-valuemin="0" aria-valuemax="495" aria-valuenow="64"><i style="width:12.9%"></i></div>
+        <span class="small muted">Pick up where you left off, or drill a single topic.</span>
+      </div>
+      <div class="actions-stack">
+        <a class="btn btn-primary" href="#front"><span class="btn-row"><span>Study flashcards</span><small>495 cards</small></span></a>
+        <a class="btn" href="#quiz"><span class="btn-row"><span>Practice test</span><small>40 questions</small></span></a>
+        <a class="btn" href="#sign"><span class="btn-row"><span>Road signs only</span><small>Visual deck</small></span></a>
+      </div>
+      <p class="study-foot">“A speed that is reasonable for the current conditions.” — p. 26</p>
+    </div>
+  </section>
+
+  <!-- 3a. Flip card front -->
+  <section class="slot" id="front" aria-label="Flashcard front">
+    <div class="slot-label"><span>03a · Flip card — front</span><span>Serif question face</span></div>
+    <div class="phone">
+      <div class="appbar"><span class="appbar-meta">‹ Class D</span><span class="appbar-meta">Flashcards</span></div>
+      <div class="card-top"><span>Card 1 of 495</span><span class="chip">Speed limits</span></div>
+      <div class="face">
+        <p class="eyebrow" style="margin:0">Question</p>
+        <h2 class="question-serif serif">Traffic is moving slowly in fog. What does Minnesota's basic speed law require of you?</h2>
+      </div>
+      <div class="hint-bar"><kbd>Space</kbd> to flip</div>
+    </div>
+  </section>
+
+  <!-- 3b. Flip card back -->
+  <section class="slot" aria-label="Flashcard back">
+    <div class="slot-label"><span>03b · Flip card — back</span><span>Answer + source</span></div>
+    <div class="phone">
+      <div class="appbar"><span class="appbar-meta">‹ Class D</span><span class="appbar-meta">Speed limits</span></div>
+      <div class="card-top" style="margin-bottom:8px"><span>Card 1 of 495</span><span class="small muted">Answer</span></div>
+      <div class="face back-face">
+        <h2 class="answer-serif serif">A speed that is reasonable for the current conditions.</h2>
+        <p class="explanation">Minnesota's basic speed law sets no number. You must drive at a speed reasonable for the current weather, traffic and road conditions.</p>
+        <p class="citation">Minnesota Driver's Manual (June 2026), p. 26</p>
+      </div>
+      <div class="know-grid">
+        <button class="btn btn-dont" type="button">Don't know</button>
+        <button class="btn btn-know" type="button">Know it</button>
+      </div>
+      <p class="key-hint">← Don't know · → Know it</p>
+    </div>
+  </section>
+
+  <!-- 4a. Quiz MC -->
+  <section class="slot" id="quiz" aria-label="Quiz multiple choice">
+    <div class="slot-label"><span>04a · Quiz — multiple choice</span><span>Untimed feel, clear timer</span></div>
+    <div class="phone">
+      <div class="quiz-head"><span>Question 4 of 40</span><span class="muted" style="font-weight:400">Practice test</span></div>
+      <div class="timer-box"><span>Practice timer</span><strong>20:00</strong></div>
+      <div class="dots" aria-hidden="true"><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <span class="chip">Impaired driving</span>
+      <h2 class="quiz-q serif">At what alcohol concentration can you be arrested for DWI in Minnesota?</h2>
+      <div class="options" role="group" aria-label="Answer options">
+        <button class="opt" type="button"><span class="letter">A</span>0.04</button>
+        <button class="opt selected" type="button" aria-pressed="true"><span class="letter">B</span>0.08</button>
+        <button class="opt" type="button"><span class="letter">C</span>0.10</button>
+        <button class="opt" type="button"><span class="letter">D</span>0.16</button>
+      </div>
+      <details class="format-note" open>
+        <summary>What’s the exam format</summary>
+        <p>Practice format: 40 questions · 80% to pass · the real test at a DPS exam station has no time limit.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- 4b. Quiz True/False -->
+  <section class="slot" aria-label="Quiz true false">
+    <div class="slot-label"><span>04b · Quiz — true / false</span><span>Variant frame</span></div>
+    <div class="phone">
+      <div class="quiz-head"><span>Question 4 of 40</span><span class="muted" style="font-weight:400">True / False</span></div>
+      <div class="timer-box"><span>Practice timer</span><strong>20:00</strong></div>
+      <div class="dots" aria-hidden="true"><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <h2 class="question-serif serif" style="margin-top:8px;font-size:25px">You may take the Minnesota written test more than once on the same day.</h2>
+      <div class="tf-grid" role="group" aria-label="True or false">
+        <button class="btn tf-btn serif" type="button">True</button>
+        <button class="btn tf-btn serif" type="button" style="border-width:2px;background:var(--surface)">False</button>
+      </div>
+      <p class="small muted" style="margin:16px 0 0">Select True or False. You can change your answer before submitting.</p>
+      <details class="format-note" open>
+        <summary>What’s the exam format</summary>
+        <p>Practice format: 40 questions · 80% to pass · the real test at a DPS exam station has no time limit.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- 5. Quiz results -->
+  <section class="slot" aria-label="Quiz results">
+    <div class="slot-label"><span>05 · Quiz results</span><span>Sample data</span></div>
+    <div class="phone">
+      <div class="appbar"><span class="appbar-meta">Practice test</span><span class="appbar-meta">Results</span></div>
+      <div class="score-block">
+        <div><div class="score-num serif">38/40</div><div class="pass-sub">95% score</div></div>
+        <div style="text-align:right"><span class="pass-pill">Pass</span><div class="pass-sub">Pass mark 80%</div></div>
+      </div>
+      <div class="pass-meter" role="img" aria-label="Score 95 percent against pass mark 80 percent"><i></i><b></b></div>
+      <h3 class="section-h">Missed questions (2)</h3>
+      <div class="miss-item">
+        <p class="q">A school bus is stopped with red lights flashing, but its stop arm does not swing out. What must you do?</p>
+        <p class="a">Stop at least 20 feet from the bus.</p>
+        <p class="cite">Minnesota Driver's Manual (June 2026), p. 1 (also p. 42)</p>
+        <details><summary>Read explanation</summary><p>Flashing red lights mean the bus is loading or unloading students. Stop at least 20 feet away even when the stop arm stays in. On a divided highway, traffic going the opposite way is excepted.</p></details>
+      </div>
+      <div class="miss-item">
+        <p class="q">You reach an uncontrolled intersection at the same time as another driver. Who yields?</p>
+        <p class="a">The driver on the left yields to the driver on the right.</p>
+        <p class="cite">Minnesota Driver's Manual (June 2026), p. 43</p>
+      </div>
+      <div class="results-foot">
+        <button class="btn btn-primary" type="button">Study 2 missed cards</button>
+        <p class="sample-note">Sample score shown for design preview only.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Sign card -->
+  <section class="slot" id="sign" aria-label="Road sign card">
+    <div class="slot-label"><span>06 · Road sign card</span><span>Inline SVG art</span></div>
+    <div class="phone">
+      <div class="appbar"><span class="appbar-meta">‹ Road signs</span><span class="appbar-meta">Class D</span></div>
+      <div class="card-top"><span>Sign card · Regulatory</span><span class="chip">Signs</span></div>
+      <div class="sign-wrap">
+        <svg viewBox="0 0 200 200" role="img" aria-label="Red octagonal STOP sign">
+          <polygon points="136.74,7 193,63.26 193,136.74 136.74,193 63.26,193 7,136.74 7,63.26 63.26,7" fill="#B91C1C"/>
+          <polygon points="135.5,16 184,64.5 184,135.5 135.5,184 64.5,184 16,135.5 16,64.5 64.5,16" fill="none" stroke="#FFFFFF" stroke-width="5"/>
+          <text x="100" y="120" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="50" letter-spacing="2" fill="#FFFFFF">STOP</text>
+        </svg>
+      </div>
+      <div class="face" style="border-bottom:0;padding:8px 0 16px;flex:none">
+        <h2 class="question-serif serif" style="margin-top:0">What does this sign require?</h2>
+      </div>
+      <div class="hint-bar" style="margin-bottom:12px"><kbd>Space</kbd> to flip</div>
+      <details class="sign-details">
+        <summary>Preview card back</summary>
+        <p>Come to a complete stop, then wait for right-of-way traffic and pedestrians to clear.</p>
+        <span class="small muted">Minnesota Driver's Manual (June 2026), p. 57</span>
+      </details>
+    </div>
+  </section>
+
+</main>
+<script>
+(function () {
+  var root = document.documentElement;
+  var btn = document.getElementById('themeToggle');
+  try { var saved = localStorage.getItem('flashpile-a-theme'); if (saved) root.setAttribute('data-theme', saved); } catch (e) {}
+  function sync() { btn.textContent = root.getAttribute('data-theme') === 'dark' ? 'Light theme' : 'Dark theme'; btn.setAttribute('aria-label', root.getAttribute('data-theme') === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'); }
+  btn.addEventListener('click', function () {
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('flashpile-a-theme', next); } catch (e) {}
+    sync();
+  });
+  sync();
+})();
+</script>
+</body>
+</html>
