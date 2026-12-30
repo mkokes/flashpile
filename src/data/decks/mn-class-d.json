@@ -10,7 +10,7 @@
       "topic": "signs",
       "kind": "sign",
       "question": "What does this sign tell you to do?",
-      "answer": "Come to a complete stop before proceeding.",
+      "answer": "Make a full stop, then proceed only when it is safe.",
       "explanation": "The eight-sided red STOP sign requires drivers to stop fully at the stop line, crosswalk, or intersection entrance before moving forward when safe.",
       "cite": {
         "edition": "2026-06",
@@ -49,7 +49,7 @@
         "type": "mc",
         "options": [
           "Slow down and give way to other traffic",
-          "Come to a complete stop",
+          "Bring the car to a full halt",
           "The road ahead is closed",
           "Merge immediately without slowing"
         ],
@@ -1468,7 +1468,7 @@
       "kind": "sign",
       "question": "You approach a sign with a red circle and slash over a left-turn arrow. What does this sign prohibit?",
       "answer": "Making a left turn at this location.",
-      "explanation": "A red circle with a red slash over a symbol means the action shown is not allowed. This sign tells you that left turns are prohibited at this intersection or driveway.",
+      "explanation": "A red ring crossed by a red diagonal bar over a symbol means that action is forbidden. This sign tells you that left turns are prohibited at this intersection or driveway.",
       "cite": {
         "edition": "2026-06",
         "page": 57
@@ -1579,7 +1579,7 @@
       "topic": "signs",
       "kind": "sign",
       "question": "You see a rectangular white sign that reads SPEED LIMIT and shows the number 30. What does it mean?",
-      "answer": "The maximum speed you may drive on this road is 30 miles per hour.",
+      "answer": "The top legal speed allowed on this road is 30 mph.",
       "explanation": "Speed limit signs display the maximum legal speed for the road under ideal conditions. You must obey the posted limit. The basic speed law still applies: drive slower when weather, traffic, or road conditions require it.",
       "cite": {
         "edition": "2026-06",
@@ -1888,7 +1888,7 @@
       "kind": "sign",
       "question": "You see an orange triangle outlined in red on the back of a vehicle ahead. What does this emblem mean?",
       "answer": "The vehicle travels at 30 miles per hour or less and is using a public road.",
-      "explanation": "The slow-moving vehicle emblem is required on farm implements, animal-drawn vehicles, and other vehicles that cannot exceed 30 mph. When you see it, adjust your speed or prepare to change lanes.",
+      "explanation": "The slow-moving vehicle emblem is required on farm implements, animal-drawn vehicles, and other vehicles that cannot exceed 30 mph. When you see it, either ease off the gas or get ready to move into another lane.",
       "cite": {
         "edition": "2026-06",
         "page": 61
@@ -1915,7 +1915,7 @@
       "topic": "signs",
       "kind": "sign",
       "question": "You see a yellow diamond with a black cross shape. What does this sign indicate?",
-      "answer": "An intersection is ahead. Prepare to yield.",
+      "answer": "A crossroad lies ahead. Be ready to give way if needed.",
       "explanation": "The crossroad sign is one of several intersection warning signs. It alerts you that another road crosses yours ahead. Look for traffic entering from the side and be ready to yield if required.",
       "cite": {
         "edition": "2026-06",
@@ -2167,7 +2167,7 @@
       "topic": "signs",
       "kind": "sign",
       "question": "A yellow diamond sign shows a car with wavy lines behind it. What road condition does this warn about?",
-      "answer": "The road surface is slippery when wet. Reduce your speed.",
+      "answer": "The pavement becomes slick in wet weather. Slow down.",
       "explanation": "The slippery road sign is often placed near bridges and overpasses, which freeze before the rest of the road. When you see this sign, reduce speed and avoid sudden braking or steering.",
       "cite": {
         "edition": "2026-06",
@@ -2177,7 +2177,7 @@
       "quiz": {
         "type": "mc",
         "options": [
-          "The road surface is slippery when wet",
+          "The pavement gets slippery when it is wet",
           "The road has loose gravel",
           "The road is under construction",
           "Ice may be present on the bridge"
@@ -2196,7 +2196,7 @@
       "kind": "sign",
       "question": "A yellow diamond warning sign shows a truck on a downward slope. What does this sign warn about?",
       "answer": "The road ahead declines steeply. Check that your brakes work.",
-      "explanation": "The steep hill sign warns of a significant downhill grade. Before descending, make sure your vehicle's brakes are in good working order. Use lower gears to help control speed on the descent.",
+      "explanation": "The steep hill sign warns of a significant downhill grade. Before descending, check that your brakes work properly.",
       "cite": {
         "edition": "2026-06",
         "page": 63
@@ -2279,7 +2279,7 @@
       "topic": "signs",
       "kind": "sign",
       "question": "A yellow diamond sign shows a lane being added alongside the existing lanes. What does this mean for you?",
-      "answer": "The roadway gains an additional lane. New traffic will not have to merge.",
+      "answer": "An extra lane opens up ahead, and cars entering it do not need to merge.",
       "explanation": "The added lane sign indicates that an extra lane will appear on the road ahead. Unlike a merge, this means more space without the need for vehicles to squeeze in. Still, be aware of drivers entering the new lane.",
       "cite": {
         "edition": "2026-06",
@@ -2364,7 +2364,7 @@
       "kind": "sign",
       "question": "You see an orange diamond-shaped sign with a person holding a flag. What must you do in an active work zone?",
       "answer": "Drive cautiously. A flagger is directing traffic ahead.",
-      "explanation": "The flagger ahead sign warns that a person with a flag or sign is controlling traffic in a work zone. Slow down, be prepared to stop, and follow the flagger's directions. The fine for speeding in a work zone with workers present is 300 dollars.",
+      "explanation": "The flagger ahead sign warns that someone holding a flag or sign is controlling traffic in a work zone. Slow down, be ready to halt, and follow the flagger's directions. The fine for speeding in a work zone with workers present is 300 dollars.",
       "cite": {
         "edition": "2026-06",
         "page": 64
@@ -2391,8 +2391,8 @@
       "topic": "signs",
       "kind": "sign",
       "question": "An orange diamond sign shows a person working. What does this sign mean for drivers?",
-      "answer": "Workers are performing maintenance on the roadway ahead. Slow down and move away from them.",
-      "explanation": "The workers ahead sign alerts you that road crews are working on or near the road. Reduce your speed and adjust your lane position to give workers as much space as possible. Speeding fines are higher in work zones when workers are present.",
+      "answer": "Crews are doing road work ahead. Reduce your speed and give them room.",
+      "explanation": "The workers ahead sign alerts you that road crews are working on or near the road. Reduce your speed and shift lanes so the crew gets as much room as possible. Fines for speeding are higher while workers are on site.",
       "cite": {
         "edition": "2026-06",
         "page": 64
@@ -2447,7 +2447,7 @@
       "topic": "signs",
       "kind": "sign",
       "question": "You see a yellow diamond sign with a red octagon symbol and the word AHEAD printed below. What does this combination tell you?",
-      "answer": "A stop sign is ahead. Prepare to come to a complete stop.",
+      "answer": "A stop sign is ahead. Be ready to make a full stop.",
       "explanation": "The stop ahead sign warns that a stop sign is coming up, often around a curve or over a hill where the stop sign itself is not yet visible. Begin slowing down so you can stop fully at the stop line.",
       "cite": {
         "edition": "2026-06",
@@ -2571,9 +2571,9 @@
       "id": "signs-051",
       "topic": "signs",
       "kind": "recall",
-      "question": "What should you expect when you see an orange sign?",
+      "question": "What does an orange sign on the road tell you?",
       "answer": "Construction or work zone ahead. Slow down and watch for workers and equipment.",
-      "explanation": "Orange signs with black letters are used exclusively in construction and maintenance work zones. The fine for speeding in a work zone with workers present is 300 dollars.",
+      "explanation": "Orange and black signs mark construction and maintenance work zones, so lower your speed and stay alert.",
       "cite": {
         "edition": "2026-06",
         "page": 56
@@ -2614,7 +2614,7 @@
       "kind": "recall",
       "question": "What kind of information do blue signs provide?",
       "answer": "Motorist services such as gas, food, lodging, hospitals, and rest areas.",
-      "explanation": "Blue signs direct you to services for travelers. They are informational, not regulatory. Common examples include REST AREA, HOSPITAL, and road and weather information signs.",
+      "explanation": "Blue signs point out services for travelers. They are informational, not regulatory. Common examples include REST AREA, HOSPITAL, and road and weather information signs.",
       "cite": {
         "edition": "2026-06",
         "page": 65
@@ -2760,7 +2760,7 @@
       "kind": "recall",
       "question": "What kind of crossing does a circular sign warn you about?",
       "answer": "A railroad crossing. The round shape is used for advance warning of a railroad crossing ahead.",
-      "explanation": "The circular yellow sign with a black X and the letters RR warns you that a railroad crossing is coming up. It is a warning sign, not a regulatory sign. The crossbuck at the crossing itself is X-shaped, not circular.",
+      "explanation": "The circle belongs to the round yellow railroad advance-warning sign pictured in the shapes chart on that page, marked with a black X and RR. It is a warning sign, not a regulatory one. The crossbuck at the tracks themselves is X-shaped, not round.",
       "cite": {
         "edition": "2026-06",
         "page": 56
@@ -2805,7 +2805,7 @@
       "topic": "signs",
       "kind": "recall",
       "question": "What is the purpose of warning signs?",
-      "answer": "To alert you to possible hazards ahead so you can slow down or take other precautions.",
+      "answer": "They give you early notice of a hazard so you can slow down or take other precautions.",
       "explanation": "Warning signs give you time to react. Most are yellow diamond-shaped signs showing a symbol of the hazard, such as a curve, intersection, or pedestrian crossing. They do not create a legal rule themselves, but ignoring one can still be unsafe driving.",
       "cite": {
         "edition": "2026-06",
@@ -2928,7 +2928,7 @@
       "topic": "signs",
       "kind": "recall",
       "question": "What does a steady yellow traffic light tell you?",
-      "answer": "The signal is about to turn red. Stop if you can do so safely, otherwise proceed through with caution.",
+      "answer": "The light is changing to red. Halt if you can do it safely; if not, keep going carefully.",
       "explanation": "A yellow light means caution. The red light follows immediately. Do not speed up to beat the light. If you are already in the intersection waiting to turn left, complete the turn when it is safe.",
       "cite": {
         "edition": "2026-06",
@@ -2951,8 +2951,8 @@
       "topic": "signs",
       "kind": "recall",
       "question": "What does a flashing yellow arrow mean at an intersection?",
-      "answer": "Proceed with caution. Yield to oncoming vehicles and pedestrians already in the intersection.",
-      "explanation": "A flashing yellow arrow means you may turn in the direction of the arrow after yielding. Unlike a green arrow, your turn is not protected. You must wait for a safe gap in oncoming traffic.",
+      "answer": "Go carefully. Give way to oncoming cars and to pedestrians who are already crossing.",
+      "explanation": "A flashing yellow arrow means turning the way it points is allowed, but only after you yield. Your turn is not protected the way it is with a green arrow. Wait for a safe gap in oncoming traffic.",
       "cite": {
         "edition": "2026-06",
         "page": 67
@@ -3120,8 +3120,8 @@
       "topic": "signs",
       "kind": "recall",
       "question": "What does a steady yellow X above a lane tell you?",
-      "answer": "Prepare to move safely into another lane because the lane will soon close.",
-      "explanation": "The yellow X warns that the lane is about to be closed. Begin changing lanes as soon as it is safe. A red X will follow, and you must be out of the lane by then.",
+      "answer": "The lane is about to close, so get ready to change lanes when you can.",
+      "explanation": "The yellow X warns that the lane is about to be closed. Shift over at your first safe chance. A red X will follow, and you must be out of the lane by then.",
       "cite": {
         "edition": "2026-06",
         "page": 68
@@ -3166,8 +3166,8 @@
       "topic": "signs",
       "kind": "recall",
       "question": "How many cars may proceed each time a ramp meter light turns green?",
-      "answer": "One car per green light.",
-      "explanation": "When ramp meters are active, you must take turns entering the highway. Only one vehicle proceeds per green. Alternating between lanes is unnecessary since each lane has its own signal.",
+      "answer": "One vehicle for each green light.",
+      "explanation": "With ramp meters running, drivers merge onto the freeway one at a time in turn. Only one vehicle proceeds per green. Alternating between lanes is unnecessary since each lane has its own signal.",
       "cite": {
         "edition": "2026-06",
         "page": 68
@@ -3175,7 +3175,7 @@
       "tags": ["ramp-meter", "one-car"],
       "quiz": {
         "type": "tf",
-        "statement": "Only one car may proceed each time a ramp meter light turns green.",
+        "statement": "A ramp meter lets just one vehicle go through on each green.",
         "answer": true
       }
     },
@@ -3249,7 +3249,7 @@
       "kind": "recall",
       "question": "What do the letters RR and an X painted on the pavement warn about?",
       "answer": "A railroad crossing ahead. Prepare to stop if a train is coming.",
-      "explanation": "Railroad pavement markings include a large X and the letters RR painted in front of the crossing, along with a stop line. These markings warn drivers that tracks cross the road ahead.",
+      "explanation": "At many crossings the pavement carries a big X, the letters RR, and a stop line ahead of the tracks. These markings tell drivers that a railroad crosses the road.",
       "cite": {
         "edition": "2026-06",
         "page": 59
@@ -3257,7 +3257,7 @@
       "tags": ["railroad", "pavement"],
       "quiz": {
         "type": "tf",
-        "statement": "Pavement markings with an X and the letters RR indicate a railroad crossing ahead.",
+        "statement": "Painted road markings using an X plus the letters RR point to a railroad crossing.",
         "answer": true
       }
     },
@@ -3288,7 +3288,7 @@
       "id": "signs-085",
       "topic": "signs",
       "kind": "recall",
-      "question": "What does a center turn lane with parallel solid and dashed yellow lines allow?",
+      "question": "What does a center turn lane marked with one solid and one broken yellow line allow?",
       "answer": "Vehicles traveling in either direction may use the lane to make left turns.",
       "explanation": "A center left-turn lane is marked by parallel yellow lines — solid and dashed — and sometimes white arrows on the pavement. It is shared by traffic from both directions for left turns only. You must not use it to pass or travel.",
       "cite": {
@@ -3313,7 +3313,7 @@
       "kind": "recall",
       "question": "When a law enforcement officer is directing traffic, which instruction should you follow?",
       "answer": "The officer's hand signals, even if they differ from traffic lights, signs, or pavement markings.",
-      "explanation": "When an officer is present directing traffic, you must obey their hand signals over any other traffic control device. An officer signaling you to stop typically holds up one hand with the palm facing your vehicle.",
+      "explanation": "When an officer is present directing traffic, you must obey their hand signals over any other traffic control device. An officer who wants you to stop usually raises an open hand, palm toward your car.",
       "cite": {
         "edition": "2026-06",
         "page": 71
