@@ -1,0 +1,499 @@
+{
+  "schemaVersion": 1,
+  "deckId": "mn-class-d",
+  "locale": "es",
+  "topic": "emergencies",
+  "sourceHash": "633a10c6",
+  "cards": {
+    "emergencies-001": {
+      "question": "¿Con qué frecuencia sugiere Minnesota detenerse en un viaje largo para mantenerse alerta?",
+      "answer": "Al menos cada 100 millas o dos horas.",
+      "explanation": "Salga del auto, camine un poco, estire las piernas y coma o beba algo. Bajar del asiento y moverse es lo que despeja a un conductor cansado.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Al menos cada 100 millas o dos horas.",
+          "Al menos cada 50 millas o una hora",
+          "Al menos cada 150 millas o tres horas",
+          "Al menos cada 200 millas o cuatro horas"
+        ]
+      }
+    },
+    "emergencies-002": {
+      "question": "¿Cantar, escuchar la radio y abrir un poco la ventana mantienen despejado a un conductor con sueño durante el resto del viaje?",
+      "answer": "No. Esos trucos ayudan por un momento, pero no tienen un efecto duradero.",
+      "explanation": "Solo son estímulos de corta duración, así que planifique un descanso de verdad. Las pastillas para mantenerse despierto tampoco son la solución; si nada funciona, dé por terminado el día o salga bien del camino para dormir.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Escuchar la radio o abrir un poco la ventana alivia de forma duradera a un conductor con sueño."
+      }
+    },
+    "emergencies-003": {
+      "question": "Su auto comienza a derrapar en un camino mojado. ¿Qué debe hacer?",
+      "answer": "Levante el pie del acelerador y frene hasta que el auto apunte hacia donde usted quiere.",
+      "explanation": "Reaccionar de más o pisar a fondo el freno es la forma en que un derrape se convierte en choque. Reduzca la velocidad con suavidad primero y luego dirija el volante cuando las llantas vuelvan a agarrar.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Levante el pie del acelerador y frene hasta que el auto apunte hacia donde usted quiere.",
+          "Pise el freno a fondo y mantenga el volante recto",
+          "Gire con fuerza hacia el otro lado y acelere",
+          "Cambie a neutral y bombee el pedal del freno"
+        ]
+      }
+    },
+    "emergencies-004": {
+      "question": "¿Un derrape se produce porque las llantas pierden agarre en el camino?",
+      "answer": "Sí. Un derrape ocurre cuando las llantas sueltan la superficie del camino.",
+      "explanation": "Cuando la goma deja de agarrar, la dirección y los frenos dejan de responder como usted espera. La reacción correcta es suave: sin pánico y sin pisar a fondo el pedal.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un derrape ocurre cuando la goma deja de sujetarse al pavimento."
+      }
+    },
+    "emergencies-005": {
+      "question": "¿Cómo debe frenar en un auto con frenos antibloqueo?",
+      "answer": "Presione el pedal a fondo y dirija el volante hasta recuperar el control.",
+      "explanation": "Los frenos antibloqueo están hechos para mantenerse pisados con firmeza; el sistema hace el bombeo por usted, así que bombear con el pie pelea contra él. Si no sabe si su auto los tiene, consulte el manual del propietario antes de conducir.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Presione el pedal a fondo y dirija el volante hasta recuperar el control.",
+          "Bombee el pedal con toques rápidos, como con frenos comunes",
+          "Presione y suelte el pedal a un ritmo constante",
+          "Dirija primero y frene solo cuando el auto esté recto"
+        ]
+      }
+    },
+    "emergencies-006": {
+      "question": "¿Qué velocidad y qué distancia de seguimiento son adecuadas cuando llegan tormentas eléctricas o niebla?",
+      "answer": "Reduzca la velocidad, amplíe el espacio delante y esté listo para detenerse.",
+      "explanation": "Las tormentas y la niebla reducen tanto su visibilidad como el espacio que necesita para detenerse. Suelte el acelerador, aumente la distancia de seguimiento y extreme la precaución.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Reduzca la velocidad, amplíe el espacio delante y esté listo para detenerse.",
+          "Mantenga su velocidad y cierre el espacio para que nadie se le meta",
+          "Acelere para cruzar la tormenta más pronto",
+          "Mantenga su velocidad y encienda las luces de emergencia"
+        ]
+      }
+    },
+    "emergencies-007": {
+      "question": "¿En cuál de estas situaciones se exigen los faros?",
+      "answer": "Siempre que la visibilidad baje de 500 pies, o durante lluvia, nieve, aguanieve o granizo.",
+      "explanation": "Mantenga la luz baja para que el resplandor no se le regrese. Cuando la visibilidad delante sea demasiado corta para ser segura, salga del camino y espere a que mejore.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Siempre que la visibilidad baje de 500 pies, o durante lluvia, nieve, aguanieve o granizo.",
+          "Cuando la visibilidad sea de menos de 100 pies, o caiga lluvia o nieve",
+          "Al atardecer, o cada vez que el pavimento esté mojado",
+          "Solo en noches sin alumbrado público de ningún tipo"
+        ]
+      }
+    },
+    "emergencies-008": {
+      "question": "¿Debe seguir avanzando despacio cuando la visibilidad delante es demasiado corta para ser segura?",
+      "answer": "No. Salga de la calzada y espere a que el tiempo despeje.",
+      "explanation": "Avanzar despacio entre la niebla o un aguacero lo expone a chocar contra un auto o un peatón que nunca vio. Salir del camino hasta que el aire se despeje es la opción más segura.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Cuando la visibilidad es demasiado mala para ver una distancia segura hacia adelante, conviene seguir conduciendo despacio en lugar de detenerse."
+      }
+    },
+    "emergencies-009": {
+      "question": "Con lluvia fuerte, ¿a qué velocidad aproximada puede un auto común comenzar a hidroplanear?",
+      "answer": "Alrededor de 35 mph.",
+      "explanation": "Por debajo de eso, la mayoría de las llantas apartan el agua; por encima, el agua puede acumularse bajo la goma y levantar las llantas del pavimento. Sin contacto no puede frenar, acelerar ni dirigir, así que suelte el acelerador y espere a que las llantas vuelvan a agarrar. Las bandas de rodadura profundas ayudan a velocidades de autopista.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Alrededor de 35 mph.",
+          "Alrededor de 15 mph",
+          "Alrededor de 55 mph",
+          "Alrededor de 70 mph"
+        ]
+      }
+    },
+    "emergencies-010": {
+      "question": "En un camino angosto con una curva oculta por arbustos, ¿es razonable dar un toque de claxon?",
+      "answer": "Sí. Avisa a otros conductores y peatones que usted se acerca.",
+      "explanation": "Las curvas ocultas en caminos estrechos no dejan espacio para cruzarse ni tiempo para reaccionar, así que un toque breve de claxon lo anuncia antes de que alguien pueda verlo venir.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Tocar el claxon en un camino angosto con una curva sin visibilidad es una forma razonable de avisar a los demás que usted está ahí."
+      }
+    },
+    "emergencies-011": {
+      "question": "¿Qué no debe hacer nunca en una bajada larga?",
+      "answer": "Bajar la pendiente con la transmisión en neutral.",
+      "explanation": "En una pendiente pronunciada el auto gana velocidad aun con el pie fuera del acelerador, así que mire el velocímetro con frecuencia. El neutral le quita el frenado del motor y le hace perder el control.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Bajar la pendiente con la transmisión en neutral.",
+          "Mirar el velocímetro de vez en cuando",
+          "Reducir de cambio para ayudar a mantener la velocidad",
+          "Tocar el freno suavemente para no acelerar"
+        ]
+      }
+    },
+    "emergencies-012": {
+      "question": "Una llanta delantera sufre un reventón a velocidad de autopista. ¿Qué debe hacer?",
+      "answer": "Sujete el volante con firmeza, apunte de frente y suelte el acelerador.",
+      "explanation": "Mantenga la trayectoria hasta que el auto se estabilice y luego reduzca la velocidad con suavidad. Frenar mientras el volante todavía forcejea puede jalar el auto hacia un lado; espere a tenerlo bajo control y luego saque todo el auto del carril en el primer lugar seguro. Un reventón puede anunciarse primero con un golpe o con el volante jalando hacia un lado.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Sujete el volante con firmeza, apunte de frente y suelte el acelerador.",
+          "Frene a fondo y salga al acotamiento de inmediato",
+          "Gire bruscamente hacia el acotamiento para salir del camino",
+          "Acelere brevemente para estabilizar el auto"
+        ]
+      }
+    },
+    "emergencies-013": {
+      "question": "Después de un reventón, ¿basta con detenerse con medio auto en el acotamiento?",
+      "answer": "No. Lleve todo el auto al primer lugar seguro despejado de los carriles.",
+      "explanation": "Un auto averiado que sobresale hacia el carril es un segundo choque esperando ocurrir. Saque todo el vehículo de la trayectoria del tráfico antes de detenerse a atender la llanta.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Después de un reventón, es aceptable detenerse con parte del auto todavía en el carril de circulación."
+      }
+    },
+    "emergencies-014": {
+      "question": "Las ruedas delanteras dejan de responder al volante. ¿Qué debe hacer primero?",
+      "answer": "Suavice el acelerador.",
+      "explanation": "Frenar es solo para un choque que de otra forma sea inevitable. Al reducir la velocidad, el auto puede enderezarse y seguir por sí solo mientras usted maneja el volante.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Suavice el acelerador.",
+          "Pise el freno a fondo para detenerse rápido",
+          "Apague el encendido y vuelva a arrancar el motor",
+          "Sacuda el volante de un lado a otro buscando agarre"
+        ]
+      }
+    },
+    "emergencies-015": {
+      "question": "Si falla la dirección y tiene que frenar, ¿debe pisar el pedal a fondo?",
+      "answer": "No. Frene con suavidad; una frenada brusca o un cambio de marcha puede desequilibrar el auto.",
+      "explanation": "Un cambio repentino de velocidad puede desestabilizar un auto que ya está desequilibrado, y estirarse para cambiar de marcha lo empeora. Presione el pedal con suavidad y deje que el vehículo reduzca la velocidad en línea recta.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Frenar a fondo es la respuesta más segura cuando ha fallado la dirección."
+      }
+    },
+    "emergencies-016": {
+      "question": "¿De qué es señal un pedal del freno que se hunde poco a poco bajo presión constante?",
+      "answer": "Frenos que podrían estar fallando.",
+      "explanation": "Una luz de advertencia en el tablero debe señalar un problema grave. Cualquier indicio de que los frenos están perdiendo fuerza es motivo para revisarlos antes de otro viaje.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Frenos que podrían estar fallando.",
+          "Barras de dirección desgastadas",
+          "Llantas con poca presión",
+          "Un filtro de aire obstruido"
+        ]
+      }
+    },
+    "emergencies-017": {
+      "question": "El pedal del freno se hunde hasta el piso. ¿Qué debe intentar primero?",
+      "answer": "Bombee el pedal del freno para generar presión.",
+      "explanation": "Si bombear no sirve, suba el freno de emergencia con lentitud, porque jalarlo de golpe puede hacer derrapar la parte trasera. El freno de emergencia actúa solo sobre las ruedas traseras, así que tiene menos potencia de frenado. Reducir de cambio puede ayudarlo a llegar rodando hasta detenerse.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Bombee el pedal del freno para generar presión.",
+          "Jale el freno de estacionamiento con toda la fuerza",
+          "Apague el motor y siga rodando",
+          "Cambie a neutral y apunte hacia la cuneta"
+        ]
+      }
+    },
+    "emergencies-018": {
+      "question": "Las ruedas derechas se salen hacia el acotamiento. ¿Qué debe hacer?",
+      "answer": "Manténgase en el acotamiento, suelte el acelerador y luego regrese al carril cuando vaya despacio.",
+      "explanation": "Virar bruscamente a velocidad puede lanzar el auto al otro lado de la línea central. Baje la velocidad primero en el acotamiento, luego haga un giro suave de regreso al camino y retome la velocidad.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Manténgase en el acotamiento, suelte el acelerador y luego regrese al carril cuando vaya despacio.",
+          "Jale el volante para lanzarse de regreso al pavimento",
+          "Frene a fondo y regrese de inmediato",
+          "Acelere para que las llantas suban de nuevo al pavimento"
+        ]
+      }
+    },
+    "emergencies-019": {
+      "question": "De noche, ¿qué señal al lado del camino puede indicar que hay venados cerca?",
+      "answer": "El reflejo de sus faros en los ojos de los venados.",
+      "explanation": "Si un par de ojos le brilla desde el acotamiento, reduzca la velocidad, toque el claxon y prepárese para detenerse. Los venados se mueven más entre el anochecer y el amanecer.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "El reflejo de sus faros en los ojos de los venados.",
+          "Marcadores brillantes a lo largo del cerco",
+          "Polvo suspendido sobre la cuneta",
+          "Sombras que se mueven entre las copas de los árboles"
+        ]
+      }
+    },
+    "emergencies-020": {
+      "question": "Un venado ya cruzó delante de usted. ¿Está despejado el camino hacia adelante?",
+      "answer": "No. Los venados suelen viajar en grupo, así que espere otro.",
+      "explanation": "Los venados viajan juntos, así que donde hay uno a menudo hay más. Pueden aparecer en cualquier lugar, incluso dentro de los límites de la ciudad, a cualquier hora.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Una vez que un venado cruza el camino, es poco probable que lo sigan otros."
+      }
+    },
+    "emergencies-021": {
+      "question": "Un auto viene directo hacia usted en su carril. ¿Hacia dónde debe dirigir el volante?",
+      "answer": "Hacia la derecha.",
+      "explanation": "No esquive hacia el carril izquierdo: el otro conductor puede regresar de golpe a su lado correcto y quedar otra vez en su trayectoria. Apunte mejor hacia el borde derecho.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Hacia la derecha.",
+          "Hacia el carril izquierdo",
+          "A ninguna parte: frene y deténgase en su carril",
+          "Hacia la línea central"
+        ]
+      }
+    },
+    "emergencies-022": {
+      "question": "Si el auto que viene de frente sigue acercándose, ¿debe salirse del camino hacia la derecha?",
+      "answer": "Sí. Salirse a la derecha es el último recurso para evitar un choque.",
+      "explanation": "Tocar el claxon y encender y apagar las luces puede despertar a un conductor con sueño o distraído, pero si no funciona, la cuneta a su derecha es preferible a un choque frontal.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Salirse del camino hacia la derecha es un último recurso aceptable cuando un auto en sentido contrario no cede el paso."
+      }
+    },
+    "emergencies-023": {
+      "question": "Un conductor que lo está rebasando casi regresa al carril derecho, pero se le acaba el espacio. ¿Qué debe hacer?",
+      "answer": "Reduzca la velocidad y deje que el conductor termine de rebasar.",
+      "explanation": "El auto que rebasa ya está a su lado y cerca del carril derecho. Soltar un poco el acelerador le da los pocos pies que necesita para incorporarse antes del siguiente auto o la siguiente colina.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Reduzca la velocidad y deje que el conductor termine de rebasar.",
+          "Acelere para despejar el carril de adelante",
+          "Mantenga su velocidad y su carril",
+          "Frene a fondo y oríllese en el acotamiento"
+        ]
+      }
+    },
+    "emergencies-024": {
+      "question": "Si el auto que rebasa tiene que quedarse atrás, ¿debe acelerar?",
+      "answer": "Sí. Acelerar le crea espacio para incorporarse detrás de usted.",
+      "explanation": "Un espacio que crece permite que el otro conductor se acomode en el carril derecho detrás de usted en lugar de meterse a la fuerza a su lado o delante. Usted ayuda a terminar un rebase peligroso.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Cuando el tráfico que viene de frente obliga a un auto que rebasa a quedarse atrás, acelerar le da espacio para colocarse detrás de usted."
+      }
+    },
+    "emergencies-025": {
+      "question": "Su auto se queda calado sobre las vías del tren y viene un tren. ¿Qué debe hacer?",
+      "answer": "Salga del auto y corra en un ángulo de 45 grados, inclinándose hacia el lado de donde viene el tren.",
+      "explanation": "Los escombros salen volando delante del tren en la dirección en que viaja, así que ir en ángulo hacia donde viene lo coloca detrás del impacto y fuera de las vías. Aléjese bien de los rieles, porque una colisión lanza metal a gran distancia.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Salga del auto y corra en un ángulo de 45 grados, inclinándose hacia el lado de donde viene el tren.",
+          "Quédese con el cinturón puesto en el auto y llame al 911",
+          "Corra por las vías hacia el tren para avisar al maquinista",
+          "Salga y camine alejándose en paralelo a los rieles"
+        ]
+      }
+    },
+    "emergencies-026": {
+      "question": "Más adelante hay un tramo de camino inundado. ¿Qué debe hacer?",
+      "answer": "Dé la vuelta y tome otra ruta.",
+      "explanation": "Las inundaciones provienen de arroyos desbordados, presas y diques rotos, deshielo rápido y lluvia fuerte, y una inundación repentina puede llegar en minutos. Seis pulgadas de agua alcanzan la parte inferior de la mayoría de los autos; dos pies de agua que corre con fuerza se llevan una pickup o una SUV.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Dé la vuelta y tome otra ruta.",
+          "Cruzar despacio en una marcha baja",
+          "Seguir las huellas del auto de adelante",
+          "Esperar en el acotamiento a que se drene el agua"
+        ]
+      }
+    },
+    "emergencies-027": {
+      "question": "¿Puede juzgar un camino inundado por lo poco profunda que parece el agua?",
+      "answer": "No. El agua puede ocultar hondonadas o cubrir pavimento que el agua ya se llevó.",
+      "explanation": "Es imposible calcular la profundidad desde el asiento del conductor, y el camino bajo el agua puede estar socavado o ya no existir. Por eso la regla es terminante: nunca conduzca por zonas inundadas.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Si el agua de la inundación parece poco profunda, el pavimento debajo probablemente está firme."
+      }
+    },
+    "emergencies-028": {
+      "question": "No hay otra ruta alrededor de una zona inundada. ¿Qué debe hacer?",
+      "answer": "Diríjase a un terreno más alto y quédese ahí hasta que baje el agua.",
+      "explanation": "Esperar en terreno alto cuesta tiempo; entrar conduciendo al agua en movimiento puede costar el auto y la vida de quienes van en él. El nivel del agua baja a medida que la tormenta se desagua.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Si no hay otra ruta disponible, ir a terreno más alto y esperar a que baje el agua es lo sensato."
+      }
+    },
+    "emergencies-029": {
+      "question": "¿Cuánto tiempo flotan la mayoría de los vehículos en la superficie de aguas profundas?",
+      "answer": "Entre 30 y 60 segundos.",
+      "explanation": "Salga de inmediato y, si puede, trepe por una ventana abierta antes de que el agua pase del borde. Una vez que el auto está sumergido, las puertas siguen cerradas hasta que la presión de adentro iguala la de afuera; después de que se llena, y sin daño en el marco, las puertas ceden.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Entre 30 y 60 segundos.",
+          "De 5 a 10 segundos",
+          "De 2 a 3 minutos",
+          "De 10 a 15 minutos"
+        ]
+      }
+    },
+    "emergencies-030": {
+      "question": "Sale humo de debajo del cofre. ¿Qué debe hacer?",
+      "answer": "Diríjase al acotamiento, apague el encendido y salga del auto.",
+      "explanation": "El agua puede esparcir el fuego de un vehículo en lugar de apagarlo. Apagar el motor corta el flujo de combustible y electricidad, y salir del auto lo mantiene lejos de un incendio que crece rápido.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Diríjase al acotamiento, apague el encendido y salga del auto.",
+          "Abra el cofre y busque el origen",
+          "Oríllese y eche agua sobre el motor",
+          "Siga hasta la gasolinera más cercana a pedir ayuda"
+        ]
+      }
+    },
+    "emergencies-031": {
+      "question": "El motor empieza a sobrecalentarse. ¿Qué debe apagar primero?",
+      "answer": "Equipos innecesarios, como el aire acondicionado.",
+      "explanation": "Quitar esa carga deja que el motor se enfríe. Si el indicador sigue alto, encender la calefacción saca calor de la zona del motor y lo lleva a la cabina. Avanzar despacio en el tráfico con calor, las subidas largas y remolcar hacen que un motor se caliente más.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Equipos innecesarios, como el aire acondicionado.",
+          "La radio y las luces interiores",
+          "La bomba de la dirección hidráulica",
+          "Los limpiaparabrisas"
+        ]
+      }
+    },
+    "emergencies-032": {
+      "question": "Sale vapor del motor y la temperatura sigue subiendo. ¿Qué debe hacer?",
+      "answer": "Oríllese, detenga el auto y apague el encendido de inmediato.",
+      "explanation": "Una vez que el motor empieza a echar vapor, el truco de la calefacción ya no basta. Detenerse y apagar el encendido deja que se enfríe sin causarle más daños.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Cuando aparece vapor y la temperatura del motor sigue subiendo, lo correcto es orillarse, detenerse y apagar el encendido."
+      }
+    },
+    "emergencies-033": {
+      "question": "Los faros se apagan mientras usted conduce. ¿Qué debe usar para tener luz?",
+      "answer": "Luces de estacionamiento, luces de emergencia o direccionales.",
+      "explanation": "Otra lámpara puede seguir funcionando y darle luz suficiente para encontrar el acotamiento. En un camino concurrido o bien iluminado, el alumbrado público solo puede bastar para guiarlo hasta salir.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Luces de estacionamiento, luces de emergencia o direccionales.",
+          "Solo luz alta, mantenida hacia atrás en la palanca",
+          "La luz interior del techo",
+          "Bombear el pedal del freno para encender y apagar las lámparas"
+        ]
+      }
+    },
+    "emergencies-034": {
+      "question": "Todas las luces fallan en un camino oscuro y vacío. ¿Debe frenar y detenerse donde está?",
+      "answer": "No. Suelte el acelerador y manténgase en la calzada hasta que sea seguro detenerse en el acotamiento.",
+      "explanation": "Detenerse donde nadie puede verlo es la forma en que una avería se convierte en choque. Baje la velocidad primero, busque el acotamiento con cuidado y solo entonces salga de la calzada.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Sin ninguna luz en un camino oscuro, lo mejor es soltar el acelerador y seguir en la calzada hasta que sea seguro orillarse."
+      }
+    },
+    "emergencies-035": {
+      "question": "El cofre se abre de golpe y le tapa la vista. ¿Cómo puede ver el camino?",
+      "answer": "Mire por la rendija debajo del cofre o asómese por la ventanilla lateral.",
+      "explanation": "A menudo se ve una franja delgada del camino por la rendija debajo del cofre. Si no, baje la ventanilla y asómese para ver más allá del cofre; luego encienda las luces de emergencia, reduzca la velocidad y salga del camino con seguridad.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Mire por la rendija debajo del cofre o asómese por la ventanilla lateral.",
+          "Estírese y mire por encima del cofre",
+          "Use el espejo retrovisor y mantenga su carril",
+          "Frene a fondo y deténgase donde está"
+        ]
+      }
+    },
+    "emergencies-036": {
+      "question": "El pedal del acelerador se atora. ¿Qué es lo primero que debe intentar?",
+      "answer": "Deslice la punta del pie debajo del pedal y jálelo hacia arriba.",
+      "explanation": "Si levantarlo no lo libera, frene y cambie a neutral para que el motor deje de impulsar el auto. Elija una ruta segura hacia el acotamiento; si no está pavimentado, encienda las luces de emergencia y mantenga una línea recta hasta poder salir del camino.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Deslice la punta del pie debajo del pedal y jálelo hacia arriba.",
+          "Apague la llave y cambie a estacionamiento (P)",
+          "Jale el freno de emergencia con toda la fuerza",
+          "Pise el embrague y siga rodando en neutral"
+        ]
+      }
+    },
+    "emergencies-037": {
+      "question": "Su auto choca contra un poste de servicios y queda detenido con cables eléctricos encima. ¿Qué debe hacer?",
+      "answer": "Quédese dentro del auto y llame al 911.",
+      "explanation": "Salga solo si el auto se incendia. Para escapar, dé un salto con los dos pies juntos y luego deslice los pies por el camino al avanzar. Trate todo cable, poste y caja como si tuviera corriente.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Quédese dentro del auto y llame al 911.",
+          "Salga de inmediato y camine hasta la casa más cercana",
+          "Salga y quite los cables del auto",
+          "Apure a sus pasajeros a salir por las puertas del otro lado"
+        ]
+      }
+    },
+    "emergencies-038": {
+      "question": "¿Qué es el monóxido de carbono y cuál es su único remedio?",
+      "answer": "Un gas de motor sin olor y sin color, que solo se elimina con aire fresco.",
+      "explanation": "El monóxido de carbono no tiene olor ni color, así que usted no puede percibir cómo se acumula. El aire fresco es lo único que lo elimina de su cuerpo, y por eso es tan peligroso dejar el motor encendido en ralentí con las ventanas cerradas.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Un gas de motor sin olor y sin color, que solo se elimina con aire fresco.",
+          "Un gas de escape de olor dulce que se quema con el calor",
+          "Un humo gris visible que se despeja con las ventanas abiertas",
+          "Un vapor aceitoso de escape que se cura encendiendo el motor"
+        ]
+      }
+    },
+    "emergencies-039": {
+      "question": "¿Qué síntomas pueden ser los primeros signos de intoxicación por monóxido de carbono?",
+      "answer": "Una oleada repentina de cansancio, además de dolor de cabeza, mareo y náuseas.",
+      "explanation": "Si estos síntomas lo afectan en un auto cerrado o en un garaje, abra las ventanas, apague el encendido y salga al aire fresco de inmediato. Algo que parezca una fuga de escape debe revisarlo un mecánico.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Una oleada repentina de cansancio, además de dolor de cabeza, mareo y náuseas.",
+          "Dedos entumecidos y pulso acelerado",
+          "Dolor de garganta y tos seca",
+          "Visión borrosa y zumbido en los oídos"
+        ]
+      }
+    },
+    "emergencies-040": {
+      "question": "¿Una puerta de garaje abierta siempre mantiene el monóxido de carbono fuera del garaje?",
+      "answer": "No. El clima frío puede atraparlo adentro aun con la puerta bien abierta, y puede pasar a una casa que comparta una pared.",
+      "explanation": "El clima frío y las ventanas cerradas son cuando ocurren la mayoría de los casos, y una puerta abierta no es garantía: el gas puede acumularse de todos modos y pasar a la casa, donde puede dejar inconsciente a alguien en minutos.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Con la puerta del garaje completamente abierta, el monóxido de carbono no puede acumularse adentro cuando hace frío."
+      }
+    }
+  }
+}
