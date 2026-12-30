@@ -3908,9 +3908,9 @@
       "id": "school-bus-emergency-pedestrians-033",
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
-      "question": "If you have a firearm in your vehicle during a traffic stop, what should you do?",
-      "answer": "Inform the officer immediately while keeping your hands on the steering wheel. Do not reach for the firearm.",
-      "explanation": "When the officer first approaches, tell them you have a firearm and where it is located. The officer may take possession of it for safety reasons until the stop is complete. Never reach for the weapon or make sudden movements.",
+      "question": "A firearm is in your vehicle when an officer stops you. What should you do?",
+      "answer": "Say so right away, with both hands staying on the wheel. Never reach toward the gun.",
+      "explanation": "As soon as the officer walks up, mention the gun and where it sits. For safety, the officer is allowed to hold onto it until the stop ends. Keep your hands visible, avoid sudden moves, and never reach for it.",
       "cite": {
         "edition": "2026-06",
         "page": 45
@@ -3932,8 +3932,8 @@
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
       "question": "Does accepting a traffic citation mean you are admitting guilt?",
-      "answer": "No. Accepting a citation means you acknowledge receipt of it and promise to appear in court if required, not that you admit to the violation.",
-      "explanation": "A citation requires your signature to acknowledge receipt, not guilt. You have the right to contest the citation in court. If you disagree, do not argue with the officer at the scene — present your case before a judge.",
+      "answer": "No. Signing a citation only confirms you received it and commits you to show up in court when told to, not that you admit the violation.",
+      "explanation": "Your signature on a citation acknowledges receipt, not guilt. You are free to fight the citation in court. If you disagree, hold your argument for the judge rather than debating the officer at the roadside.",
       "cite": {
         "edition": "2026-06",
         "page": 46
@@ -3949,9 +3949,9 @@
       "id": "school-bus-emergency-pedestrians-035",
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
-      "question": "What is the maximum prison sentence for fleeing a police officer in a motor vehicle?",
-      "answer": "Up to three years and one day in prison, a fine of up to 5,000 dollars, or both.",
-      "explanation": "Fleeing a police officer in a motor vehicle is a felony. If someone is killed during the pursuit, the penalty increases to up to 10 years in prison and a 20,000-dollar fine. If great bodily harm occurs, the maximum is 7 years and 14,000 dollars.",
+      "question": "What is the longest prison term possible for running from police in a car?",
+      "answer": "A maximum of three years and one day behind bars, a fine as high as 5,000 dollars, or both.",
+      "explanation": "Running from an officer in a vehicle is a felony. If the pursuit results in a death, the sentence can reach 10 years in prison and a $20,000 fine. Great bodily harm raises the ceiling to 7 years and $14,000.",
       "cite": {
         "edition": "2026-06",
         "page": 46
@@ -3973,7 +3973,7 @@
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
       "question": "What is the maximum penalty if someone is killed while a driver is fleeing a police officer?",
-      "answer": "Up to 10 years in prison, a fine of up to 20,000 dollars, or both.",
+      "answer": "A prison term of no more than 10 years, a fine as high as 20,000 dollars, or both.",
       "explanation": "The penalties for fleeing escalate dramatically when injury or death occurs. Death carries up to 10 years and $20,000; great bodily harm up to 7 years and $14,000; substantial bodily harm up to 5 years and $10,000.",
       "cite": {
         "edition": "2026-06",
@@ -3996,7 +3996,7 @@
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
       "question": "What should you do after dark when pulled over by a law enforcement officer?",
-      "answer": "Turn on your vehicle's interior light and keep your hands on the steering wheel.",
+      "answer": "Switch on the dome light and rest your hands on the wheel where they can be seen.",
       "explanation": "Turning on the interior dome light at night helps the officer see into your vehicle and confirms there is no threat. Combined with keeping hands visible, this is one of the most important things you can do to make the stop safer for both you and the officer.",
       "cite": {
         "edition": "2026-06",
@@ -4005,7 +4005,7 @@
       "tags": ["traffic-stop", "night"],
       "quiz": {
         "type": "tf",
-        "statement": "When pulled over after dark, you should turn on your vehicle's interior light.",
+        "statement": "When pulled over after dark, switch on the dome light inside your car.",
         "answer": true
       }
     },
@@ -4014,8 +4014,8 @@
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
       "question": "What should you do if the vehicle ahead of you stops for a pedestrian in a crosswalk?",
-      "answer": "Stop and wait. It is illegal to pass a vehicle that has stopped for a pedestrian.",
-      "explanation": "Never pass a vehicle that has stopped at a crosswalk. The stopped driver may see a pedestrian who is hidden from your view. If you pass, you could strike someone you cannot see. Look for pedestrians and be prepared to stop.",
+      "answer": "Halt and wait. Passing a car that stopped to let someone on foot cross is against the law.",
+      "explanation": "Never drive around a car halted at a crosswalk. Its driver may see someone on foot that you cannot, and you could hit them. Scan for pedestrians and be ready to halt.",
       "cite": {
         "edition": "2026-06",
         "page": 47
@@ -4037,8 +4037,8 @@
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
       "question": "How should you identify a blind pedestrian on the road?",
-      "answer": "They may use a white or metallic cane or have a guide dog.",
-      "explanation": "Blind pedestrians often carry a white cane or use a guide dog. When you see these indicators, exercise extra caution. Do not honk your horn or rev your engine near them, as the noise can be disorienting and prevent them from identifying your vehicle's position.",
+      "answer": "They may carry a white or metal cane, or travel with a guide dog.",
+      "explanation": "Blind pedestrians often carry a white cane or use a guide dog. When you notice these cues, be extra careful. Do not honk or gun your engine near them, since the noise can confuse them and stop them from locating your vehicle.",
       "cite": {
         "edition": "2026-06",
         "page": 47
@@ -4095,8 +4095,8 @@
       "id": "school-bus-emergency-pedestrians-042",
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
-      "question": "What is the penalty for violating pedestrian right-of-way laws in Minnesota?",
-      "answer": "A misdemeanor. A second violation within one year is a gross misdemeanor.",
+      "question": "What penalty does Minnesota set for breaking a law that gives pedestrians the right of way?",
+      "answer": "A misdemeanor. Repeating the offense inside a year makes it a gross misdemeanor.",
       "explanation": "Failing to yield to pedestrians at crosswalks is a serious offense. The law counts a second violation within a 12-month period as a gross misdemeanor, which carries heavier penalties than a standard misdemeanor.",
       "cite": {
         "edition": "2026-06",
@@ -4119,8 +4119,8 @@
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
       "question": "When is it legal to drive a motor vehicle in a bicycle lane?",
-      "answer": "Only to park where permitted, to enter or leave the road, or to prepare for a turn after yielding to bicyclists.",
-      "explanation": "Bicycle lanes are restricted to bicycles. You may enter a bike lane only for the specific purposes listed. Before crossing a bike lane to make a turn, check that the lane is clear, signal your intention, yield to approaching bicyclists, then move into the bike lane before turning.",
+      "answer": "Only in three cases: parking where allowed, going onto or coming off the road, or getting ready to turn after giving way to cyclists.",
+      "explanation": "Bike lanes belong to bicycles. A motor vehicle may use one only for the specific reasons listed. Before crossing a bike lane to turn, check that it is safe, signal, yield to any approaching cyclists, then slide into the lane ahead of the turn.",
       "cite": {
         "edition": "2026-06",
         "page": 48
@@ -4129,7 +4129,7 @@
       "quiz": {
         "type": "mc",
         "options": [
-          "Only to park, enter or leave the road, or prepare for a turn",
+          "Only to park, go onto or come off the road, or get set for a turn",
           "Never; motor vehicles are always prohibited",
           "Anytime, as long as you drive slowly",
           "Only during rush hours"
@@ -4142,8 +4142,8 @@
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
       "question": "What is the minimum distance you must keep when passing a bicyclist on the road?",
-      "answer": "At least 3 feet between the side of your vehicle and the bicyclist.",
-      "explanation": "Minnesota law requires a minimum 3-foot passing distance for bicyclists. You may cross the center line of the road to pass a bicyclist, even in a no-passing zone, when it is safe to do so. Always check that the bicyclist is not signaling a left turn before passing.",
+      "answer": "A gap of 3 feet or more from your car's side to the rider.",
+      "explanation": "Minnesota law sets 3 feet as the minimum gap when you overtake someone on a bike. You may cross the center line to do it, even where passing is otherwise barred, provided conditions are safe. First check that the rider is not signaling a left turn.",
       "cite": {
         "edition": "2026-06",
         "page": 48
@@ -4151,7 +4151,7 @@
       "tags": ["bicycle", "passing-distance"],
       "quiz": {
         "type": "tf",
-        "statement": "You must keep at least 3 feet between your vehicle and a bicyclist when passing.",
+        "statement": "Leave a gap of at least 3 feet when your car goes past a cyclist.",
         "answer": true
       }
     },
@@ -4160,7 +4160,7 @@
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
       "question": "When can you legally cross the center line of the road in a no-passing zone?",
-      "answer": "When passing a bicyclist, as long as it is safe to do so.",
+      "answer": "Only while overtaking a cyclist, and only where the road is clear enough to do it safely.",
       "explanation": "The law makes an exception to the no-passing rule for passing bicyclists. You may cross the center line to give the required 3 feet of clearance when passing, but only if it is safe and there is no oncoming traffic.",
       "cite": {
         "edition": "2026-06",
