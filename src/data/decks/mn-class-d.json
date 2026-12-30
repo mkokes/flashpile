@@ -9539,6 +9539,377 @@
         ],
         "correct": 0
       }
+    },
+    {
+      "id": "conditions-freeways-016",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "How slow must freeway traffic be before a transit bus may use the shoulder?",
+      "answer": "Slower than 35 mph.",
+      "explanation": "Buses in the transit and metro mobility systems may use a freeway or expressway shoulder, but only once speeds on the main lanes drop below 35 mph.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 75
+      },
+      "tags": [
+        "freeway",
+        "buses",
+        "shoulder"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Slower than 35 mph",
+          "Slower than 25 mph",
+          "Slower than 45 mph",
+          "At any speed if the shoulder is clear"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "conditions-freeways-017",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "Is there a top speed for a bus that is using the freeway shoulder?",
+      "answer": "Yes. A shoulder bus may never exceed 35 mph.",
+      "explanation": "The bus also may not run more than 15 mph faster than main-line traffic. Shoulder bus drivers must give way to traffic that is entering, exiting, or merging, and to anything else using the shoulder.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 75
+      },
+      "tags": [
+        "freeway",
+        "buses",
+        "shoulder"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "A bus traveling on a freeway shoulder may never go faster than 35 mph.",
+        "answer": true
+      }
+    },
+    {
+      "id": "conditions-freeways-018",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "What can freeway message signs be used for during an AMBER Alert?",
+      "answer": "Showing details such as a vehicle description and asking drivers to contact law enforcement.",
+      "explanation": "Roadside boards normally flag crashes, stalled vehicles, and delays ahead. When an AMBER Alert is issued for an abducted child, the signs spread the description of the vehicle involved.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 75
+      },
+      "tags": [
+        "freeway",
+        "message-signs",
+        "amber-alert"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Showing details such as a vehicle description and asking drivers to contact law enforcement",
+          "Posting current fuel prices at the next exits",
+          "Naming the drivers involved in a nearby crash",
+          "Listing the speed limit for the next stretch of freeway"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "conditions-freeways-019",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "Who may legally travel in a high-occupancy vehicle lane?",
+      "answer": "Motorcycles, buses, and any car with at least two occupants.",
+      "explanation": "HOV lanes are reserved to reward shared rides and transit. A lone driver in a car does not qualify, and motorcycles and buses are included no matter how many people they carry.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 75
+      },
+      "tags": [
+        "freeway",
+        "hov"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Motorcycles, buses, and any car with at least two occupants",
+          "Buses and cars with three or more occupants only",
+          "Any vehicle during the posted HOV hours",
+          "Cars with two or more occupants, but not motorcycles"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "conditions-freeways-020",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "May a lone driver use an HOV lane when general traffic is congested?",
+      "answer": "No. HOV lanes are limited to motorcycles, buses, and cars with at least two people aboard.",
+      "explanation": "Heavy traffic does not open an HOV lane to a solo driver. The restriction turns on how many people are in the vehicle, not on how delayed the other lanes are.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 75
+      },
+      "tags": [
+        "freeway",
+        "hov"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "A driver alone in a car may use an HOV lane whenever the other lanes are congested.",
+        "answer": false
+      }
+    },
+    {
+      "id": "conditions-freeways-021",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "How does traffic travel through a diverging diamond interchange?",
+      "answer": "Lanes swap sides on either side of the bridge, and drivers veer left into the ramp.",
+      "explanation": "The crossover on either side of the bridge removes the sharp left turn across oncoming traffic. Instead of waiting for a gap, drivers slide left into the ramp's flow.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 77
+      },
+      "tags": [
+        "freeway",
+        "interchange",
+        "diverging-diamond"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Lanes swap sides on either side of the bridge, and drivers veer left into the ramp",
+          "Drivers make a right turn across oncoming traffic at each bridge end",
+          "Traffic uses a loop ramp on the right for every turn",
+          "Left turns pass through a signalized median on the bridge"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "conditions-freeways-022",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "By how much does a diverging diamond interchange cut overall traffic delays?",
+      "answer": "Up to 60 percent.",
+      "explanation": "Fewer conflict points, conflict points spread across the interchange, and longer sight lines at turns let the design move traffic with less delay and fewer crashes.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 77
+      },
+      "tags": [
+        "freeway",
+        "interchange",
+        "diverging-diamond"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Up to 60 percent",
+          "Up to 20 percent",
+          "Up to 40 percent",
+          "Up to 80 percent"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "conditions-freeways-023",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "Does running out of gas count as an emergency that allows you to stop on an interstate freeway?",
+      "answer": "No. A fuel shortage is not an emergency, and stopping for one can bring a citation.",
+      "explanation": "Stopping or parking on an interstate freeway is illegal outside a genuine emergency. A driver who runs dry is treated as a violation, not an unavoidable breakdown.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 77
+      },
+      "tags": [
+        "freeway",
+        "stopping"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "Running out of fuel counts as an emergency that allows stopping on an interstate freeway.",
+        "answer": false
+      }
+    },
+    {
+      "id": "conditions-freeways-024",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "If you must stop on a freeway shoulder, how far behind your vehicle should flares or reflectors go?",
+      "answer": "Between 100 and 500 feet back, along the road's right edge.",
+      "explanation": "Warn approaching drivers early. Place flares or reflectors 100 to 500 feet behind the car along the road's right edge, and switch on hazard warning lights if the car has them.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 77
+      },
+      "tags": [
+        "freeway",
+        "emergency",
+        "flares"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "100 to 500 feet behind",
+          "50 to 150 feet behind",
+          "200 to 400 feet behind",
+          "500 to 900 feet behind"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "conditions-freeways-025",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "What should you do if you miss your freeway exit?",
+      "answer": "Keep going and take the next exit.",
+      "explanation": "Backing up or making a U-turn on a freeway is forbidden for ordinary drivers. Continuing to the following exit is the only legal way back on course.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 78
+      },
+      "tags": [
+        "freeway",
+        "exiting"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Continue to the next exit",
+          "Back up along the shoulder to the exit",
+          "Stop and wait for the ramp to clear",
+          "Make a U-turn in the median gap"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "conditions-freeways-026",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "Which type of distraction is described as being lost in thought?",
+      "answer": "Cognitive distraction.",
+      "explanation": "Minnesota groups distractions into visual (eyes off the road), mechanical or physical (hands off the wheel), and cognitive (mind off the task). Daydreaming fits the cognitive category.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 78
+      },
+      "tags": [
+        "distracted-driving",
+        "types"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Cognitive",
+          "Visual",
+          "Mechanical or physical",
+          "Auditory"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "conditions-freeways-027",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "Is taking your hands off the steering wheel an example of a visual distraction?",
+      "answer": "No. Removing your hands is a mechanical, or physical, distraction.",
+      "explanation": "Visual distraction is about where your eyes go, such as staring at a crash scene. Hands leaving the wheel to reach for a phone or food belongs to the mechanical category.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 78
+      },
+      "tags": [
+        "distracted-driving",
+        "types"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "Taking your hands off the steering wheel is an example of a visual distraction.",
+        "answer": false
+      }
+    },
+    {
+      "id": "conditions-freeways-028",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "May you legally send a text message while stopped at a red light?",
+      "answer": "No. Minnesota bans texting, emailing, and web browsing while driving, even when stopped in traffic.",
+      "explanation": "The ban on using a wireless device to text, email, or browse applies even when the car is not moving, such as at a signal or in stop-and-go traffic. Reaching for the phone also takes your eyes and hands off the road.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 79
+      },
+      "tags": [
+        "distracted-driving",
+        "cell-phone",
+        "illegal-behaviors"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "Sending a text is legal while stopped at a red light as long as the car is not moving.",
+        "answer": false
+      }
+    },
+    {
+      "id": "conditions-freeways-029",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "What headphone use is illegal for a Minnesota driver?",
+      "answer": "Driving while headphones or earbuds cover both ears at the same time.",
+      "explanation": "Listening through two earbuds blocks the sirens and other sounds you need to hear. Covering both ears that way while driving is against the law.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 79
+      },
+      "tags": [
+        "illegal-behaviors",
+        "headphones"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Headphones or earbuds covering both ears at once",
+          "One earbud in for turn-by-turn directions",
+          "Playing the radio through the car's speakers",
+          "Setting a phone in a dashboard mount"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "conditions-freeways-030",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "Which behavior is typical of an aggressive driver?",
+      "answer": "Squeezing past other cars along the shoulder.",
+      "explanation": "Aggressive driving usually comes from going faster than those around you, and it shows up as tailgating, abrupt lane changes made without signals, shoulder passes, and glaring or threats.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 79
+      },
+      "tags": [
+        "aggressive-driving"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Squeezing past other cars along the shoulder",
+          "Signaling before changing lanes",
+          "Keeping a wide gap behind the next car",
+          "Yielding when another driver merges"
+        ],
+        "correct": 0
+      }
     }
   ]
 }
