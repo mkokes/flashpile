@@ -9,7 +9,7 @@ import { Quiz } from "../Quiz.tsx";
 
 /**
  * DEF-1 regression: verify Quiz renders through all phases without
- * a React hook-order crash (error #310). The fix moved all useMemo
+ * a React hook-order crash (React error 310). The fix moved all useMemo
  * calls above the earliest early-return so the hook count is constant
  * across setup → running → feedback → results.
  *
