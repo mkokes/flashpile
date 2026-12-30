@@ -184,17 +184,57 @@ function avoidAdjacentTopics(items: DrawnItem[]): void {
   }
 }
 
-export function scoreQuiz(answers: Answer[]): QuizScore {
-  // Note: the actual correctness check requires the original Card data.
-  // scoreQuiz here takes a pre-scored correct count from the caller,
-  // or receives an array with a truth assessment.
-  // For pure unit: calculate from raw answers with known correct values.
-  // We accept {cardId, isCorrect} as the input.
-  const correct = answers.filter((a) => (a as Answer & { isCorrect?: boolean }).isCorrect).length;
+export function scoreQuiz(answers: Answer[], items: DrawnItem[], passPercent: number): QuizScore {
+  const itemMap = new Map(items.map((it) => [it.cardId, it]));
+  let correct = 0;
+  for (const a of answers) {
+    const item = itemMap.get(a.cardId);
+    if (!item) continue;
+    const spec = item.item;
+    if (spec.type === "mc") {
+      if (a.selected === spec.correct) correct++;
+    } else {
+      if (a.selected === spec.answer) correct++;
+    }
+  }
   const total = answers.length;
   const percent = total === 0 ? 0 : (correct / total) * 100;
-  const passed = correct >= Math.ceil((80 / 100) * total);
+  const passed = total === 0 ? false : correct >= Math.ceil((passPercent / 100) * total);
   return { correct, total, percent: Math.round(percent * 100) / 100, passed };
+}
+
+export interface PerTopicRow {
+  topic: string;
+  name: string;
+  correct: number;
+  asked: number;
+}
+
+export function perTopicBreakdown(
+  answers: Answer[],
+  items: DrawnItem[],
+  topicNames?: Map<string, string>,
+): PerTopicRow[] {
+  const itemMap = new Map(items.map((it) => [it.cardId, it]));
+  const map = new Map<string, { correct: number; asked: number }>();
+  for (const a of answers) {
+    const item = itemMap.get(a.cardId);
+    const topic = item?.topic ?? "unknown";
+    const prev = map.get(topic) ?? { correct: 0, asked: 0 };
+    prev.asked++;
+    const spec = item?.item;
+    if (spec) {
+      if (spec.type === "mc" ? a.selected === spec.correct : a.selected === spec.answer) {
+        prev.correct++;
+      }
+    }
+    map.set(topic, prev);
+  }
+  return [...map.entries()].map(([topic, v]) => ({
+    topic,
+    name: topicNames?.get(topic) ?? topic,
+    ...v,
+  }));
 }
 
 export interface TimerState {

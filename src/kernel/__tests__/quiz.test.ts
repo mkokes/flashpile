@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 import { describe, it, expect } from "vitest";
-import { drawQuiz, scoreQuiz, tick, timerRemaining } from "../quiz.ts";
+import { drawQuiz, scoreQuiz, tick, timerRemaining, perTopicBreakdown } from "../quiz.ts";
 import type { Card, QuizSpec } from "../../data/types.ts";
 import type { CardProgress } from "../progress.ts";
 import { mulberry32 } from "../rng.ts";
@@ -229,13 +229,27 @@ describe("drawQuiz", () => {
 });
 
 describe("scoreQuiz", () => {
-  it("passes at ceil(80% of total)", () => {
-    const answers = Array.from({ length: 40 }, (_, i) => ({
-      cardId: `c-${i}`,
-      selected: 0,
-      isCorrect: i < 32,
+  function makeDrawnItem(
+    cardId: string,
+    spec: QuizSpec,
+    topic = "t",
+  ): { cardId: string; item: QuizSpec; topic: string } {
+    return { cardId, item: spec, topic };
+  }
+
+  it("passes at ceil(80% of total) with a 40-question set", () => {
+    const items = Array.from({ length: 40 }, (_, i) =>
+      makeDrawnItem(`c-${i}`, {
+        type: "mc",
+        options: ["A", "B", "C", "D"],
+        correct: 0 as 0 | 1 | 2 | 3,
+      }),
+    );
+    const answers = items.map((it, i) => ({
+      cardId: it.cardId,
+      selected: i < 32 ? (0 as number) : (1 as number),
     }));
-    const s = scoreQuiz(answers);
+    const s = scoreQuiz(answers, items, 80);
     expect(s.correct).toBe(32);
     expect(s.total).toBe(40);
     expect(s.percent).toBe(80);
@@ -243,19 +257,117 @@ describe("scoreQuiz", () => {
   });
 
   it("fails at 31 of 40", () => {
-    const answers = Array.from({ length: 40 }, (_, i) => ({
-      cardId: `c-${i}`,
-      selected: 0,
-      isCorrect: i < 31,
+    const items = Array.from({ length: 40 }, (_, i) =>
+      makeDrawnItem(`c-${i}`, {
+        type: "mc",
+        options: ["A", "B", "C", "D"],
+        correct: 0 as 0 | 1 | 2 | 3,
+      }),
+    );
+    const answers = items.map((it, i) => ({
+      cardId: it.cardId,
+      selected: i < 31 ? (0 as number) : (1 as number),
     }));
-    const s = scoreQuiz(answers);
+    const s = scoreQuiz(answers, items, 80);
     expect(s.passed).toBe(false);
   });
 
   it("handles empty answers", () => {
-    const s = scoreQuiz([]);
+    const s = scoreQuiz([], [], 80);
     expect(s.total).toBe(0);
     expect(s.percent).toBe(0);
+    expect(s.passed).toBe(false);
+  });
+
+  it("uses passPercent from config (70% threshold)", () => {
+    // 10 items, 70% → ceil(7) = 7 needed
+    const items = Array.from({ length: 10 }, (_, i) =>
+      makeDrawnItem(`c-${i}`, {
+        type: "mc",
+        options: ["A", "B", "C", "D"],
+        correct: 0 as 0 | 1 | 2 | 3,
+      }),
+    );
+    const answers = items.map((it, i) => ({
+      cardId: it.cardId,
+      selected: i < 7 ? (0 as number) : (1 as number),
+    }));
+    const s = scoreQuiz(answers, items, 70);
+    expect(s.correct).toBe(7);
+    expect(s.passed).toBe(true);
+  });
+
+  it("handles TF answers", () => {
+    const items = [
+      makeDrawnItem("tf-1", { type: "tf", statement: "S1", answer: true }),
+      makeDrawnItem("tf-2", { type: "tf", statement: "S2", answer: false }),
+    ];
+    const answers = [
+      { cardId: "tf-1", selected: true as boolean },
+      { cardId: "tf-2", selected: false as boolean },
+    ];
+    const s = scoreQuiz(answers, items, 80);
+    expect(s.correct).toBe(2);
+  });
+});
+
+describe("perTopicBreakdown", () => {
+  it("rolls up per topic", () => {
+    const items = [
+      {
+        cardId: "a-1",
+        item: {
+          type: "mc" as const,
+          options: ["A", "B", "C", "D"] as [string, string, string, string],
+          correct: 0 as 0 | 1 | 2 | 3,
+        },
+        topic: "signs",
+      },
+      {
+        cardId: "a-2",
+        item: {
+          type: "mc" as const,
+          options: ["A", "B", "C", "D"] as [string, string, string, string],
+          correct: 0 as 0 | 1 | 2 | 3,
+        },
+        topic: "signs",
+      },
+      {
+        cardId: "b-1",
+        item: { type: "tf" as const, statement: "S", answer: true },
+        topic: "speed",
+      },
+    ];
+    const answers = [
+      { cardId: "a-1", selected: 0 as number },
+      { cardId: "a-2", selected: 1 as number },
+      { cardId: "b-1", selected: true as boolean },
+    ];
+    const rows = perTopicBreakdown(answers, items);
+    const signs = rows.find((r) => r.topic === "signs")!;
+    const speed = rows.find((r) => r.topic === "speed")!;
+    expect(signs.correct).toBe(1);
+    expect(signs.asked).toBe(2);
+    expect(speed.correct).toBe(1);
+    expect(speed.asked).toBe(1);
+  });
+
+  it("uses topic names when provided", () => {
+    const items = [
+      {
+        cardId: "c-1",
+        item: {
+          type: "mc" as const,
+          options: ["A", "B", "C", "D"] as [string, string, string, string],
+          correct: 0 as 0 | 1 | 2 | 3,
+        },
+        topic: "signs",
+      },
+    ];
+    const answers = [{ cardId: "c-1", selected: 0 as number }];
+    const names = new Map([["signs", "Signs & Signals"]]);
+    const rows = perTopicBreakdown(answers, items, names);
+    expect(rows[0]!.name).toBe("Signs & Signals");
   });
 });
 
@@ -302,23 +414,15 @@ describe("tick and timerRemaining", () => {
     expect(t3).toBe(3100);
   });
 
-  it("FP-9-04: countdown expiry scores unanswered items correctly", () => {
-    // Simulate: 5 items, only 2 answered, then timer expires
-    // At expiry, remaining 3 should be scored wrong
-    const answers = [
-      { cardId: "a", selected: 0, isCorrect: true },
-      { cardId: "b", selected: 1, isCorrect: false },
-    ];
-    // Remaining 3 items (c, d, e) — unanswered, all wrong
-    const allAnswers = [
-      ...answers,
-      { cardId: "c", selected: 0, isCorrect: false },
-      { cardId: "d", selected: 0, isCorrect: false },
-      { cardId: "e", selected: 0, isCorrect: false },
-    ];
-    expect(answers.filter((a) => a.isCorrect).length).toBe(1);
-    expect(allAnswers.filter((a) => a.isCorrect).length).toBe(1);
-    expect(allAnswers.length).toBe(5);
+  it("FP-9-04: timerRemaining returns 0 when countdown has elapsed", () => {
+    // The timer expires when Date.now() passes startedAt + totalSeconds*1000
+    const state = { kind: "countdown" as const, startedAt: 0, totalSeconds: 10 };
+    // At 10,000 ms the timer has exactly 0 remaining
+    expect(timerRemaining(state, 10000)).toBe(0);
+    // At 15,000 ms the timer is past due, still 0
+    expect(timerRemaining(state, 15000)).toBe(0);
+    // Before expiry it's positive
+    expect(timerRemaining(state, 5000)).toBe(5000);
   });
 });
 
@@ -341,12 +445,20 @@ describe("short pool", () => {
 
   it("80% pass threshold works on short pool", () => {
     // 10 items, 80% → ceil(8) = 8 needed
-    const answers = Array.from({ length: 10 }, (_, i) => ({
+    const items = Array.from({ length: 10 }, (_, i) => ({
       cardId: `c-${i}`,
-      selected: 0,
-      isCorrect: i < 8,
+      item: {
+        type: "mc" as const,
+        options: ["A", "B", "C", "D"] as [string, string, string, string],
+        correct: 0 as 0 | 1 | 2 | 3,
+      },
+      topic: "t",
     }));
-    const s = scoreQuiz(answers);
+    const answers = items.map((it, i) => ({
+      cardId: it.cardId,
+      selected: i < 8 ? (0 as number) : (1 as number),
+    }));
+    const s = scoreQuiz(answers, items, 80);
     expect(s.correct).toBe(8);
     expect(s.total).toBe(10);
     expect(s.percent).toBe(80);
@@ -354,12 +466,20 @@ describe("short pool", () => {
   });
 
   it("7 of 10 is a fail", () => {
-    const answers = Array.from({ length: 10 }, (_, i) => ({
+    const items = Array.from({ length: 10 }, (_, i) => ({
       cardId: `c-${i}`,
-      selected: 0,
-      isCorrect: i < 7,
+      item: {
+        type: "mc" as const,
+        options: ["A", "B", "C", "D"] as [string, string, string, string],
+        correct: 0 as 0 | 1 | 2 | 3,
+      },
+      topic: "t",
     }));
-    const s = scoreQuiz(answers);
+    const answers = items.map((it, i) => ({
+      cardId: it.cardId,
+      selected: i < 7 ? (0 as number) : (1 as number),
+    }));
+    const s = scoreQuiz(answers, items, 80);
     expect(s.passed).toBe(false);
   });
 });

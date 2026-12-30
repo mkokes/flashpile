@@ -79,6 +79,22 @@ describe("nextStudyQueue", () => {
     expect(queue).toContain("d");
     expect(queue).toContain("e");
   });
+
+  it("returns empty queue when all cards are retired", () => {
+    const cards: Record<string, CardProgress> = {};
+    for (const id of ["a", "b", "c"]) {
+      cards[id] = {
+        status: "retired",
+        correctRecalls: 3,
+        sessionCount: 2,
+        lastResult: "know",
+        lastSeenAt: 2000,
+      };
+    }
+    const rng = mulberry32(1);
+    const queue = nextStudyQueue(cards, ["a", "b", "c"], rng);
+    expect(queue.length).toBe(0);
+  });
 });
 
 describe("stillLearningQueue", () => {
