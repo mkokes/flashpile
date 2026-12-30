@@ -280,4 +280,52 @@ describe("tick and timerRemaining", () => {
     const state = { kind: "countup" as const, startedAt: 0, totalSeconds: 0, elapsedMs: 45000 };
     expect(timerRemaining(state)).toBe(45000);
   });
+
+  it("countdown expiry: remaining hits 0", () => {
+    const state = { kind: "countdown" as const, startedAt: 0, totalSeconds: 10, elapsedMs: 0 };
+    const t1 = tick(state, 15000);
+    expect(timerRemaining(t1)).toBe(0);
+  });
+});
+
+describe("short pool", () => {
+  it("draws all available when pool < questionCount", () => {
+    const cards: Card[] = [];
+    for (let i = 0; i < 10; i++) {
+      cards.push(mcCard(`card-${i}`, "topic-x"));
+    }
+    const progress: Record<string, CardProgress> = {};
+    const rng = mulberry32(1);
+    const drawn = drawQuiz(
+      cards,
+      progress,
+      { questionCount: 40, passPercent: 80, timedMinutes: 20 },
+      rng,
+    );
+    expect(drawn.length).toBe(10);
+  });
+
+  it("80% pass threshold works on short pool", () => {
+    // 10 items, 80% → ceil(8) = 8 needed
+    const answers = Array.from({ length: 10 }, (_, i) => ({
+      cardId: `c-${i}`,
+      selected: 0,
+      isCorrect: i < 8,
+    }));
+    const s = scoreQuiz(answers);
+    expect(s.correct).toBe(8);
+    expect(s.total).toBe(10);
+    expect(s.percent).toBe(80);
+    expect(s.passed).toBe(true);
+  });
+
+  it("7 of 10 is a fail", () => {
+    const answers = Array.from({ length: 10 }, (_, i) => ({
+      cardId: `c-${i}`,
+      selected: 0,
+      isCorrect: i < 7,
+    }));
+    const s = scoreQuiz(answers);
+    expect(s.passed).toBe(false);
+  });
 });
