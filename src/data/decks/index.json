@@ -22,7 +22,7 @@
         "timedMinutes": 20
       },
       "live": true,
-      "cardCount": 320,
+      "cardCount": 335,
       "topics": [
         {
           "id": "signs",
@@ -59,6 +59,12 @@
           "name": "Impaired driving & DWI",
           "pages": "91–96",
           "cards": 45
+        },
+        {
+          "id": "cyclists-motorcycles-trucks-rails",
+          "name": "Bicyclists, motorcycles, trucks & railroads",
+          "pages": "49–55",
+          "cards": 15
         }
       ]
     }

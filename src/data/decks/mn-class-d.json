@@ -16,7 +16,10 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["stop", "regulatory"],
+      "tags": [
+        "stop",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -44,7 +47,10 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["yield", "regulatory"],
+      "tags": [
+        "yield",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -72,7 +78,10 @@
         "edition": "2026-06",
         "page": 57
       },
-      "tags": ["do-not-enter", "regulatory"],
+      "tags": [
+        "do-not-enter",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -100,7 +109,10 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["stop", "shape"],
+      "tags": [
+        "stop",
+        "shape"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -123,7 +135,10 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["warning", "color"],
+      "tags": [
+        "warning",
+        "color"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -146,7 +161,10 @@
         "edition": "2026-06",
         "page": 66
       },
-      "tags": ["pavement-markings", "lane"],
+      "tags": [
+        "pavement-markings",
+        "lane"
+      ],
       "quiz": null
     },
     {
@@ -160,10 +178,18 @@
         "edition": "2026-06",
         "page": 4
       },
-      "tags": ["permit", "age"],
+      "tags": [
+        "permit",
+        "age"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["15 years old", "14 years old", "16 years old", "15 and a half years old"],
+        "options": [
+          "15 years old",
+          "14 years old",
+          "16 years old",
+          "15 and a half years old"
+        ],
         "correct": 0
       }
     },
@@ -178,7 +204,10 @@
         "edition": "2026-06",
         "page": 10
       },
-      "tags": ["test", "attempts"],
+      "tags": [
+        "test",
+        "attempts"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "You may take only one written knowledge test per day in Minnesota.",
@@ -196,7 +225,10 @@
         "edition": "2026-06",
         "page": 10
       },
-      "tags": ["test", "passing"],
+      "tags": [
+        "test",
+        "passing"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "You must score 70 percent to pass the Minnesota written knowledge test.",
@@ -214,7 +246,10 @@
         "edition": "2026-06",
         "page": 10
       },
-      "tags": ["test", "fee"],
+      "tags": [
+        "test",
+        "fee"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -237,10 +272,18 @@
         "edition": "2026-06",
         "page": 14
       },
-      "tags": ["permit", "waiting-period"],
+      "tags": [
+        "permit",
+        "waiting-period"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["Three months", "Six months", "One month", "Twelve months"],
+        "options": [
+          "Three months",
+          "Six months",
+          "One month",
+          "Twelve months"
+        ],
         "correct": 0
       }
     },
@@ -255,7 +298,10 @@
         "edition": "2026-06",
         "page": 15
       },
-      "tags": ["provisional", "passenger"],
+      "tags": [
+        "provisional",
+        "passenger"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -278,7 +324,10 @@
         "edition": "2026-06",
         "page": 26
       },
-      "tags": ["speed", "basic-law"],
+      "tags": [
+        "speed",
+        "basic-law"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -301,7 +350,10 @@
         "edition": "2026-06",
         "page": 26
       },
-      "tags": ["passing", "speed"],
+      "tags": [
+        "passing",
+        "speed"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "When passing on a two-lane road, you may drive up to 10 mph over the posted speed limit.",
@@ -319,10 +371,18 @@
         "edition": "2026-06",
         "page": 26
       },
-      "tags": ["speed", "urban"],
+      "tags": [
+        "speed",
+        "urban"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["30 mph", "25 mph", "35 mph", "20 mph"],
+        "options": [
+          "30 mph",
+          "25 mph",
+          "35 mph",
+          "20 mph"
+        ],
         "correct": 0
       }
     },
@@ -337,7 +397,10 @@
         "edition": "2026-06",
         "page": 43
       },
-      "tags": ["intersection", "right-of-way"],
+      "tags": [
+        "intersection",
+        "right-of-way"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -360,10 +423,18 @@
         "edition": "2026-06",
         "page": 33
       },
-      "tags": ["u-turn", "distance"],
+      "tags": [
+        "u-turn",
+        "distance"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["1,000 feet", "500 feet", "750 feet", "1,500 feet"],
+        "options": [
+          "1,000 feet",
+          "500 feet",
+          "750 feet",
+          "1,500 feet"
+        ],
         "correct": 0
       }
     },
@@ -378,7 +449,10 @@
         "edition": "2026-06",
         "page": 54
       },
-      "tags": ["zipper-merge", "lane"],
+      "tags": [
+        "zipper-merge",
+        "lane"
+      ],
       "quiz": null
     },
     {
@@ -392,7 +466,10 @@
         "edition": "2026-06",
         "page": 42
       },
-      "tags": ["school-bus", "distance"],
+      "tags": [
+        "school-bus",
+        "distance"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -415,7 +492,10 @@
         "edition": "2026-06",
         "page": 42
       },
-      "tags": ["school-bus", "divided-highway"],
+      "tags": [
+        "school-bus",
+        "divided-highway"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -438,7 +518,10 @@
         "edition": "2026-06",
         "page": 42
       },
-      "tags": ["school-bus", "stop-arm"],
+      "tags": [
+        "school-bus",
+        "stop-arm"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "You must stop for a school bus with red lights even if its stop arm does not swing out.",
@@ -456,7 +539,10 @@
         "edition": "2026-06",
         "page": 44
       },
-      "tags": ["move-over", "emergency"],
+      "tags": [
+        "move-over",
+        "emergency"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -479,7 +565,10 @@
         "edition": "2026-06",
         "page": 41
       },
-      "tags": ["school-bus", "warning"],
+      "tags": [
+        "school-bus",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -502,7 +591,10 @@
         "edition": "2026-06",
         "page": 47
       },
-      "tags": ["pedestrian", "crosswalk"],
+      "tags": [
+        "pedestrian",
+        "crosswalk"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -525,10 +617,18 @@
         "edition": "2026-06",
         "page": 93
       },
-      "tags": ["dwi", "bac"],
+      "tags": [
+        "dwi",
+        "bac"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["0.08 percent", "0.10 percent", "0.05 percent", "0.04 percent"],
+        "options": [
+          "0.08 percent",
+          "0.10 percent",
+          "0.05 percent",
+          "0.04 percent"
+        ],
         "correct": 0
       }
     },
@@ -543,7 +643,10 @@
         "edition": "2026-06",
         "page": 93
       },
-      "tags": ["dwi", "commercial"],
+      "tags": [
+        "dwi",
+        "commercial"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A commercial driver can be arrested for DWI with a BAC of 0.04 percent or higher.",
@@ -561,7 +664,11 @@
         "edition": "2026-06",
         "page": 95
       },
-      "tags": ["dwi", "commercial", "out-of-service"],
+      "tags": [
+        "dwi",
+        "commercial",
+        "out-of-service"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -584,10 +691,18 @@
         "edition": "2026-06",
         "page": 95
       },
-      "tags": ["dwi", "aggravated"],
+      "tags": [
+        "dwi",
+        "aggravated"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["0.16 percent", "0.20 percent", "0.12 percent", "0.24 percent"],
+        "options": [
+          "0.16 percent",
+          "0.20 percent",
+          "0.12 percent",
+          "0.24 percent"
+        ],
         "correct": 0
       }
     },
@@ -602,7 +717,10 @@
         "edition": "2026-06",
         "page": 94
       },
-      "tags": ["dwi", "implied-consent"],
+      "tags": [
+        "dwi",
+        "implied-consent"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Under implied consent, driving on Minnesota roads means you agree to chemical testing if an officer has probable cause.",
@@ -620,10 +738,18 @@
         "edition": "2026-06",
         "page": 94
       },
-      "tags": ["dwi", "underage"],
+      "tags": [
+        "dwi",
+        "underage"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["Any detectable amount", "0.02 percent", "0.04 percent", "0.08 percent"],
+        "options": [
+          "Any detectable amount",
+          "0.02 percent",
+          "0.04 percent",
+          "0.08 percent"
+        ],
         "correct": 0
       }
     },
@@ -638,7 +764,11 @@
         "edition": "2026-06",
         "page": 93
       },
-      "tags": ["dwi", "parked-vehicle", "bac"],
+      "tags": [
+        "dwi",
+        "parked-vehicle",
+        "bac"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -661,7 +791,11 @@
         "edition": "2026-06",
         "page": 93
       },
-      "tags": ["dwi", "bac", "driving-errors"],
+      "tags": [
+        "dwi",
+        "bac",
+        "driving-errors"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -684,7 +818,11 @@
         "edition": "2026-06",
         "page": 93
       },
-      "tags": ["dwi", "off-road", "boating"],
+      "tags": [
+        "dwi",
+        "off-road",
+        "boating"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Minnesota's DWI law applies to motorboats and off-road recreational vehicles, not only to cars.",
@@ -702,7 +840,11 @@
         "edition": "2026-06",
         "page": 93
       },
-      "tags": ["implied-consent", "refusal", "revocation"],
+      "tags": [
+        "implied-consent",
+        "refusal",
+        "revocation"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -725,7 +867,10 @@
         "edition": "2026-06",
         "page": 93
       },
-      "tags": ["implied-consent", "refusal"],
+      "tags": [
+        "implied-consent",
+        "refusal"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Refusing a chemical test after an officer has probable cause is a crime in Minnesota.",
@@ -743,7 +888,10 @@
         "edition": "2026-06",
         "page": 93
       },
-      "tags": ["implied-consent", "roadside-test"],
+      "tags": [
+        "implied-consent",
+        "roadside-test"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -766,7 +914,10 @@
         "edition": "2026-06",
         "page": 93
       },
-      "tags": ["implied-consent", "roadside-test"],
+      "tags": [
+        "implied-consent",
+        "roadside-test"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Once a driver refuses the roadside breath screening, the officer cannot require any further chemical test.",
@@ -784,7 +935,10 @@
         "edition": "2026-06",
         "page": 93
       },
-      "tags": ["implied-consent", "test-request"],
+      "tags": [
+        "implied-consent",
+        "test-request"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -807,10 +961,19 @@
         "edition": "2026-06",
         "page": 94
       },
-      "tags": ["dwi", "reinstatement", "fees"],
+      "tags": [
+        "dwi",
+        "reinstatement",
+        "fees"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["$680", "$250", "$1,000", "$400"],
+        "options": [
+          "$680",
+          "$250",
+          "$1,000",
+          "$400"
+        ],
         "correct": 0
       }
     },
@@ -825,7 +988,11 @@
         "edition": "2026-06",
         "page": 94
       },
-      "tags": ["dwi", "aggravated", "child-passenger"],
+      "tags": [
+        "dwi",
+        "aggravated",
+        "child-passenger"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -848,7 +1015,10 @@
         "edition": "2026-06",
         "page": 94
       },
-      "tags": ["dwi", "temporary-license"],
+      "tags": [
+        "dwi",
+        "temporary-license"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -871,7 +1041,11 @@
         "edition": "2026-06",
         "page": 94
       },
-      "tags": ["dwi", "first-offense", "revocation"],
+      "tags": [
+        "dwi",
+        "first-offense",
+        "revocation"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -894,7 +1068,11 @@
         "edition": "2026-06",
         "page": 94
       },
-      "tags": ["dwi", "first-offense", "work-permit"],
+      "tags": [
+        "dwi",
+        "first-offense",
+        "work-permit"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A first-offense driver must wait 15 days of revocation before a work permit becomes available.",
@@ -912,7 +1090,11 @@
         "edition": "2026-06",
         "page": 94
       },
-      "tags": ["dwi", "work-permit", "aggravated"],
+      "tags": [
+        "dwi",
+        "work-permit",
+        "aggravated"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A first-time offender arrested at 0.16 percent BAC can be issued a work permit as soon as the revocation begins.",
@@ -930,7 +1112,11 @@
         "edition": "2026-06",
         "page": 94
       },
-      "tags": ["dwi", "first-offense", "penalties"],
+      "tags": [
+        "dwi",
+        "first-offense",
+        "penalties"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -953,10 +1139,19 @@
         "edition": "2026-06",
         "page": 94
       },
-      "tags": ["dwi", "second-offense", "revocation"],
+      "tags": [
+        "dwi",
+        "second-offense",
+        "revocation"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["One year", "90 days", "Three years", "Six months"],
+        "options": [
+          "One year",
+          "90 days",
+          "Three years",
+          "Six months"
+        ],
         "correct": 0
       }
     },
@@ -971,7 +1166,10 @@
         "edition": "2026-06",
         "page": 92
       },
-      "tags": ["alcohol", "elimination"],
+      "tags": [
+        "alcohol",
+        "elimination"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -994,7 +1192,11 @@
         "edition": "2026-06",
         "page": 94
       },
-      "tags": ["dwi", "second-offense", "penalties"],
+      "tags": [
+        "dwi",
+        "second-offense",
+        "penalties"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A second DWI conviction carries a maximum fine of $1,000 and no jail time.",
@@ -1012,7 +1214,11 @@
         "edition": "2026-06",
         "page": 94
       },
-      "tags": ["dwi", "third-offense", "revocation"],
+      "tags": [
+        "dwi",
+        "third-offense",
+        "revocation"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1035,7 +1241,11 @@
         "edition": "2026-06",
         "page": 94
       },
-      "tags": ["dwi", "third-offense", "interlock"],
+      "tags": [
+        "dwi",
+        "third-offense",
+        "interlock"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A third DWI requires a chemical use assessment and enrollment in the ignition interlock program.",
@@ -1053,7 +1263,11 @@
         "edition": "2026-06",
         "page": 94
       },
-      "tags": ["dwi", "third-offense", "forfeiture"],
+      "tags": [
+        "dwi",
+        "third-offense",
+        "forfeiture"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1076,7 +1290,10 @@
         "edition": "2026-06",
         "page": 95
       },
-      "tags": ["interlock", "bac"],
+      "tags": [
+        "interlock",
+        "bac"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "An ignition interlock still lets the engine start as long as the driver's reading stays below 0.08 percent.",
@@ -1094,7 +1311,11 @@
         "edition": "2026-06",
         "page": 92
       },
-      "tags": ["alcohol", "steering", "effects"],
+      "tags": [
+        "alcohol",
+        "steering",
+        "effects"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1117,7 +1338,10 @@
         "edition": "2026-06",
         "page": 95
       },
-      "tags": ["interlock", "aggravated"],
+      "tags": [
+        "interlock",
+        "aggravated"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A first-time offender with a BAC of 0.16 percent or higher may regain driving privileges by enrolling in the ignition interlock program.",
@@ -1135,7 +1359,10 @@
         "edition": "2026-06",
         "page": 95
       },
-      "tags": ["interlock", "inimical-to-public-safety"],
+      "tags": [
+        "interlock",
+        "inimical-to-public-safety"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1158,7 +1385,11 @@
         "edition": "2026-06",
         "page": 95
       },
-      "tags": ["dwi", "felony", "repeat-offense"],
+      "tags": [
+        "dwi",
+        "felony",
+        "repeat-offense"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1181,7 +1412,11 @@
         "edition": "2026-06",
         "page": 95
       },
-      "tags": ["dwi", "felony", "penalties"],
+      "tags": [
+        "dwi",
+        "felony",
+        "penalties"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A felony DWI carries a maximum of three years in prison and a $7,000 fine.",
@@ -1199,7 +1434,11 @@
         "edition": "2026-06",
         "page": 95
       },
-      "tags": ["dwi", "felony", "revocation"],
+      "tags": [
+        "dwi",
+        "felony",
+        "revocation"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1222,10 +1461,19 @@
         "edition": "2026-06",
         "page": 95
       },
-      "tags": ["underage", "zero-tolerance", "suspension"],
+      "tags": [
+        "underage",
+        "zero-tolerance",
+        "suspension"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["30 days", "90 days", "180 days", "One year"],
+        "options": [
+          "30 days",
+          "90 days",
+          "180 days",
+          "One year"
+        ],
         "correct": 0
       }
     },
@@ -1240,7 +1488,11 @@
         "edition": "2026-06",
         "page": 95
       },
-      "tags": ["underage", "zero-tolerance", "suspension"],
+      "tags": [
+        "underage",
+        "zero-tolerance",
+        "suspension"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A second conviction for driving under 21 with any alcohol in the system brings a 180-day suspension.",
@@ -1258,7 +1510,11 @@
         "edition": "2026-06",
         "page": 95
       },
-      "tags": ["commercial", "cdl", "revocation"],
+      "tags": [
+        "commercial",
+        "cdl",
+        "revocation"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1281,7 +1537,11 @@
         "edition": "2026-06",
         "page": 95
       },
-      "tags": ["commercial", "cdl", "refusal"],
+      "tags": [
+        "commercial",
+        "cdl",
+        "refusal"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A commercial driver who refuses a breath test while driving a personal car keeps the commercial license.",
@@ -1299,7 +1559,11 @@
         "edition": "2026-06",
         "page": 95
       },
-      "tags": ["commercial", "cdl", "hazardous-materials"],
+      "tags": [
+        "commercial",
+        "cdl",
+        "hazardous-materials"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1322,7 +1586,11 @@
         "edition": "2026-06",
         "page": 95
       },
-      "tags": ["commercial", "cdl", "hazardous-materials"],
+      "tags": [
+        "commercial",
+        "cdl",
+        "hazardous-materials"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A second alcohol offense in a placarded hazardous-materials commercial vehicle means permanent loss of the commercial license.",
@@ -1340,7 +1608,11 @@
         "edition": "2026-06",
         "page": 91
       },
-      "tags": ["alcohol", "crashes", "statistics"],
+      "tags": [
+        "alcohol",
+        "crashes",
+        "statistics"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1363,7 +1635,10 @@
         "edition": "2026-06",
         "page": 96
       },
-      "tags": ["cannabis", "dwi"],
+      "tags": [
+        "cannabis",
+        "dwi"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1386,7 +1661,10 @@
         "edition": "2026-06",
         "page": 96
       },
-      "tags": ["cannabis", "vehicle-use"],
+      "tags": [
+        "cannabis",
+        "vehicle-use"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A driver may legally use a cannabis product inside a vehicle parked along a public street.",
@@ -1404,7 +1682,10 @@
         "edition": "2026-06",
         "page": 96
       },
-      "tags": ["cannabis", "storage"],
+      "tags": [
+        "cannabis",
+        "storage"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1427,7 +1708,10 @@
         "edition": "2026-06",
         "page": 96
       },
-      "tags": ["open-container", "alcohol"],
+      "tags": [
+        "open-container",
+        "alcohol"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A passenger may legally drink from an open container of alcohol while the car is on a public highway.",
@@ -1445,7 +1729,10 @@
         "edition": "2026-06",
         "page": 57
       },
-      "tags": ["wrong-way", "regulatory"],
+      "tags": [
+        "wrong-way",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1473,7 +1760,10 @@
         "edition": "2026-06",
         "page": 57
       },
-      "tags": ["no-left-turn", "regulatory"],
+      "tags": [
+        "no-left-turn",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1501,7 +1791,10 @@
         "edition": "2026-06",
         "page": 57
       },
-      "tags": ["no-right-turn", "regulatory"],
+      "tags": [
+        "no-right-turn",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1529,7 +1822,10 @@
         "edition": "2026-06",
         "page": 57
       },
-      "tags": ["no-u-turn", "regulatory"],
+      "tags": [
+        "no-u-turn",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1557,7 +1853,10 @@
         "edition": "2026-06",
         "page": 57
       },
-      "tags": ["no-parking", "regulatory"],
+      "tags": [
+        "no-parking",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1585,7 +1884,10 @@
         "edition": "2026-06",
         "page": 57
       },
-      "tags": ["speed-limit", "regulatory"],
+      "tags": [
+        "speed-limit",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1613,7 +1915,10 @@
         "edition": "2026-06",
         "page": 58
       },
-      "tags": ["one-way", "regulatory"],
+      "tags": [
+        "one-way",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1641,7 +1946,10 @@
         "edition": "2026-06",
         "page": 58
       },
-      "tags": ["keep-right", "regulatory"],
+      "tags": [
+        "keep-right",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1669,7 +1977,10 @@
         "edition": "2026-06",
         "page": 58
       },
-      "tags": ["no-turn-on-red", "regulatory"],
+      "tags": [
+        "no-turn-on-red",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1697,7 +2008,10 @@
         "edition": "2026-06",
         "page": 58
       },
-      "tags": ["center-lane", "left-turn"],
+      "tags": [
+        "center-lane",
+        "left-turn"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1725,7 +2039,10 @@
         "edition": "2026-06",
         "page": 59
       },
-      "tags": ["reduced-speed", "regulatory"],
+      "tags": [
+        "reduced-speed",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1753,7 +2070,10 @@
         "edition": "2026-06",
         "page": 59
       },
-      "tags": ["railroad", "crossbuck"],
+      "tags": [
+        "railroad",
+        "crossbuck"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1781,7 +2101,10 @@
         "edition": "2026-06",
         "page": 60
       },
-      "tags": ["school-zone", "warning"],
+      "tags": [
+        "school-zone",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1809,7 +2132,10 @@
         "edition": "2026-06",
         "page": 60
       },
-      "tags": ["school-crossing", "warning"],
+      "tags": [
+        "school-crossing",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1837,7 +2163,10 @@
         "edition": "2026-06",
         "page": 60
       },
-      "tags": ["pedestrian", "warning"],
+      "tags": [
+        "pedestrian",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1865,7 +2194,10 @@
         "edition": "2026-06",
         "page": 60
       },
-      "tags": ["no-passing-zone", "warning"],
+      "tags": [
+        "no-passing-zone",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1893,7 +2225,10 @@
         "edition": "2026-06",
         "page": 61
       },
-      "tags": ["slow-moving", "warning"],
+      "tags": [
+        "slow-moving",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1921,7 +2256,10 @@
         "edition": "2026-06",
         "page": 61
       },
-      "tags": ["intersection", "warning"],
+      "tags": [
+        "intersection",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1949,7 +2287,10 @@
         "edition": "2026-06",
         "page": 61
       },
-      "tags": ["side-road", "warning"],
+      "tags": [
+        "side-road",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1977,7 +2318,10 @@
         "edition": "2026-06",
         "page": 61
       },
-      "tags": ["t-intersection", "warning"],
+      "tags": [
+        "t-intersection",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2005,7 +2349,10 @@
         "edition": "2026-06",
         "page": 61
       },
-      "tags": ["curve", "warning"],
+      "tags": [
+        "curve",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2033,7 +2380,10 @@
         "edition": "2026-06",
         "page": 62
       },
-      "tags": ["winding-road", "warning"],
+      "tags": [
+        "winding-road",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2061,7 +2411,10 @@
         "edition": "2026-06",
         "page": 62
       },
-      "tags": ["two-way-traffic", "warning"],
+      "tags": [
+        "two-way-traffic",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2089,7 +2442,10 @@
         "edition": "2026-06",
         "page": 62
       },
-      "tags": ["divided-highway", "warning"],
+      "tags": [
+        "divided-highway",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2117,7 +2473,10 @@
         "edition": "2026-06",
         "page": 62
       },
-      "tags": ["divided-highway-ends", "warning"],
+      "tags": [
+        "divided-highway-ends",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2145,7 +2504,10 @@
         "edition": "2026-06",
         "page": 62
       },
-      "tags": ["sharp-turn", "warning"],
+      "tags": [
+        "sharp-turn",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2173,7 +2535,10 @@
         "edition": "2026-06",
         "page": 63
       },
-      "tags": ["slippery-road", "warning"],
+      "tags": [
+        "slippery-road",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2201,7 +2566,10 @@
         "edition": "2026-06",
         "page": 63
       },
-      "tags": ["steep-hill", "warning"],
+      "tags": [
+        "steep-hill",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2229,7 +2597,10 @@
         "edition": "2026-06",
         "page": 63
       },
-      "tags": ["lane-ends", "warning"],
+      "tags": [
+        "lane-ends",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2257,7 +2628,10 @@
         "edition": "2026-06",
         "page": 63
       },
-      "tags": ["merging-traffic", "warning"],
+      "tags": [
+        "merging-traffic",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2285,7 +2659,10 @@
         "edition": "2026-06",
         "page": 63
       },
-      "tags": ["added-lane", "warning"],
+      "tags": [
+        "added-lane",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2313,7 +2690,10 @@
         "edition": "2026-06",
         "page": 63
       },
-      "tags": ["low-clearance", "warning"],
+      "tags": [
+        "low-clearance",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2341,7 +2721,10 @@
         "edition": "2026-06",
         "page": 63
       },
-      "tags": ["narrow-bridge", "warning"],
+      "tags": [
+        "narrow-bridge",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2369,7 +2752,10 @@
         "edition": "2026-06",
         "page": 64
       },
-      "tags": ["flagger", "construction"],
+      "tags": [
+        "flagger",
+        "construction"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2397,7 +2783,10 @@
         "edition": "2026-06",
         "page": 64
       },
-      "tags": ["workers", "construction"],
+      "tags": [
+        "workers",
+        "construction"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2425,7 +2814,10 @@
         "edition": "2026-06",
         "page": 58
       },
-      "tags": ["roundabout", "regulatory"],
+      "tags": [
+        "roundabout",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2453,7 +2845,10 @@
         "edition": "2026-06",
         "page": 61
       },
-      "tags": ["stop-ahead", "warning"],
+      "tags": [
+        "stop-ahead",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2481,7 +2876,10 @@
         "edition": "2026-06",
         "page": 62
       },
-      "tags": ["signal-ahead", "warning"],
+      "tags": [
+        "signal-ahead",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2509,7 +2907,10 @@
         "edition": "2026-06",
         "page": 63
       },
-      "tags": ["deer", "animal-crossing"],
+      "tags": [
+        "deer",
+        "animal-crossing"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2537,7 +2938,11 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["red", "color", "regulatory"],
+      "tags": [
+        "red",
+        "color",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2560,7 +2965,11 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["yellow", "color", "warning"],
+      "tags": [
+        "yellow",
+        "color",
+        "warning"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Yellow-green fluorescent signs are used for school zone and pedestrian crossing warnings.",
@@ -2578,7 +2987,11 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["orange", "color", "construction"],
+      "tags": [
+        "orange",
+        "color",
+        "construction"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2601,7 +3014,11 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["green", "color", "guide"],
+      "tags": [
+        "green",
+        "color",
+        "guide"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Green signs provide guidance and information, such as distances to cities and exit names.",
@@ -2619,7 +3036,11 @@
         "edition": "2026-06",
         "page": 65
       },
-      "tags": ["blue", "color", "services"],
+      "tags": [
+        "blue",
+        "color",
+        "services"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2642,7 +3063,11 @@
         "edition": "2026-06",
         "page": 64
       },
-      "tags": ["brown", "color", "recreation"],
+      "tags": [
+        "brown",
+        "color",
+        "recreation"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Brown signs mark historic sites, state parks, and recreational areas.",
@@ -2660,7 +3085,11 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["octagon", "shape", "stop"],
+      "tags": [
+        "octagon",
+        "shape",
+        "stop"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2683,7 +3112,11 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["triangle", "shape", "yield"],
+      "tags": [
+        "triangle",
+        "shape",
+        "yield"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A triangle-shaped road sign always means yield.",
@@ -2701,7 +3134,11 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["diamond", "shape", "warning"],
+      "tags": [
+        "diamond",
+        "shape",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2724,7 +3161,10 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["rectangle", "shape"],
+      "tags": [
+        "rectangle",
+        "shape"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Rectangular signs can serve as regulatory, guide, or information signs.",
@@ -2742,7 +3182,11 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["pentagon", "shape", "school"],
+      "tags": [
+        "pentagon",
+        "shape",
+        "school"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2765,7 +3209,11 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["circle", "shape", "railroad"],
+      "tags": [
+        "circle",
+        "shape",
+        "railroad"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2788,7 +3236,10 @@
         "edition": "2026-06",
         "page": 57
       },
-      "tags": ["regulatory", "category"],
+      "tags": [
+        "regulatory",
+        "category"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2811,7 +3262,10 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["warning", "category"],
+      "tags": [
+        "warning",
+        "category"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2834,7 +3288,11 @@
         "edition": "2026-06",
         "page": 64
       },
-      "tags": ["construction", "orange", "category"],
+      "tags": [
+        "construction",
+        "orange",
+        "category"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Construction and work zone signs are orange with black letters.",
@@ -2852,7 +3310,11 @@
         "edition": "2026-06",
         "page": 65
       },
-      "tags": ["guide", "green", "category"],
+      "tags": [
+        "guide",
+        "green",
+        "category"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2875,7 +3337,11 @@
         "edition": "2026-06",
         "page": 65
       },
-      "tags": ["blue", "services", "category"],
+      "tags": [
+        "blue",
+        "services",
+        "category"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Blue signs along highways direct you to motorist services like gas, food, and hospitals.",
@@ -2893,7 +3359,10 @@
         "edition": "2026-06",
         "page": 66
       },
-      "tags": ["red-light", "signal"],
+      "tags": [
+        "red-light",
+        "signal"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2916,7 +3385,10 @@
         "edition": "2026-06",
         "page": 66
       },
-      "tags": ["flashing-red", "signal"],
+      "tags": [
+        "flashing-red",
+        "signal"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A flashing red traffic light means you must stop completely and then proceed when the intersection is clear.",
@@ -2934,7 +3406,10 @@
         "edition": "2026-06",
         "page": 66
       },
-      "tags": ["yellow-light", "signal"],
+      "tags": [
+        "yellow-light",
+        "signal"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2957,7 +3432,10 @@
         "edition": "2026-06",
         "page": 67
       },
-      "tags": ["flashing-yellow-arrow", "signal"],
+      "tags": [
+        "flashing-yellow-arrow",
+        "signal"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A flashing yellow arrow means you may turn after yielding to oncoming traffic and pedestrians.",
@@ -2975,7 +3453,10 @@
         "edition": "2026-06",
         "page": 67
       },
-      "tags": ["green-arrow", "signal"],
+      "tags": [
+        "green-arrow",
+        "signal"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2998,7 +3479,10 @@
         "edition": "2026-06",
         "page": 65
       },
-      "tags": ["dark-signal", "signal"],
+      "tags": [
+        "dark-signal",
+        "signal"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3021,7 +3505,10 @@
         "edition": "2026-06",
         "page": 67
       },
-      "tags": ["walk-signal", "pedestrian"],
+      "tags": [
+        "walk-signal",
+        "pedestrian"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3044,7 +3531,10 @@
         "edition": "2026-06",
         "page": 67
       },
-      "tags": ["dont-walk", "pedestrian"],
+      "tags": [
+        "dont-walk",
+        "pedestrian"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "When the Don't Walk signal is flashing, pedestrians already in the intersection may continue crossing at a normal pace.",
@@ -3062,7 +3552,10 @@
         "edition": "2026-06",
         "page": 67
       },
-      "tags": ["dont-walk-steady", "pedestrian"],
+      "tags": [
+        "dont-walk-steady",
+        "pedestrian"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3085,7 +3578,10 @@
         "edition": "2026-06",
         "page": 68
       },
-      "tags": ["lane-control", "green-arrow"],
+      "tags": [
+        "lane-control",
+        "green-arrow"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3108,7 +3604,10 @@
         "edition": "2026-06",
         "page": 68
       },
-      "tags": ["lane-control", "red-x"],
+      "tags": [
+        "lane-control",
+        "red-x"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A steady red X above a freeway lane means you must not drive in that lane.",
@@ -3126,7 +3625,10 @@
         "edition": "2026-06",
         "page": 68
       },
-      "tags": ["lane-control", "yellow-x"],
+      "tags": [
+        "lane-control",
+        "yellow-x"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3149,7 +3651,9 @@
         "edition": "2026-06",
         "page": 68
       },
-      "tags": ["ramp-meter"],
+      "tags": [
+        "ramp-meter"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3172,7 +3676,10 @@
         "edition": "2026-06",
         "page": 68
       },
-      "tags": ["ramp-meter", "one-car"],
+      "tags": [
+        "ramp-meter",
+        "one-car"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Only one car may proceed each time a ramp meter light turns green.",
@@ -3190,7 +3697,10 @@
         "edition": "2026-06",
         "page": 69
       },
-      "tags": ["yellow-lines", "pavement"],
+      "tags": [
+        "yellow-lines",
+        "pavement"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3213,7 +3723,10 @@
         "edition": "2026-06",
         "page": 69
       },
-      "tags": ["white-lines", "pavement"],
+      "tags": [
+        "white-lines",
+        "pavement"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "White lines separate lanes of traffic traveling in the same direction.",
@@ -3231,7 +3744,10 @@
         "edition": "2026-06",
         "page": 69
       },
-      "tags": ["stop-line", "pavement"],
+      "tags": [
+        "stop-line",
+        "pavement"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3254,7 +3770,10 @@
         "edition": "2026-06",
         "page": 59
       },
-      "tags": ["railroad", "pavement"],
+      "tags": [
+        "railroad",
+        "pavement"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Pavement markings with an X and the letters RR indicate a railroad crossing ahead.",
@@ -3272,7 +3791,11 @@
         "edition": "2026-06",
         "page": 69
       },
-      "tags": ["solid-yellow", "pavement", "passing"],
+      "tags": [
+        "solid-yellow",
+        "pavement",
+        "passing"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3295,7 +3818,10 @@
         "edition": "2026-06",
         "page": 71
       },
-      "tags": ["center-turn-lane", "pavement"],
+      "tags": [
+        "center-turn-lane",
+        "pavement"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3318,7 +3844,10 @@
         "edition": "2026-06",
         "page": 71
       },
-      "tags": ["traffic-officer", "hand-signals"],
+      "tags": [
+        "traffic-officer",
+        "hand-signals"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3341,7 +3870,10 @@
         "edition": "2026-06",
         "page": 71
       },
-      "tags": ["traffic-officer", "stop-signal"],
+      "tags": [
+        "traffic-officer",
+        "stop-signal"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A traffic officer signals drivers to stop by holding up one hand with the palm facing the vehicle.",
@@ -3359,7 +3891,11 @@
         "edition": "2026-06",
         "page": 69
       },
-      "tags": ["broken-yellow", "solid-yellow", "passing"],
+      "tags": [
+        "broken-yellow",
+        "solid-yellow",
+        "passing"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3382,7 +3918,11 @@
         "edition": "2026-06",
         "page": 41
       },
-      "tags": ["school-bus", "yellow-lights", "distance"],
+      "tags": [
+        "school-bus",
+        "yellow-lights",
+        "distance"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3405,7 +3945,11 @@
         "edition": "2026-06",
         "page": 41
       },
-      "tags": ["school-bus", "passing", "yellow-lights"],
+      "tags": [
+        "school-bus",
+        "passing",
+        "yellow-lights"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "It is legal to pass a school bus on the right side while its yellow lights are flashing.",
@@ -3423,10 +3967,19 @@
         "edition": "2026-06",
         "page": 42
       },
-      "tags": ["school-bus", "fine", "penalty"],
+      "tags": [
+        "school-bus",
+        "fine",
+        "penalty"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["At least $500", "At least $200", "At least $100", "At least $1,000"],
+        "options": [
+          "At least $500",
+          "At least $200",
+          "At least $100",
+          "At least $1,000"
+        ],
         "correct": 0
       }
     },
@@ -3441,7 +3994,11 @@
         "edition": "2026-06",
         "page": 42
       },
-      "tags": ["school-bus", "arrest", "penalty"],
+      "tags": [
+        "school-bus",
+        "arrest",
+        "penalty"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A police officer can arrest you within four hours of illegally passing a stopped school bus.",
@@ -3459,7 +4016,11 @@
         "edition": "2026-06",
         "page": 42
       },
-      "tags": ["school-bus", "multilane", "nondivided"],
+      "tags": [
+        "school-bus",
+        "multilane",
+        "nondivided"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3482,7 +4043,11 @@
         "edition": "2026-06",
         "page": 42
       },
-      "tags": ["school-bus", "red-lights", "duration"],
+      "tags": [
+        "school-bus",
+        "red-lights",
+        "duration"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "You may proceed as soon as the school bus retracts its stop arm, even if its red lights are still flashing.",
@@ -3500,7 +4065,10 @@
         "edition": "2026-06",
         "page": 43
       },
-      "tags": ["school-bus", "owner-liability"],
+      "tags": [
+        "school-bus",
+        "owner-liability"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3523,7 +4091,10 @@
         "edition": "2026-06",
         "page": 43
       },
-      "tags": ["safety-patrol", "stop"],
+      "tags": [
+        "safety-patrol",
+        "stop"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "You must stop for a student safety patrol helping children cross the road.",
@@ -3541,10 +4112,18 @@
         "edition": "2026-06",
         "page": 43
       },
-      "tags": ["safety-patrol", "penalty"],
+      "tags": [
+        "safety-patrol",
+        "penalty"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["A gross misdemeanor", "A petty misdemeanor", "A felony", "A civil infraction"],
+        "options": [
+          "A gross misdemeanor",
+          "A petty misdemeanor",
+          "A felony",
+          "A civil infraction"
+        ],
         "correct": 0
       }
     },
@@ -3559,7 +4138,10 @@
         "edition": "2026-06",
         "page": 43
       },
-      "tags": ["school-bus-flagger", "stop"],
+      "tags": [
+        "school-bus-flagger",
+        "stop"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "You may proceed past a school bus flagger as soon as the bus has cleared your path.",
@@ -3577,7 +4159,11 @@
         "edition": "2026-06",
         "page": 43
       },
-      "tags": ["license", "certification", "school-bus"],
+      "tags": [
+        "license",
+        "certification",
+        "school-bus"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3600,7 +4186,10 @@
         "edition": "2026-06",
         "page": 43
       },
-      "tags": ["all-way-stop", "yield"],
+      "tags": [
+        "all-way-stop",
+        "yield"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3623,7 +4212,10 @@
         "edition": "2026-06",
         "page": 43
       },
-      "tags": ["left-turn", "yield"],
+      "tags": [
+        "left-turn",
+        "yield"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "When making a left turn, you must yield to oncoming vehicles that are close enough to be a hazard.",
@@ -3641,7 +4233,10 @@
         "edition": "2026-06",
         "page": 43
       },
-      "tags": ["t-intersection", "yield"],
+      "tags": [
+        "t-intersection",
+        "yield"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3664,7 +4259,11 @@
         "edition": "2026-06",
         "page": 41
       },
-      "tags": ["driveway", "yield", "stop"],
+      "tags": [
+        "driveway",
+        "yield",
+        "stop"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "When entering a public road from a private driveway, you must stop and yield to pedestrians and traffic.",
@@ -3682,7 +4281,10 @@
         "edition": "2026-06",
         "page": 43
       },
-      "tags": ["transit-bus", "yield"],
+      "tags": [
+        "transit-bus",
+        "yield"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3705,7 +4307,10 @@
         "edition": "2026-06",
         "page": 44
       },
-      "tags": ["emergency-vehicle", "one-way"],
+      "tags": [
+        "emergency-vehicle",
+        "one-way"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3728,7 +4333,10 @@
         "edition": "2026-06",
         "page": 44
       },
-      "tags": ["emergency-vehicle", "intersection"],
+      "tags": [
+        "emergency-vehicle",
+        "intersection"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "When an emergency vehicle approaches while you are in an intersection, you should stop immediately in the intersection.",
@@ -3746,7 +4354,10 @@
         "edition": "2026-06",
         "page": 44
       },
-      "tags": ["emergency-vehicle", "barrier"],
+      "tags": [
+        "emergency-vehicle",
+        "barrier"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3769,7 +4380,10 @@
         "edition": "2026-06",
         "page": 44
       },
-      "tags": ["firefighting", "following-distance"],
+      "tags": [
+        "firefighting",
+        "following-distance"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "You must maintain at least 500 feet of distance when following a firefighting vehicle on an emergency run.",
@@ -3787,7 +4401,10 @@
         "edition": "2026-06",
         "page": 44
       },
-      "tags": ["move-over", "parked-vehicles"],
+      "tags": [
+        "move-over",
+        "parked-vehicles"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3810,7 +4427,10 @@
         "edition": "2026-06",
         "page": 44
       },
-      "tags": ["careless-driving", "definition"],
+      "tags": [
+        "careless-driving",
+        "definition"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3833,7 +4453,10 @@
         "edition": "2026-06",
         "page": 44
       },
-      "tags": ["reckless-driving", "definition"],
+      "tags": [
+        "reckless-driving",
+        "definition"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Racing another vehicle is considered reckless driving, even if both vehicles stay under the speed limit.",
@@ -3851,7 +4474,10 @@
         "edition": "2026-06",
         "page": 44
       },
-      "tags": ["following-distance", "safe"],
+      "tags": [
+        "following-distance",
+        "safe"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3874,7 +4500,10 @@
         "edition": "2026-06",
         "page": 45
       },
-      "tags": ["traffic-stop", "procedure"],
+      "tags": [
+        "traffic-stop",
+        "procedure"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3897,7 +4526,10 @@
         "edition": "2026-06",
         "page": 45
       },
-      "tags": ["traffic-stop", "hands"],
+      "tags": [
+        "traffic-stop",
+        "hands"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "During a traffic stop, you should keep your hands on the steering wheel so the officer can see them.",
@@ -3915,7 +4547,10 @@
         "edition": "2026-06",
         "page": 45
       },
-      "tags": ["traffic-stop", "firearm"],
+      "tags": [
+        "traffic-stop",
+        "firearm"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3938,7 +4573,10 @@
         "edition": "2026-06",
         "page": 46
       },
-      "tags": ["traffic-stop", "citation"],
+      "tags": [
+        "traffic-stop",
+        "citation"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Accepting a traffic citation means you are admitting guilt and waiving your right to contest it.",
@@ -3956,7 +4594,10 @@
         "edition": "2026-06",
         "page": 46
       },
-      "tags": ["fleeing-police", "penalty"],
+      "tags": [
+        "fleeing-police",
+        "penalty"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3979,7 +4620,10 @@
         "edition": "2026-06",
         "page": 46
       },
-      "tags": ["fleeing-police", "death-penalty"],
+      "tags": [
+        "fleeing-police",
+        "death-penalty"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4002,7 +4646,10 @@
         "edition": "2026-06",
         "page": 45
       },
-      "tags": ["traffic-stop", "night"],
+      "tags": [
+        "traffic-stop",
+        "night"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "When pulled over after dark, you should turn on your vehicle's interior light.",
@@ -4020,7 +4667,10 @@
         "edition": "2026-06",
         "page": 47
       },
-      "tags": ["pedestrian", "passing"],
+      "tags": [
+        "pedestrian",
+        "passing"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4043,7 +4693,10 @@
         "edition": "2026-06",
         "page": 47
       },
-      "tags": ["pedestrian", "blind"],
+      "tags": [
+        "pedestrian",
+        "blind"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "You should honk your horn to alert a blind pedestrian of your presence.",
@@ -4061,7 +4714,11 @@
         "edition": "2026-06",
         "page": 47
       },
-      "tags": ["crosswalk", "marked", "unmarked"],
+      "tags": [
+        "crosswalk",
+        "marked",
+        "unmarked"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4084,7 +4741,10 @@
         "edition": "2026-06",
         "page": 47
       },
-      "tags": ["pedestrian", "rules"],
+      "tags": [
+        "pedestrian",
+        "rules"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Pedestrians must yield to vehicles when crossing a road without a crosswalk.",
@@ -4102,7 +4762,10 @@
         "edition": "2026-06",
         "page": 47
       },
-      "tags": ["pedestrian", "penalty"],
+      "tags": [
+        "pedestrian",
+        "penalty"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4125,7 +4788,10 @@
         "edition": "2026-06",
         "page": 48
       },
-      "tags": ["bicycle-lane", "restriction"],
+      "tags": [
+        "bicycle-lane",
+        "restriction"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4148,7 +4814,10 @@
         "edition": "2026-06",
         "page": 48
       },
-      "tags": ["bicycle", "passing-distance"],
+      "tags": [
+        "bicycle",
+        "passing-distance"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "You must keep at least 3 feet between your vehicle and a bicyclist when passing.",
@@ -4166,7 +4835,11 @@
         "edition": "2026-06",
         "page": 48
       },
-      "tags": ["bicycle", "center-line", "passing"],
+      "tags": [
+        "bicycle",
+        "center-line",
+        "passing"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4189,10 +4862,18 @@
         "edition": "2026-06",
         "page": 26
       },
-      "tags": ["speed-limit", "alley"],
+      "tags": [
+        "speed-limit",
+        "alley"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["10 mph", "15 mph", "20 mph", "25 mph"],
+        "options": [
+          "10 mph",
+          "15 mph",
+          "20 mph",
+          "25 mph"
+        ],
         "correct": 0
       }
     },
@@ -4207,7 +4888,11 @@
         "edition": "2026-06",
         "page": 27
       },
-      "tags": ["flag-persons", "barricades", "slow-down"],
+      "tags": [
+        "flag-persons",
+        "barricades",
+        "slow-down"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "You must slow down when you see flag persons, barricades, flares, or reflectors on the road.",
@@ -4225,10 +4910,18 @@
         "edition": "2026-06",
         "page": 26
       },
-      "tags": ["speed-limit", "default"],
+      "tags": [
+        "speed-limit",
+        "default"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["55 mph", "45 mph", "65 mph", "50 mph"],
+        "options": [
+          "55 mph",
+          "45 mph",
+          "65 mph",
+          "50 mph"
+        ],
         "correct": 0
       }
     },
@@ -4243,7 +4936,10 @@
         "edition": "2026-06",
         "page": 26
       },
-      "tags": ["school-zone", "speed"],
+      "tags": [
+        "school-zone",
+        "speed"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "You must slow down in a school zone only during school hours.",
@@ -4261,7 +4957,10 @@
         "edition": "2026-06",
         "page": 27
       },
-      "tags": ["speeding", "fines"],
+      "tags": [
+        "speeding",
+        "fines"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4284,7 +4983,11 @@
         "edition": "2026-06",
         "page": 27
       },
-      "tags": ["speeding", "100mph", "revocation"],
+      "tags": [
+        "speeding",
+        "100mph",
+        "revocation"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "If you drive over 100 mph in Minnesota, your license is revoked for at least six months.",
@@ -4302,10 +5005,18 @@
         "edition": "2026-06",
         "page": 27
       },
-      "tags": ["emergency-vehicle", "surcharge"],
+      "tags": [
+        "emergency-vehicle",
+        "surcharge"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["At least $25", "At least $50", "At least $100", "At least $10"],
+        "options": [
+          "At least $25",
+          "At least $50",
+          "At least $100",
+          "At least $10"
+        ],
         "correct": 0
       }
     },
@@ -4320,7 +5031,10 @@
         "edition": "2026-06",
         "page": 26
       },
-      "tags": ["right-of-way", "unlawful-speed"],
+      "tags": [
+        "right-of-way",
+        "unlawful-speed"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "You keep your right-of-way privilege even if you approach an intersection above the speed limit.",
@@ -4338,7 +5052,10 @@
         "edition": "2026-06",
         "page": 27
       },
-      "tags": ["gravel", "reduced-speed"],
+      "tags": [
+        "gravel",
+        "reduced-speed"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4361,7 +5078,11 @@
         "edition": "2026-06",
         "page": 27
       },
-      "tags": ["reduced-speed", "curves", "hilltops"],
+      "tags": [
+        "reduced-speed",
+        "curves",
+        "hilltops"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "You should slow down when approaching a curve, hilltop, or railroad crossing.",
@@ -4379,7 +5100,10 @@
         "edition": "2026-06",
         "page": 27
       },
-      "tags": ["speed", "field-of-vision"],
+      "tags": [
+        "speed",
+        "field-of-vision"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4402,7 +5126,10 @@
         "edition": "2026-06",
         "page": 27
       },
-      "tags": ["signaling", "distance"],
+      "tags": [
+        "signaling",
+        "distance"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4425,7 +5152,10 @@
         "edition": "2026-06",
         "page": 27
       },
-      "tags": ["hand-signals", "daylight"],
+      "tags": [
+        "hand-signals",
+        "daylight"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "You may use hand and arm signals instead of turn signals during daylight hours.",
@@ -4443,10 +5173,18 @@
         "edition": "2026-06",
         "page": 27
       },
-      "tags": ["hand-signals", "left-turn"],
+      "tags": [
+        "hand-signals",
+        "left-turn"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["A left turn", "A right turn", "A stop", "A lane change"],
+        "options": [
+          "A left turn",
+          "A right turn",
+          "A stop",
+          "A lane change"
+        ],
         "correct": 0
       }
     },
@@ -4461,7 +5199,10 @@
         "edition": "2026-06",
         "page": 27
       },
-      "tags": ["lane-discipline", "weaving"],
+      "tags": [
+        "lane-discipline",
+        "weaving"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "You must stay within a single lane even when lane markings are not painted on the road.",
@@ -4479,7 +5220,10 @@
         "edition": "2026-06",
         "page": 26
       },
-      "tags": ["right-side", "exceptions"],
+      "tags": [
+        "right-side",
+        "exceptions"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4502,7 +5246,10 @@
         "edition": "2026-06",
         "page": 28
       },
-      "tags": ["turn", "wheels-straight"],
+      "tags": [
+        "turn",
+        "wheels-straight"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4525,7 +5272,10 @@
         "edition": "2026-06",
         "page": 28
       },
-      "tags": ["left-turn", "positioning"],
+      "tags": [
+        "left-turn",
+        "positioning"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "When waiting to turn left at a green light, you should position your vehicle with your body even with the curb line.",
@@ -4543,7 +5293,10 @@
         "edition": "2026-06",
         "page": 28
       },
-      "tags": ["right-on-red", "procedure"],
+      "tags": [
+        "right-on-red",
+        "procedure"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4566,7 +5319,10 @@
         "edition": "2026-06",
         "page": 28
       },
-      "tags": ["left-on-red", "one-way"],
+      "tags": [
+        "left-on-red",
+        "one-way"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "You may turn left on a red light from a one-way street onto another one-way street after stopping and yielding.",
@@ -4584,7 +5340,10 @@
         "edition": "2026-06",
         "page": 30
       },
-      "tags": ["multiple-turn-lanes", "stay-in-lane"],
+      "tags": [
+        "multiple-turn-lanes",
+        "stay-in-lane"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4607,7 +5366,10 @@
         "edition": "2026-06",
         "page": 28
       },
-      "tags": ["left-turn", "car-ahead"],
+      "tags": [
+        "left-turn",
+        "car-ahead"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "If the vehicle ahead signals a left turn, you should slow down and prepare to stop.",
@@ -4625,7 +5387,10 @@
         "edition": "2026-06",
         "page": 30
       },
-      "tags": ["roundabout", "multi-lane"],
+      "tags": [
+        "roundabout",
+        "multi-lane"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4648,7 +5413,10 @@
         "edition": "2026-06",
         "page": 30
       },
-      "tags": ["roundabout", "direction"],
+      "tags": [
+        "roundabout",
+        "direction"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Vehicles in a roundabout must drive counterclockwise.",
@@ -4666,7 +5434,10 @@
         "edition": "2026-06",
         "page": 30
       },
-      "tags": ["roundabout", "emergency-vehicle"],
+      "tags": [
+        "roundabout",
+        "emergency-vehicle"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4689,7 +5460,10 @@
         "edition": "2026-06",
         "page": 30
       },
-      "tags": ["roundabout", "large-vehicles"],
+      "tags": [
+        "roundabout",
+        "large-vehicles"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A vehicle longer than 40 feet may cross lane lines within a roundabout to complete its turn.",
@@ -4707,7 +5481,11 @@
         "edition": "2026-06",
         "page": 30
       },
-      "tags": ["roundabout", "large-vehicles", "yield"],
+      "tags": [
+        "roundabout",
+        "large-vehicles",
+        "yield"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4730,7 +5508,10 @@
         "edition": "2026-06",
         "page": 30
       },
-      "tags": ["roundabout", "pedestrians"],
+      "tags": [
+        "roundabout",
+        "pedestrians"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "You must yield to pedestrians and bicyclists at roundabout crosswalks.",
@@ -4748,7 +5529,10 @@
         "edition": "2026-06",
         "page": 32
       },
-      "tags": ["j-turn", "procedure"],
+      "tags": [
+        "j-turn",
+        "procedure"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4771,7 +5555,10 @@
         "edition": "2026-06",
         "page": 32
       },
-      "tags": ["j-turn", "crossing"],
+      "tags": [
+        "j-turn",
+        "crossing"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "At a J-turn, you may cross both highway lanes and enter the left-turn lane in one continuous motion.",
@@ -4789,7 +5576,10 @@
         "edition": "2026-06",
         "page": 32
       },
-      "tags": ["divided-highway", "crossing"],
+      "tags": [
+        "divided-highway",
+        "crossing"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4812,7 +5602,10 @@
         "edition": "2026-06",
         "page": 32
       },
-      "tags": ["divided-highway", "left-turn"],
+      "tags": [
+        "divided-highway",
+        "left-turn"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "When turning left onto a divided highway, you must leave enough space for oncoming traffic so you do not impede them.",
@@ -4830,7 +5623,10 @@
         "edition": "2026-06",
         "page": 33
       },
-      "tags": ["u-turn", "interstate"],
+      "tags": [
+        "u-turn",
+        "interstate"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4853,7 +5649,10 @@
         "edition": "2026-06",
         "page": 33
       },
-      "tags": ["u-turn", "shoulder"],
+      "tags": [
+        "u-turn",
+        "shoulder"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "On a multi-lane road, you may temporarily use the shoulder to complete a U-turn if necessary.",
@@ -4871,7 +5670,10 @@
         "edition": "2026-06",
         "page": 33
       },
-      "tags": ["u-turn", "general-rule"],
+      "tags": [
+        "u-turn",
+        "general-rule"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4894,7 +5696,10 @@
         "edition": "2026-06",
         "page": 33
       },
-      "tags": ["right-lane", "slow-vehicles"],
+      "tags": [
+        "right-lane",
+        "slow-vehicles"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4917,7 +5722,10 @@
         "edition": "2026-06",
         "page": 33
       },
-      "tags": ["right-lane", "keep-right"],
+      "tags": [
+        "right-lane",
+        "keep-right"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "On a multilane highway, you should normally drive in the right-hand lane.",
@@ -4935,7 +5743,10 @@
         "edition": "2026-06",
         "page": 33
       },
-      "tags": ["right-lane", "exceptions"],
+      "tags": [
+        "right-lane",
+        "exceptions"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4958,7 +5769,10 @@
         "edition": "2026-06",
         "page": 34
       },
-      "tags": ["passing", "return"],
+      "tags": [
+        "passing",
+        "return"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4981,7 +5795,10 @@
         "edition": "2026-06",
         "page": 34
       },
-      "tags": ["passing", "100-feet"],
+      "tags": [
+        "passing",
+        "100-feet"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "After passing, you must return to the right lane before coming within 100 feet of oncoming traffic.",
@@ -4999,7 +5816,10 @@
         "edition": "2026-06",
         "page": 34
       },
-      "tags": ["passing", "sight-distance"],
+      "tags": [
+        "passing",
+        "sight-distance"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -5022,7 +5842,10 @@
         "edition": "2026-06",
         "page": 34
       },
-      "tags": ["passing", "being-passed"],
+      "tags": [
+        "passing",
+        "being-passed"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "When another driver is passing you, you must stay in your lane and not speed up.",
@@ -5040,7 +5863,10 @@
         "edition": "2026-06",
         "page": 34
       },
-      "tags": ["passing", "prohibited"],
+      "tags": [
+        "passing",
+        "prohibited"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -5063,7 +5889,10 @@
         "edition": "2026-06",
         "page": 34
       },
-      "tags": ["passing", "on-right"],
+      "tags": [
+        "passing",
+        "on-right"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "You may pass on the right by driving on the paved shoulder of the road.",
@@ -5081,7 +5910,10 @@
         "edition": "2026-06",
         "page": 34
       },
-      "tags": ["passing", "signals"],
+      "tags": [
+        "passing",
+        "signals"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -5104,7 +5936,10 @@
         "edition": "2026-06",
         "page": 34
       },
-      "tags": ["passing", "double-yellow"],
+      "tags": [
+        "passing",
+        "double-yellow"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Double solid yellow center lines prohibit passing in both directions.",
@@ -5122,7 +5957,10 @@
         "edition": "2026-06",
         "page": 34
       },
-      "tags": ["backing-up", "freeway"],
+      "tags": [
+        "backing-up",
+        "freeway"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -5145,7 +5983,10 @@
         "edition": "2026-06",
         "page": 34
       },
-      "tags": ["backing-up", "driveway"],
+      "tags": [
+        "backing-up",
+        "driveway"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "When backing out of a driveway onto a public road, you should back all the way into the farthest lane before driving forward.",
@@ -5163,7 +6004,10 @@
         "edition": "2026-06",
         "page": 35
       },
-      "tags": ["backing-up", "procedure"],
+      "tags": [
+        "backing-up",
+        "procedure"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -5186,7 +6030,11 @@
         "edition": "2026-06",
         "page": 1
       },
-      "tags": ["lane-sharing", "motorcycle", "new-law"],
+      "tags": [
+        "lane-sharing",
+        "motorcycle",
+        "new-law"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -5209,7 +6057,11 @@
         "edition": "2026-06",
         "page": 21
       },
-      "tags": ["fast-track", "service", "eligibility"],
+      "tags": [
+        "fast-track",
+        "service",
+        "eligibility"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Fast track service may be used when you apply for a Minnesota driver's license for the first time.",
@@ -5227,7 +6079,11 @@
         "edition": "2026-06",
         "page": 2
       },
-      "tags": ["pre-application", "my-dvs", "application"],
+      "tags": [
+        "pre-application",
+        "my-dvs",
+        "application"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -5250,7 +6106,10 @@
         "edition": "2026-06",
         "page": 4
       },
-      "tags": ["road-test", "appointment"],
+      "tags": [
+        "road-test",
+        "appointment"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "If no licensed driver accompanies you to your road test, the appointment may be cancelled.",
@@ -5268,7 +6127,11 @@
         "edition": "2026-06",
         "page": 5
       },
-      "tags": ["road-test", "documents", "under-18"],
+      "tags": [
+        "road-test",
+        "documents",
+        "under-18"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -5291,10 +6154,18 @@
         "edition": "2026-06",
         "page": 6
       },
-      "tags": ["new-resident", "deadline"],
+      "tags": [
+        "new-resident",
+        "deadline"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["60 days", "30 days", "90 days", "45 days"],
+        "options": [
+          "60 days",
+          "30 days",
+          "90 days",
+          "45 days"
+        ],
         "correct": 0
       }
     },
@@ -5309,7 +6180,11 @@
         "edition": "2026-06",
         "page": 6
       },
-      "tags": ["new-resident", "cdl", "deadline"],
+      "tags": [
+        "new-resident",
+        "cdl",
+        "deadline"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A commercial driver who moves to Minnesota has 30 days to obtain a Minnesota CDL.",
@@ -5327,7 +6202,11 @@
         "edition": "2026-06",
         "page": 6
       },
-      "tags": ["new-resident", "foreign-license", "tests"],
+      "tags": [
+        "new-resident",
+        "foreign-license",
+        "tests"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -5350,7 +6229,11 @@
         "edition": "2026-06",
         "page": 6
       },
-      "tags": ["expired", "renewal", "tests"],
+      "tags": [
+        "expired",
+        "renewal",
+        "tests"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "You can get a Minnesota license after three years of expiration just by paying the renewal fee.",
@@ -5368,7 +6251,11 @@
         "edition": "2026-06",
         "page": 8
       },
-      "tags": ["real-id", "documents", "residency"],
+      "tags": [
+        "real-id",
+        "documents",
+        "residency"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -5391,7 +6278,10 @@
         "edition": "2026-06",
         "page": 8
       },
-      "tags": ["standard-license", "documents"],
+      "tags": [
+        "standard-license",
+        "documents"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A first-time applicant for a standard Minnesota license who never held a Minnesota card needs just one document showing their date of birth.",
@@ -5409,7 +6299,10 @@
         "edition": "2026-06",
         "page": 10
       },
-      "tags": ["vision", "screening"],
+      "tags": [
+        "vision",
+        "screening"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -5432,7 +6325,10 @@
         "edition": "2026-06",
         "page": 10
       },
-      "tags": ["written-test", "format"],
+      "tags": [
+        "written-test",
+        "format"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -5455,7 +6351,11 @@
         "edition": "2026-06",
         "page": 10
       },
-      "tags": ["written-test", "languages", "accessibility"],
+      "tags": [
+        "written-test",
+        "languages",
+        "accessibility"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "At some exam stations the written test can be taken in American Sign Language, with headphones to hear the questions.",
@@ -5473,7 +6373,11 @@
         "edition": "2026-06",
         "page": 10
       },
-      "tags": ["permit", "driver-education", "adults"],
+      "tags": [
+        "permit",
+        "driver-education",
+        "adults"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Applicants who are 18 or older still must finish classroom driver education before getting an instruction permit.",
@@ -5491,7 +6395,10 @@
         "edition": "2026-06",
         "page": 10
       },
-      "tags": ["road-test", "structure"],
+      "tags": [
+        "road-test",
+        "structure"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -5514,7 +6421,11 @@
         "edition": "2026-06",
         "page": 12
       },
-      "tags": ["medical", "conditions", "deadline"],
+      "tags": [
+        "medical",
+        "conditions",
+        "deadline"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "After being diagnosed with epilepsy, a driver has 10 days to send a physician's statement to DVS.",
@@ -5532,7 +6443,11 @@
         "edition": "2026-06",
         "page": 12
       },
-      "tags": ["road-test", "retest", "instruction"],
+      "tags": [
+        "road-test",
+        "retest",
+        "instruction"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -5555,10 +6470,18 @@
         "edition": "2026-06",
         "page": 11
       },
-      "tags": ["road-test", "fee"],
+      "tags": [
+        "road-test",
+        "fee"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["$20 per test", "$10 per test", "$15 per test", "$25 per test"],
+        "options": [
+          "$20 per test",
+          "$10 per test",
+          "$15 per test",
+          "$25 per test"
+        ],
         "correct": 0
       }
     },
@@ -5573,7 +6496,10 @@
         "edition": "2026-06",
         "page": 11
       },
-      "tags": ["road-test", "passengers"],
+      "tags": [
+        "road-test",
+        "passengers"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "You may bring a friend to sit in the back seat for support during your road test.",
@@ -5591,7 +6517,11 @@
         "edition": "2026-06",
         "page": 11
       },
-      "tags": ["road-test", "parking", "technology"],
+      "tags": [
+        "road-test",
+        "parking",
+        "technology"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Vehicles with parking assist may use the feature to complete the parallel parking portion of the road test.",
@@ -5609,7 +6539,10 @@
         "edition": "2026-06",
         "page": 12
       },
-      "tags": ["road-test", "failure"],
+      "tags": [
+        "road-test",
+        "failure"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -5632,7 +6565,11 @@
         "edition": "2026-06",
         "page": 12
       },
-      "tags": ["road-test", "backing", "maneuver"],
+      "tags": [
+        "road-test",
+        "backing",
+        "maneuver"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -5655,10 +6592,18 @@
         "edition": "2026-06",
         "page": 13
       },
-      "tags": ["permit", "validity"],
+      "tags": [
+        "permit",
+        "validity"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["Two years", "One year", "Three years", "Six months"],
+        "options": [
+          "Two years",
+          "One year",
+          "Three years",
+          "Six months"
+        ],
         "correct": 0
       }
     },
@@ -5673,7 +6618,11 @@
         "edition": "2026-06",
         "page": 13
       },
-      "tags": ["permit", "driver-education", "classroom"],
+      "tags": [
+        "permit",
+        "driver-education",
+        "classroom"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -5696,7 +6645,11 @@
         "edition": "2026-06",
         "page": 13
       },
-      "tags": ["permit", "supervisor", "under-18"],
+      "tags": [
+        "permit",
+        "supervisor",
+        "under-18"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -5719,7 +6672,11 @@
         "edition": "2026-06",
         "page": 13
       },
-      "tags": ["permit", "phone", "under-18"],
+      "tags": [
+        "permit",
+        "phone",
+        "under-18"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A 16-year-old holding an instruction permit may talk on a hands-free phone while practice driving.",
@@ -5737,7 +6694,11 @@
         "edition": "2026-06",
         "page": 14
       },
-      "tags": ["provisional", "supervised-driving", "log"],
+      "tags": [
+        "provisional",
+        "supervised-driving",
+        "log"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -5760,7 +6721,11 @@
         "edition": "2026-06",
         "page": 14
       },
-      "tags": ["provisional", "parent-class", "supervised-driving"],
+      "tags": [
+        "provisional",
+        "parent-class",
+        "supervised-driving"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Parents who attend an approved parent class may submit a log showing 40 hours of supervised driving, 15 of them at night.",
@@ -5778,7 +6743,11 @@
         "edition": "2026-06",
         "page": 14
       },
-      "tags": ["provisional", "curfew", "night"],
+      "tags": [
+        "provisional",
+        "curfew",
+        "night"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -5801,7 +6770,11 @@
         "edition": "2026-06",
         "page": 14
       },
-      "tags": ["provisional", "curfew", "exception"],
+      "tags": [
+        "provisional",
+        "curfew",
+        "exception"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A provisional driver may drive between midnight and 5 a.m. when traveling for employment purposes.",
@@ -5819,7 +6792,11 @@
         "edition": "2026-06",
         "page": 15
       },
-      "tags": ["provisional", "passenger", "family"],
+      "tags": [
+        "provisional",
+        "passenger",
+        "family"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -5842,7 +6819,11 @@
         "edition": "2026-06",
         "page": 15
       },
-      "tags": ["vanessas-law", "under-18", "violations"],
+      "tags": [
+        "vanessas-law",
+        "under-18",
+        "violations"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A teenager convicted of a crash-related moving violation while driving without a license cannot be licensed until turning 18.",
@@ -5860,10 +6841,19 @@
         "edition": "2026-06",
         "page": 16
       },
-      "tags": ["vanessas-law", "reinstatement", "fee"],
+      "tags": [
+        "vanessas-law",
+        "reinstatement",
+        "fee"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["$680", "$180", "$280", "$480"],
+        "options": [
+          "$680",
+          "$180",
+          "$280",
+          "$480"
+        ],
         "correct": 0
       }
     },
@@ -5878,7 +6868,11 @@
         "edition": "2026-06",
         "page": 16
       },
-      "tags": ["vanessas-law", "reinstatement", "driver-education"],
+      "tags": [
+        "vanessas-law",
+        "reinstatement",
+        "driver-education"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A teen reinstated under Vanessa's Law may take the required 30-hour classroom course online.",
@@ -5896,7 +6890,11 @@
         "edition": "2026-06",
         "page": 16
       },
-      "tags": ["under-21", "validity", "expiration"],
+      "tags": [
+        "under-21",
+        "validity",
+        "expiration"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -5919,7 +6917,11 @@
         "edition": "2026-06",
         "page": 16
       },
-      "tags": ["farm-license", "age-15", "exception"],
+      "tags": [
+        "farm-license",
+        "age-15",
+        "exception"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -5942,7 +6944,11 @@
         "edition": "2026-06",
         "page": 17
       },
-      "tags": ["moped", "age-15", "permit"],
+      "tags": [
+        "moped",
+        "age-15",
+        "permit"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -5965,7 +6971,11 @@
         "edition": "2026-06",
         "page": 17
       },
-      "tags": ["class-d", "weight", "vehicles"],
+      "tags": [
+        "class-d",
+        "weight",
+        "vehicles"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -5988,7 +6998,11 @@
         "edition": "2026-06",
         "page": 18
       },
-      "tags": ["class-d", "towing", "trailer"],
+      "tags": [
+        "class-d",
+        "towing",
+        "trailer"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -6011,7 +7025,11 @@
         "edition": "2026-06",
         "page": 18
       },
-      "tags": ["endorsements", "road-test", "cdl"],
+      "tags": [
+        "endorsements",
+        "road-test",
+        "cdl"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -6034,7 +7052,10 @@
         "edition": "2026-06",
         "page": 19
       },
-      "tags": ["renewal", "validity"],
+      "tags": [
+        "renewal",
+        "validity"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -6057,7 +7078,11 @@
         "edition": "2026-06",
         "page": 19
       },
-      "tags": ["duplicate", "address-change", "deadline"],
+      "tags": [
+        "duplicate",
+        "address-change",
+        "deadline"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "After changing your address, you must apply for a duplicate license within 30 days.",
@@ -6075,7 +7100,10 @@
         "edition": "2026-06",
         "page": 21
       },
-      "tags": ["fast-track", "fee"],
+      "tags": [
+        "fast-track",
+        "fee"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -6098,10 +7126,19 @@
         "edition": "2026-06",
         "page": 35
       },
-      "tags": ["parking", "crosswalk", "distance"],
+      "tags": [
+        "parking",
+        "crosswalk",
+        "distance"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["20 feet", "10 feet", "30 feet", "50 feet"],
+        "options": [
+          "20 feet",
+          "10 feet",
+          "30 feet",
+          "50 feet"
+        ],
         "correct": 0
       }
     },
@@ -6116,10 +7153,19 @@
         "edition": "2026-06",
         "page": 35
       },
-      "tags": ["parking", "signals", "distance"],
+      "tags": [
+        "parking",
+        "signals",
+        "distance"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["30 feet", "20 feet", "50 feet", "10 feet"],
+        "options": [
+          "30 feet",
+          "20 feet",
+          "50 feet",
+          "10 feet"
+        ],
         "correct": 0
       }
     },
@@ -6134,10 +7180,19 @@
         "edition": "2026-06",
         "page": 35
       },
-      "tags": ["parking", "railroad", "distance"],
+      "tags": [
+        "parking",
+        "railroad",
+        "distance"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["50 feet", "25 feet", "30 feet", "100 feet"],
+        "options": [
+          "50 feet",
+          "25 feet",
+          "30 feet",
+          "100 feet"
+        ],
         "correct": 0
       }
     },
@@ -6152,10 +7207,19 @@
         "edition": "2026-06",
         "page": 35
       },
-      "tags": ["parking", "hydrant", "distance"],
+      "tags": [
+        "parking",
+        "hydrant",
+        "distance"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["10 feet", "20 feet", "30 feet", "15 feet"],
+        "options": [
+          "10 feet",
+          "20 feet",
+          "30 feet",
+          "15 feet"
+        ],
         "correct": 0
       }
     },
@@ -6170,7 +7234,10 @@
         "edition": "2026-06",
         "page": 35
       },
-      "tags": ["parking", "curb"],
+      "tags": [
+        "parking",
+        "curb"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "You may park beside a curb painted yellow for up to 15 minutes.",
@@ -6188,7 +7255,10 @@
         "edition": "2026-06",
         "page": 35
       },
-      "tags": ["parking", "double-parking"],
+      "tags": [
+        "parking",
+        "double-parking"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -6211,7 +7281,10 @@
         "edition": "2026-06",
         "page": 35
       },
-      "tags": ["parking", "bridge"],
+      "tags": [
+        "parking",
+        "bridge"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Parking on a bridge is allowed if one lane stays open for traffic.",
@@ -6229,10 +7302,19 @@
         "edition": "2026-06",
         "page": 35
       },
-      "tags": ["parking", "parallel-parking", "distance"],
+      "tags": [
+        "parking",
+        "parallel-parking",
+        "distance"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["12 inches", "6 inches", "18 inches", "24 inches"],
+        "options": [
+          "12 inches",
+          "6 inches",
+          "18 inches",
+          "24 inches"
+        ],
         "correct": 0
       }
     },
@@ -6247,7 +7329,10 @@
         "edition": "2026-06",
         "page": 36
       },
-      "tags": ["parking", "parallel-parking"],
+      "tags": [
+        "parking",
+        "parallel-parking"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -6270,7 +7355,10 @@
         "edition": "2026-06",
         "page": 36
       },
-      "tags": ["parking", "parallel-parking"],
+      "tags": [
+        "parking",
+        "parallel-parking"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -6293,7 +7381,10 @@
         "edition": "2026-06",
         "page": 36
       },
-      "tags": ["parking", "parallel-parking"],
+      "tags": [
+        "parking",
+        "parallel-parking"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -6316,7 +7407,10 @@
         "edition": "2026-06",
         "page": 36
       },
-      "tags": ["parking", "parallel-parking"],
+      "tags": [
+        "parking",
+        "parallel-parking"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -6339,7 +7433,10 @@
         "edition": "2026-06",
         "page": 36
       },
-      "tags": ["parking", "hill"],
+      "tags": [
+        "parking",
+        "hill"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A car parked with its front pointing downhill should have its front tires angled toward the curb or shoulder.",
@@ -6357,7 +7454,10 @@
         "edition": "2026-06",
         "page": 36
       },
-      "tags": ["parking", "hill"],
+      "tags": [
+        "parking",
+        "hill"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "With the car facing uphill beside a curb, the front tires should be angled toward that curb.",
@@ -6375,7 +7475,10 @@
         "edition": "2026-06",
         "page": 37
       },
-      "tags": ["parking", "highway"],
+      "tags": [
+        "parking",
+        "highway"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -6398,7 +7501,11 @@
         "edition": "2026-06",
         "page": 37
       },
-      "tags": ["parking", "highway", "lights"],
+      "tags": [
+        "parking",
+        "highway",
+        "lights"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -6421,7 +7528,12 @@
         "edition": "2026-06",
         "page": 37
       },
-      "tags": ["parking", "highway", "lights", "distance"],
+      "tags": [
+        "parking",
+        "highway",
+        "lights",
+        "distance"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A vehicle left on a highway at night needs front and rear lamps that drivers can see from 500 feet away.",
@@ -6439,7 +7551,11 @@
         "edition": "2026-06",
         "page": 37
       },
-      "tags": ["parking", "highway", "lights"],
+      "tags": [
+        "parking",
+        "highway",
+        "lights"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Set the headlights on a vehicle parked on a highway at night to high beam so other drivers notice it.",
@@ -6457,7 +7573,10 @@
         "edition": "2026-06",
         "page": 37
       },
-      "tags": ["passengers", "driver-duty"],
+      "tags": [
+        "passengers",
+        "driver-duty"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "The driver is responsible for ensuring the safety of everyone riding in the vehicle.",
@@ -6475,7 +7594,10 @@
         "edition": "2026-06",
         "page": 37
       },
-      "tags": ["seat-belts", "passengers"],
+      "tags": [
+        "seat-belts",
+        "passengers"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -6498,7 +7620,10 @@
         "edition": "2026-06",
         "page": 37
       },
-      "tags": ["seat-belts", "enforcement"],
+      "tags": [
+        "seat-belts",
+        "enforcement"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Law enforcement officers may stop a motorist solely because an occupant is not wearing a seat belt.",
@@ -6516,10 +7641,18 @@
         "edition": "2026-06",
         "page": 37
       },
-      "tags": ["seat-belts", "risk"],
+      "tags": [
+        "seat-belts",
+        "risk"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["12 mph", "25 mph", "35 mph", "5 mph"],
+        "options": [
+          "12 mph",
+          "25 mph",
+          "35 mph",
+          "5 mph"
+        ],
         "correct": 0
       }
     },
@@ -6534,7 +7667,10 @@
         "edition": "2026-06",
         "page": 37
       },
-      "tags": ["seat-belts", "exemptions"],
+      "tags": [
+        "seat-belts",
+        "exemptions"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -6557,7 +7693,11 @@
         "edition": "2026-06",
         "page": 37
       },
-      "tags": ["seat-belts", "exemptions", "medical"],
+      "tags": [
+        "seat-belts",
+        "exemptions",
+        "medical"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -6580,7 +7720,10 @@
         "edition": "2026-06",
         "page": 37
       },
-      "tags": ["seat-belts", "exemptions"],
+      "tags": [
+        "seat-belts",
+        "exemptions"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A driver whose job involves frequent getting in and out of the vehicle may go without a seat belt at any speed.",
@@ -6598,7 +7741,10 @@
         "edition": "2026-06",
         "page": 38
       },
-      "tags": ["child-seats", "passengers"],
+      "tags": [
+        "child-seats",
+        "passengers"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -6621,7 +7767,10 @@
         "edition": "2026-06",
         "page": 38
       },
-      "tags": ["child-seats", "age"],
+      "tags": [
+        "child-seats",
+        "age"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Children younger than 2 belong in a rear-facing seat until they outgrow its height or weight allowance.",
@@ -6639,7 +7788,10 @@
         "edition": "2026-06",
         "page": 38
       },
-      "tags": ["child-seats", "age"],
+      "tags": [
+        "child-seats",
+        "age"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A child older than 2 who outgrows a rear-facing car seat moves straight into a booster seat.",
@@ -6657,7 +7809,10 @@
         "edition": "2026-06",
         "page": 38
       },
-      "tags": ["child-seats", "booster"],
+      "tags": [
+        "child-seats",
+        "booster"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -6680,7 +7835,10 @@
         "edition": "2026-06",
         "page": 38
       },
-      "tags": ["child-seats", "expiration"],
+      "tags": [
+        "child-seats",
+        "expiration"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Child restraint systems expire ten years after the date they were manufactured.",
@@ -6698,7 +7856,10 @@
         "edition": "2026-06",
         "page": 38
       },
-      "tags": ["child-seats", "airbags"],
+      "tags": [
+        "child-seats",
+        "airbags"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A rear-facing infant seat should never be placed where an active airbag can deploy into it.",
@@ -6716,7 +7877,10 @@
         "edition": "2026-06",
         "page": 38
       },
-      "tags": ["children", "unattended"],
+      "tags": [
+        "children",
+        "unattended"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Children and vulnerable adults should never be left alone in a motor vehicle.",
@@ -6734,7 +7898,10 @@
         "edition": "2026-06",
         "page": 38
       },
-      "tags": ["parking", "theft"],
+      "tags": [
+        "parking",
+        "theft"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -6757,7 +7924,10 @@
         "edition": "2026-06",
         "page": 39
       },
-      "tags": ["crash", "scene-safety"],
+      "tags": [
+        "crash",
+        "scene-safety"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -6780,7 +7950,10 @@
         "edition": "2026-06",
         "page": 39
       },
-      "tags": ["crash", "information"],
+      "tags": [
+        "crash",
+        "information"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -6803,7 +7976,10 @@
         "edition": "2026-06",
         "page": 39
       },
-      "tags": ["crash", "insurance"],
+      "tags": [
+        "crash",
+        "insurance"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A driver who cannot provide insurance information at a crash scene must supply it within 72 hours.",
@@ -6821,7 +7997,10 @@
         "edition": "2026-06",
         "page": 40
       },
-      "tags": ["insurance", "registration"],
+      "tags": [
+        "insurance",
+        "registration"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -6844,10 +8023,18 @@
         "edition": "2026-06",
         "page": 40
       },
-      "tags": ["registration", "residency"],
+      "tags": [
+        "registration",
+        "residency"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["60 days", "30 days", "90 days", "6 months"],
+        "options": [
+          "60 days",
+          "30 days",
+          "90 days",
+          "6 months"
+        ],
         "correct": 0
       }
     },
@@ -6862,7 +8049,10 @@
         "edition": "2026-06",
         "page": 40
       },
-      "tags": ["cell-phones", "distracted-driving"],
+      "tags": [
+        "cell-phones",
+        "distracted-driving"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -6885,10 +8075,383 @@
         "edition": "2026-06",
         "page": 40
       },
-      "tags": ["cell-phones", "penalty"],
+      "tags": [
+        "cell-phones",
+        "penalty"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["$275", "$100", "$500", "$50"],
+        "options": [
+          "$275",
+          "$100",
+          "$500",
+          "$50"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-001",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "Which direction should a bicyclist ride on a Minnesota roadway?",
+      "answer": "With the flow of traffic, never against it.",
+      "explanation": "Bicycle riders must follow traffic laws, and that includes traveling the way traffic moves rather than head-on. Coming at cars from the opposite direction hides a rider from drivers pulling out of driveways and side streets.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 48
+      },
+      "tags": [
+        "bicycle",
+        "traffic-flow"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "With the flow of traffic",
+          "Against traffic, facing oncoming cars",
+          "On the sidewalk, in either direction",
+          "Along the left edge of the road"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-002",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "A bicyclist wants to signal a right turn. Which hand signal is correct?",
+      "answer": "Left arm out with the elbow bent upward, or the right arm extended straight out.",
+      "explanation": "A rider's arm signals match the ones drivers use. For a right turn, either raise the left arm at the elbow while holding it out, or point the right arm straight ahead to the side. A left turn uses the left arm straight out, and a stop uses the left arm bent downward.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 48
+      },
+      "tags": [
+        "bicycle",
+        "hand-signal"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Left arm out with the elbow bent upward, or the right arm straight out",
+          "Left arm extended straight out at shoulder height",
+          "Left arm out with the hand pointing toward the ground",
+          "Right arm raised with the elbow bent upward"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-003",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "Must a bicycle rider come to a full stop at a stop sign when no traffic is near?",
+      "answer": "No. A rider needs only enough control to halt for the intersection, then may go on if no vehicle is close.",
+      "explanation": "Bicyclists must obey traffic signs, but the rule at a stop sign is to slow enough to be able to halt before the intersection or crosswalk. With no vehicle close, the rider may turn or continue without stopping completely.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 48
+      },
+      "tags": [
+        "bicycle",
+        "stop-sign"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "A bicyclist has to halt completely at a stop sign even when no traffic is nearby.",
+        "answer": false
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-004",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "Where should a bicyclist ride when there are no hazards in the lane?",
+      "answer": "Along the right side of faster traffic.",
+      "explanation": "Normally a rider keeps near the right edge of the road, beside faster traffic. Shifting toward the middle of the lane is allowed to dodge hazards, while passing someone, or to set up a turn to the left.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 48
+      },
+      "tags": [
+        "bicycle",
+        "lane-position"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Along the right side of faster traffic",
+          "In the center of the lane at all times",
+          "On the left edge next to oncoming traffic",
+          "On the shoulder even when the lane is clear"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-005",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "May two bicyclists ride side by side on a Minnesota road?",
+      "answer": "Yes, if they stay within one lane and do not hold up traffic.",
+      "explanation": "Riding two abreast is permitted as long as the pair stays inside a single lane and does not block other traffic. Spread across more than one lane, or slowing cars unnecessarily, would break the rule.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 48
+      },
+      "tags": [
+        "bicycle",
+        "riding-abreast"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "Two cyclists can travel side by side when they keep to a single lane and do not hold up traffic.",
+        "answer": true
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-006",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "A traffic signal never detects a bicycle and stays red for an unusually long time. What may the rider do?",
+      "answer": "Stop, wait a reasonable time, then cross once it is clearly safe.",
+      "explanation": "A rider who has come to a full stop may go through a signal that seems broken or fails to pick up the bike. Before doing so, the light must have stayed red an unreasonable time, no one may be approaching, and any traffic close by must be far enough off to pose no hazard.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 49
+      },
+      "tags": [
+        "bicycle",
+        "traffic-signal"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Stop, wait a reasonable time, then cross once it is clearly safe",
+          "Ride through the red light without stopping",
+          "Wait for a police officer to direct traffic",
+          "Use the sidewalk for the rest of the trip"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-007",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "Does the bicyclist exception for a signal that fails to detect a bike excuse other civil or criminal charges?",
+      "answer": "No. It excuses only the red-light violation itself.",
+      "explanation": "The exception for a bike that a signal never detected applies solely to the offense of entering or crossing an intersection against a red light. It does not shield the rider from other civil claims or criminal charges.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 49
+      },
+      "tags": [
+        "bicycle",
+        "traffic-signal"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "A bicyclist who rides through a red light because the signal failed to detect the bike is protected from any other civil or criminal action.",
+        "answer": false
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-008",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "Beyond intersections, where should drivers keep an eye out for bicycle traffic?",
+      "answer": "On sidewalks and near the mouths of alleys and driveways.",
+      "explanation": "Bicycles can turn up where drivers do not expect them, including sidewalks, intersections, and the mouths of alleys and driveways. Drivers should also be extra cautious about bicycle traffic after dark.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 49
+      },
+      "tags": [
+        "bicycle",
+        "driver-caution"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "On sidewalks and near alleys and driveways",
+          "Only on marked bike paths",
+          "Only in the center of the lane",
+          "On freeways and interchanges"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-009",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "What top speed defines a motorized bicycle, or moped, in Minnesota?",
+      "answer": "30 mph or less.",
+      "explanation": "A moped counts as a motorized bicycle based on its 30 mph top speed. Bicycle rules generally apply to them, but an electric-assist bicycle with a motor that helps with pedaling is treated as a plain bicycle instead.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 49
+      },
+      "tags": [
+        "moped",
+        "definition"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "30 mph",
+          "15 mph",
+          "25 mph",
+          "45 mph"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-010",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "Where may motorized bicycles, or mopeds, not be ridden?",
+      "answer": "Sidewalks, freeways, and lanes or trails set aside for pedestrians and bicycles.",
+      "explanation": "Mopeds follow most bicycle rules but are barred from sidewalks, freeways, and paths or lanes designated for pedestrians and bikes. A rider has to use the roadway instead.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 49
+      },
+      "tags": [
+        "moped",
+        "restricted-roads"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "Motorized bicycles may be ridden on sidewalks, freeways, and trails set aside for pedestrians.",
+        "answer": false
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-011",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "How does your following distance behind a motorcycle compare with the gap you keep behind a car?",
+      "answer": "The same or greater.",
+      "explanation": "A motorcycle rider may struggle to control the bike and could weave, so you need room to maneuver. Leaving at least the gap you would keep behind a car gives you time to avoid hitting the rider.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 49
+      },
+      "tags": [
+        "motorcycle",
+        "following-distance"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "The same or greater",
+          "Shorter, because bikes stop faster",
+          "Half as long as for a car",
+          "Exactly one car length"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-012",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "What should you do while a motorcycle is passing you?",
+      "answer": "Hold your lane position and your speed until the rider finishes the pass.",
+      "explanation": "Speeding up or drifting while a motorcycle is alongside makes the pass dangerous. Staying steady lets the rider complete the maneuver and return to the lane safely.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 49
+      },
+      "tags": [
+        "motorcycle",
+        "passing"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "When a motorcycle passes you, hold your lane position and speed until the rider is done.",
+        "answer": true
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-013",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "Is it legal to drive beside a motorcycle within the same lane?",
+      "answer": "Never do it; crowding a rider is illegal and dangerous.",
+      "explanation": "Sharing a lane with a motorcycle side by side leaves the rider no room to react. Crowding a motorcyclist is against the law and risky, so keep your vehicle out of the rider's space.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 49
+      },
+      "tags": [
+        "motorcycle",
+        "crowding"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Never do it; crowding a rider is illegal and dangerous",
+          "It is fine if you leave 3 feet of space",
+          "It is allowed while traffic is stopped",
+          "It is required when the motorcycle turns left"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-014",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "When a motorcycle splits lanes on a moving roadway, what speed rules must the rider follow?",
+      "answer": "No more than 25 mph, and no more than 15 mph faster than the traffic being passed.",
+      "explanation": "Lane splitting applies only where two or more lanes travel the same way and traffic is in motion. The rider keeps the motorcycle at 25 mph or below and no more than 15 mph above the pace of the surrounding lanes.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 50
+      },
+      "tags": [
+        "motorcycle",
+        "lane-splitting"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "25 mph max, and at most 15 mph over traffic speed",
+          "15 mph max, and at most 25 mph over traffic speed",
+          "35 mph max, and at most 10 mph over traffic speed",
+          "25 mph max, and at most 5 mph over traffic speed"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-015",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "When is lane filtering allowed for a motorcycle?",
+      "answer": "When two or more lanes run the same way and traffic is halted.",
+      "explanation": "Lane filtering lets a motorcycle move through traffic that is not moving, such as at a red light or in a jam. Two or more lanes must run the same way, and the rider cannot go more than 15 mph above the pace of those lanes.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 50
+      },
+      "tags": [
+        "motorcycle",
+        "lane-filtering"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Two or more same-direction lanes with traffic stopped",
+          "A single lane with traffic moving slowly",
+          "Any multilane road while traffic is moving",
+          "Only on freeways with a wide shoulder"
+        ],
         "correct": 0
       }
     }
