@@ -8818,6 +8818,367 @@
         "statement": "When following a commercial vehicle after dark, turn on your high beams for a better view.",
         "answer": false
       }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-031",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "What makes a wide right turn by a truck so dangerous for a driver on its right?",
+      "answer": "The truck may open a gap to its right just before turning, while its rear wheels track a shorter path inside the front wheels.",
+      "explanation": "Long vehicles need extra room for a right turn and may open a space on the right before turning. Because the back wheels follow a tighter path than the front ones, a car that slips into that gap can be caught. Do not pass a truck on the right if it might be turning.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 52
+      },
+      "tags": [
+        "commercial-vehicle",
+        "wide-turn"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "The truck opens a gap on the right, and its rear wheels cut a tighter path",
+          "The truck always turns from the left lane",
+          "Its brakes lock during a turn",
+          "Its trailer swings outward over the curb"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-032",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "How far in front of the cab might some truck drivers be unable to see you?",
+      "answer": "Up to 20 feet.",
+      "explanation": "The areas around a commercial vehicle that its driver cannot see are called no zones, and they sit in front, along both sides, and behind. Some drivers may not see anything within 20 feet ahead of the cab or up to 200 feet behind the trailer.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 52
+      },
+      "tags": [
+        "commercial-vehicle",
+        "no-zone",
+        "blind-spot"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Up to 20 feet",
+          "Up to 5 feet",
+          "Up to 50 feet",
+          "Up to 100 feet"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-033",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "Where must you stop when a crossing's lights, bells, or gates are active?",
+      "answer": "Stop at least 10 feet back from the closest rail or gate.",
+      "explanation": "Flashing lights, bells, and gates mean a train or on-track equipment is coming. Stop at least 10 feet short of the nearest rail or gate, and cross only after traffic ahead has moved so you will not have to stop within 10 feet beyond the rails.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 53
+      },
+      "tags": [
+        "railroad",
+        "stop-distance"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "At least 10 feet back from the closest rail or gate",
+          "At least 5 feet back from the closest rail",
+          "At least 25 feet back from the closest rail",
+          "Only after a flag person waves you across"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-034",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "When is it safe to drive across railroad tracks after a warning device activates?",
+      "answer": "When traffic ahead has cleared and you can get across without having to halt within 10 feet beyond the rails.",
+      "explanation": "Wait until the vehicles in front of you have moved far enough that your car will not have to stop on or just past the tracks. Blocking the crossing because the road beyond is jammed is exactly when a train can strike.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 53
+      },
+      "tags": [
+        "railroad",
+        "crossing"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "You may cross only when traffic ahead has moved enough that you will not have to halt within 10 feet beyond the rails.",
+        "answer": true
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-035",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "Which vehicles must stop at every railroad crossing, even with no train in sight?",
+      "answer": "Passenger vans, buses, and bigger trucks; never pass them.",
+      "explanation": "Certain vehicles, including buses, passenger vans, and big trucks, have to halt at every set of rails, with or without a train in view. Wait behind them instead of trying to pass.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 53
+      },
+      "tags": [
+        "railroad",
+        "special-vehicles"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "Buses, passenger vans, and big trucks have to halt at each crossing even if no train is coming.",
+        "answer": true
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-036",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "What should you do with a manual transmission before entering a railroad crossing?",
+      "answer": "Shift into a lower gear before the crossing, never while on the tracks.",
+      "explanation": "Do not change gears while your vehicle is inside a crossing, where a missed shift could leave you stopped on the rails. Downshift before you reach the tracks so the engine stays engaged and you keep moving.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 53
+      },
+      "tags": [
+        "railroad",
+        "manual-transmission"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "If your car has a manual transmission, downshift before entering a railroad crossing rather than on the tracks.",
+        "answer": true
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-037",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "What should you do after one train has cleared a crossing?",
+      "answer": "Wait until you are certain no other train is coming on a second track.",
+      "explanation": "More than one train can approach a crossing at the same time on different tracks. Look both ways at every crossing, with or without warning devices, before you drive across after one train has passed.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 53
+      },
+      "tags": [
+        "railroad",
+        "second-train"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "As soon as one train clears a crossing, it is safe to drive over the tracks.",
+        "answer": false
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-038",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "Traffic is backed up on both sides of a railroad crossing. What should you do?",
+      "answer": "Stay back from the crossing until you are certain you can clear it without halting.",
+      "explanation": "Never pull onto a crossing when the traffic beyond it might stall you on the rails. Wait for room on the far side, and never try to outrun an approaching train, since trains need far more distance to stop than cars.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 53
+      },
+      "tags": [
+        "railroad",
+        "traffic"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Hold back before the tracks until you can clear them without stopping",
+          "Follow the car ahead closely through the crossing",
+          "Stop on the far side of the tracks to let others merge",
+          "Honk and drive across quickly between trains"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-039",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "What does the blue Emergency Notification System sign at a railroad crossing provide?",
+      "answer": "A telephone number that is answered around the clock to report a problem at that crossing.",
+      "explanation": "Each highway-rail crossing carries an ENS sign. The blue sign shows a 24/7 phone number for reporting emergencies or problems that could require trains to be stopped, such as an obstruction at the crossing.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 54
+      },
+      "tags": [
+        "railroad",
+        "ens"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "A 24/7 phone number for reporting problems at that crossing",
+          "The number of trains that use the crossing each day",
+          "The posted speed for trains",
+          "The name of the railroad's local agent"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-040",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "Where is the blue ENS sign mounted at a railroad crossing?",
+      "answer": "On the crossing posts, or on the metal control box beside the tracks.",
+      "explanation": "The sign hangs on the crossing posts or on a metal equipment box beside the tracks. Calling the number lets dispatchers pinpoint the grade crossing and tell trains in that direction to stop or slow down.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 54
+      },
+      "tags": [
+        "railroad",
+        "ens"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "The blue ENS sign hangs on the crossing posts or on a metal equipment box beside the tracks.",
+        "answer": true
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-041",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "What is the fine for speeding in a Minnesota work zone?",
+      "answer": "An extra $300 on top of the regular speeding ticket.",
+      "explanation": "Work zone fines are steep: speeding there costs $300 beyond the usual ticket. If no lower limit is posted in the zone, the posted limit still applies, and ignoring a flag person's directions also brings a violation and a financial penalty.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 54
+      },
+      "tags": [
+        "work-zone",
+        "fine"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "$300 added to the regular speeding ticket",
+          "$100 added to the regular speeding ticket",
+          "$500 added to the regular speeding ticket",
+          "$1,000 added to the regular speeding ticket"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-042",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "Many drivers were brought up to move over as soon as a lane is ending. What problem does that habit create?",
+      "answer": "Longer backups, more collisions, and road rage.",
+      "explanation": "Merging well before the lane actually closes packs cars into one lane too soon. That habit lengthens queues, raises crash risk, and frustrates motorists, which is why traffic engineers now push the late-merge approach instead.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 54
+      },
+      "tags": [
+        "zipper-merge",
+        "lane-closure"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Merge early; it lengthens backups, causes crashes, and fuels road rage",
+          "Speed up to get ahead of the car beside you",
+          "Brake hard and force a gap immediately",
+          "Switch lanes the moment the sign appears and stay there"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-043",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "What should you do when a warning says the lane ahead is closing and traffic slows?",
+      "answer": "Stay in your lane until you reach the merge point.",
+      "explanation": "Both lanes stay in use up to the merge point, and then drivers take turns. If congestion is heavy and slow, holding your place in your lane until the merge lets vehicles alternate in order instead of forming one long queue.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 54
+      },
+      "tags": [
+        "zipper-merge",
+        "lane-closure"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "In heavy, slow traffic at a lane closure, hold your position in your lane until the merge point.",
+        "answer": true
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-044",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "By how much can the zipper merge shorten the overall length of a traffic backup?",
+      "answer": "Up to 40 percent.",
+      "explanation": "The zipper merge can trim the length of a traffic backup by 40 percent at most, along with smaller speed differences between lanes and better safety for road workers.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 55
+      },
+      "tags": [
+        "zipper-merge",
+        "benefit"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Up to 40 percent",
+          "Up to 10 percent",
+          "Up to 20 percent",
+          "Up to 60 percent"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-045",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "Which benefit does the zipper merge provide for the two lanes?",
+      "answer": "It narrows the speed gap between the lanes, so changing lanes becomes easier and safer.",
+      "explanation": "Keeping both lanes occupied evens out their speeds. Other benefits listed include reduced congestion at freeway interchanges, better worker safety, a sense of fairness, and fewer incidents of road rage.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 55
+      },
+      "tags": [
+        "zipper-merge",
+        "benefit"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "It reduces the difference in speed between the lanes",
+          "It lets faster traffic use the shoulder",
+          "It clears the closing lane for emergency vehicles",
+          "It removes the need to signal before merging"
+        ],
+        "correct": 0
+      }
     }
   ]
 }
