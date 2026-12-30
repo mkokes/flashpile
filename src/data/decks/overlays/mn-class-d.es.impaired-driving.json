@@ -1,0 +1,529 @@
+{
+  "schemaVersion": 1,
+  "deckId": "mn-class-d",
+  "locale": "es",
+  "topic": "impaired-driving",
+  "sourceHash": "2dba1022",
+  "cards": {
+    "impaired-driving-001": {
+      "question": "¿Cuál es el límite legal de concentración de alcohol en la sangre para un conductor común de 21 años o más en Minnesota?",
+      "answer": "0.08 por ciento.",
+      "explanation": "Cualquier persona con una concentración de alcohol en la sangre (BAC) de 0.08 por ciento o más que controle un automóvil, ya sea en movimiento o estacionado, puede enfrentar un arresto por conducir bajo influencia (DWI). Los conductores de vehículos comerciales tienen un umbral de 0.04 por ciento.",
+      "quiz": {
+        "type": "mc",
+        "options": ["0.08 por ciento", "0.10 por ciento", "0.05 por ciento", "0.04 por ciento"]
+      }
+    },
+    "impaired-driving-002": {
+      "question": "¿Con qué BAC puede ser arrestado por DWI un conductor de vehículo comercial en Minnesota?",
+      "answer": "0.04 por ciento o más.",
+      "explanation": "Los conductores comerciales están sujetos a un estándar más estricto: el límite legal es de 0.04 por ciento de BAC, la mitad del límite para los conductores no comerciales. Operar cualquier vehículo de motor por encima de este umbral mientras se controla un vehículo comercial es una infracción.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un conductor comercial cuya BAC llegue a 0.04 por ciento puede ser arrestado por DWI."
+      }
+    },
+    "impaired-driving-003": {
+      "question": "¿Qué ocurre si la BAC de un conductor comercial es detectable pero está por debajo de 0.04?",
+      "answer": "El conductor recibe una orden de fuera de servicio de 24 horas.",
+      "explanation": "Incluso una cantidad mínima de alcohol por debajo del límite comercial activa una orden obligatoria de fuera de servicio de 24 horas. Durante ese período el conductor no puede operar un vehículo comercial.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Una orden de fuera de servicio de 24 horas",
+          "Solo una advertencia",
+          "Fuera de servicio durante 8 horas",
+          "Una multa pero sin suspensión del servicio"
+        ]
+      }
+    },
+    "impaired-driving-004": {
+      "question": "¿A partir de qué BAC Minnesota aplica sanciones por DWI más severas?",
+      "answer": "0.16 por ciento, que es el doble del límite legal.",
+      "explanation": "A partir de 0.16 por ciento o más, las sanciones se consideran más severas. Un infractor primerizo en ese nivel tampoco puede obtener un permiso de trabajo.",
+      "quiz": {
+        "type": "mc",
+        "options": ["0.16 por ciento", "0.20 por ciento", "0.12 por ciento", "0.24 por ciento"]
+      }
+    },
+    "impaired-driving-005": {
+      "question": "¿Qué significa para los conductores la ley de consentimiento implícito de Minnesota?",
+      "answer": "Al conducir por carreteras públicas, usted ya aceptó someterse a una prueba química si un oficial tiene causa probable.",
+      "explanation": "El consentimiento implícito significa que el acto mismo de conducir constituye consentimiento para una prueba de aliento, sangre u orina. Negarse a la prueba conlleva sus propias sanciones separadas, incluida la revocación de la licencia.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Con el consentimiento implícito, conducir en Minnesota significa que usted acepta una prueba química si un oficial tiene causa probable."
+      }
+    },
+    "impaired-driving-006": {
+      "question": "¿Cuál es el límite de alcohol para los conductores menores de 21 años en Minnesota?",
+      "answer": "Cualquier cantidad detectable de alcohol es ilegal.",
+      "explanation": "La ley de tolerancia cero de Minnesota hace ilegal que cualquier persona menor de 21 años conduzca con cualquier cantidad medible de alcohol en su sistema. Esto es más estricto que el límite adulto de 0.08 y refleja que beber y conducir siendo menor de edad está prohibido por completo.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Cualquier cantidad detectable",
+          "0.02 por ciento",
+          "0.04 por ciento",
+          "0.08 por ciento"
+        ]
+      }
+    },
+    "impaired-driving-007": {
+      "question": "¿Pueden arrestarlo por DWI mientras está sentado en un automóvil estacionado con el motor apagado?",
+      "answer": "Sí. Un conductor sentado en un automóvil estacionado con 0.08 por ciento o más puede ser arrestado.",
+      "explanation": "El estatuto de DWI alcanza a un conductor que controla un vehículo, ya sea que esté en movimiento o detenido. Estacionarse no crea un lugar seguro para despejarse, y el umbral comercial de 0.04 por ciento funciona de la misma manera.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Sí, un conductor que controla un vehículo estacionado puede ser arrestado",
+          "No, el motor debe estar encendido",
+          "No, solo cuentan los vehículos en movimiento",
+          "Sí, pero solo cuando las llaves están en el encendido"
+        ]
+      }
+    },
+    "impaired-driving-008": {
+      "question": "Si un oficial puede demostrar que el alcohol causó sus errores de conducción, ¿qué tan baja puede ser su BAC para un arresto por DWI?",
+      "answer": "Hasta 0.04 por ciento.",
+      "explanation": "Cuando un error de conducción se puede relacionar con el alcohol, el umbral de arresto baja por debajo del habitual 0.08 por ciento. Conducir de forma errática es evidencia de que la incapacidad ya está afectando el control del vehículo.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Hasta 0.04 por ciento",
+          "Tan bajo como 0.02 por ciento",
+          "Tan bajo como 0.06 por ciento",
+          "Tan bajo como 0.10 por ciento"
+        ]
+      }
+    },
+    "impaired-driving-009": {
+      "question": "¿La ley de DWI abarca vehículos distintos de los automóviles de pasajeros?",
+      "answer": "Sí. Las lanchas motoras y los vehículos recreativos todoterreno también están cubiertos.",
+      "explanation": "El mismo estándar de incapacidad se aplica cuando usted opera un vehículo recreativo todoterreno o una lancha motora. Una sanción de licencia por un arresto por conducir una embarcación o un vehículo en estado de incapacidad no se limita a la conducción en carretera.",
+      "quiz": {
+        "type": "tf",
+        "statement": "La ley de DWI de Minnesota se aplica a las lanchas motoras y a los vehículos recreativos todoterreno, no solo a los automóviles."
+      }
+    },
+    "impaired-driving-010": {
+      "question": "¿Por cuánto tiempo pueden revocarse sus privilegios de conducir por negarse a una prueba química?",
+      "answer": "Entre uno y seis años, según cuántas infracciones aparezcan en su registro.",
+      "explanation": "Negarse se trata como una infracción propia. La duración de la revocación crece con el número de infracciones previas en el registro, y la negativa en sí puede ser acusada como un delito.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "De uno a seis años, según cuántas previas tenga",
+          "Siempre exactamente un año",
+          "Noventa días por una primera negativa",
+          "De seis meses a dos años"
+        ]
+      }
+    },
+    "impaired-driving-011": {
+      "question": "¿Negarse a una prueba química es un delito en Minnesota?",
+      "answer": "Sí. Negarse a una prueba cuando un oficial tiene causa probable es un delito.",
+      "explanation": "Los conductores deben cooperar con las pruebas químicas una vez que un oficial tiene causa probable. La negativa conlleva tanto una acusación penal como una revocación separada de los privilegios de conducir.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Negarse a una prueba química después de que un oficial tiene causa probable es un delito en Minnesota."
+      }
+    },
+    "impaired-driving-012": {
+      "question": "¿Cuál es el propósito del dispositivo de prueba preliminar de aliento en la carretera que un oficial puede usar antes de un arresto?",
+      "answer": "Le da al oficial una indicación del nivel de alcohol y tiene valor limitado como evidencia en la corte.",
+      "explanation": "La prueba preliminar de aliento ayuda al oficial a decidir si realiza un arresto. Su lectura no es la prueba probatoria, por lo que se requiere una muestra separada de sangre, aliento u orina después del arresto.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Indica el nivel de alcohol y es solo evidencia limitada en la corte",
+          "Sustituye a la prueba que se toma después del arresto",
+          "Mide la BAC con exactitud para usarla en el juicio",
+          "Se usa solo cuando un conductor admite que bebió"
+        ]
+      }
+    },
+    "impaired-driving-013": {
+      "question": "Si usted rechaza la prueba preliminar de aliento en la carretera, ¿el oficial tiene que dejar el asunto?",
+      "answer": "No. Una negativa o un resultado fallido de la prueba es en sí mismo un motivo para solicitar una prueba química.",
+      "explanation": "Un oficial puede solicitar una prueba química cuando un conductor se niega a la prueba preliminar, la falla, es arrestado por DWI o está en un accidente relacionado con el alcohol.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Una vez que un conductor se niega a la prueba preliminar de aliento en la carretera, el oficial no puede exigir ninguna otra prueba química."
+      }
+    },
+    "impaired-driving-014": {
+      "question": "¿Qué situación permite que un oficial le pida someterse a pruebas químicas?",
+      "answer": "Formar parte de un accidente relacionado con el alcohol en el que alguien resultó herido, hubo daños a la propiedad o se perdió una vida.",
+      "explanation": "Se permite solicitar una prueba después de un arresto por DWI, cuando un conductor se niega o falla la prueba en la carretera, o después de un accidente relacionado con el alcohol que causó lesiones, daños o muerte.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Estar en un accidente relacionado con el alcohol con lesiones o daños",
+          "Ser detenido por un faro fundido",
+          "Cruzar una línea de carril una vez",
+          "Estacionar ilegalmente en una calle de la ciudad"
+        ]
+      }
+    },
+    "impaired-driving-015": {
+      "question": "¿Qué tarifa de restablecimiento se aplica después de una revocación de licencia relacionada con el alcohol?",
+      "answer": "680 dólares.",
+      "explanation": "Recuperar la licencia después de una revocación relacionada con el alcohol implica pagar la tarifa de restablecimiento y solicitar una licencia nueva, y el estado también puede exigir la inscripción en el programa de bloqueo de encendido.",
+      "quiz": {
+        "type": "mc",
+        "options": ["680 dólares", "250 dólares", "1,000 dólares", "400 dólares"]
+      }
+    },
+    "impaired-driving-016": {
+      "question": "¿Qué circunstancia hace más severas las sanciones por DWI?",
+      "answer": "Llevar un pasajero menor de 16 años cuando lo detienen.",
+      "explanation": "La ley enumera varios hechos que aumentan la sanción: arrestos previos por DWI, una BAC de 0.16 por ciento o más, un niño menor de 16 años en el automóvil, ser menor de 21 años o negarse a la prueba de aliento en la carretera.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Un niño menor de 16 años en el vehículo",
+          "Conducir por un camino de grava",
+          "Conducir después del anochecer",
+          "Una primera infracción sin antecedentes"
+        ]
+      }
+    },
+    "impaired-driving-017": {
+      "question": "Si su prueba marca 0.08 por ciento o más, o si se niega a la prueba, ¿qué documento de corto plazo recibe?",
+      "answer": "Una licencia temporal de siete días, después de la cual comienza la revocación.",
+      "explanation": "El papel le permite conducir por poco tiempo mientras avanza el proceso de revocación. Cuando terminan los siete días, la revocación entra en vigor.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Una licencia temporal de siete días",
+          "Un permiso temporal de treinta días",
+          "Una licencia provisional de noventa días",
+          "Un permiso de trabajo de quince días"
+        ]
+      }
+    },
+    "impaired-driving-018": {
+      "question": "¿Cuál es la revocación mínima de licencia por una primera infracción de DWI en Minnesota?",
+      "answer": "90 días, que se reducen a 30 días si el conductor se declara culpable de la DWI de forma temprana.",
+      "explanation": "Una primera infracción conlleva al menos una revocación de 90 días. Declararse culpable de la DWI reduce el período de revocación a 30 días.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "90 días, o 30 días con una declaración temprana de culpabilidad",
+          "30 días, o 15 días con una declaración temprana de culpabilidad",
+          "Un año, o 90 días con una declaración temprana de culpabilidad",
+          "180 días, o 90 días con una declaración temprana de culpabilidad"
+        ]
+      }
+    },
+    "impaired-driving-019": {
+      "question": "¿Cuándo se puede emitir un permiso de trabajo después de una primera revocación por DWI?",
+      "answer": "Solo después de que hayan pasado los primeros 15 días de la revocación y se cumplan las condiciones de restablecimiento.",
+      "explanation": "Un infractor primerizo debe esperar los primeros 15 días de la revocación y cumplir las condiciones de restablecimiento antes de que se pueda emitir un permiso de trabajo.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un conductor que infringe por primera vez debe esperar 15 días de revocación antes de poder obtener un permiso de trabajo."
+      }
+    },
+    "impaired-driving-020": {
+      "question": "¿Puede obtener un permiso de trabajo un infractor primerizo con una BAC de 0.16 por ciento o más?",
+      "answer": "No. Con 0.16 por ciento o más, el permiso de trabajo no está disponible.",
+      "explanation": "Los conductores con 0.16 por ciento o más enfrentan un nivel más alto de sanciones. En su lugar, es posible que deban usar el programa de bloqueo de encendido para recuperar los privilegios de conducir.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un infractor primerizo arrestado con 0.16 por ciento de BAC puede recibir un permiso de trabajo en cuanto comienza la revocación."
+      }
+    },
+    "impaired-driving-021": {
+      "question": "¿Qué tiempo en la cárcel y qué multa puede conllevar una primera infracción de DWI?",
+      "answer": "Una multa de 1,000 dólares, 90 días en la cárcel, o ambos.",
+      "explanation": "Estas son las sanciones penales que acompañan a la revocación de 90 días por una primera infracción. Las sanciones administrativas, como la revocación y las tarifas, se aplican además.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Una multa de 1,000 dólares, 90 días en la cárcel, o ambos",
+          "Una multa de 3,000 dólares, 90 días en la cárcel, o ambos",
+          "Una multa de 1,000 dólares, hasta un año en la cárcel, o ambos",
+          "Una multa de 500 dólares, hasta 30 días en la cárcel, o ambos"
+        ]
+      }
+    },
+    "impaired-driving-022": {
+      "question": "Si una segunda infracción de DWI ocurre dentro de una década de la primera, ¿qué revocación mínima se aplica?",
+      "answer": "Un año.",
+      "explanation": "Una segunda infracción dentro del período de 10 años conlleva al menos una revocación de un año. El estado también puede exigir la inscripción en el bloqueo de encendido e incautará la placa del vehículo.",
+      "quiz": {
+        "type": "mc",
+        "options": ["Un año", "90 días", "Tres años", "Seis meses"]
+      }
+    },
+    "impaired-driving-023": {
+      "question": "¿Qué es lo único que reduce su concentración de alcohol?",
+      "answer": "El tiempo. Su cuerpo elimina aproximadamente una bebida por hora.",
+      "explanation": "El café, el ejercicio y las duchas frías no aceleran la oxidación, que se encarga de la mayor parte de la eliminación del alcohol a través del hígado. Solo esperar permite que la concentración baje.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Esperar, aproximadamente una bebida por hora",
+          "Beber café",
+          "Tomar una ducha fría",
+          "Hacer ejercicio"
+        ]
+      }
+    },
+    "impaired-driving-024": {
+      "question": "¿Una segunda infracción de DWI se mantiene en el mismo rango de multas que una primera?",
+      "answer": "No. Una segunda infracción puede significar un año tras las rejas y una multa de 3,000 dólares, o ambos.",
+      "explanation": "La segunda y la tercera infracción se sancionan con más severidad que la primera. Una segunda condena también puede significar la retención de la placa y un lugar obligatorio en el programa de bloqueo de encendido.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Una segunda condena por DWI conlleva una multa máxima de 1,000 dólares y ninguna pena de cárcel."
+      }
+    },
+    "impaired-driving-025": {
+      "question": "Para una tercera infracción de DWI con dos antecedentes dentro de una década, ¿cuál es la pérdida mínima de licencia?",
+      "answer": "Al menos tres años.",
+      "explanation": "Las infracciones repetidas a lo largo de una década aumentan bruscamente. Una tercera condena también cancela la licencia y exige una evaluación de consumo de sustancias más la inscripción en el bloqueo de encendido.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Al menos tres años",
+          "Al menos un año",
+          "Al menos cuatro años",
+          "Al menos cinco años"
+        ]
+      }
+    },
+    "impaired-driving-026": {
+      "question": "¿Qué extras acompañan a una tercera infracción de DWI además de la pérdida más larga de licencia?",
+      "answer": "Una evaluación de consumo de sustancias y la inscripción obligatoria en el bloqueo de encendido.",
+      "explanation": "Una tercera infracción también cancela la licencia, decomisa el vehículo y retiene la placa. La corte puede ordenar cárcel o fianza máxima con monitoreo electrónico.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Una tercera infracción de DWI exige una evaluación de consumo de sustancias y la inscripción en el programa de bloqueo de encendido."
+      }
+    },
+    "impaired-driving-027": {
+      "question": "¿Qué pasa con el vehículo en una tercera infracción de DWI?",
+      "answer": "Es decomisado y se retiene la placa del vehículo.",
+      "explanation": "El decomiso es exclusivo del nivel de la tercera infracción. Una segunda infracción trae la retención de la placa, pero el decomiso del vehículo se aplica en la tercera.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "El vehículo es decomisado y se retiene la placa",
+          "El vehículo es incautado por 30 días",
+          "El vehículo se devuelve después de una tarifa de 500 dólares",
+          "El vehículo debe llevar un bloqueo de encendido por un año"
+        ]
+      }
+    },
+    "impaired-driving-028": {
+      "question": "¿Con qué BAC un bloqueo de encendido impide que el motor arranque?",
+      "answer": "Una lectura de 0.02 por ciento o más impide que el vehículo arranque.",
+      "explanation": "El dispositivo está conectado al motor de arranque, por lo que el conductor debe soplar en él antes de que el motor pueda encenderse. Una lectura de 0.02 por ciento o más impide que el automóvil arranque.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un bloqueo de encendido todavía permite arrancar el motor mientras la lectura del conductor se mantenga por debajo de 0.08 por ciento."
+      }
+    },
+    "impaired-driving-029": {
+      "question": "¿Cómo afecta típicamente el alcohol la dirección del vehículo de un conductor bajo influencia?",
+      "answer": "El alcohol hace que los conductores giren de más, por lo que el automóvil se bambolea y se desvía fuera de la carretera.",
+      "explanation": "Los errores de dirección están entre las señales observables que busca un oficial. El alcohol también retrasa los reflejos, reduce la visión periférica y afecta la coordinación.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Girar de más, lo que causa bamboleo y desvíos fuera de la carretera",
+          "Dirigir demasiado despacio, causando solo giros amplios",
+          "Mantener el volante perfectamente firme",
+          "Frenar demasiado temprano antes de las curvas"
+        ]
+      }
+    },
+    "impaired-driving-030": {
+      "question": "¿Puede un infractor primerizo con 0.16 por ciento usar el programa de bloqueo de encendido para recuperar los privilegios de conducir?",
+      "answer": "Sí. La inscripción es una opción para los infractores primerizos en ese nivel.",
+      "explanation": "Los conductores con 0.16 por ciento o más enfrentan consecuencias más duras, y la inscripción en el programa de bloqueo de encendido es la opción disponible para recuperar los privilegios de conducir.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un infractor primerizo con 0.16 por ciento de BAC o más puede recuperar los privilegios de conducir inscribiéndose en el bloqueo de encendido."
+      }
+    },
+    "impaired-driving-031": {
+      "question": "¿Cuánto tiempo debe permanecer en el programa de bloqueo de encendido un conductor cuya licencia fue cancelada por ser contraria a la seguridad pública?",
+      "answer": "Entre tres y seis años antes de que se recuperen los privilegios completos.",
+      "explanation": "Este grupo debe completar un período de bloqueo más largo que otros infractores. La inscripción es obligatoria, no opcional, antes de que se recuperen los privilegios completos.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "De tres a seis años",
+          "De uno a dos años",
+          "De seis meses a un año",
+          "De siete a diez años"
+        ]
+      }
+    },
+    "impaired-driving-032": {
+      "question": "¿Cuándo se convierte en un cargo por delito grave un cuarto arresto por DWI?",
+      "answer": "Cuando el cuarto arresto ocurre dentro de un período de 10 años.",
+      "explanation": "Un cuarto DWI en diez años, una condena previa por DWI como delito grave o una condena por homicidio vehicular criminal en estado de incapacidad pueden sustentar un cargo por delito grave.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Cuando el cuarto arresto ocurre dentro de un período de 10 años",
+          "Cuando el cuarto arresto ocurre dentro de un período de 5 años",
+          "Solo cuando había un niño en el automóvil",
+          "Solo cuando el conductor se niega a la prueba"
+        ]
+      }
+    },
+    "impaired-driving-033": {
+      "question": "¿Qué tiempo de prisión y qué multa puede conllevar un DWI como delito grave?",
+      "answer": "Hasta siete años tras las rejas, una multa de 14,000 dólares y cinco años de libertad condicional después.",
+      "explanation": "El DWI como delito grave es el nivel más serio. Una cuarta infracción también puede suspender la licencia por un período de cuatro años mientras el conductor completa su rehabilitación.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un DWI como delito grave conlleva un máximo de tres años de prisión y una multa de 7,000 dólares."
+      }
+    },
+    "impaired-driving-034": {
+      "question": "¿Cuál es la consecuencia para la licencia de un cuarto DWI?",
+      "answer": "Una pérdida de licencia de cuatro años, que dura hasta que se cumplan la rehabilitación y las condiciones de restablecimiento.",
+      "explanation": "La pérdida de cuatro años es más larga que el mínimo de tres años para una tercera infracción. Recuperar la licencia depende de completar la rehabilitación y las condiciones de restablecimiento.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Cuatro años, más requisitos de rehabilitación y restablecimiento",
+          "Tres años, más una evaluación de consumo de sustancias",
+          "Un año, más la inscripción en el bloqueo de encendido",
+          "Pérdida permanente de la licencia"
+        ]
+      }
+    },
+    "impaired-driving-035": {
+      "question": "¿Cuál es la sanción de licencia por una primera condena por beber y conducir siendo menor de 21 años?",
+      "answer": "Una suspensión de 30 días.",
+      "explanation": "Minnesota fija en 21 años la edad legal para beber y prohíbe cualquier cantidad detectable de alcohol para los conductores menores de esa edad. La suspensión se alarga por una condena repetida.",
+      "quiz": {
+        "type": "mc",
+        "options": ["30 días", "90 días", "180 días", "Un año"]
+      }
+    },
+    "impaired-driving-036": {
+      "question": "¿Cuánto dura la suspensión por una segunda condena de alcohol siendo menor de 21 años?",
+      "answer": "180 días.",
+      "explanation": "Una primera condena siendo menor de 21 años significa 30 días sin privilegios de conducir. Una segunda eleva la suspensión a seis meses.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Una segunda condena por conducir siendo menor de 21 años con cualquier alcohol en el sistema conlleva una suspensión de 180 días."
+      }
+    },
+    "impaired-driving-037": {
+      "question": "¿Cuál es la pérdida mínima de licencia comercial por una primera infracción con 0.04 por ciento de BAC o más en un vehículo comercial?",
+      "answer": "Al menos un año.",
+      "explanation": "Un conductor comercial pierde la licencia comercial por al menos un año por una primera infracción de alcohol, incluido conducir cualquier vehículo con 0.08 por ciento o más o negarse a una prueba.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Al menos un año",
+          "Al menos 90 días",
+          "Al menos tres años",
+          "Al menos seis meses"
+        ]
+      }
+    },
+    "impaired-driving-038": {
+      "question": "¿Afecta su licencia comercial una negativa a la prueba en su automóvil personal?",
+      "answer": "Sí. Una negativa en cualquier vehículo, incluso en su propio automóvil, le cuesta la licencia comercial por al menos un año.",
+      "explanation": "Las reglas de la licencia comercial siguen al conductor, no solo al camión. Negarse a una prueba química al conducir cualquier vehículo de motor es una causa de inhabilitación por primera infracción.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un conductor comercial que se niega a una prueba de aliento mientras conduce un automóvil personal conserva la licencia comercial."
+      }
+    },
+    "impaired-driving-039": {
+      "question": "¿Cuál es la pérdida mínima de licencia comercial por una infracción de alcohol en un vehículo señalizado para materiales peligrosos?",
+      "answer": "Al menos tres años.",
+      "explanation": "Los conductores de materiales peligrosos enfrentan una inhabilitación más larga que la primera infracción estándar de un año. Una segunda infracción de este tipo significa la pérdida permanente de la licencia comercial.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Al menos tres años",
+          "Al menos un año",
+          "Al menos dos años",
+          "Al menos cinco años"
+        ]
+      }
+    },
+    "impaired-driving-040": {
+      "question": "¿Qué ocurre en una segunda infracción en un vehículo comercial señalizado para materiales peligrosos?",
+      "answer": "La licencia comercial se pierde de forma permanente.",
+      "explanation": "Una primera infracción en un vehículo señalizado para materiales peligrosos cuesta tres años o más. Una segunda termina la licencia comercial para siempre.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Una segunda infracción de alcohol en un vehículo comercial con materiales peligrosos significa la pérdida permanente de la licencia comercial."
+      }
+    },
+    "impaired-driving-041": {
+      "question": "En los accidentes relacionados con el alcohol en Minnesota, ¿qué persona muere con mayor frecuencia?",
+      "answer": "El conductor bajo influencia.",
+      "explanation": "Los accidentes por conducir bajo influencia cobran unas 240 vidas al año en Minnesota. Los hombres jóvenes son el grupo más propenso a asumir este riesgo mortal.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "El conductor bajo influencia",
+          "Los pasajeros del otro vehículo",
+          "Los peatones en el acotamiento",
+          "Los ciclistas en la intersección"
+        ]
+      }
+    },
+    "impaired-driving-042": {
+      "question": "¿Qué dice la ley de Minnesota sobre conducir después de consumir cannabis?",
+      "answer": "Es ilegal conducir en estado de incapacidad por cannabis, productos de cáñamo o THC.",
+      "explanation": "La ley de DWI abarca el cannabis, los comestibles de cáñamo y los productos derivados del cáñamo, además de los cannabinoides derivados artificialmente y el THC. La incapacidad por cualquiera de ellos es una infracción.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Es ilegal conducir en estado de incapacidad por cannabis o productos de cáñamo",
+          "Es legal siempre que el conductor se mantenga por debajo de 0.08",
+          "Es legal si el producto vino de una tienda con licencia",
+          "Es ilegal solo para los conductores menores de 21"
+        ]
+      }
+    },
+    "impaired-driving-043": {
+      "question": "¿Puede consumir un producto de cannabis dentro de un automóvil estacionado en una calle pública?",
+      "answer": "No. Consumir cannabis dentro de un vehículo mientras está estacionado en una calle pública es ilegal.",
+      "explanation": "La prohibición abarca el cannabis, los productos de cannabis, los comestibles de cáñamo de baja potencia y los artículos derivados del cáñamo usados en un vehículo mientras está detenido en una carretera.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un conductor puede consumir legalmente un producto de cannabis dentro de un vehículo estacionado junto a una calle pública."
+      }
+    },
+    "impaired-driving-044": {
+      "question": "¿Dónde debe guardarse un paquete de cannabis abierto mientras usted conduce?",
+      "answer": "En la cajuela, o en un lugar del automóvil que los pasajeros y el conductor no usan normalmente.",
+      "explanation": "Un paquete de cannabis abierto o parcialmente usado no puede estar al alcance en el área de pasajeros. La guantera y el compartimiento de utilidades están específicamente prohibidos.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "En la cajuela o en un área que las personas normalmente no ocupan",
+          "En la guantera",
+          "En el compartimiento central de utilidades",
+          "En el asiento del pasajero al alcance"
+        ]
+      }
+    },
+    "impaired-driving-045": {
+      "question": "¿Es legal que un pasajero beba de una lata de cerveza abierta en una carretera pública?",
+      "answer": "No. Ni el conductor ni ningún pasajero pueden beber de un recipiente abierto mientras el vehículo está en una carretera pública.",
+      "explanation": "La regla de recipiente abierto hace ilegal que el conductor beba o permita que un pasajero beba de un recipiente abierto que contenga alcohol mientras el automóvil está en una carretera pública.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un pasajero puede beber legalmente de un recipiente abierto con alcohol mientras el automóvil está en una carretera pública."
+      }
+    }
+  }
+}
