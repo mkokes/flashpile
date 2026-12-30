@@ -22,7 +22,7 @@
         "timedMinutes": 20
       },
       "live": true,
-      "cardCount": 258,
+      "cardCount": 280,
       "topics": [
         {
           "id": "signs",
@@ -34,7 +34,7 @@
           "id": "licensing",
           "name": "Licensing, permits & the tests",
           "pages": "1–21",
-          "cards": 28
+          "cards": 50
         },
         {
           "id": "speed-lanes-intersections",
