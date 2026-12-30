@@ -18,13 +18,13 @@
       "file": "mn-class-d.json",
       "quiz": { "questionCount": 40, "passPercent": 80, "timedMinutes": 20 },
       "live": true,
-      "cardCount": 30,
+      "cardCount": 72,
       "topics": [
         {
           "id": "signs",
           "name": "Signs, signals & pavement markings",
           "pages": "56–71",
-          "cards": 6
+          "cards": 48
         },
         {
           "id": "licensing",
