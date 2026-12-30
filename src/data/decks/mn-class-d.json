@@ -9860,6 +9860,262 @@
         ],
         "correct": 0
       }
+    },
+    {
+      "id": "vehicle-equipment-014",
+      "topic": "vehicle-equipment",
+      "kind": "recall",
+      "question": "Which vehicles may be equipped with flashing lights?",
+      "answer": "Authorized emergency vehicles, school buses, tow trucks, service vehicles, farm equipment and road maintenance crews.",
+      "explanation": "That list runs longer than the one for blue lights, yet ordinary passenger cars are still left out of it.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 23
+      },
+      "tags": ["lights", "restricted-lights"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Authorized emergency vehicles, school buses, tow trucks, service vehicles, farm equipment and road maintenance crews",
+          "Passenger cars with a written permit",
+          "Bicycles and mopeds used for deliveries",
+          "Any vehicle that travels a highway after dark"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "vehicle-equipment-015",
+      "topic": "vehicle-equipment",
+      "kind": "recall",
+      "question": "Who may use strobe lamps on a vehicle?",
+      "answer": "Rural mail carriers, school buses and equipment used for snow removal.",
+      "explanation": "Strobe lamps are limited to those three uses. Snowplows and road maintenance equipment appear on other light lists, but that is for blue lights.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 23
+      },
+      "tags": ["lights", "restricted-lights"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Rural mail carriers, school buses and equipment used for snow removal",
+          "Authorized emergency vehicles only",
+          "Tow trucks and service vehicles",
+          "Any vehicle that stops often on a highway"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "vehicle-equipment-016",
+      "topic": "vehicle-equipment",
+      "kind": "recall",
+      "question": "Why does every motor vehicle need a muffler?",
+      "answer": "To keep exhaust noise from becoming sudden or prolonged and loud.",
+      "explanation": "Sharp popping or crackling is the sound the muffler rule targets. The exhaust system also needs regular checks for carbon monoxide leaks into the cabin.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 23
+      },
+      "tags": ["muffler", "exhaust"],
+      "quiz": {
+        "type": "tf",
+        "statement": "A muffler is required to keep exhaust noise from being suddenly or continuously loud.",
+        "answer": true
+      }
+    },
+    {
+      "id": "vehicle-equipment-017",
+      "topic": "vehicle-equipment",
+      "kind": "recall",
+      "question": "What extra mirror must a pickup truck carry?",
+      "answer": "An additional side mirror.",
+      "explanation": "Cargo in the bed can block the view out the rear window, so pickups need a side mirror as well. Rental moving trucks and other vehicles with no view through the back need one too.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 23
+      },
+      "tags": ["mirrors", "pickup-trucks"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "An additional side mirror",
+          "A mirror mounted on the tailgate",
+          "A second rearview mirror on the passenger visor",
+          "None, if the rear window stays clear"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "vehicle-equipment-018",
+      "topic": "vehicle-equipment",
+      "kind": "recall",
+      "question": "What are fenders or wheel guards on a passenger vehicle supposed to prevent?",
+      "answer": "Spray, grit and other debris the tires could fling up.",
+      "explanation": "The guards sit over the wheels so spray and debris from the tread do not reach the vehicles or people behind you.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 24
+      },
+      "tags": ["fenders", "equipment"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Water, dirt and debris thrown up by the tires",
+          "The wheels from turning on gravel",
+          "Sun glare from the windshield",
+          "Exhaust from reaching the cabin"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "vehicle-equipment-019",
+      "topic": "vehicle-equipment",
+      "kind": "recall",
+      "question": "When is the right time to check your tire pressure?",
+      "answer": "Before you set out, or three or more hours after a drive.",
+      "explanation": "Tires heat up on the road and read higher while warm. A cold reading is the one you can compare against the recommended pressure.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 24
+      },
+      "tags": ["tires", "inflation"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Before you set out, or three or more hours after a drive",
+          "Right after a long trip while the tires are warm",
+          "Only when a tire looks low",
+          "Once a season, immediately after driving"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "vehicle-equipment-020",
+      "topic": "vehicle-equipment",
+      "kind": "recall",
+      "question": "Which pressure number should you match when filling your tires?",
+      "answer": "The one on the sticker inside the driver's door or in the owner's manual, not the one on the tire sidewall.",
+      "explanation": "The sidewall figure is a limit for the tire itself, not the setting for your vehicle. The door sticker or owner's manual gives the recommended pressure.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 24
+      },
+      "tags": ["tires", "inflation"],
+      "quiz": {
+        "type": "tf",
+        "statement": "The pressure printed on the tire sidewall is the number to inflate to.",
+        "answer": false
+      }
+    },
+    {
+      "id": "vehicle-equipment-021",
+      "topic": "vehicle-equipment",
+      "kind": "recall",
+      "question": "A tire is illegal when its tread is thinner than what depth?",
+      "answer": "One-sixteenth of an inch.",
+      "explanation": "The penny test shows where you stand: set Lincoln's head in the lowest groove, and if any part of his head stays visible, the tire has worn too far. Grip in bad conditions drops sharply past that point.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 24
+      },
+      "tags": ["tires", "tread"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "One-sixteenth of an inch",
+          "One-eighth of an inch",
+          "Three-sixteenths of an inch",
+          "One-quarter of an inch"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "vehicle-equipment-022",
+      "topic": "vehicle-equipment",
+      "kind": "recall",
+      "question": "Where may tint that transmits under 50 percent of light or reflects over 20 percent be used?",
+      "answer": "Only the pickup's rear window, or the back and side glass of a van, limousine or funeral home vehicle.",
+      "explanation": "Tint applied after August 1, 1985 has to show its transmitted and reflected percentages. Tint outside those limits is confined to those windows and vehicles.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 24
+      },
+      "tags": ["window-tint", "windows"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Only the pickup's rear window, or the back and side glass of a van, limousine or funeral home vehicle",
+          "Any side or rear window on a passenger car",
+          "The windshield of any vehicle, if the tint is labeled",
+          "The rear window of any car, truck or SUV"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "vehicle-equipment-023",
+      "topic": "vehicle-equipment",
+      "kind": "recall",
+      "question": "What are a glass windshield's wipers and defrosters for?",
+      "answer": "Keeping the glass clear of rain, snow, steam and frost.",
+      "explanation": "Wipers must work on any car whose windshield is glass, and defrosters keep it free of steam and frost. The view also has to stay clear of cracks, ice, snow and discoloration.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 24
+      },
+      "tags": ["wipers", "defrosters"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Cars whose windshield is made of glass must have wipers that work.",
+        "answer": true
+      }
+    },
+    {
+      "id": "vehicle-equipment-024",
+      "topic": "vehicle-equipment",
+      "kind": "recall",
+      "question": "Do you need to check the pressure of the spare tire you carry?",
+      "answer": "Yes. Carry a good spare and check its pressure often.",
+      "explanation": "A spare that has sat in the trunk for months can be too low to get you home. Inspecting tires for cuts, cracks, bulges, bald spots and punctures belongs in the same routine.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 24
+      },
+      "tags": ["tires", "spare"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Carrying a spare tire is enough; its pressure does not need checking.",
+        "answer": false
+      }
+    },
+    {
+      "id": "vehicle-equipment-025",
+      "topic": "vehicle-equipment",
+      "kind": "recall",
+      "question": "Which of these is listed as a way to save fuel while you drive?",
+      "answer": "Using cruise control on the highway.",
+      "explanation": "Smooth habits save gas: cruise control, overdrive gears, steady speed and no jack-rabbit starts. A tuned engine, properly inflated tires, the right oil grade and less weight in the car help too.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 25
+      },
+      "tags": ["fuel-economy", "driving-habits"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Using cruise control on the highway",
+          "Letting the engine idle to warm up",
+          "Carrying extra weight in the trunk for traction",
+          "Shifting to a lower gear at highway speed"
+        ],
+        "correct": 0
+      }
     }
   ]
 }

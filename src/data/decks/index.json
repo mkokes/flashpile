@@ -22,7 +22,7 @@
         "timedMinutes": 20
       },
       "live": true,
-      "cardCount": 463,
+      "cardCount": 475,
       "topics": [
         {
           "id": "signs",
@@ -82,7 +82,7 @@
           "id": "vehicle-equipment",
           "name": "Your vehicle: equipment",
           "pages": "22–25",
-          "cards": 13
+          "cards": 25
         }
       ]
     }
