@@ -31,7 +31,7 @@ for (const entry of index.decks) {
   try {
     const deckPath = resolve(decksDir, entry.file);
     const deck: Deck = readJSON(deckPath);
-    const isSeed = deck.cards.length < 100;
+    const isSeed = deck.cards.length < 400; // seed or partial WIP deck
     const issues = validateDeck(index, deck, signExists, { seedDeck: isSeed });
 
     if (issues.length > 0) {

@@ -13,38 +13,47 @@
       "id": "mn-class-d",
       "title": "Minnesota Class D knowledge test",
       "shortTitle": "Minnesota Class D",
-      "subject": "Driver's license — Minnesota",
+      "subject": "Driver's license \u2014 Minnesota",
       "manualId": "mn-drivers-manual",
       "file": "mn-class-d.json",
-      "quiz": { "questionCount": 40, "passPercent": 80, "timedMinutes": 20 },
+      "quiz": {
+        "questionCount": 40,
+        "passPercent": 80,
+        "timedMinutes": 20
+      },
       "live": true,
-      "cardCount": 72,
+      "cardCount": 109,
       "topics": [
         {
           "id": "signs",
           "name": "Signs, signals & pavement markings",
-          "pages": "56–71",
-          "cards": 48
+          "pages": "56\u201371",
+          "cards": 85
         },
         {
           "id": "licensing",
           "name": "Licensing, permits & the tests",
-          "pages": "1–21",
+          "pages": "1\u201321",
           "cards": 6
         },
         {
           "id": "speed-lanes-intersections",
           "name": "Speed limits, lanes & intersections",
-          "pages": "26–34",
+          "pages": "26\u201334",
           "cards": 6
         },
         {
           "id": "school-bus-emergency-pedestrians",
           "name": "School buses, emergency vehicles, pedestrians",
-          "pages": "41–48",
+          "pages": "41\u201348",
           "cards": 6
         },
-        { "id": "impaired-driving", "name": "Impaired driving & DWI", "pages": "91–96", "cards": 6 }
+        {
+          "id": "impaired-driving",
+          "name": "Impaired driving & DWI",
+          "pages": "91\u201396",
+          "cards": 6
+        }
       ]
     }
   ]

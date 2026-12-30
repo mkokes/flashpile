@@ -796,34 +796,6 @@
       }
     },
     {
-      "id": "signs-013",
-      "topic": "signs",
-      "kind": "sign",
-      "question": "You see a yellow pennant-shaped sign on the left side of a two-lane highway. What does it warn of?",
-      "answer": "The start of a no-passing zone.",
-      "explanation": "The yellow pennant-shaped Do Not Pass sign marks where a no-passing zone begins. It is placed on the left side of the road so it is visible to drivers who might attempt to pass. When you see it, stay in your lane.",
-      "cite": {
-        "edition": "2026-06",
-        "page": 57
-      },
-      "tags": ["no-passing-zone", "regulatory"],
-      "quiz": {
-        "type": "mc",
-        "options": [
-          "You are entering a no-passing zone",
-          "The road narrows ahead",
-          "You must merge left",
-          "School zone begins ahead"
-        ],
-        "correct": 0
-      },
-      "sign": {
-        "file": "do-not-pass.svg",
-        "alt": "Yellow pennant-shaped sign with black text: NO PASSING ZONE",
-        "name": "Do Not Pass"
-      }
-    },
-    {
       "id": "signs-014",
       "topic": "signs",
       "kind": "sign",
@@ -903,7 +875,7 @@
       },
       "sign": {
         "file": "no-turn-on-red.svg",
-        "alt": "Red circular sign with white text: NO TURN ON RED",
+        "alt": "White rectangular sign with black text: NO TURN ON RED, and a red circle with the letter R",
         "name": "No Turn on Red"
       }
     },
@@ -1183,7 +1155,7 @@
       },
       "sign": {
         "file": "side-road.svg",
-        "alt": "Yellow diamond-shaped sign with a black T shape",
+        "alt": "Yellow diamond-shaped sign with a vertical road and a side road joining from the right",
         "name": "Side Road"
       }
     },
@@ -1211,7 +1183,7 @@
       },
       "sign": {
         "file": "t-intersection.svg",
-        "alt": "Yellow diamond-shaped sign with a black T intersection symbol",
+        "alt": "Yellow diamond-shaped sign with a vertical stem ending at a horizontal bar (T shape)",
         "name": "T-Intersection Ahead"
       }
     },
@@ -1353,34 +1325,6 @@
         "file": "divided-highway-ends.svg",
         "alt": "Yellow diamond-shaped sign with two arrows converging",
         "name": "Divided Highway Ends"
-      }
-    },
-    {
-      "id": "signs-033",
-      "topic": "signs",
-      "kind": "sign",
-      "question": "A yellow diamond sign shows a traffic light with red, yellow, and green lenses. What does it warn of?",
-      "answer": "There is a traffic signal at the next intersection. Be prepared to stop.",
-      "explanation": "The traffic signal ahead sign warns that you are approaching an intersection controlled by a traffic light. Be prepared to stop if the light is red or about to change. This sign is often used where a signal may be unexpected.",
-      "cite": {
-        "edition": "2026-06",
-        "page": 62
-      },
-      "tags": ["traffic-signal", "warning"],
-      "quiz": {
-        "type": "mc",
-        "options": [
-          "A traffic light controls the next intersection",
-          "You must stop at the next intersection",
-          "The traffic light is out of order",
-          "A pedestrian crossing signal is ahead"
-        ],
-        "correct": 0
-      },
-      "sign": {
-        "file": "traffic-signal-ahead.svg",
-        "alt": "Yellow diamond-shaped sign with a black traffic signal symbol",
-        "name": "Traffic Signal Ahead"
       }
     },
     {
@@ -1776,31 +1720,848 @@
       }
     },
     {
-      "id": "signs-048",
+      "id": "signs-049",
       "topic": "signs",
-      "kind": "sign",
-      "question": "You see a yellow diamond sign with a walking figure and crosswalk lines. What should you expect?",
-      "answer": "Pedestrians cross the road here. Slow down and be ready to yield.",
-      "explanation": "This yield-to-pedestrians sign marks a designated crossing area. Minnesota law requires drivers to stop and yield to pedestrians at every crosswalk, whether marked with paint or unmarked at an intersection.",
+      "kind": "recall",
+      "question": "What do red signs on the road generally tell you?",
+      "answer": "Red signs prohibit a movement or command you to stop.",
+      "explanation": "Red is used for regulatory signs that require immediate action: STOP, YIELD, DO NOT ENTER, WRONG WAY. A red circle with a slash means the action shown is forbidden.",
       "cite": {
         "edition": "2026-06",
-        "page": 60
+        "page": 56
       },
-      "tags": ["pedestrian", "yield"],
+      "tags": ["red", "color", "regulatory"],
       "quiz": {
         "type": "mc",
         "options": [
-          "Yield to pedestrians crossing at this location",
-          "Pedestrians must yield to vehicles here",
-          "This is a school crossing only during school hours",
-          "Only pedestrians with a walk signal may cross"
+          "Prohibit an action or command you to stop",
+          "Warn of a hazard ahead",
+          "Provide directions to services",
+          "Mark a construction zone"
         ],
         "correct": 0
+      }
+    },
+    {
+      "id": "signs-050",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What do yellow or yellow-green signs indicate?",
+      "answer": "A general warning about road conditions, hazards, or school and pedestrian areas.",
+      "explanation": "Yellow is used for permanent warning signs like curves and intersections. Yellow-green is a higher-visibility fluorescent version for pedestrian, bicycle, and school zone warnings.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 56
       },
-      "sign": {
-        "file": "yield-to-pedestrians.svg",
-        "alt": "Yellow diamond-shaped sign with a walking figure and crosswalk lines",
-        "name": "Yield to Pedestrians"
+      "tags": ["yellow", "color", "warning"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Yellow-green fluorescent signs are used for school zone and pedestrian crossing warnings.",
+        "answer": true
+      }
+    },
+    {
+      "id": "signs-051",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What should you expect when you see an orange sign?",
+      "answer": "Construction or work zone ahead. Slow down and watch for workers and equipment.",
+      "explanation": "Orange signs with black letters are used exclusively in construction and maintenance work zones. The fine for speeding in a work zone with workers present is 300 dollars.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 56
+      },
+      "tags": ["orange", "color", "construction"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Construction or work zone ahead",
+          "A detour route for trucks",
+          "A recreational area ahead",
+          "A road closed to all traffic"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "signs-052",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What does a green sign tell you about?",
+      "answer": "Guidance and information, including exit distances, city names, street names, and bicycle routes.",
+      "explanation": "Green signs provide directional guidance. They show distances to cities, mark interstate interchanges, and indicate street or route names. Green is never used for warnings or prohibitions.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 56
+      },
+      "tags": ["green", "color", "guide"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Green signs provide guidance and information, such as distances to cities and exit names.",
+        "answer": true
+      }
+    },
+    {
+      "id": "signs-053",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What kind of information do blue signs provide?",
+      "answer": "Motorist services such as gas, food, lodging, hospitals, and rest areas.",
+      "explanation": "Blue signs direct you to services for travelers. They are informational, not regulatory. Common examples include REST AREA, HOSPITAL, and road and weather information signs.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 65
+      },
+      "tags": ["blue", "color", "services"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Locations of services like gas, food, and hospitals",
+          "Scenic routes and historic sites",
+          "Traffic regulations you must obey",
+          "Construction detours ahead"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "signs-054",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What do brown signs point you toward?",
+      "answer": "Historic, cultural, or recreational sites such as state parks and points of interest.",
+      "explanation": "Brown signs highlight destinations for tourism and recreation. They are informational and appear along highways to guide travelers to landmarks, parks, and historic sites.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 64
+      },
+      "tags": ["brown", "color", "recreation"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Brown signs mark historic sites, state parks, and recreational areas.",
+        "answer": true
+      }
+    },
+    {
+      "id": "signs-055",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What does the eight-sided octagon shape always mean on a road sign?",
+      "answer": "Stop. The octagon is used only for STOP signs.",
+      "explanation": "The octagon is reserved exclusively for the STOP sign. Even if the letters are faded or the sign is viewed from behind, the eight-sided shape tells you to stop.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 56
+      },
+      "tags": ["octagon", "shape", "stop"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "You must come to a complete stop",
+          "You must yield to cross traffic",
+          "A school zone is ahead",
+          "The road ends ahead"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "signs-056",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What does a triangular-shaped sign always indicate?",
+      "answer": "Yield. You must slow down and give the right of way.",
+      "explanation": "The downward-pointing triangle is used only for YIELD signs. Like the octagon for STOP, the triangle shape lets you recognize the sign even from a distance or if the lettering is worn.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 56
+      },
+      "tags": ["triangle", "shape", "yield"],
+      "quiz": {
+        "type": "tf",
+        "statement": "A triangle-shaped road sign always means yield.",
+        "answer": true
+      }
+    },
+    {
+      "id": "signs-057",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What do diamond-shaped signs warn you about?",
+      "answer": "Hazards ahead. Most warning signs are diamond-shaped.",
+      "explanation": "Diamond-shaped signs are used for warning signs such as curve, intersection, and slippery road warnings. They are typically yellow or orange. A diamond is never used for regulatory or guide signs.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 56
+      },
+      "tags": ["diamond", "shape", "warning"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "A hazard or road condition ahead",
+          "A speed limit change",
+          "An upcoming exit number",
+          "A rest area ahead"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "signs-058",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What kind of signs use a rectangular shape?",
+      "answer": "Regulatory, guide, and information signs.",
+      "explanation": "Rectangular signs serve many purposes: speed limits, lane-use instructions, destination distances, and route markers. The shape itself does not indicate one specific meaning, but rectangle signs are never warning signs.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 56
+      },
+      "tags": ["rectangle", "shape"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Rectangular signs can serve as regulatory, guide, or information signs.",
+        "answer": true
+      }
+    },
+    {
+      "id": "signs-059",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What does a pentagon-shaped sign indicate?",
+      "answer": "A school zone or school crossing area ahead.",
+      "explanation": "The pentagon shape is used exclusively for school-related warning signs. It is always accompanied by a school symbol or the word SCHOOL on a yellow or fluorescent yellow-green background.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 56
+      },
+      "tags": ["pentagon", "shape", "school"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "A school zone or school crossing",
+          "A county road marker",
+          "A recreational area",
+          "A pedestrian bridge ahead"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "signs-060",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What kind of crossing does a circular sign warn you about?",
+      "answer": "A railroad crossing. The round shape is used for advance warning of a railroad crossing ahead.",
+      "explanation": "The circular yellow sign with a black X and the letters RR warns you that a railroad crossing is coming up. It is a warning sign, not a regulatory sign. The crossbuck at the crossing itself is X-shaped, not circular.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 56
+      },
+      "tags": ["circle", "shape", "railroad"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "A railroad crossing ahead",
+          "A roundabout ahead",
+          "A traffic circle ahead",
+          "A no-entry zone"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "signs-061",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "How can you tell a regulatory sign apart from other sign types?",
+      "answer": "Regulatory signs are usually white rectangles with black lettering, or red-and-white designs. They state the law.",
+      "explanation": "Regulatory signs like STOP, YIELD, SPEED LIMIT, and DO NOT ENTER tell you what you must or must not do. Disobeying them can result in a citation and fine. They are typically white, black, red, or a combination.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 57
+      },
+      "tags": ["regulatory", "category"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "They are usually white or red and state a legal requirement",
+          "They are always diamond-shaped and yellow",
+          "They have green backgrounds and direct you to exits",
+          "They are orange and warn of construction ahead"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "signs-062",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What is the purpose of warning signs?",
+      "answer": "To alert you to possible hazards ahead so you can slow down or take other precautions.",
+      "explanation": "Warning signs give you time to react. Most are yellow diamond-shaped signs showing a symbol of the hazard, such as a curve, intersection, or pedestrian crossing. They do not create a legal rule themselves, but ignoring one can still be unsafe driving.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 56
+      },
+      "tags": ["warning", "category"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Alert you to hazards ahead",
+          "Tell you the speed limit",
+          "Direct you to the nearest hospital",
+          "Identify state highway routes"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "signs-063",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What colors and shapes are construction and work zone signs?",
+      "answer": "Orange with black letters and symbols, often diamond-shaped or rectangular.",
+      "explanation": "Construction signs are always orange to be distinct from permanent yellow warnings. They warn of lane closures, detours, flaggers, and workers. Always slow down in work zones.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 64
+      },
+      "tags": ["construction", "orange", "category"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Construction and work zone signs are orange with black letters.",
+        "answer": true
+      }
+    },
+    {
+      "id": "signs-064",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What do green guide signs on the highway tell you?",
+      "answer": "Distances to upcoming cities, exit numbers, and the names of intersecting routes.",
+      "explanation": "Guide signs on highways use green backgrounds with white lettering. They are placed in advance of exits and interchanges so you can plan your lane position and prepare to exit safely.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 65
+      },
+      "tags": ["guide", "green", "category"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Distances to cities and exit information",
+          "Speed limits and passing rules",
+          "Road hazards ahead",
+          "Services like gas and food"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "signs-065",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "Where would you typically see a blue sign?",
+      "answer": "Along highways and interstates, directing you to motorist services such as food, fuel, lodging, and hospitals.",
+      "explanation": "Blue service signs are placed on the main highway in advance of exits where those services are available. They use white symbols and lettering on a blue background and are not regulatory.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 65
+      },
+      "tags": ["blue", "services", "category"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Blue signs along highways direct you to motorist services like gas, food, and hospitals.",
+        "answer": true
+      }
+    },
+    {
+      "id": "signs-066",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What must you do at a steady red traffic light?",
+      "answer": "Come to a complete stop at the stop line, crosswalk, or intersection. Wait for the light to turn green.",
+      "explanation": "A steady red light means stop. You may make a right turn on red after stopping if no sign prohibits it and the way is clear. A left turn on red from a one-way street onto another one-way street is also allowed after stopping.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 66
+      },
+      "tags": ["red-light", "signal"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Come to a complete stop and wait for green",
+          "Slow down and proceed with caution",
+          "Stop only if pedestrians are present",
+          "Proceed through if no traffic is visible"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "signs-067",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "How should you treat a flashing red traffic light?",
+      "answer": "Treat it like a stop sign. Come to a complete stop, yield, then proceed when the intersection is clear.",
+      "explanation": "A flashing red light means the same as a STOP sign. Come to a full stop, yield to vehicles and pedestrians who arrived first, and go only when the intersection is clear.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 66
+      },
+      "tags": ["flashing-red", "signal"],
+      "quiz": {
+        "type": "tf",
+        "statement": "A flashing red traffic light means you must stop completely and then proceed when the intersection is clear.",
+        "answer": true
+      }
+    },
+    {
+      "id": "signs-068",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What does a steady yellow traffic light tell you?",
+      "answer": "The signal is about to turn red. Stop if you can do so safely, otherwise proceed through with caution.",
+      "explanation": "A yellow light means caution. The red light follows immediately. Do not speed up to beat the light. If you are already in the intersection waiting to turn left, complete the turn when it is safe.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 66
+      },
+      "tags": ["yellow-light", "signal"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "The light is about to turn red; stop if safe",
+          "Speed up to clear the intersection",
+          "The intersection is closed",
+          "Proceed normally without slowing"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "signs-069",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What does a flashing yellow arrow mean at an intersection?",
+      "answer": "Proceed with caution. Yield to oncoming vehicles and pedestrians already in the intersection.",
+      "explanation": "A flashing yellow arrow means you may turn in the direction of the arrow after yielding. Unlike a green arrow, your turn is not protected. You must wait for a safe gap in oncoming traffic.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 67
+      },
+      "tags": ["flashing-yellow-arrow", "signal"],
+      "quiz": {
+        "type": "tf",
+        "statement": "A flashing yellow arrow means you may turn after yielding to oncoming traffic and pedestrians.",
+        "answer": true
+      }
+    },
+    {
+      "id": "signs-070",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What does a green arrow at a traffic signal mean?",
+      "answer": "You can safely turn in the direction of the arrow. Your turn is protected from conflicting traffic.",
+      "explanation": "A green arrow means oncoming and crossing traffic is stopped. You may turn without yielding, though you should still watch for pedestrians and drivers who may not obey their signal.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 67
+      },
+      "tags": ["green-arrow", "signal"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "You can turn in the arrow's direction with protection",
+          "You must stop and then turn",
+          "You must yield before turning",
+          "The arrow indicates a lane change ahead"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "signs-071",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What should you do when a traffic signal is not functioning?",
+      "answer": "Treat the intersection like an uncontrolled intersection. Yield and proceed with caution.",
+      "explanation": "When traffic signals are dark, all drivers must treat the intersection as uncontrolled. The driver on the left yields to the driver on the right. If the intersection has four-way stop signs as backup, follow those.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 65
+      },
+      "tags": ["dark-signal", "signal"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Treat it as an uncontrolled intersection and yield",
+          "Proceed through at full speed",
+          "Treat it as a four-way stop at all times",
+          "Wait for a police officer to arrive"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "signs-072",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What should a pedestrian do when the Walk signal is visible?",
+      "answer": "Look to see if it is safe to cross, then proceed across the road.",
+      "explanation": "Pedestrians must obey pedestrian signals. The Walk signal means the pedestrian may cross, but they should still check for turning vehicles before entering the roadway. Once in the intersection, a pedestrian may continue to the other side.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 67
+      },
+      "tags": ["walk-signal", "pedestrian"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Look for safety then cross the road",
+          "Run across immediately",
+          "Wait for the next cycle",
+          "Cross only if no vehicles are visible"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "signs-073",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What does a flashing Don't Walk signal mean for pedestrians?",
+      "answer": "Pedestrians should not begin to cross. Those already in the intersection may continue walking to the other side at a normal pace.",
+      "explanation": "A flashing raised hand or Don't Walk signal warns that the light is about to change. Do not start crossing. If you are already crossing, continue to the other side at a normal pace \u2014 do not stop or turn back.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 67
+      },
+      "tags": ["dont-walk", "pedestrian"],
+      "quiz": {
+        "type": "tf",
+        "statement": "When the Don't Walk signal is flashing, pedestrians already in the intersection may continue crossing at a normal pace.",
+        "answer": true
+      }
+    },
+    {
+      "id": "signs-074",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What does a steady Don't Walk signal require of pedestrians?",
+      "answer": "Pedestrians should not attempt to cross. Those already in the intersection should walk to the nearest safe location quickly.",
+      "explanation": "A steady raised hand or Don't Walk signal means do not cross. Pedestrians already crossing must move to the nearest safe location, such as the closest sidewalk or a median refuge, as quickly and safely as possible.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 67
+      },
+      "tags": ["dont-walk-steady", "pedestrian"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Do not cross; move to the nearest safe location if already crossing",
+          "Cross at a normal pace",
+          "Run across before traffic starts moving",
+          "Wait for the next Walk signal and then cross"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "signs-075",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What does a steady downward green arrow above a lane mean?",
+      "answer": "You are allowed to drive in the lane below the green arrow.",
+      "explanation": "Lane-use control signals manage which lanes are open on freeways and at some intersections. A steady green arrow means the lane is open and you may use it normally.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 68
+      },
+      "tags": ["lane-control", "green-arrow"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "You may drive in that lane",
+          "The lane is about to close",
+          "You must exit the lane immediately",
+          "The lane is for buses only"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "signs-076",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What does a steady red X above a lane indicate?",
+      "answer": "You cannot drive in that lane.",
+      "explanation": "A red X means the lane is closed to traffic. You must not occupy it. This signal is often used on freeways to close a lane for construction or during rush hour in the opposite direction.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 68
+      },
+      "tags": ["lane-control", "red-x"],
+      "quiz": {
+        "type": "tf",
+        "statement": "A steady red X above a freeway lane means you must not drive in that lane.",
+        "answer": true
+      }
+    },
+    {
+      "id": "signs-077",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What does a steady yellow X above a lane tell you?",
+      "answer": "Prepare to move safely into another lane because the lane will soon close.",
+      "explanation": "The yellow X warns that the lane is about to be closed. Begin changing lanes as soon as it is safe. A red X will follow, and you must be out of the lane by then.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 68
+      },
+      "tags": ["lane-control", "yellow-x"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Move to another lane; the lane is about to close",
+          "Speed up to clear the lane",
+          "The lane is open for left turns only",
+          "The lane is reserved for high-occupancy vehicles"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "signs-078",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What are ramp meters and what do they do?",
+      "answer": "Signal lights on freeway entrance ramps that control how many vehicles merge onto the highway at a time.",
+      "explanation": "Ramp meters use red, yellow, and green lights like traffic signals. Only one car may proceed each time the light turns green. They help prevent congestion by spacing out vehicles entering the freeway.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 68
+      },
+      "tags": ["ramp-meter"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Lights on entrance ramps that control merging traffic flow",
+          "Speed limit signs on freeway on-ramps",
+          "Cameras that record license plates",
+          "Sensors that weigh commercial vehicles"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "signs-079",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "How many cars may proceed each time a ramp meter light turns green?",
+      "answer": "One car per green light.",
+      "explanation": "When ramp meters are active, you must take turns entering the highway. Only one vehicle proceeds per green. Alternating between lanes is unnecessary since each lane has its own signal.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 68
+      },
+      "tags": ["ramp-meter", "one-car"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Only one car may proceed each time a ramp meter light turns green.",
+        "answer": true
+      }
+    },
+    {
+      "id": "signs-080",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What do yellow center lines separate on a roadway?",
+      "answer": "Traffic moving in opposite directions.",
+      "explanation": "Yellow lines always divide opposing traffic flows. A solid yellow line means no passing. Dashed yellow lines allow passing when safe. Double solid yellow lines prohibit passing from either direction.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 69
+      },
+      "tags": ["yellow-lines", "pavement"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Traffic moving in opposite directions",
+          "Traffic moving in the same direction",
+          "Bicycle lanes from vehicle lanes",
+          "Freeway lanes from exit lanes"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "signs-081",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What do white lines separate on a roadway?",
+      "answer": "Traffic lanes moving in the same direction.",
+      "explanation": "White lines divide lanes traveling the same way. Dashed white lines allow lane changes. Solid white lines discourage lane changes. Double solid white lines mean lane changes are prohibited.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 69
+      },
+      "tags": ["white-lines", "pavement"],
+      "quiz": {
+        "type": "tf",
+        "statement": "White lines separate lanes of traffic traveling in the same direction.",
+        "answer": true
+      }
+    },
+    {
+      "id": "signs-082",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What does a solid white line across your lane at an intersection mark?",
+      "answer": "The stop line. You must stop behind it at a red light or stop sign.",
+      "explanation": "Solid white lines painted across the pavement at intersections mark where you must stop. They are found before crosswalks and traffic signals. Stop with your front bumper behind the line.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 69
+      },
+      "tags": ["stop-line", "pavement"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Where you must stop at a signal or sign",
+          "The beginning of a passing zone",
+          "The edge of a bicycle lane",
+          "A lane that permits parking"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "signs-083",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What do the letters RR and an X painted on the pavement warn about?",
+      "answer": "A railroad crossing ahead. Prepare to stop if a train is coming.",
+      "explanation": "Railroad pavement markings include a large X and the letters RR painted in front of the crossing, along with a stop line. These markings warn drivers that tracks cross the road ahead.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 59
+      },
+      "tags": ["railroad", "pavement"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Pavement markings with an X and the letters RR indicate a railroad crossing ahead.",
+        "answer": true
+      }
+    },
+    {
+      "id": "signs-084",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What does a solid yellow line on your side of the center line mean?",
+      "answer": "You must not pass. Passing is prohibited.",
+      "explanation": "A solid yellow line on your side means no passing. If the opposite side has dashed yellow lines, oncoming traffic may pass when safe, but you cannot. A double solid center line prohibits passing for both directions.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 69
+      },
+      "tags": ["solid-yellow", "pavement", "passing"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "You must not pass from your direction",
+          "You may pass when traffic is clear",
+          "Passing is allowed only for trucks",
+          "The road is one way only"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "signs-085",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What does a center turn lane with parallel solid and dashed yellow lines allow?",
+      "answer": "Vehicles traveling in either direction may use the lane to make left turns.",
+      "explanation": "A center left-turn lane is marked by parallel yellow lines \u2014 solid and dashed \u2014 and sometimes white arrows on the pavement. It is shared by traffic from both directions for left turns only. You must not use it to pass or travel.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 71
+      },
+      "tags": ["center-turn-lane", "pavement"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Both directions use it for left turns only",
+          "Only your direction uses it for left turns",
+          "It is a passing lane for both directions",
+          "It is reserved for emergency vehicles"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "signs-086",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "When a law enforcement officer is directing traffic, which instruction should you follow?",
+      "answer": "The officer's hand signals, even if they differ from traffic lights, signs, or pavement markings.",
+      "explanation": "When an officer is present directing traffic, you must obey their hand signals over any other traffic control device. An officer signaling you to stop typically holds up one hand with the palm facing your vehicle.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 71
+      },
+      "tags": ["traffic-officer", "hand-signals"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "The officer's hand signals",
+          "The traffic lights at the intersection",
+          "The posted speed limit sign",
+          "The pavement markings on the road"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "signs-087",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "How does a traffic officer typically signal drivers to stop?",
+      "answer": "By holding up one hand with the palm facing the vehicle and giving a long blast on a whistle.",
+      "explanation": "Officers use standardized hand and whistle signals. To stop traffic, they hold up one hand palm-out with a long whistle blast. To start traffic moving, they motion with their hand and give short whistle blasts.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 71
+      },
+      "tags": ["traffic-officer", "stop-signal"],
+      "quiz": {
+        "type": "tf",
+        "statement": "A traffic officer signals drivers to stop by holding up one hand with the palm facing the vehicle.",
+        "answer": true
+      }
+    },
+    {
+      "id": "signs-088",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What is the difference between a broken yellow line and a solid yellow line?",
+      "answer": "A broken yellow line allows passing; a solid yellow line prohibits passing.",
+      "explanation": "Yellow lines separate opposing traffic. Dashes mean you may pass when safe. A solid line on your side means you cannot pass. The marking always applies to the lane on its side.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 69
+      },
+      "tags": ["broken-yellow", "solid-yellow", "passing"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Broken allows passing; solid prohibits passing",
+          "Solid allows passing; broken prohibits passing",
+          "Both allow passing at different times",
+          "Neither has any passing meaning"
+        ],
+        "correct": 0
       }
     }
   ]
