@@ -32,6 +32,7 @@ import { applyDontKnow, applyKnow, defaultProgress } from "../kernel/progress.ts
 import type { Card } from "../data/types.ts";
 import { shuffleQuizItem } from "../data/quizItem.ts";
 import { useI18n } from "../i18n/I18nProvider.tsx";
+import type { Locale } from "../i18n/locales.ts";
 import { localizedTopic } from "../i18n/helpers.ts";
 
 type Phase = "setup" | "running" | "feedback" | "results";
@@ -116,6 +117,9 @@ export function Quiz({ deckId }: { deckId: string }) {
   const [sessionId, setSessionId] = useState("");
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
 
+  // DEF-2: pin quiz locale at start so all in-flight content stays consistent
+  const [quizLocale, setQuizLocale] = useState<Locale | null>(null);
+
   const deck = useMemo(() => {
     try {
       return loadDeckLocale(deckId, locale);
@@ -123,6 +127,17 @@ export function Quiz({ deckId }: { deckId: string }) {
       return null;
     }
   }, [deckId, locale]);
+
+  // Quiz-content deck — pinned to the locale that was active when the quiz started
+  const quizDeck = useMemo(() => {
+    if (!quizLocale) return null;
+    try {
+      return loadDeckLocale(deckId, quizLocale);
+    } catch {
+      return null;
+    }
+  }, [deckId, quizLocale]);
+
   const entry = DECK_INDEX.decks.find((d) => d.id === deckId);
   const cfg: QuizConfig = entry?.quiz ?? { questionCount: 40, passPercent: 80, timedMinutes: 20 };
 
@@ -133,7 +148,18 @@ export function Quiz({ deckId }: { deckId: string }) {
     return m;
   }, [deck]);
 
-  const poolSize = deck?.cards.filter((c) => c.quiz !== null).length ?? 0;
+  const quizCardMap = useMemo(() => {
+    const m = new Map<string, Card>();
+    if (!quizDeck) return m;
+    for (const c of quizDeck.cards) m.set(c.id, c);
+    return m;
+  }, [quizDeck]);
+
+  // Active deck / cardMap: use quiz-pinned versions when a quiz is in progress
+  const activeDeck = quizDeck ?? deck;
+  const activeCardMap = quizDeck ? quizCardMap : cardMap;
+
+  const poolSize = activeDeck?.cards.filter((c) => c.quiz !== null).length ?? 0;
   const drawCount = Math.min(cfg.questionCount, poolSize);
   const passThreshold = Math.ceil((cfg.passPercent / 100) * drawCount);
 
@@ -169,7 +195,7 @@ export function Quiz({ deckId }: { deckId: string }) {
 
     for (let i = cursor; i < drawn.length; i++) {
       const item = drawn[i]!;
-      const card = cardMap.get(item.cardId);
+      const card = activeCardMap.get(item.cardId);
       if (answers.some((a) => a.cardId === item.cardId)) continue; // already answered
       remainingAnswers.push({
         cardId: item.cardId,
@@ -220,7 +246,7 @@ export function Quiz({ deckId }: { deckId: string }) {
     cursor,
     answers,
     progress,
-    cardMap,
+    activeCardMap,
     storage,
     deckId,
     timerState,
@@ -237,7 +263,7 @@ export function Quiz({ deckId }: { deckId: string }) {
   }, [timeExpired, phase, handleTimeExpired]);
 
   const startQuiz = useCallback(() => {
-    if (!deck) return;
+    if (!activeDeck) return;
     const storedProgress = loadProgress(storage, deckId);
     setProgress(storedProgress);
     // M1: load/mint a session id so quiz-correct answers bump sessionCount
@@ -247,9 +273,11 @@ export function Quiz({ deckId }: { deckId: string }) {
     const sid = newSess || !meta.sessionId ? newSessionId() : meta.sessionId;
     setSessionId(sid);
     saveMeta(storage, deckId, { ...meta, sessionId: sid, lastSessionAt: now });
+    // DEF-2: pin the quiz locale so all in-flight content stays consistent
+    setQuizLocale(locale);
     const seed = Date.now();
     const rng = mulberry32(seed);
-    const items = drawQuiz(deck.cards, storedProgress, cfg, rng);
+    const items = drawQuiz(activeDeck.cards, storedProgress, cfg, rng);
     // FP-9-05: shuffle MC item options so correct answer is not always A.
     const shuffled = items.map((d, i) =>
       d.item.type === "mc"
@@ -268,13 +296,13 @@ export function Quiz({ deckId }: { deckId: string }) {
       totalSeconds: cfg.timedMinutes * 60,
     });
     setPhase("running");
-  }, [deck, storage, deckId, cfg, timerMode]);
+  }, [activeDeck, storage, deckId, cfg, timerMode, locale]);
 
   const handleSubmit = useCallback(
     (selection: number | boolean) => {
       if (!drawn[cursor]) return;
       const item = drawn[cursor]!;
-      const card = cardMap.get(item.cardId);
+      const card = activeCardMap.get(item.cardId);
       const spec = item.item;
       let isCorrect = false;
       if (spec.type === "mc") {
@@ -308,7 +336,7 @@ export function Quiz({ deckId }: { deckId: string }) {
       setAnswers((a) => [...a, record]);
       setPhase("feedback");
     },
-    [drawn, cursor, cardMap, progress, storage, deckId, sessionId],
+    [drawn, cursor, activeCardMap, progress, storage, deckId, sessionId],
   );
 
   const advance = useCallback(() => {
@@ -348,7 +376,7 @@ export function Quiz({ deckId }: { deckId: string }) {
 
   // Derived values needed by the M5 keyboard handler
   const item = drawn[cursor];
-  const currentCard = item ? cardMap.get(item.cardId) : null;
+  const currentCard = item ? activeCardMap.get(item.cardId) : null;
   const spec = item?.item;
 
   // M5: keyboard handler for 1-4 (select option) and Enter (submit)
@@ -383,7 +411,29 @@ export function Quiz({ deckId }: { deckId: string }) {
     return () => clearTimeout(timer);
   }, [phase, cursor]);
 
-  if (!deck) {
+  // ---- Derived values (must be above every early return so hook count is stable — DEF-1) ----
+  const rawAnswers: Answer[] = useMemo(
+    () => answers.map((a) => ({ cardId: a.cardId, selected: a.selected })),
+    [answers],
+  );
+  const quizScore = useMemo(
+    () => scoreQuiz(rawAnswers, drawn, cfg.passPercent),
+    [rawAnswers, drawn, cfg.passPercent],
+  );
+  const topicNames = useMemo(() => {
+    const l = quizLocale ?? locale;
+    return new Map((entry?.topics ?? []).map((tp) => [tp.id, localizedTopic(entry!, tp.id, l)]));
+  }, [entry, locale, quizLocale]);
+  const perTopic = useMemo(
+    () => perTopicBreakdown(rawAnswers, drawn, topicNames),
+    [rawAnswers, drawn, topicNames],
+  );
+  const missedIds = useMemo(
+    () => answers.filter((a) => !a.isCorrect).map((a) => a.cardId),
+    [answers],
+  );
+
+  if (!activeDeck) {
     return (
       <main className="screen-main">
         <h1>{t("deck.notFound")}</h1>
@@ -673,23 +723,6 @@ export function Quiz({ deckId }: { deckId: string }) {
   }
 
   // ---- RESULTS ----
-  // M6: use kernel scoring — single source of truth
-  const rawAnswers: Answer[] = answers.map((a) => ({ cardId: a.cardId, selected: a.selected }));
-  const quizScore = useMemo(
-    () => scoreQuiz(rawAnswers, drawn, cfg.passPercent),
-    [rawAnswers, drawn, cfg.passPercent],
-  );
-  const topicNames = useMemo(
-    () =>
-      new Map((entry?.topics ?? []).map((tp) => [tp.id, localizedTopic(entry!, tp.id, locale)])),
-    [entry, locale],
-  );
-  const perTopic = useMemo(
-    () => perTopicBreakdown(rawAnswers, drawn, topicNames),
-    [rawAnswers, drawn, topicNames],
-  );
-  const missedIds = answers.filter((a) => !a.isCorrect).map((a) => a.cardId);
-
   if (phase === "results") {
     const pluralSuffix = (n: number) => (n === 1 ? "" : "s");
 
@@ -760,7 +793,7 @@ export function Quiz({ deckId }: { deckId: string }) {
               })}
             </h4>
             {missedIds.map((id) => {
-              const card = cardMap.get(id);
+              const card = activeCardMap.get(id);
               if (!card) return null;
               return (
                 <div key={id} className="quiz-miss-item">
@@ -797,6 +830,7 @@ export function Quiz({ deckId }: { deckId: string }) {
             className="icon-btn"
             style={{ justifyContent: "center" }}
             onClick={() => {
+              setQuizLocale(null);
               setPhase("setup");
               setAnswers([]);
               setDrawn([]);

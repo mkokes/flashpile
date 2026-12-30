@@ -104,7 +104,7 @@ export function DeckHome({ deckId }: { deckId: string }) {
 
       <h1 className="page-title">{deckTitle(entry, locale)}</h1>
       <p className="page-subtitle">
-        {tn("cards.count", entry.cardCount)} &middot; {tn("quiz.questions", entry.topics.length)}
+        {tn("cards.count", entry.cardCount)} &middot; {tn("topics.count", entry.topics.length)}
       </p>
 
       <div style={{ margin: "var(--space-6) 0" }}>

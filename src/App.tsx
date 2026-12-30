@@ -46,21 +46,20 @@ class ErrorBoundary extends Component<{ children: ReactNode; t: TFunc }, { error
 
 function Shell({ children }: { children: ReactNode }) {
   return (
-    <div style={{ minHeight: "100dvh" }}>
+    <div style={{ minHeight: "100dvh", display: "flex", flexDirection: "column" }}>
       <div
         style={{
-          position: "absolute",
-          top: "var(--space-2)",
-          right: "var(--space-2)",
-          zIndex: 10,
           display: "flex",
+          justifyContent: "flex-end",
+          alignItems: "center",
+          padding: "var(--space-2)",
           gap: "var(--space-2)",
         }}
       >
         <LocaleToggle />
         <ThemeToggle />
       </div>
-      {children}
+      <div style={{ flex: 1, display: "flex", flexDirection: "column" }}>{children}</div>
     </div>
   );
 }

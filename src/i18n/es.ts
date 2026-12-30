@@ -182,4 +182,5 @@ export const esPlurals: Record<PluralKey, { one: string; other: string }> = {
     one: "A\u00fan aprendiendo ({n} tarjeta)",
     other: "A\u00fan aprendiendo ({n} tarjetas)",
   },
+  "topics.count": { one: "{n} tema", other: "{n} temas" },
 } satisfies Record<PluralKey, { one: string; other: string }>;

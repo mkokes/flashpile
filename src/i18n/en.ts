@@ -177,6 +177,7 @@ export const enPlurals = {
   "quiz.questions": { one: "{n} question", other: "{n} questions" },
   "quiz.missedCards": { one: "{n} missed card", other: "{n} missed cards" },
   "study.stillLearning": { one: "Still learning ({n} card)", other: "Still learning ({n} cards)" },
+  "topics.count": { one: "{n} topic", other: "{n} topics" },
 } as const;
 
 export type PluralKey = keyof typeof enPlurals;
