@@ -272,7 +272,7 @@
       "topic": "speed-lanes-intersections",
       "kind": "recall",
       "question": "What does Minnesota's basic speed law require of every driver?",
-      "answer": "Drive at a speed that is reasonable for current conditions.",
+      "answer": "Pick a speed that fits the weather, traffic and road surface.",
       "explanation": "The basic speed law means you may not drive faster than is safe for the weather, traffic, road surface, and visibility, even if you are traveling below the posted limit.",
       "cite": {
         "edition": "2026-06",
@@ -282,7 +282,7 @@
       "quiz": {
         "type": "mc",
         "options": [
-          "Drive at a speed reasonable for conditions",
+          "A speed suited to current conditions",
           "Never drive below the posted limit",
           "Always drive at the posted maximum",
           "Drive at least 5 mph below the limit in rain"
@@ -296,7 +296,7 @@
       "kind": "recall",
       "question": "When passing another vehicle on a two-lane highway, how much over the speed limit may you legally drive?",
       "answer": "Up to 10 miles per hour over the posted limit, when lawful to pass.",
-      "explanation": "Minnesota law allows a driver to briefly exceed the speed limit by 10 mph when overtaking and passing another vehicle on a two-lane road, but only where passing is permitted and safe to do so.",
+      "explanation": "Minnesota law lets a driver briefly go 10 mph above the limit to get past another vehicle on a two-lane road, but only where passing is allowed and conditions permit.",
       "cite": {
         "edition": "2026-06",
         "page": 26
@@ -332,7 +332,7 @@
       "kind": "recall",
       "question": "At an intersection with no traffic signs or signals, which driver must yield?",
       "answer": "The driver on the left yields to the driver on the right.",
-      "explanation": "At an uncontrolled intersection where two vehicles arrive at roughly the same time, Minnesota law says the driver on the left side must give the right of way to the driver on the right.",
+      "explanation": "When two vehicles reach an unsignaled intersection at about the same time, the left-hand driver yields to the right-hand one.",
       "cite": {
         "edition": "2026-06",
         "page": 43
@@ -354,8 +354,8 @@
       "topic": "speed-lanes-intersections",
       "kind": "recall",
       "question": "How far away must an approaching vehicle be for a U-turn to be legal?",
-      "answer": "At least 1,000 feet away so the driver can see you.",
-      "explanation": "U-turns are illegal near hill crests and on curves where other drivers cannot see you from 1,000 feet away. This distance ensures approaching traffic has time to react.",
+      "answer": "At least 1,000 feet away, so approaching drivers can spot you.",
+      "explanation": "U-turns are off limits near hilltops and on bends where a driver 1,000 feet off cannot spot you. That gap gives approaching traffic time to react.",
       "cite": {
         "edition": "2026-06",
         "page": 33
@@ -4184,7 +4184,7 @@
       "kind": "recall",
       "question": "What is the default speed limit in a Minnesota alley?",
       "answer": "10 miles per hour.",
-      "explanation": "Unless a sign shows a different speed, the default limit in alleys is 10 mph. The other defaults are 30 mph on urban or town roads and 55 mph in all other locations not specifically listed.",
+      "explanation": "Unless a sign shows a different speed, the default limit in alleys is 10 mph. Otherwise the defaults are 30 mph inside cities and towns, and 55 mph anywhere the list does not name.",
       "cite": {
         "edition": "2026-06",
         "page": 26
@@ -4200,8 +4200,8 @@
       "id": "speed-lanes-intersections-008",
       "topic": "speed-lanes-intersections",
       "kind": "recall",
-      "question": "What must you do when you see flag persons, barricades, flares, or reflectors on the road?",
-      "answer": "Slow down and be prepared to stop or follow the directions they indicate.",
+      "question": "What must you do when flaggers, barricades, flares or reflectors appear ahead?",
+      "answer": "Ease off, be ready to stop, or follow whatever directions they give.",
       "explanation": "Flag persons, barricades, flares, and reflectors are traffic-control devices that warn of hazards, construction zones, or emergency scenes. Minnesota law requires you to reduce speed and obey their directions. Failure to do so is a traffic violation.",
       "cite": {
         "edition": "2026-06",
@@ -4210,7 +4210,7 @@
       "tags": ["flag-persons", "barricades", "slow-down"],
       "quiz": {
         "type": "tf",
-        "statement": "You must slow down when you see flag persons, barricades, flares, or reflectors on the road.",
+        "statement": "You have to slow down when flaggers, barricades, flares or reflectors appear in the roadway.",
         "answer": true
       }
     },
@@ -4237,8 +4237,8 @@
       "topic": "speed-lanes-intersections",
       "kind": "recall",
       "question": "What must you do regarding speed in school zones?",
-      "answer": "Slow down when children are present.",
-      "explanation": "The law requires reduced speed in school zones when children are present, not just during school hours. In work or construction zones, you must also slow down and drive with care regardless of whether workers are visible.",
+      "answer": "Ease off whenever children are about.",
+      "explanation": "The law requires reduced speed in school zones when children are present, not just during school hours. Roadwork zones carry the same duty: ease off and pay attention even if no crew is in sight.",
       "cite": {
         "edition": "2026-06",
         "page": 26
@@ -4254,9 +4254,9 @@
       "id": "speed-lanes-intersections-011",
       "topic": "speed-lanes-intersections",
       "kind": "recall",
-      "question": "What extra penalty applies if you drive 20 mph or more over the posted speed limit?",
+      "question": "What extra penalty applies when a driver goes 20 mph or more above the posted limit?",
       "answer": "Additional fines beyond the standard speeding fine.",
-      "explanation": "Minnesota law adds extra fines for excessive speed. Driving 20 mph or more over the limit triggers surcharges on top of the base fine. If you drive over 100 mph, your driving privileges are revoked for at least six months.",
+      "explanation": "Minnesota law adds extra fines for excessive speed. Going 20 mph or more above the limit brings surcharges on top of the base fine. Above 100 mph, the state takes your license away for a minimum of six months.",
       "cite": {
         "edition": "2026-06",
         "page": 27
@@ -4278,7 +4278,7 @@
       "topic": "speed-lanes-intersections",
       "kind": "recall",
       "question": "What happens to your driving privileges if you are caught driving over 100 mph in Minnesota?",
-      "answer": "Your driving privileges are revoked for at least six months.",
+      "answer": "You lose your license for a minimum of six months.",
       "explanation": "Driving over 100 mph triggers an automatic revocation of your license for a minimum of six months. This penalty applies regardless of the posted speed limit. You may also face additional fines and court proceedings.",
       "cite": {
         "edition": "2026-06",
@@ -4287,7 +4287,7 @@
       "tags": ["speeding", "100mph", "revocation"],
       "quiz": {
         "type": "tf",
-        "statement": "If you drive over 100 mph in Minnesota, your license is revoked for at least six months.",
+        "statement": "Going over 100 mph in Minnesota costs you your license for at least six months.",
         "answer": true
       }
     },
@@ -4297,7 +4297,7 @@
       "kind": "recall",
       "question": "What is the minimum surcharge added to a speeding fine if you fail to slow down for a stopped emergency vehicle?",
       "answer": "At least 25 dollars.",
-      "explanation": "When you pass a stopped emergency vehicle with flashing lights, you must slow down. Breaking this law adds a surcharge of at least $25 to your speeding fine, in addition to any other penalties.",
+      "explanation": "You have to slow down as you go by an emergency vehicle stopped with its lights flashing. Ignoring that rule adds a surcharge of $25 or more to any speeding fine, on top of other penalties.",
       "cite": {
         "edition": "2026-06",
         "page": 27
@@ -4313,8 +4313,8 @@
       "id": "speed-lanes-intersections-014",
       "topic": "speed-lanes-intersections",
       "kind": "recall",
-      "question": "What happens to your right-of-way privilege if you approach an intersection at an unlawful speed?",
-      "answer": "You lose the right-of-way privilege.",
+      "question": "What happens to your right-of-way privilege when you enter an intersection too fast?",
+      "answer": "You forfeit the right-of-way.",
       "explanation": "Right-of-way rules only protect you when you are driving lawfully. If you speed through an intersection, you forfeit the right-of-way and can be held at fault even if the other driver was technically required to yield.",
       "cite": {
         "edition": "2026-06",
@@ -4332,7 +4332,7 @@
       "topic": "speed-lanes-intersections",
       "kind": "recall",
       "question": "Why must you drive slower on gravel or dirt roads compared to paved roads?",
-      "answer": "It takes longer to stop and it is easier to skid when turning on loose surfaces.",
+      "answer": "Loose surfaces stretch your stopping distance, and turning on them is more likely to skid.",
       "explanation": "Gravel and dirt roads offer less traction than concrete or asphalt. Your stopping distance increases significantly, and turning can cause a skid. Always reduce speed and increase following distance on unpaved roads.",
       "cite": {
         "edition": "2026-06",
@@ -4354,7 +4354,7 @@
       "id": "speed-lanes-intersections-016",
       "topic": "speed-lanes-intersections",
       "kind": "recall",
-      "question": "What must you slow down for when approaching a curve, hilltop, or railroad crossing?",
+      "question": "What should you do as you approach a bend, hilltop, or railroad tracks?",
       "answer": "You must reduce your speed because oncoming hazards may be hidden from view.",
       "explanation": "Curves, hilltops, and railroad crossings all limit your sight distance. You cannot see what is ahead, so you must slow down enough to stop if an obstacle, stopped vehicle, or train appears. The same applies to narrow or winding roads.",
       "cite": {
@@ -4364,7 +4364,7 @@
       "tags": ["reduced-speed", "curves", "hilltops"],
       "quiz": {
         "type": "tf",
-        "statement": "You should slow down when approaching a curve, hilltop, or railroad crossing.",
+        "statement": "You should ease off as you near a bend, a hilltop, or a railroad crossing.",
         "answer": true
       }
     },
@@ -4397,7 +4397,7 @@
       "kind": "recall",
       "question": "How far in advance must you activate your turn signal before turning or changing lanes?",
       "answer": "At least 100 feet.",
-      "explanation": "Minnesota law requires signaling at least 100 feet before making a turn or lane change. Continue signaling until you have completed the maneuver. This gives drivers and pedestrians behind you adequate warning.",
+      "explanation": "Minnesota law requires signaling at least 100 feet before making a turn or lane change. Keep your blinker going for the whole turn or lane change. That gives drivers and pedestrians behind you adequate warning.",
       "cite": {
         "edition": "2026-06",
         "page": 27
@@ -4419,8 +4419,8 @@
       "topic": "speed-lanes-intersections",
       "kind": "recall",
       "question": "When are hand and arm signals allowed as a substitute for turn signals?",
-      "answer": "During daylight hours only. Do not use hand signals at night.",
-      "explanation": "Hand and arm signals are permitted during the day in addition to or instead of electronic turn signals. At night they cannot be used because other drivers cannot see them. Also avoid hand signals when your vehicle blocks others from seeing your arm.",
+      "answer": "During daylight hours only; they are not allowed after dark.",
+      "explanation": "Hand and arm signals may be used during daylight, either alongside or in place of electronic blinkers. After dark they are useless because other drivers cannot see them. Skip them too when your vehicle blocks others from seeing your arm.",
       "cite": {
         "edition": "2026-06",
         "page": 27
@@ -4464,7 +4464,7 @@
       "tags": ["lane-discipline", "weaving"],
       "quiz": {
         "type": "tf",
-        "statement": "You must stay within a single lane even when lane markings are not painted on the road.",
+        "statement": "You have to keep to one lane even where no lines are painted.",
         "answer": true
       }
     },
@@ -4472,7 +4472,7 @@
       "id": "speed-lanes-intersections-022",
       "topic": "speed-lanes-intersections",
       "kind": "recall",
-      "question": "When are you allowed to drive on the left side of a wide road?",
+      "question": "When may you travel along the left half of a wide road?",
       "answer": "When passing, when the right side is closed for construction, on a three-lane road, on a one-way road, or when moving over for a stopped authorized vehicle.",
       "explanation": "Minnesota law requires driving on the right side of wide roads. The law lists specific exceptions: passing, construction closures, three-lane roads, one-way streets, and compliance with the Move Over Law.",
       "cite": {
@@ -4496,7 +4496,7 @@
       "topic": "speed-lanes-intersections",
       "kind": "recall",
       "question": "Why should you keep your wheels straight while waiting to turn at an intersection?",
-      "answer": "If your vehicle is struck from behind, you are less likely to be pushed into oncoming traffic.",
+      "answer": "Being hit from behind will push you straight ahead, not into opposing traffic.",
       "explanation": "With wheels pointed straight, a rear-end collision pushes you forward rather than into opposing lanes. Keep your foot on the brake and your wheels straight until you actually begin the turn.",
       "cite": {
         "edition": "2026-06",
@@ -4506,7 +4506,7 @@
       "quiz": {
         "type": "mc",
         "options": [
-          "You are less likely to be pushed into oncoming traffic if hit from behind",
+          "A rear-end hit pushes you forward, not into opposing lanes",
           "It prevents tire wear on the road surface",
           "It helps your turn signal stay visible",
           "It makes steering easier when the light changes"
@@ -4518,9 +4518,9 @@
       "id": "speed-lanes-intersections-024",
       "topic": "speed-lanes-intersections",
       "kind": "recall",
-      "question": "When waiting to make a left turn at a green light with oncoming traffic, where should you position your vehicle?",
-      "answer": "In the intersection with your body even with the curb line. You may need to complete the turn when the light changes to yellow.",
-      "explanation": "Position your car so your body is even with the curb line of the cross street. This places you fully in the intersection and ready to complete the turn when oncoming traffic clears, even if the light turns yellow or red.",
+      "question": "At a green light with cars coming the other way, where should your car sit while you wait to turn left?",
+      "answer": "Pull into the junction until you line up with the curb of the cross street. The light may go yellow before you can finish.",
+      "explanation": "Place your car so you sit level with the curb of the cross street. That puts you inside the junction and ready to finish once opposing traffic clears, even if the signal has gone yellow or red.",
       "cite": {
         "edition": "2026-06",
         "page": 28
@@ -4537,7 +4537,7 @@
       "topic": "speed-lanes-intersections",
       "kind": "recall",
       "question": "What three things must you do before making a right turn on a red light?",
-      "answer": "Come to a complete stop, check for a No Turn on Red sign, and check for pedestrians and traffic in all directions.",
+      "answer": "Stop fully, look for a sign banning the turn, and scan for people and vehicles coming from every direction.",
       "explanation": "Right on red is legal at most intersections. Stop fully behind the stop line. Confirm no sign prohibits it. Look for pedestrians, cyclists, and oncoming vehicles making left turns. Proceed only when your path is completely clear.",
       "cite": {
         "edition": "2026-06",
@@ -4560,8 +4560,8 @@
       "topic": "speed-lanes-intersections",
       "kind": "recall",
       "question": "When is a left turn on a red light legal in Minnesota?",
-      "answer": "When turning from a one-way street onto another one-way street, after coming to a complete stop and yielding.",
-      "explanation": "Left turns on red are only allowed from one-way streets onto one-way cross streets. The intersection must be clear, you must yield to pedestrians and vehicles, and traffic must be permitted to travel in the direction you are turning.",
+      "answer": "Only when both streets are one-way, and after stopping fully and giving way.",
+      "explanation": "Left turns on red are only allowed from one-way streets onto one-way cross streets. The intersection must be clear, you must yield to pedestrians and vehicles, and the cross street must be open to traffic moving the way you are heading.",
       "cite": {
         "edition": "2026-06",
         "page": 28
@@ -4569,7 +4569,7 @@
       "tags": ["left-on-red", "one-way"],
       "quiz": {
         "type": "tf",
-        "statement": "You may turn left on a red light from a one-way street onto another one-way street after stopping and yielding.",
+        "statement": "A left on red is legal only when both streets are one-way, after you stop and yield.",
         "answer": true
       }
     },
