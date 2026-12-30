@@ -130,8 +130,8 @@ export function Study({ deckId }: { deckId: string }) {
       sessionId: sid,
       sessionStartedAt: now,
       lastSessionAt: now,
-      queue: mode === "normal" ? q : undefined,
-      cursor: mode === "normal" ? startCursor : undefined,
+      queue: mode === "normal" ? q : meta.queue,
+      cursor: mode === "normal" ? startCursor : meta.cursor,
     });
   }, [deck, deckId, storage, mode, idsList]);
 
@@ -254,8 +254,9 @@ export function Study({ deckId }: { deckId: string }) {
       sessionId,
       sessionStartedAt,
       lastSessionAt: Date.now(),
-      queue: q,
-      cursor: 0,
+      // a2: never persist a finite-mode (learning/ids) pile as the resume queue.
+      queue: mode === "normal" ? q : undefined,
+      cursor: mode === "normal" ? 0 : undefined,
     });
   }, [progress, sessionId, sessionStartedAt, mode, idsList, storage, deckId]);
 
