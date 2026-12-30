@@ -198,7 +198,7 @@
       "topic": "licensing",
       "kind": "recall",
       "question": "Can you take the written knowledge test more than once in a single day?",
-      "answer": "No. You may take only one written test per day.",
+      "answer": "No. Only a single written attempt is allowed each day.",
       "explanation": "State rules limit test attempts to one per day regardless of the outcome. If you fail, you must return on a later date to retake the test.",
       "cite": {
         "edition": "2026-06",
@@ -210,7 +210,7 @@
       ],
       "quiz": {
         "type": "tf",
-        "statement": "You may take only one written knowledge test per day in Minnesota.",
+        "statement": "Minnesota limits you to one written knowledge test in a single day.",
         "answer": true
       }
     },
@@ -239,8 +239,8 @@
       "id": "licensing-004",
       "topic": "licensing",
       "kind": "recall",
-      "question": "What happens if you fail two consecutive written tests in Minnesota?",
-      "answer": "A $10 fee is charged for the third and any later attempts.",
+      "question": "What happens after you fail the written test twice in a row in Minnesota?",
+      "answer": "You pay $10 for the third attempt and each one after that.",
       "explanation": "The first two test attempts are free. After two consecutive failures, each subsequent attempt costs a $10 fee. Third-party testing sites may also charge their own fee.",
       "cite": {
         "edition": "2026-06",
@@ -292,7 +292,7 @@
       "topic": "licensing",
       "kind": "recall",
       "question": "During the first six months of holding a provisional license, how many passengers under 20 may you carry?",
-      "answer": "Only one, unless accompanied by a parent or guardian.",
+      "answer": "Just one, unless a parent or guardian rides along.",
       "explanation": "Minnesota's graduated licensing law restricts new drivers from carrying multiple teen passengers during the first six months. After six months the limit rises to three passengers under 20.",
       "cite": {
         "edition": "2026-06",
@@ -6064,7 +6064,7 @@
       ],
       "quiz": {
         "type": "tf",
-        "statement": "Fast track service may be used when you apply for a Minnesota driver's license for the first time.",
+        "statement": "A first-time Minnesota license applicant is eligible for fast-track service.",
         "answer": false
       }
     },
@@ -6826,7 +6826,7 @@
       ],
       "quiz": {
         "type": "tf",
-        "statement": "A teenager convicted of a crash-related moving violation while driving without a license cannot be licensed until turning 18.",
+        "statement": "An unlicensed teen with a conviction for a crash-related moving violation must wait until 18 to get a license.",
         "answer": true
       }
     },
@@ -7085,7 +7085,7 @@
       ],
       "quiz": {
         "type": "tf",
-        "statement": "After changing your address, you must apply for a duplicate license within 30 days.",
+        "statement": "A new address means you have 30 days to get a duplicate license.",
         "answer": true
       }
     },
