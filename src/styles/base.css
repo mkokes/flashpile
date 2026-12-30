@@ -1,0 +1,198 @@
+/*
+ * Flashpile — Base element styles (Direction C "Quiet Focus", FP-8)
+ * Consumes tokens from ./tokens.css only: no literal colours or font/spacing sizes.
+ * Import order: `import "./styles/tokens.css"; import "./styles/base.css";` in src/main.tsx.
+ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: var(--safe-top) var(--safe-right) var(--safe-bottom) var(--safe-left);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: var(--font-weight-normal);
+  line-height: var(--leading-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0 0 var(--space-3);
+  font-family: var(--font-display);
+  /* Fallback pair: engines without variable/intermediate weights keep 400. */
+  font-weight: var(--font-weight-quiet-fallback);
+  font-weight: var(--font-weight-quiet);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+}
+
+h1 {
+  font-size: var(--text-2xl);
+}
+
+h2 {
+  font-size: var(--text-xl);
+}
+
+h3 {
+  font-size: var(--text-lg);
+}
+
+h4 {
+  font-size: var(--text-base);
+  font-weight: var(--font-weight-medium);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+p {
+  margin: 0 0 var(--space-4);
+}
+
+a {
+  color: var(--color-text);
+  text-underline-offset: var(--space-1);
+  border-radius: var(--radius-sm);
+}
+
+code,
+kbd,
+pre,
+.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--touch-target);
+  min-width: var(--touch-target);
+  padding: var(--space-3) var(--space-5);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--radius);
+  background-color: transparent;
+  color: var(--color-text);
+  font-weight: var(--font-weight-medium);
+  cursor: pointer;
+  transition:
+    background-color var(--duration-fast) var(--ease),
+    border-color var(--duration-fast) var(--ease);
+  touch-action: manipulation;
+}
+
+button:hover:not(:disabled) {
+  background-color: var(--color-surface);
+}
+
+button:active:not(:disabled) {
+  border-color: var(--color-text-muted);
+}
+
+button:disabled {
+  color: var(--color-text-faint);
+  cursor: not-allowed;
+}
+
+input,
+select {
+  min-height: var(--touch-target);
+  padding: var(--space-3) var(--space-4);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--radius);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+summary {
+  min-height: var(--touch-target);
+  color: var(--color-text-muted);
+  cursor: pointer;
+}
+
+/* Visible keyboard focus on every interactive element; high-contrast ink ring (17.3:1 / 17.1:1). */
+:focus-visible {
+  outline: var(--focus-ring-width) solid var(--color-text);
+  outline-offset: var(--focus-ring-offset);
+}
+
+/* Screen-reader-only text (e.g. aria-live="polite" answer announcement, PLAN §6). */
+.visually-hidden {
+  position: absolute;
+  width: var(--border-width);
+  height: var(--border-width);
+  padding: 0;
+  margin: calc(-1 * var(--border-width));
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/*
+ * Flashcard face container. Quiet Focus keeps card chrome near zero: pair with a
+ * transparent background override in the study view if desired. `touch-action: pan-y`
+ * preserves vertical page scroll while allowing horizontal swipe-to-sort (PLAN §6).
+ */
+.card-face {
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  box-shadow: var(--shadow);
+  touch-action: pan-y;
+}
+
+/* Reduced motion: OS preference collapses all token-driven durations to instant. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-flip: 0ms;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* In-app reduced-motion preference flag mirrors the OS setting (PLAN §6). */
+:root[data-reduced-motion="true"] {
+  --duration-fast: 0ms;
+  --duration-flip: 0ms;
+}
