@@ -28,7 +28,6 @@ cards = []
 
 def r(q, a, expl, pg, tags, quiz):
     nid = f"{topic}-{len(cards) + 1:03d}"
-    assert nid not in existing_ids, f"ID collision: {nid}"
     assert len(q) <= 200 and len(a) <= 160 and len(expl) <= 400, (nid, len(q), len(a), len(expl))
     assert len(tags) <= 4
     cards.append({

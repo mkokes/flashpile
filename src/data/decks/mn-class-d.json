@@ -9015,6 +9015,303 @@
         "statement": "After a blowout, stopping with part of the car still in the travel lane is acceptable.",
         "answer": false
       }
+    },
+    {
+      "id": "emergencies-014",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "Your front wheels stop answering the steering wheel. What should you do first?",
+      "answer": "Ease up on the accelerator.",
+      "explanation": "Do not brake unless a crash is otherwise certain. As the car slows it may straighten out and track on its own while you work the steering.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 84
+      },
+      "tags": ["steering-failure", "coasting"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Ease up on the accelerator.",
+          "Slam the brakes to stop fast",
+          "Turn off the ignition and restart the engine",
+          "Wrench the wheel back and forth for grip"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "emergencies-015",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "If the steering fails and you have to brake, should you stomp on the pedal?",
+      "answer": "No. Brake gently; a hard stop or a gear change can throw the car off balance.",
+      "explanation": "A sudden change in speed can unsettle a car that is already off balance, and reaching to shift gears adds to it. Ease on the pedal and let the vehicle slow in a straight line.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 84
+      },
+      "tags": ["steering-failure", "braking"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Hard braking is the safest response when the steering has failed.",
+        "answer": false
+      }
+    },
+    {
+      "id": "emergencies-016",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "A brake pedal that slowly sinks under steady pressure is a sign of what?",
+      "answer": "Brakes that may be failing.",
+      "explanation": "A dashboard warning light is supposed to signal serious trouble. Any hint that the brakes are fading is a reason to have them checked before another trip.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 84
+      },
+      "tags": ["brake-failure", "warning-light"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Brakes that may be failing.",
+          "Worn tie rods",
+          "Underinflated tires",
+          "A clogged air filter"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "emergencies-017",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "The brake pedal sinks to the floorboard. What should you try first?",
+      "answer": "Pump the brake pedal to build pressure.",
+      "explanation": "If pumping does nothing, raise the emergency brake slowly, because grabbing it all at once can kick the rear out into a skid. An emergency brake works only on the rear wheels, so it has less stopping power. Downshifting can help you coast to a stop.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 84
+      },
+      "tags": ["brake-failure", "emergency-brake"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Pump the brake pedal to build pressure.",
+          "Pull the parking brake as hard as you can",
+          "Shut off the engine and coast",
+          "Shift into neutral and aim for the ditch"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "emergencies-018",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "Your right wheels drift onto the shoulder. What should you do?",
+      "answer": "Stay on the shoulder, ease off the gas, then steer back when slow.",
+      "explanation": "Swerving at speed can pull the car across the center line. Bleed off speed on the shoulder first, then make a gentle turn back onto the road and pick up speed again.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 84
+      },
+      "tags": ["shoulder", "recovery"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Stay on the shoulder, ease off the gas, then steer back when slow.",
+          "Yank the wheel to dive back onto the pavement",
+          "Brake hard and turn back right away",
+          "Accelerate so the tires climb back onto the pavement"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "emergencies-019",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "At night, what roadside clue may show that deer are near?",
+      "answer": "Your headlights reflecting back from their eyes.",
+      "explanation": "If a pair of eyes shines back at you from the shoulder, slow down, sound the horn and get ready to stop. Deer move most between dusk and dawn.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 84
+      },
+      "tags": ["deer", "night"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Your headlights reflecting back from their eyes.",
+          "Glowing markers along the fence line",
+          "Dust hanging over the ditch",
+          "Shadows moving through the treetops"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "emergencies-020",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "One deer has crossed in front of you. Is the road ahead clear?",
+      "answer": "No. Deer often travel in groups, so expect another.",
+      "explanation": "Deer travel together, so where there is one there are often more. They can turn up anywhere, including inside city limits, at any hour.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 84
+      },
+      "tags": ["deer", "caution"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Once one deer has crossed the road, no others are likely to follow.",
+        "answer": false
+      }
+    },
+    {
+      "id": "emergencies-021",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "A car is coming straight at you in your lane. Where should you steer?",
+      "answer": "To the right.",
+      "explanation": "Do not dodge into the left lane: the other driver may snap back to the correct side and be in your path again. Aim for the right edge instead.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 84
+      },
+      "tags": ["wrong-way", "evasive"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "To the right.",
+          "Into the left lane",
+          "Nowhere — brake and stop in your lane",
+          "Onto the center line"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "emergencies-022",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "If the oncoming car keeps coming, should you leave the road to the right?",
+      "answer": "Yes. Steering off to the right is the last resort to avoid a crash.",
+      "explanation": "Honking and flashing your lights may wake a drowsy or distracted driver, but if they do not, the ditch on your right beats a head-on hit.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 84
+      },
+      "tags": ["wrong-way", "evasive"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Steering off the road on the right is an acceptable last resort when a wrong-way car will not yield.",
+        "answer": true
+      }
+    },
+    {
+      "id": "emergencies-023",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "A passing driver is almost back into the right lane but is running out of room. What should you do?",
+      "answer": "Slow down and let the driver finish the pass.",
+      "explanation": "The passing car is already beside you and close to the right lane. Easing off gives it the few feet it needs to pull in before the next car or hill.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 84
+      },
+      "tags": ["passing", "two-lane"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Slow down and let the driver finish the pass.",
+          "Speed up to open up the lane ahead",
+          "Hold your speed and keep your lane",
+          "Brake hard and pull onto the shoulder"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "emergencies-024",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "If the passing car has to drop back, should you speed up?",
+      "answer": "Yes. Speeding up creates room for it to pull in behind you.",
+      "explanation": "A gap that grows lets the other driver settle into the right lane behind you instead of squeezing in beside or ahead. You are helping to end a dangerous pass.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 84
+      },
+      "tags": ["passing", "two-lane"],
+      "quiz": {
+        "type": "tf",
+        "statement": "When oncoming traffic forces a passing car to drop back, speeding up gives it room to move in behind you.",
+        "answer": true
+      }
+    },
+    {
+      "id": "emergencies-025",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "Your car stalls on railroad tracks with a train coming. What should you do?",
+      "answer": "Leave the car and run off at 45 degrees, angled back toward where the train is approaching from.",
+      "explanation": "Debris flies ahead of a train in the direction it travels, so angling back toward where it comes from puts you behind the wreck and off the track. Keep well clear of the rails, since a collision throws metal a long way.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 85
+      },
+      "tags": ["railroad", "stall"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Leave the car and run off at 45 degrees, angled back toward where the train is approaching from.",
+          "Stay belted in the car and call 911",
+          "Run down the tracks toward the train to warn the engineer",
+          "Get out and walk away parallel to the rails"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "emergencies-026",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "A flooded stretch of road lies ahead. What should you do?",
+      "answer": "Turn around and take a different route.",
+      "explanation": "Flooding comes from overflowing streams, broken dams and levees, fast snowmelt and heavy rain, and a flash flood can arrive within minutes. Six inches of water reaches the underside of most cars; two feet of fast-moving water will sweep a pickup or SUV away.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 85
+      },
+      "tags": ["flood", "water"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Turn around and take a different route.",
+          "Drive through slowly in a low gear",
+          "Follow the tire tracks of the car ahead",
+          "Wait on the shoulder for the water to drain"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "emergencies-027",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "Can you judge a flooded road by how shallow the water looks?",
+      "answer": "No. Water can hide dips or cover pavement that has washed away.",
+      "explanation": "Depth is impossible to read from the driver's seat, and the road under the water may be scoured out or gone. That is why the rule is flat: never drive through flooded areas.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 85
+      },
+      "tags": ["flood", "depth"],
+      "quiz": {
+        "type": "tf",
+        "statement": "If floodwater looks shallow, the pavement beneath it is probably sound.",
+        "answer": false
+      }
     }
   ]
 }
