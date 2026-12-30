@@ -9,6 +9,7 @@ import { ProgressBar } from "../components/ProgressBar.tsx";
 import { localStorageBackend } from "../kernel/storage.ts";
 import { loadProgress, loadMeta, resetDeck } from "../kernel/sessionManager.ts";
 import { hasLearningCards } from "../kernel/session.ts";
+import { readJSON } from "../kernel/storage.ts";
 
 export function DeckHome({ deckId }: { deckId: string }) {
   const storage = useMemo(() => localStorageBackend(), []);
@@ -61,6 +62,19 @@ export function DeckHome({ deckId }: { deckId: string }) {
     }
     return map;
   }, [progress, entry.topics]);
+
+  const historyEntries = useMemo(() => {
+    return readJSON<
+      {
+        date: number;
+        correct: number;
+        total: number;
+        percent: number;
+        passed: boolean;
+        timeMs: number;
+      }[]
+    >(storage, `${deckId}:quizHistory`, []);
+  }, [storage, deckId]);
 
   const learningCount = Object.values(progress).filter((p) => p.status === "learning").length;
 
@@ -150,17 +164,25 @@ export function DeckHome({ deckId }: { deckId: string }) {
         ))}
       </ul>
 
-      {/* Quiz history placeholder */}
+      {/* Quiz history */}
       <div style={{ marginBottom: "var(--space-5)" }}>
         <h4>Last quiz results</h4>
-        <p
-          style={{
-            color: "var(--color-text-faint)",
-            fontSize: "var(--text-sm)",
-          }}
-        >
-          No quiz results yet. Take a practice test to see your scores here.
-        </p>
+        {historyEntries.length === 0 ? (
+          <p style={{ color: "var(--color-text-faint)", fontSize: "var(--text-sm)" }}>
+            No quiz results yet. Take a practice test to see your scores here.
+          </p>
+        ) : (
+          <ul className="quiz-history-list">
+            {[...historyEntries].reverse().map((h, i) => (
+              <li key={i} className="quiz-history-item">
+                <span>
+                  {h.correct}/{h.total} &middot; {h.percent}% {h.passed ? "PASS" : ""}
+                </span>
+                <span className="quiz-history-date">{new Date(h.date).toLocaleDateString()}</span>
+              </li>
+            ))}
+          </ul>
+        )}
       </div>
 
       {/* Foot */}
