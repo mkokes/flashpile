@@ -22,7 +22,7 @@
         "timedMinutes": 20
       },
       "live": true,
-      "cardCount": 109,
+      "cardCount": 148,
       "topics": [
         {
           "id": "signs",
@@ -46,7 +46,7 @@
           "id": "school-bus-emergency-pedestrians",
           "name": "School buses, emergency vehicles, pedestrians",
           "pages": "41\u201348",
-          "cards": 6
+          "cards": 45
         },
         {
           "id": "impaired-driving",

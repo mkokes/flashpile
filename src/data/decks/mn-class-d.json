@@ -16,7 +16,10 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["stop", "regulatory"],
+      "tags": [
+        "stop",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -44,7 +47,10 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["yield", "regulatory"],
+      "tags": [
+        "yield",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -72,7 +78,10 @@
         "edition": "2026-06",
         "page": 57
       },
-      "tags": ["do-not-enter", "regulatory"],
+      "tags": [
+        "do-not-enter",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -100,7 +109,10 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["stop", "shape"],
+      "tags": [
+        "stop",
+        "shape"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -123,7 +135,10 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["warning", "color"],
+      "tags": [
+        "warning",
+        "color"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -146,7 +161,10 @@
         "edition": "2026-06",
         "page": 66
       },
-      "tags": ["pavement-markings", "lane"],
+      "tags": [
+        "pavement-markings",
+        "lane"
+      ],
       "quiz": null
     },
     {
@@ -160,10 +178,18 @@
         "edition": "2026-06",
         "page": 4
       },
-      "tags": ["permit", "age"],
+      "tags": [
+        "permit",
+        "age"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["15 years old", "14 years old", "16 years old", "15 and a half years old"],
+        "options": [
+          "15 years old",
+          "14 years old",
+          "16 years old",
+          "15 and a half years old"
+        ],
         "correct": 0
       }
     },
@@ -178,7 +204,10 @@
         "edition": "2026-06",
         "page": 10
       },
-      "tags": ["test", "attempts"],
+      "tags": [
+        "test",
+        "attempts"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "You may take only one written knowledge test per day in Minnesota.",
@@ -196,7 +225,10 @@
         "edition": "2026-06",
         "page": 10
       },
-      "tags": ["test", "passing"],
+      "tags": [
+        "test",
+        "passing"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "You must score 70 percent to pass the Minnesota written knowledge test.",
@@ -214,7 +246,10 @@
         "edition": "2026-06",
         "page": 10
       },
-      "tags": ["test", "fee"],
+      "tags": [
+        "test",
+        "fee"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -237,10 +272,18 @@
         "edition": "2026-06",
         "page": 14
       },
-      "tags": ["permit", "waiting-period"],
+      "tags": [
+        "permit",
+        "waiting-period"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["Three months", "Six months", "One month", "Twelve months"],
+        "options": [
+          "Three months",
+          "Six months",
+          "One month",
+          "Twelve months"
+        ],
         "correct": 0
       }
     },
@@ -255,7 +298,10 @@
         "edition": "2026-06",
         "page": 15
       },
-      "tags": ["provisional", "passenger"],
+      "tags": [
+        "provisional",
+        "passenger"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -278,7 +324,10 @@
         "edition": "2026-06",
         "page": 26
       },
-      "tags": ["speed", "basic-law"],
+      "tags": [
+        "speed",
+        "basic-law"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -301,7 +350,10 @@
         "edition": "2026-06",
         "page": 26
       },
-      "tags": ["passing", "speed"],
+      "tags": [
+        "passing",
+        "speed"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "When passing on a two-lane road, you may drive up to 10 mph over the posted speed limit.",
@@ -319,10 +371,18 @@
         "edition": "2026-06",
         "page": 26
       },
-      "tags": ["speed", "urban"],
+      "tags": [
+        "speed",
+        "urban"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["30 mph", "25 mph", "35 mph", "20 mph"],
+        "options": [
+          "30 mph",
+          "25 mph",
+          "35 mph",
+          "20 mph"
+        ],
         "correct": 0
       }
     },
@@ -337,7 +397,10 @@
         "edition": "2026-06",
         "page": 43
       },
-      "tags": ["intersection", "right-of-way"],
+      "tags": [
+        "intersection",
+        "right-of-way"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -360,10 +423,18 @@
         "edition": "2026-06",
         "page": 33
       },
-      "tags": ["u-turn", "distance"],
+      "tags": [
+        "u-turn",
+        "distance"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["1,000 feet", "500 feet", "750 feet", "1,500 feet"],
+        "options": [
+          "1,000 feet",
+          "500 feet",
+          "750 feet",
+          "1,500 feet"
+        ],
         "correct": 0
       }
     },
@@ -378,7 +449,10 @@
         "edition": "2026-06",
         "page": 54
       },
-      "tags": ["zipper-merge", "lane"],
+      "tags": [
+        "zipper-merge",
+        "lane"
+      ],
       "quiz": null
     },
     {
@@ -392,7 +466,10 @@
         "edition": "2026-06",
         "page": 42
       },
-      "tags": ["school-bus", "distance"],
+      "tags": [
+        "school-bus",
+        "distance"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -415,7 +492,10 @@
         "edition": "2026-06",
         "page": 42
       },
-      "tags": ["school-bus", "divided-highway"],
+      "tags": [
+        "school-bus",
+        "divided-highway"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -438,7 +518,10 @@
         "edition": "2026-06",
         "page": 42
       },
-      "tags": ["school-bus", "stop-arm"],
+      "tags": [
+        "school-bus",
+        "stop-arm"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "You must stop for a school bus with red lights even if its stop arm does not swing out.",
@@ -456,7 +539,10 @@
         "edition": "2026-06",
         "page": 44
       },
-      "tags": ["move-over", "emergency"],
+      "tags": [
+        "move-over",
+        "emergency"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -479,7 +565,10 @@
         "edition": "2026-06",
         "page": 41
       },
-      "tags": ["school-bus", "warning"],
+      "tags": [
+        "school-bus",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -502,7 +591,10 @@
         "edition": "2026-06",
         "page": 47
       },
-      "tags": ["pedestrian", "crosswalk"],
+      "tags": [
+        "pedestrian",
+        "crosswalk"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -525,10 +617,18 @@
         "edition": "2026-06",
         "page": 93
       },
-      "tags": ["dwi", "bac"],
+      "tags": [
+        "dwi",
+        "bac"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["0.08 percent", "0.10 percent", "0.05 percent", "0.04 percent"],
+        "options": [
+          "0.08 percent",
+          "0.10 percent",
+          "0.05 percent",
+          "0.04 percent"
+        ],
         "correct": 0
       }
     },
@@ -543,7 +643,10 @@
         "edition": "2026-06",
         "page": 93
       },
-      "tags": ["dwi", "commercial"],
+      "tags": [
+        "dwi",
+        "commercial"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A commercial driver can be arrested for DWI with a BAC of 0.04 percent or higher.",
@@ -561,7 +664,11 @@
         "edition": "2026-06",
         "page": 95
       },
-      "tags": ["dwi", "commercial", "out-of-service"],
+      "tags": [
+        "dwi",
+        "commercial",
+        "out-of-service"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -584,10 +691,18 @@
         "edition": "2026-06",
         "page": 95
       },
-      "tags": ["dwi", "aggravated"],
+      "tags": [
+        "dwi",
+        "aggravated"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["0.16 percent", "0.20 percent", "0.12 percent", "0.24 percent"],
+        "options": [
+          "0.16 percent",
+          "0.20 percent",
+          "0.12 percent",
+          "0.24 percent"
+        ],
         "correct": 0
       }
     },
@@ -602,7 +717,10 @@
         "edition": "2026-06",
         "page": 94
       },
-      "tags": ["dwi", "implied-consent"],
+      "tags": [
+        "dwi",
+        "implied-consent"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Under implied consent, driving on Minnesota roads means you agree to chemical testing if an officer has probable cause.",
@@ -620,10 +738,18 @@
         "edition": "2026-06",
         "page": 94
       },
-      "tags": ["dwi", "underage"],
+      "tags": [
+        "dwi",
+        "underage"
+      ],
       "quiz": {
         "type": "mc",
-        "options": ["Any detectable amount", "0.02 percent", "0.04 percent", "0.08 percent"],
+        "options": [
+          "Any detectable amount",
+          "0.02 percent",
+          "0.04 percent",
+          "0.08 percent"
+        ],
         "correct": 0
       }
     },
@@ -638,7 +764,10 @@
         "edition": "2026-06",
         "page": 57
       },
-      "tags": ["wrong-way", "regulatory"],
+      "tags": [
+        "wrong-way",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -666,7 +795,10 @@
         "edition": "2026-06",
         "page": 57
       },
-      "tags": ["no-left-turn", "regulatory"],
+      "tags": [
+        "no-left-turn",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -694,7 +826,10 @@
         "edition": "2026-06",
         "page": 57
       },
-      "tags": ["no-right-turn", "regulatory"],
+      "tags": [
+        "no-right-turn",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -722,7 +857,10 @@
         "edition": "2026-06",
         "page": 57
       },
-      "tags": ["no-u-turn", "regulatory"],
+      "tags": [
+        "no-u-turn",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -750,7 +888,10 @@
         "edition": "2026-06",
         "page": 57
       },
-      "tags": ["no-parking", "regulatory"],
+      "tags": [
+        "no-parking",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -778,7 +919,10 @@
         "edition": "2026-06",
         "page": 57
       },
-      "tags": ["speed-limit", "regulatory"],
+      "tags": [
+        "speed-limit",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -806,7 +950,10 @@
         "edition": "2026-06",
         "page": 58
       },
-      "tags": ["one-way", "regulatory"],
+      "tags": [
+        "one-way",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -834,7 +981,10 @@
         "edition": "2026-06",
         "page": 58
       },
-      "tags": ["keep-right", "regulatory"],
+      "tags": [
+        "keep-right",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -862,7 +1012,10 @@
         "edition": "2026-06",
         "page": 58
       },
-      "tags": ["no-turn-on-red", "regulatory"],
+      "tags": [
+        "no-turn-on-red",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -890,7 +1043,10 @@
         "edition": "2026-06",
         "page": 58
       },
-      "tags": ["center-lane", "left-turn"],
+      "tags": [
+        "center-lane",
+        "left-turn"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -918,7 +1074,10 @@
         "edition": "2026-06",
         "page": 59
       },
-      "tags": ["reduced-speed", "regulatory"],
+      "tags": [
+        "reduced-speed",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -946,7 +1105,10 @@
         "edition": "2026-06",
         "page": 59
       },
-      "tags": ["railroad", "crossbuck"],
+      "tags": [
+        "railroad",
+        "crossbuck"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -974,7 +1136,10 @@
         "edition": "2026-06",
         "page": 60
       },
-      "tags": ["school-zone", "warning"],
+      "tags": [
+        "school-zone",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1002,7 +1167,10 @@
         "edition": "2026-06",
         "page": 60
       },
-      "tags": ["school-crossing", "warning"],
+      "tags": [
+        "school-crossing",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1030,7 +1198,10 @@
         "edition": "2026-06",
         "page": 60
       },
-      "tags": ["pedestrian", "warning"],
+      "tags": [
+        "pedestrian",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1058,7 +1229,10 @@
         "edition": "2026-06",
         "page": 60
       },
-      "tags": ["no-passing-zone", "warning"],
+      "tags": [
+        "no-passing-zone",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1086,7 +1260,10 @@
         "edition": "2026-06",
         "page": 61
       },
-      "tags": ["slow-moving", "warning"],
+      "tags": [
+        "slow-moving",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1114,7 +1291,10 @@
         "edition": "2026-06",
         "page": 61
       },
-      "tags": ["intersection", "warning"],
+      "tags": [
+        "intersection",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1142,7 +1322,10 @@
         "edition": "2026-06",
         "page": 61
       },
-      "tags": ["side-road", "warning"],
+      "tags": [
+        "side-road",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1170,7 +1353,10 @@
         "edition": "2026-06",
         "page": 61
       },
-      "tags": ["t-intersection", "warning"],
+      "tags": [
+        "t-intersection",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1198,7 +1384,10 @@
         "edition": "2026-06",
         "page": 61
       },
-      "tags": ["curve", "warning"],
+      "tags": [
+        "curve",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1226,7 +1415,10 @@
         "edition": "2026-06",
         "page": 62
       },
-      "tags": ["winding-road", "warning"],
+      "tags": [
+        "winding-road",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1254,7 +1446,10 @@
         "edition": "2026-06",
         "page": 62
       },
-      "tags": ["two-way-traffic", "warning"],
+      "tags": [
+        "two-way-traffic",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1282,7 +1477,10 @@
         "edition": "2026-06",
         "page": 62
       },
-      "tags": ["divided-highway", "warning"],
+      "tags": [
+        "divided-highway",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1310,7 +1508,10 @@
         "edition": "2026-06",
         "page": 62
       },
-      "tags": ["divided-highway-ends", "warning"],
+      "tags": [
+        "divided-highway-ends",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1338,7 +1539,10 @@
         "edition": "2026-06",
         "page": 62
       },
-      "tags": ["sharp-turn", "warning"],
+      "tags": [
+        "sharp-turn",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1366,7 +1570,10 @@
         "edition": "2026-06",
         "page": 63
       },
-      "tags": ["slippery-road", "warning"],
+      "tags": [
+        "slippery-road",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1394,7 +1601,10 @@
         "edition": "2026-06",
         "page": 63
       },
-      "tags": ["steep-hill", "warning"],
+      "tags": [
+        "steep-hill",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1422,7 +1632,10 @@
         "edition": "2026-06",
         "page": 63
       },
-      "tags": ["lane-ends", "warning"],
+      "tags": [
+        "lane-ends",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1450,7 +1663,10 @@
         "edition": "2026-06",
         "page": 63
       },
-      "tags": ["merging-traffic", "warning"],
+      "tags": [
+        "merging-traffic",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1478,7 +1694,10 @@
         "edition": "2026-06",
         "page": 63
       },
-      "tags": ["added-lane", "warning"],
+      "tags": [
+        "added-lane",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1506,7 +1725,10 @@
         "edition": "2026-06",
         "page": 63
       },
-      "tags": ["low-clearance", "warning"],
+      "tags": [
+        "low-clearance",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1534,7 +1756,10 @@
         "edition": "2026-06",
         "page": 63
       },
-      "tags": ["narrow-bridge", "warning"],
+      "tags": [
+        "narrow-bridge",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1562,7 +1787,10 @@
         "edition": "2026-06",
         "page": 64
       },
-      "tags": ["flagger", "construction"],
+      "tags": [
+        "flagger",
+        "construction"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1590,7 +1818,10 @@
         "edition": "2026-06",
         "page": 64
       },
-      "tags": ["workers", "construction"],
+      "tags": [
+        "workers",
+        "construction"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1618,7 +1849,10 @@
         "edition": "2026-06",
         "page": 58
       },
-      "tags": ["roundabout", "regulatory"],
+      "tags": [
+        "roundabout",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1646,7 +1880,10 @@
         "edition": "2026-06",
         "page": 61
       },
-      "tags": ["stop-ahead", "warning"],
+      "tags": [
+        "stop-ahead",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1674,7 +1911,10 @@
         "edition": "2026-06",
         "page": 62
       },
-      "tags": ["signal-ahead", "warning"],
+      "tags": [
+        "signal-ahead",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1702,7 +1942,10 @@
         "edition": "2026-06",
         "page": 63
       },
-      "tags": ["deer", "animal-crossing"],
+      "tags": [
+        "deer",
+        "animal-crossing"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1730,7 +1973,11 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["red", "color", "regulatory"],
+      "tags": [
+        "red",
+        "color",
+        "regulatory"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1753,7 +2000,11 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["yellow", "color", "warning"],
+      "tags": [
+        "yellow",
+        "color",
+        "warning"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Yellow-green fluorescent signs are used for school zone and pedestrian crossing warnings.",
@@ -1771,7 +2022,11 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["orange", "color", "construction"],
+      "tags": [
+        "orange",
+        "color",
+        "construction"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1794,7 +2049,11 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["green", "color", "guide"],
+      "tags": [
+        "green",
+        "color",
+        "guide"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Green signs provide guidance and information, such as distances to cities and exit names.",
@@ -1812,7 +2071,11 @@
         "edition": "2026-06",
         "page": 65
       },
-      "tags": ["blue", "color", "services"],
+      "tags": [
+        "blue",
+        "color",
+        "services"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1835,7 +2098,11 @@
         "edition": "2026-06",
         "page": 64
       },
-      "tags": ["brown", "color", "recreation"],
+      "tags": [
+        "brown",
+        "color",
+        "recreation"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Brown signs mark historic sites, state parks, and recreational areas.",
@@ -1853,7 +2120,11 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["octagon", "shape", "stop"],
+      "tags": [
+        "octagon",
+        "shape",
+        "stop"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1876,7 +2147,11 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["triangle", "shape", "yield"],
+      "tags": [
+        "triangle",
+        "shape",
+        "yield"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A triangle-shaped road sign always means yield.",
@@ -1894,7 +2169,11 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["diamond", "shape", "warning"],
+      "tags": [
+        "diamond",
+        "shape",
+        "warning"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1917,7 +2196,10 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["rectangle", "shape"],
+      "tags": [
+        "rectangle",
+        "shape"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Rectangular signs can serve as regulatory, guide, or information signs.",
@@ -1935,7 +2217,11 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["pentagon", "shape", "school"],
+      "tags": [
+        "pentagon",
+        "shape",
+        "school"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1958,7 +2244,11 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["circle", "shape", "railroad"],
+      "tags": [
+        "circle",
+        "shape",
+        "railroad"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1981,7 +2271,10 @@
         "edition": "2026-06",
         "page": 57
       },
-      "tags": ["regulatory", "category"],
+      "tags": [
+        "regulatory",
+        "category"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2004,7 +2297,10 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": ["warning", "category"],
+      "tags": [
+        "warning",
+        "category"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2027,7 +2323,11 @@
         "edition": "2026-06",
         "page": 64
       },
-      "tags": ["construction", "orange", "category"],
+      "tags": [
+        "construction",
+        "orange",
+        "category"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Construction and work zone signs are orange with black letters.",
@@ -2045,7 +2345,11 @@
         "edition": "2026-06",
         "page": 65
       },
-      "tags": ["guide", "green", "category"],
+      "tags": [
+        "guide",
+        "green",
+        "category"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2068,7 +2372,11 @@
         "edition": "2026-06",
         "page": 65
       },
-      "tags": ["blue", "services", "category"],
+      "tags": [
+        "blue",
+        "services",
+        "category"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Blue signs along highways direct you to motorist services like gas, food, and hospitals.",
@@ -2086,7 +2394,10 @@
         "edition": "2026-06",
         "page": 66
       },
-      "tags": ["red-light", "signal"],
+      "tags": [
+        "red-light",
+        "signal"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2109,7 +2420,10 @@
         "edition": "2026-06",
         "page": 66
       },
-      "tags": ["flashing-red", "signal"],
+      "tags": [
+        "flashing-red",
+        "signal"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A flashing red traffic light means you must stop completely and then proceed when the intersection is clear.",
@@ -2127,7 +2441,10 @@
         "edition": "2026-06",
         "page": 66
       },
-      "tags": ["yellow-light", "signal"],
+      "tags": [
+        "yellow-light",
+        "signal"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2150,7 +2467,10 @@
         "edition": "2026-06",
         "page": 67
       },
-      "tags": ["flashing-yellow-arrow", "signal"],
+      "tags": [
+        "flashing-yellow-arrow",
+        "signal"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A flashing yellow arrow means you may turn after yielding to oncoming traffic and pedestrians.",
@@ -2168,7 +2488,10 @@
         "edition": "2026-06",
         "page": 67
       },
-      "tags": ["green-arrow", "signal"],
+      "tags": [
+        "green-arrow",
+        "signal"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2191,7 +2514,10 @@
         "edition": "2026-06",
         "page": 65
       },
-      "tags": ["dark-signal", "signal"],
+      "tags": [
+        "dark-signal",
+        "signal"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2214,7 +2540,10 @@
         "edition": "2026-06",
         "page": 67
       },
-      "tags": ["walk-signal", "pedestrian"],
+      "tags": [
+        "walk-signal",
+        "pedestrian"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2237,7 +2566,10 @@
         "edition": "2026-06",
         "page": 67
       },
-      "tags": ["dont-walk", "pedestrian"],
+      "tags": [
+        "dont-walk",
+        "pedestrian"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "When the Don't Walk signal is flashing, pedestrians already in the intersection may continue crossing at a normal pace.",
@@ -2255,7 +2587,10 @@
         "edition": "2026-06",
         "page": 67
       },
-      "tags": ["dont-walk-steady", "pedestrian"],
+      "tags": [
+        "dont-walk-steady",
+        "pedestrian"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2278,7 +2613,10 @@
         "edition": "2026-06",
         "page": 68
       },
-      "tags": ["lane-control", "green-arrow"],
+      "tags": [
+        "lane-control",
+        "green-arrow"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2301,7 +2639,10 @@
         "edition": "2026-06",
         "page": 68
       },
-      "tags": ["lane-control", "red-x"],
+      "tags": [
+        "lane-control",
+        "red-x"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A steady red X above a freeway lane means you must not drive in that lane.",
@@ -2319,7 +2660,10 @@
         "edition": "2026-06",
         "page": 68
       },
-      "tags": ["lane-control", "yellow-x"],
+      "tags": [
+        "lane-control",
+        "yellow-x"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2342,7 +2686,9 @@
         "edition": "2026-06",
         "page": 68
       },
-      "tags": ["ramp-meter"],
+      "tags": [
+        "ramp-meter"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2365,7 +2711,10 @@
         "edition": "2026-06",
         "page": 68
       },
-      "tags": ["ramp-meter", "one-car"],
+      "tags": [
+        "ramp-meter",
+        "one-car"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Only one car may proceed each time a ramp meter light turns green.",
@@ -2383,7 +2732,10 @@
         "edition": "2026-06",
         "page": 69
       },
-      "tags": ["yellow-lines", "pavement"],
+      "tags": [
+        "yellow-lines",
+        "pavement"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2406,7 +2758,10 @@
         "edition": "2026-06",
         "page": 69
       },
-      "tags": ["white-lines", "pavement"],
+      "tags": [
+        "white-lines",
+        "pavement"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "White lines separate lanes of traffic traveling in the same direction.",
@@ -2424,7 +2779,10 @@
         "edition": "2026-06",
         "page": 69
       },
-      "tags": ["stop-line", "pavement"],
+      "tags": [
+        "stop-line",
+        "pavement"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2447,7 +2805,10 @@
         "edition": "2026-06",
         "page": 59
       },
-      "tags": ["railroad", "pavement"],
+      "tags": [
+        "railroad",
+        "pavement"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "Pavement markings with an X and the letters RR indicate a railroad crossing ahead.",
@@ -2465,7 +2826,11 @@
         "edition": "2026-06",
         "page": 69
       },
-      "tags": ["solid-yellow", "pavement", "passing"],
+      "tags": [
+        "solid-yellow",
+        "pavement",
+        "passing"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2488,7 +2853,10 @@
         "edition": "2026-06",
         "page": 71
       },
-      "tags": ["center-turn-lane", "pavement"],
+      "tags": [
+        "center-turn-lane",
+        "pavement"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2511,7 +2879,10 @@
         "edition": "2026-06",
         "page": 71
       },
-      "tags": ["traffic-officer", "hand-signals"],
+      "tags": [
+        "traffic-officer",
+        "hand-signals"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2534,7 +2905,10 @@
         "edition": "2026-06",
         "page": 71
       },
-      "tags": ["traffic-officer", "stop-signal"],
+      "tags": [
+        "traffic-officer",
+        "stop-signal"
+      ],
       "quiz": {
         "type": "tf",
         "statement": "A traffic officer signals drivers to stop by holding up one hand with the palm facing the vehicle.",
@@ -2552,7 +2926,11 @@
         "edition": "2026-06",
         "page": 69
       },
-      "tags": ["broken-yellow", "solid-yellow", "passing"],
+      "tags": [
+        "broken-yellow",
+        "solid-yellow",
+        "passing"
+      ],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2560,6 +2938,950 @@
           "Solid allows passing; broken prohibits passing",
           "Both allow passing at different times",
           "Neither has any passing meaning"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-007",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "At what distance must a school bus activate its flashing yellow lights in a speed zone over 35 mph?",
+      "answer": "At least 300 feet before stopping.",
+      "explanation": "Bus drivers activate amber lights at 100 feet in zones of 35 mph or less, and 300 feet in faster zones. These lights warn other drivers that the bus is about to stop. Passing on the right side of a school bus with flashing yellow or red lights is illegal.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 41
+      },
+      "tags": [
+        "school-bus",
+        "yellow-lights",
+        "distance"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "At least 300 feet",
+          "At least 100 feet",
+          "At least 500 feet",
+          "At least 200 feet"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-008",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "Is it legal to pass a school bus on its right side while its yellow lights are flashing?",
+      "answer": "No. Passing on the right side of a school bus displaying red or yellow flashing lights is against the law.",
+      "explanation": "The law prohibits passing a school bus on the right when its lights are flashing, regardless of whether the lights are yellow (about to stop) or red (already stopped). This protects children who may be walking along the right side of the bus.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 41
+      },
+      "tags": [
+        "school-bus",
+        "passing",
+        "yellow-lights"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "It is legal to pass a school bus on the right side while its yellow lights are flashing.",
+        "answer": false
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-009",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "What is the minimum fine for a first conviction of failing to stop for a school bus with flashing red lights?",
+      "answer": "At least 500 dollars, plus loss of driving privileges.",
+      "explanation": "Violating the school bus stop law is a misdemeanor. A conviction carries a minimum fine of $500 and suspension of your driver's license. Law enforcement can arrest you within four hours of the violation based on probable cause.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 42
+      },
+      "tags": [
+        "school-bus",
+        "fine",
+        "penalty"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "At least $500",
+          "At least $200",
+          "At least $100",
+          "At least $1,000"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-010",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "Within how many hours can a law enforcement officer arrest you for illegally passing a school bus?",
+      "answer": "Within four hours of the violation, based on probable cause.",
+      "explanation": "This four-hour arrest window allows officers to act on witness reports or video evidence. The same four-hour window applies to failure-to-yield violations for emergency vehicles.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 42
+      },
+      "tags": [
+        "school-bus",
+        "arrest",
+        "penalty"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "A police officer can arrest you within four hours of illegally passing a stopped school bus.",
+        "answer": true
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-011",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "On a multilane road that is not divided by a physical barrier, must drivers in all lanes stop for a school bus with flashing red lights?",
+      "answer": "Yes. All lanes in both directions must stop on a non-divided roadway.",
+      "explanation": "On any undivided road, regardless of the number of lanes, traffic traveling in BOTH directions must stop for a school bus with flashing red lights. The divided-highway exception only applies when there is a physical median or barrier separating opposing traffic.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 42
+      },
+      "tags": [
+        "school-bus",
+        "multilane",
+        "nondivided"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Yes, all lanes in both directions must stop",
+          "No, only the lane closest to the bus must stop",
+          "Yes, but only lanes going the same direction",
+          "No, only school zones require stopping"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-012",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "How long must you remain stopped after a school bus stops flashing its red lights?",
+      "answer": "Until the red lights stop flashing, then proceed with caution.",
+      "explanation": "You must remain stopped and not move until the bus deactivates its flashing red lights and retracts the stop arm. Proceed only when it is safe and watch for children who may still be in the area.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 42
+      },
+      "tags": [
+        "school-bus",
+        "red-lights",
+        "duration"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "You may proceed as soon as the school bus retracts its stop arm, even if its red lights are still flashing.",
+        "answer": false
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-013",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "If your car is used to illegally pass a school bus but you were not driving, who is charged?",
+      "answer": "The driver is charged if you can prove someone else was driving. Otherwise, the owner faces a petty misdemeanor.",
+      "explanation": "Minnesota Statute 169.444 makes the vehicle owner liable for school bus stop-arm violations. If the owner proves another person was driving, that driver is charged instead. When you apply for a license, you certify that you understand the school bus stop law and its penalties.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 43
+      },
+      "tags": [
+        "school-bus",
+        "owner-liability"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "The driver is charged if the owner proves who was driving",
+          "The owner is always responsible",
+          "Only the person who filed the complaint can be charged",
+          "No one is charged if the owner wasn't present"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-014",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "What must you do when you see a student safety patrol helping schoolmates cross a street?",
+      "answer": "Come to a complete stop and wait until they have crossed.",
+      "explanation": "You must stop for student safety patrol members and for adult crossing guards displaying a stop sign or flag. Driving through a line of children crossing the road, even without a patrol present, is a misdemeanor. A second violation within a year is a gross misdemeanor.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 43
+      },
+      "tags": [
+        "safety-patrol",
+        "stop"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "You must stop for a student safety patrol helping children cross the road.",
+        "answer": true
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-015",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "What is the penalty for a second violation within one year of failing to stop for a school safety patrol?",
+      "answer": "A gross misdemeanor.",
+      "explanation": "Violating the school safety patrol stop requirement is a misdemeanor on first offense. A second violation within a year elevates to a gross misdemeanor, which carries more severe penalties including potential jail time and larger fines.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 43
+      },
+      "tags": [
+        "safety-patrol",
+        "penalty"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "A gross misdemeanor",
+          "A petty misdemeanor",
+          "A felony",
+          "A civil infraction"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-016",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "What must you do when stopped by a school bus flagger directing traffic on school property?",
+      "answer": "Stop and do not proceed until directed by the flagger or a police officer.",
+      "explanation": "School bus flaggers control traffic to allow buses to leave school property safely. You must obey their directions and remain stopped until the flagger or a police officer signals you to proceed.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 43
+      },
+      "tags": [
+        "school-bus-flagger",
+        "stop"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "You may proceed past a school bus flagger as soon as the bus has cleared your path.",
+        "answer": false
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-017",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "What do you certify when you sign your Minnesota driver's license application?",
+      "answer": "That you understand the requirement to stop for a school bus and are aware of the penalties.",
+      "explanation": "When applying for a driver's license, you must sign a certification acknowledging the school bus stop law. This makes you legally accountable for understanding the rules before you even get behind the wheel.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 43
+      },
+      "tags": [
+        "license",
+        "certification",
+        "school-bus"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "That you understand the school bus stop law and penalties",
+          "That you have completed driver education",
+          "That you have never received a traffic citation",
+          "That you own a registered vehicle"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-018",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "At an all-way stop, who must yield when two drivers arrive at the same time?",
+      "answer": "The driver on the left must yield to the driver on the right.",
+      "explanation": "At intersections with all-way stop signs or flashing red lights, the left-yields-to-right rule applies. This is the same rule that applies at uncontrolled intersections. Always make eye contact with the other driver to confirm they see you.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 43
+      },
+      "tags": [
+        "all-way-stop",
+        "yield"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "The driver on the left yields to the right",
+          "The driver on the right yields to the left",
+          "The driver going straight yields",
+          "The larger vehicle goes first"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-019",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "When making a left turn at an intersection, who must you yield to?",
+      "answer": "Vehicles approaching from the opposite direction that are close enough to pose a hazard.",
+      "explanation": "Left-turning drivers must yield to oncoming traffic that is already in the intersection or near enough to create a crash risk. This applies with or without traffic signals. Wait for a safe gap before completing your turn.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 43
+      },
+      "tags": [
+        "left-turn",
+        "yield"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "When making a left turn, you must yield to oncoming vehicles that are close enough to be a hazard.",
+        "answer": true
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-020",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "At an uncontrolled T-intersection, who must yield?",
+      "answer": "The driver who is turning must yield to all cross traffic.",
+      "explanation": "At a T-intersection with no signs or signals, the driver on the road that ends must yield to vehicles on the through road. Cross traffic has the right of way because they are continuing straight and are not required to stop.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 43
+      },
+      "tags": [
+        "t-intersection",
+        "yield"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "The driver who is turning yields to cross traffic",
+          "The driver going straight must stop",
+          "Vehicle size determines right of way",
+          "The driver who arrived first goes first"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-021",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "When entering a public road from a private driveway or alley, what must you do?",
+      "answer": "Stop before the crosswalk or sidewalk, then yield to pedestrians and all traffic before proceeding.",
+      "explanation": "You must come to a complete stop when leaving a private driveway, alley, parking lot, or parking ramp to enter a public road. Stop before crossing any sidewalk or crosswalk, check for pedestrians and vehicles, and proceed only when safe.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 41
+      },
+      "tags": [
+        "driveway",
+        "yield",
+        "stop"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "When entering a public road from a private driveway, you must stop and yield to pedestrians and traffic.",
+        "answer": true
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-022",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "What must you do when a transit bus or metro mobility bus merges from a bus stop into your lane?",
+      "answer": "Yield to the bus and let it enter the lane. This also applies to school buses merging after loading or unloading passengers.",
+      "explanation": "Minnesota law requires drivers in the right lane to yield to transit and metro mobility buses merging from a bus stop or shoulder. This includes any school bus using its left turn signal to indicate it is re-entering traffic after a stop.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 43
+      },
+      "tags": [
+        "transit-bus",
+        "yield"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Yield and let the bus enter your lane",
+          "Speed up to pass before it merges",
+          "Honk to warn the bus driver",
+          "Only yield if the bus is larger than your vehicle"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-023",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "What must you do on a one-way road when an emergency vehicle approaches with lights and siren?",
+      "answer": "Pull to the nearest side of the road and stop.",
+      "explanation": "On a two-way road, pull to the right and stop. On a one-way road, pull to whichever side is nearest. If you are in an intersection when an emergency vehicle approaches, proceed through the intersection before pulling over. Remain stopped until all emergency vehicles have passed.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 44
+      },
+      "tags": [
+        "emergency-vehicle",
+        "one-way"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Pull to the nearest side and stop",
+          "Pull to the right curb only",
+          "Speed up to clear the way",
+          "Stop in the middle of the road"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-024",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "If you are in an intersection when an emergency vehicle approaches with lights and siren, what should you do?",
+      "answer": "Proceed through the intersection, then pull over and stop.",
+      "explanation": "Do not stop in the middle of an intersection. Clear the intersection first, then pull to the side and stop. Remaining in the intersection can block the emergency vehicle's path and create additional hazards.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 44
+      },
+      "tags": [
+        "emergency-vehicle",
+        "intersection"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "When an emergency vehicle approaches while you are in an intersection, you should stop immediately in the intersection.",
+        "answer": false
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-025",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "Do you need to pull over for an emergency vehicle if a physical barrier separates you from it?",
+      "answer": "No. If a fence, wall, or median separates your lane from the emergency vehicle, you do not need to stop.",
+      "explanation": "The physical-barrier exception recognizes that an emergency vehicle on the opposite side of a divided highway, wall, or fence is not a threat to your lane. You only need to pull over if the emergency vehicle is on your side of the barrier or could enter your path.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 44
+      },
+      "tags": [
+        "emergency-vehicle",
+        "barrier"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "No, if a physical barrier separates you from the emergency vehicle",
+          "Yes, you must always pull over for emergency vehicles",
+          "Only if the emergency vehicle is a fire truck",
+          "Only during daylight hours"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-026",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "What is the minimum distance you must maintain when following a firefighting vehicle on an emergency run?",
+      "answer": "At least 500 feet.",
+      "explanation": "Only vehicles on official emergency business are allowed to follow a firefighting vehicle within 500 feet when it is responding to an emergency. Additionally, do not drive over an unprotected fire hose unless directed by an officer or fire official.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 44
+      },
+      "tags": [
+        "firefighting",
+        "following-distance"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "You must maintain at least 500 feet of distance when following a firefighting vehicle on an emergency run.",
+        "answer": true
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-027",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "Which types of parked vehicles require you to follow the Move Over Law in Minnesota?",
+      "answer": "Emergency vehicles, tow trucks, service patrol, utility, construction, postal, and solid waste vehicles with activated warning lights.",
+      "explanation": "The Move Over Law applies broadly. For any of these vehicles stopped with flashing lights on a road with two or more lanes in your direction, you must move to the farthest lane away. If you cannot change lanes, slow down and pass with caution.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 44
+      },
+      "tags": [
+        "move-over",
+        "parked-vehicles"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "All emergency, service, maintenance, utility, postal, and waste vehicles with warning lights",
+          "Only police cars and fire trucks",
+          "Only ambulances and tow trucks",
+          "Only vehicles with Minnesota state plates"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-028",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "What is the legal definition of careless driving in Minnesota?",
+      "answer": "Driving or stopping a vehicle in a way that endangers the lives and safety of people or property.",
+      "explanation": "Careless driving is a broad standard. It includes any driving behavior that creates an unreasonable risk, even if no crash occurs. It is charged as a misdemeanor and tried in court.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 44
+      },
+      "tags": [
+        "careless-driving",
+        "definition"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Driving that endangers people or property",
+          "Driving above the posted speed limit",
+          "Driving without a valid license",
+          "Driving with a blood alcohol content above 0.08"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-029",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "How does reckless driving differ from careless driving?",
+      "answer": "Reckless driving means knowingly disregarding a substantial and unjustifiable risk, including racing.",
+      "explanation": "Reckless driving is a more serious charge than careless driving because it involves conscious disregard of safety. Racing, defined as comparing or contesting speeds whether or not the speed limit is exceeded, is specifically classified as reckless driving.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 44
+      },
+      "tags": [
+        "reckless-driving",
+        "definition"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "Racing another vehicle is considered reckless driving, even if both vehicles stay under the speed limit.",
+        "answer": true
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-030",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "What is the minimum safe following distance you must maintain behind another vehicle?",
+      "answer": "A distance that allows you to stop or turn to avoid a collision, adjusted for weather, traffic, and road conditions.",
+      "explanation": "The law requires a safe following distance without giving a fixed number. The three-second rule (described in Chapter 6) is a practical method: pick a fixed point, and when the vehicle ahead passes it, count three seconds before you reach the same point.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 44
+      },
+      "tags": [
+        "following-distance",
+        "safe"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "A distance that allows you to stop or avoid a collision",
+          "At least 100 feet at all times",
+          "Two car lengths regardless of speed",
+          "At least 10 feet for every 10 mph of speed"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-031",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "What is the first thing you should do when you see emergency lights behind you during a traffic stop?",
+      "answer": "Stay calm, activate your turn signal, and pull to the right shoulder as soon as safely possible.",
+      "explanation": "When pulled over, signal your intention and move to the right shoulder. If on a multi-lane road closer to the left shoulder and there is a full lane to park, you may move left. Avoid stopping on bridges, curves, or within the travel lane.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 45
+      },
+      "tags": [
+        "traffic-stop",
+        "procedure"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Signal and pull to the right shoulder safely",
+          "Stop immediately in your lane",
+          "Speed up and find a well-lit parking lot",
+          "Turn off your engine and exit the vehicle"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-032",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "What should you do with your hands during a traffic stop?",
+      "answer": "Keep them on the steering wheel so they are easily visible to the officer.",
+      "explanation": "Keeping your hands visible helps the officer see that you are not reaching for a weapon. If you need to retrieve documents, tell the officer where they are located before reaching for them. Do not make sudden movements.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 45
+      },
+      "tags": [
+        "traffic-stop",
+        "hands"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "During a traffic stop, you should keep your hands on the steering wheel so the officer can see them.",
+        "answer": true
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-033",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "If you have a firearm in your vehicle during a traffic stop, what should you do?",
+      "answer": "Inform the officer immediately while keeping your hands on the steering wheel. Do not reach for the firearm.",
+      "explanation": "When the officer first approaches, tell them you have a firearm and where it is located. The officer may take possession of it for safety reasons until the stop is complete. Never reach for the weapon or make sudden movements.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 45
+      },
+      "tags": [
+        "traffic-stop",
+        "firearm"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Tell the officer where the firearm is and keep hands on the wheel",
+          "Hand the firearm to the officer immediately",
+          "Remove the firearm from the vehicle before the officer approaches",
+          "Do not mention the firearm unless asked"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-034",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "Does accepting a traffic citation mean you are admitting guilt?",
+      "answer": "No. Accepting a citation means you acknowledge receipt of it and promise to appear in court if required, not that you admit to the violation.",
+      "explanation": "A citation requires your signature to acknowledge receipt, not guilt. You have the right to contest the citation in court. If you disagree, do not argue with the officer at the scene \u2014 present your case before a judge.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 46
+      },
+      "tags": [
+        "traffic-stop",
+        "citation"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "Accepting a traffic citation means you are admitting guilt and waiving your right to contest it.",
+        "answer": false
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-035",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "What is the maximum prison sentence for fleeing a police officer in a motor vehicle?",
+      "answer": "Up to three years and one day in prison, a fine of up to 5,000 dollars, or both.",
+      "explanation": "Fleeing a police officer in a motor vehicle is a felony. If someone is killed during the pursuit, the penalty increases to up to 10 years in prison and a 20,000-dollar fine. If great bodily harm occurs, the maximum is 7 years and 14,000 dollars.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 46
+      },
+      "tags": [
+        "fleeing-police",
+        "penalty"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Up to 3 years and 1 day, plus up to $5,000",
+          "Up to 1 year, plus up to $1,000",
+          "Up to 5 years, plus up to $10,000",
+          "Community service only"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-036",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "What is the maximum penalty if someone is killed while a driver is fleeing a police officer?",
+      "answer": "Up to 10 years in prison, a fine of up to 20,000 dollars, or both.",
+      "explanation": "The penalties for fleeing escalate dramatically when injury or death occurs. Death carries up to 10 years and $20,000; great bodily harm up to 7 years and $14,000; substantial bodily harm up to 5 years and $10,000.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 46
+      },
+      "tags": [
+        "fleeing-police",
+        "death-penalty"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Up to 10 years and $20,000",
+          "Up to 5 years and $10,000",
+          "Up to 15 years and $30,000",
+          "Life imprisonment"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-037",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "What should you do after dark when pulled over by a law enforcement officer?",
+      "answer": "Turn on your vehicle's interior light and keep your hands on the steering wheel.",
+      "explanation": "Turning on the interior dome light at night helps the officer see into your vehicle and confirms there is no threat. Combined with keeping hands visible, this is one of the most important things you can do to make the stop safer for both you and the officer.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 45
+      },
+      "tags": [
+        "traffic-stop",
+        "night"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "When pulled over after dark, you should turn on your vehicle's interior light.",
+        "answer": true
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-038",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "What should you do if the vehicle ahead of you stops for a pedestrian in a crosswalk?",
+      "answer": "Stop and wait. It is illegal to pass a vehicle that has stopped for a pedestrian.",
+      "explanation": "Never pass a vehicle that has stopped at a crosswalk. The stopped driver may see a pedestrian who is hidden from your view. If you pass, you could strike someone you cannot see. Look for pedestrians and be prepared to stop.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 47
+      },
+      "tags": [
+        "pedestrian",
+        "passing"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Stop and do not pass; a pedestrian may be crossing",
+          "Honk and go around carefully",
+          "Pass only if you can see the crosswalk is empty",
+          "Flash your lights to warn the pedestrian"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-039",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "How should you identify a blind pedestrian on the road?",
+      "answer": "They may use a white or metallic cane or have a guide dog.",
+      "explanation": "Blind pedestrians often carry a white cane or use a guide dog. When you see these indicators, exercise extra caution. Do not honk your horn or rev your engine near them, as the noise can be disorienting and prevent them from identifying your vehicle's position.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 47
+      },
+      "tags": [
+        "pedestrian",
+        "blind"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "You should honk your horn to alert a blind pedestrian of your presence.",
+        "answer": false
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-040",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "What is the difference between a marked crosswalk and an unmarked crosswalk?",
+      "answer": "A marked crosswalk has solid white lines painted on the road. An unmarked crosswalk exists wherever a sidewalk meets a road, even without painted lines.",
+      "explanation": "Both marked and unmarked crosswalks have the same legal force. Drivers must yield to pedestrians at both types. When stopping at any crosswalk, do not block it with your vehicle \u2014 stop behind the stop line or before the crosswalk begins.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 47
+      },
+      "tags": [
+        "crosswalk",
+        "marked",
+        "unmarked"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Marked has painted lines; unmarked exists where a sidewalk meets the road",
+          "Marked is for school zones only; unmarked is everywhere else",
+          "Unmarked crosswalks have no legal standing",
+          "Marked crosswalks are only found at traffic signals"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-041",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "When is a pedestrian required to yield to vehicles?",
+      "answer": "When crossing a road without a crosswalk or when the WALK signal is not activated.",
+      "explanation": "Pedestrians must obey traffic control signals. When the WALK signal is active, they may cross but should still make eye contact with drivers. When crossing outside of a crosswalk, pedestrians must yield to vehicles on the road. They should also walk on the left side facing traffic when sidewalks are unavailable.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 47
+      },
+      "tags": [
+        "pedestrian",
+        "rules"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "Pedestrians must yield to vehicles when crossing a road without a crosswalk.",
+        "answer": true
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-042",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "What is the penalty for violating pedestrian right-of-way laws in Minnesota?",
+      "answer": "A misdemeanor. A second violation within one year is a gross misdemeanor.",
+      "explanation": "Failing to yield to pedestrians at crosswalks is a serious offense. The law counts a second violation within a 12-month period as a gross misdemeanor, which carries heavier penalties than a standard misdemeanor.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 47
+      },
+      "tags": [
+        "pedestrian",
+        "penalty"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Misdemeanor, gross misdemeanor for second within a year",
+          "Petty misdemeanor only",
+          "Civil infraction with a $50 fine",
+          "No penalty; it is only a guideline"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-043",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "When is it legal to drive a motor vehicle in a bicycle lane?",
+      "answer": "Only to park where permitted, to enter or leave the road, or to prepare for a turn after yielding to bicyclists.",
+      "explanation": "Bicycle lanes are restricted to bicycles. You may enter a bike lane only for the specific purposes listed. Before crossing a bike lane to make a turn, check that the lane is clear, signal your intention, yield to approaching bicyclists, then move into the bike lane before turning.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 48
+      },
+      "tags": [
+        "bicycle-lane",
+        "restriction"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Only to park, enter or leave the road, or prepare for a turn",
+          "Never; motor vehicles are always prohibited",
+          "Anytime, as long as you drive slowly",
+          "Only during rush hours"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-044",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "What is the minimum distance you must keep when passing a bicyclist on the road?",
+      "answer": "At least 3 feet between the side of your vehicle and the bicyclist.",
+      "explanation": "Minnesota law requires a minimum 3-foot passing distance for bicyclists. You may cross the center line of the road to pass a bicyclist, even in a no-passing zone, when it is safe to do so. Always check that the bicyclist is not signaling a left turn before passing.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 48
+      },
+      "tags": [
+        "bicycle",
+        "passing-distance"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "You must keep at least 3 feet between your vehicle and a bicyclist when passing.",
+        "answer": true
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-045",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "When can you legally cross the center line of the road in a no-passing zone?",
+      "answer": "When passing a bicyclist, as long as it is safe to do so.",
+      "explanation": "The law makes an exception to the no-passing rule for passing bicyclists. You may cross the center line to give the required 3 feet of clearance when passing, but only if it is safe and there is no oncoming traffic.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 48
+      },
+      "tags": [
+        "bicycle",
+        "center-line",
+        "passing"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "When passing a bicyclist with enough clearance",
+          "When passing any slow-moving vehicle",
+          "Only with a police escort",
+          "Never; it is always illegal in a no-passing zone"
         ],
         "correct": 0
       }
