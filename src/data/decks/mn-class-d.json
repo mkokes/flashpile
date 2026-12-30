@@ -9591,6 +9591,275 @@
         "statement": "With the garage door all the way open, carbon monoxide cannot build up inside during cold weather.",
         "answer": false
       }
+    },
+    {
+      "id": "vehicle-equipment-001",
+      "topic": "vehicle-equipment",
+      "kind": "recall",
+      "question": "Which item from the required-equipment checklist describes the glass your car must have?",
+      "answer": "Safety glass.",
+      "explanation": "The list of gear a car must carry before it goes on a public road names safety glass along with a rearview mirror, headlights, wipers, a horn, taillights and red reflectors, turn signals, a lit plate, a muffler, bumpers and seat belts.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 22
+      },
+      "tags": ["equipment-checklist", "windshield"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Safety glass",
+          "Ordinary plate glass",
+          "Clear acrylic sheet",
+          "Wire-mesh glass"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "vehicle-equipment-002",
+      "topic": "vehicle-equipment",
+      "kind": "recall",
+      "question": "How many separate brake systems must every car and truck have?",
+      "answer": "At least two, such as a foot brake and a parking brake.",
+      "explanation": "Two independent systems back each other up: if one fails, the other can still slow the vehicle. The usual pair is a foot brake plus a parking or emergency brake.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 22
+      },
+      "tags": ["brakes", "equipment-checklist"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "At least two",
+          "One, if it is power assisted",
+          "Three, including a parking brake",
+          "One for each axle"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "vehicle-equipment-003",
+      "topic": "vehicle-equipment",
+      "kind": "recall",
+      "question": "A pickup truck or van must have a front bumper. What is required at the rear?",
+      "answer": "Either a rear bumper or reflectors.",
+      "explanation": "Private passenger cars need bumpers at both ends, but pickups and vans get an alternative: reflectors can stand in for the rear bumper.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 22
+      },
+      "tags": ["bumpers", "equipment"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Either a rear bumper or reflectors",
+          "A rear bumper only; reflectors are not allowed",
+          "Nothing beyond the front bumper",
+          "A rear-facing strobe lamp instead"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "vehicle-equipment-004",
+      "topic": "vehicle-equipment",
+      "kind": "recall",
+      "question": "What is the proper use of your horn?",
+      "answer": "To avoid a crash, not to announce that you have arrived.",
+      "explanation": "Honking without a reason, or as a greeting, is discouraged. Bells, sirens and whistles do not count as horns; only emergency vehicles may use them.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 22
+      },
+      "tags": ["horn", "equipment"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Tapping the horn to let someone know you have arrived is a proper use of it.",
+        "answer": false
+      }
+    },
+    {
+      "id": "vehicle-equipment-005",
+      "topic": "vehicle-equipment",
+      "kind": "recall",
+      "question": "What headlight setup must a motor vehicle other than a motorcycle have?",
+      "answer": "A pair of white headlights, each offering high and low beam.",
+      "explanation": "The rule sets the count, the color and the two beam settings. Motorcycles are the one exception to the paired-headlight requirement.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 23
+      },
+      "tags": ["headlights", "equipment"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Two white headlights with high and low beam",
+          "One white headlight with high beam only",
+          "Two amber headlights with a single beam",
+          "Four white headlights, low beam only"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "vehicle-equipment-006",
+      "topic": "vehicle-equipment",
+      "kind": "recall",
+      "question": "What distance must high beams light up objects ahead of the vehicle?",
+      "answer": "At least 350 feet.",
+      "explanation": "That reach is the standard for high beams. It is also why they work on open, dark stretches and should be dropped before traffic gets close.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 23
+      },
+      "tags": ["headlights", "distance"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "At least 350 feet",
+          "At least 150 feet",
+          "At least 500 feet",
+          "At least 250 feet"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "vehicle-equipment-007",
+      "topic": "vehicle-equipment",
+      "kind": "recall",
+      "question": "One of your headlight lenses has a crack but the bulb still shines. What should you do?",
+      "answer": "Replace the damaged headlight.",
+      "explanation": "A cracked lens lets dust and moisture inside, so the lamp gives off less light and throws more glare at other drivers.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 23
+      },
+      "tags": ["headlights", "maintenance"],
+      "quiz": {
+        "type": "tf",
+        "statement": "A cracked headlight lens is fine to keep using as long as the bulb still lights up.",
+        "answer": false
+      }
+    },
+    {
+      "id": "vehicle-equipment-008",
+      "topic": "vehicle-equipment",
+      "kind": "recall",
+      "question": "How much light can dirty headlights cost you?",
+      "answer": "Up to 75 percent.",
+      "explanation": "Grime collects on lenses the way it collects on glass, so clean the headlights whenever you clean the windshield. A dirty lens can waste most of the light you paid for.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 23
+      },
+      "tags": ["headlights", "maintenance"],
+      "quiz": {
+        "type": "mc",
+        "options": ["Up to 75 percent", "Up to 25 percent", "Up to 50 percent", "Up to 10 percent"],
+        "correct": 0
+      }
+    },
+    {
+      "id": "vehicle-equipment-009",
+      "topic": "vehicle-equipment",
+      "kind": "recall",
+      "question": "How often should headlights be checked for proper aim?",
+      "answer": "At least once a year.",
+      "explanation": "Aim matters as much as brightness. Lamps set too high blind other drivers, and lamps set too low leave the road dark. Some vehicles need an adapter or special setting that the owner's manual describes.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 23
+      },
+      "tags": ["headlights", "inspection"],
+      "quiz": {
+        "type": "tf",
+        "statement": "A headlight aim check should happen at least once a year.",
+        "answer": true
+      }
+    },
+    {
+      "id": "vehicle-equipment-010",
+      "topic": "vehicle-equipment",
+      "kind": "recall",
+      "question": "Do parking lights and taillights come on by themselves along with daytime running lights?",
+      "answer": "No. Only the daytime running lights switch on automatically.",
+      "explanation": "Daytime running lights are wired to turn on for visibility during daylight hours, but the driver still has to switch on parking lights and taillights.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 23
+      },
+      "tags": ["lights", "headlights"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Daytime running lights may switch on by themselves, but parking lights and taillights do not.",
+        "answer": true
+      }
+    },
+    {
+      "id": "vehicle-equipment-011",
+      "topic": "vehicle-equipment",
+      "kind": "recall",
+      "question": "What must the white light at the rear of your vehicle do?",
+      "answer": "Light the rear plate so the number can be read after dark.",
+      "explanation": "A white lamp has to shine on the plate at the back so its characters are legible once it gets dark. The plate itself also has to be mounted where it can be seen.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 23
+      },
+      "tags": ["license-plate", "lights"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Light up the rear plate so it is legible after dark",
+          "Warn drivers behind you that you are braking",
+          "Mark the vehicle's width for oncoming traffic",
+          "Flash whenever the turn signal is on"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "vehicle-equipment-012",
+      "topic": "vehicle-equipment",
+      "kind": "recall",
+      "question": "May you drive with one turn signal out if the others still work?",
+      "answer": "No. Every turn signal on the vehicle has to work.",
+      "explanation": "Drivers behind and beside you read those lamps to predict a lane change or turn, so the rule covers all of them, not only the side you use most.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 23
+      },
+      "tags": ["turn-signals", "equipment"],
+      "quiz": {
+        "type": "tf",
+        "statement": "One dead turn signal is acceptable as long as the others still flash.",
+        "answer": false
+      }
+    },
+    {
+      "id": "vehicle-equipment-013",
+      "topic": "vehicle-equipment",
+      "kind": "recall",
+      "question": "Which vehicles are allowed to run blue lights?",
+      "answer": "Authorized emergency vehicles, snowplows and road maintenance equipment.",
+      "explanation": "Blue is reserved for a short list: emergency vehicles that are authorized, snowplows, and crews doing road maintenance. Private cars, tow trucks and mail carriers do not qualify.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 23
+      },
+      "tags": ["lights", "restricted-lights"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Authorized emergency vehicles, snowplows and road maintenance equipment",
+          "Any vehicle that works beside a roadway",
+          "Tow trucks, farm equipment and service vehicles",
+          "Rural mail carriers and school buses"
+        ],
+        "correct": 0
+      }
     }
   ]
 }
