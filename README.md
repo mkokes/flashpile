@@ -5,29 +5,35 @@ sort into **Know it** / **Don't know** piles, and drill with a multiple-choice
 practice quiz — starting with the **Minnesota Class D driver's license**
 written test, and built so another subject is just another deck file.
 
-Live (when deployed): **https://flashpile.martykokes.com**
+[:arrow_upper_right: **flashpile.martykokes.com**](https://flashpile.martykokes.com)
+
+## Install
+
+Flashpile is a **Progressive Web App** — install it on your phone or desktop
+for offline study. Open the live URL in Chrome or Safari and tap **Add to Home
+Screen** (or **Install** in the browser menu). Once installed, the app and
+all cards work without a connection.
 
 ## Status
 
-🚧 **M1 — Scaffold & kernel** (in progress). The Vite + React + TypeScript
-project is scaffolded, the pure-TypeScript kernel (progress state machine,
-study queue, quiz engine, seeded RNG, localStorage adapter) is built with
-≥90% line coverage, and a 30-card seed deck passes validation in CI.
+✅ **M1–M3 complete.** Scaffold, kernel, study mode, quiz mode, and PWA shell
+all built. 91 tests, ~98 % line coverage. The 30-card seed deck validates in CI.
 
 ## Commands
 
-| Command                 | What it does                            |
-| ----------------------- | --------------------------------------- |
-| `npm run dev`           | Start the Vite dev server               |
-| `npm run build`         | Production build → `dist/`              |
-| `npm run preview`       | Preview the production build            |
-| `npm run format`        | Format with oxfmt                       |
-| `npm run format:check`  | Check formatting (CI)                   |
-| `npm run lint`          | Lint with oxlint                        |
-| `npm run typecheck`     | TypeScript check (`tsc --noEmit`)       |
-| `npm run test`          | Run Vitest with coverage                |
-| `npm run validate:deck` | Validate every live deck                |
-| `npm run check`         | lint + typecheck + test + validate:deck |
+| Command                 | What it does                                           |
+| ----------------------- | ------------------------------------------------------ |
+| `npm run dev`           | Start the Vite dev server                              |
+| `npm run build`         | Production build → `dist/`                             |
+| `npm run preview`       | Preview the production build                           |
+| `npm run format`        | Format with oxfmt                                      |
+| `npm run format:check`  | Check formatting (CI)                                  |
+| `npm run lint`          | Lint with oxlint                                       |
+| `npm run typecheck`     | TypeScript check (`tsc --noEmit`)                      |
+| `npm run test`          | Run Vitest with coverage                               |
+| `npm run validate:deck` | Validate every live deck                               |
+| `npm run check:colors`  | Gate: no hard-coded colours                            |
+| `npm run check`         | lint + typecheck + test + validate:deck + check:colors |
 
 ## File layout
 
@@ -36,16 +42,23 @@ src/
   data/               Types, deck loader, validator, quiz-item shuffler
     decks/            Deck JSON files (index.json + per-deck)
   kernel/             Pure TS: progress, session, quiz, storage, RNG
-  routes/             Screen components (placeholder in M1)
-  styles/             Design tokens (tokens.css) + base element styles
-  router.ts           Hash router (useRoute, Link)
-  App.tsx             Shell: error boundary, theme, routes
+  components/         React components (Card, ProgressBar, Toast, …)
+  routes/             Screen components (DeckPicker, DeckHome, Study, Quiz, About)
+  styles/             Design tokens (tokens.css) + base + component styles
+  router.tsx          Hash router (useRoute, Link)
+  App.tsx             Shell: error boundary, theme, toasts, routes
   main.tsx            Entry point
 scripts/
   validate-deck.mts   Validates every deck; npm run validate:deck
+  check-colors.mjs    CI colour gate
+  generate-icons.mjs  PWA icon generator (one-shot; requires sharp)
 public/
   CNAME               flashpile.martykokes.com
   signs/*.svg         Sign artwork (MUTCD public-domain designs)
+  icons/*.png         PWA app icons
+.github/workflows/
+  ci.yml              PR + push to main: format, check, build
+  deploy.yml          Push to main: build + deploy to GitHub Pages
 ```
 
 ## Design tokens

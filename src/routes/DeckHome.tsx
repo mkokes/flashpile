@@ -7,7 +7,13 @@ import { Link } from "../router.tsx";
 import { DECK_INDEX } from "../data/decks.ts";
 import { ProgressBar } from "../components/ProgressBar.tsx";
 import { localStorageBackend } from "../kernel/storage.ts";
-import { loadProgress, loadMeta, resetDeck } from "../kernel/sessionManager.ts";
+import {
+  loadProgress,
+  loadMeta,
+  resetDeck,
+  resurfaceRetired,
+  saveProgress,
+} from "../kernel/sessionManager.ts";
 import { hasLearningCards } from "../kernel/session.ts";
 import { readJSON } from "../kernel/storage.ts";
 
@@ -40,6 +46,12 @@ export function DeckHome({ deckId }: { deckId: string }) {
 
   const learning = hasLearningCards(progress);
   const hasQueue = meta.queue && meta.queue.length > 0;
+
+  const handleResurface = () => {
+    const next = resurfaceRetired(progress);
+    saveProgress(storage, deckId, next);
+    window.location.reload();
+  };
 
   const handleReset = () => {
     resetDeck(storage, deckId);
@@ -188,6 +200,9 @@ export function DeckHome({ deckId }: { deckId: string }) {
       {/* Foot */}
       <div className="deck-home-foot">
         <Link to="/about">About Flashpile</Link>
+        <button type="button" onClick={handleResurface}>
+          Resurface retired
+        </button>
         <button type="button" onClick={() => setConfirmReset(true)}>
           Reset progress
         </button>

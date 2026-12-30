@@ -2,15 +2,51 @@
 // Copyright (C) 2026 Marty Kokes
 // SPDX-License-Identifier: GPL-3.0-or-later
 
-import { useMemo } from "react";
+import { useMemo, useEffect } from "react";
+import { useRegisterSW } from "virtual:pwa-register/react";
 import { Link } from "../router.tsx";
 import { DECK_INDEX } from "../data/decks.ts";
 import { ProgressBar } from "../components/ProgressBar.tsx";
+import { useToast } from "../components/Toast.tsx";
 import { localStorageBackend } from "../kernel/storage.ts";
 
 export function DeckPicker() {
   const storage = useMemo(() => localStorageBackend(), []);
+  const toast = useToast();
   const liveDeck = DECK_INDEX.decks.find((d) => d.live);
+
+  // PWA update prompt — only on the deck picker so it never interrupts a session
+  const {
+    needRefresh: [needRefresh, setNeedRefresh],
+    updateServiceWorker,
+  } = useRegisterSW({
+    onRegisteredSW(_swUrl, r) {
+      if (r) {
+        setInterval(
+          () => {
+            r.update();
+          },
+          60 * 60 * 1000,
+        ); // hourly check
+      }
+    },
+    onNeedRefresh() {
+      setNeedRefresh(true);
+    },
+  });
+
+  useEffect(() => {
+    if (needRefresh) {
+      toast.show("New version available — Refresh");
+      // Auto-dismiss after showing; user can click toast to refresh
+    }
+  }, [needRefresh, toast]);
+
+  const handleUpdate = () => {
+    if (needRefresh) {
+      updateServiceWorker(true);
+    }
+  };
 
   return (
     <main className="screen-main">
@@ -65,6 +101,24 @@ export function DeckPicker() {
           More soon
         </span>
       </div>
+
+      {/* Subtle update toast handler */}
+      {needRefresh && (
+        <div style={{ textAlign: "center", marginTop: "var(--space-3)" }}>
+          <button
+            type="button"
+            className="icon-btn"
+            style={{
+              fontSize: "var(--text-xs)",
+              minHeight: "auto",
+              padding: "var(--space-2) var(--space-4)",
+            }}
+            onClick={handleUpdate}
+          >
+            Refresh to update
+          </button>
+        </div>
+      )}
     </main>
   );
 }
