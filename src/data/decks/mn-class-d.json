@@ -9312,6 +9312,285 @@
         "statement": "If floodwater looks shallow, the pavement beneath it is probably sound.",
         "answer": false
       }
+    },
+    {
+      "id": "emergencies-028",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "No other route exists around a flooded area. What should you do?",
+      "answer": "Head uphill and stay there until the water drops.",
+      "explanation": "Waiting on high ground costs time; driving into moving water can cost the car and the people in it. Water levels fall as the storm drains away.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 85
+      },
+      "tags": ["flood", "waiting"],
+      "quiz": {
+        "type": "tf",
+        "statement": "With no other route open, heading for higher ground and waiting until the water drops is the sensible move.",
+        "answer": true
+      }
+    },
+    {
+      "id": "emergencies-029",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "How long will most vehicles float on the surface of deep water?",
+      "answer": "Between 30 and 60 seconds.",
+      "explanation": "Get out immediately, and if you can, climb out through an open window before the water climbs past the sill. Once a car is submerged, the doors stay shut until pressure inside matches pressure outside; after it fills, and with no damage to the frame, they give.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 85
+      },
+      "tags": ["water", "escape"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Between 30 and 60 seconds.",
+          "5 to 10 seconds",
+          "2 to 3 minutes",
+          "10 to 15 minutes"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "emergencies-030",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "Smoke is rising from under your hood. What should you do?",
+      "answer": "Steer to the shoulder, cut the ignition and climb out.",
+      "explanation": "Water can spread a vehicle fire rather than put it out. Shutting off the engine cuts the fuel and electrical flow, and leaving the car keeps you clear of a blaze that grows fast.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 85
+      },
+      "tags": ["fire", "vehicle"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Steer to the shoulder, cut the ignition and climb out.",
+          "Open the hood and look for the source",
+          "Pull over and pour water on the engine",
+          "Drive on to the nearest gas station for help"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "emergencies-031",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "The engine starts running hot. What should you switch off first?",
+      "answer": "Unnecessary equipment like the air conditioning.",
+      "explanation": "Shedding that load lets the engine cool. If the gauge stays high, running the heater pulls heat out of the engine bay and into the cabin. Crawling in hot-weather congestion, long climbs and towing all make an engine run hotter.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 85
+      },
+      "tags": ["overheating", "cooling"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Unnecessary equipment like the air conditioning.",
+          "The radio and interior lights",
+          "The power steering pump",
+          "The windshield wipers"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "emergencies-032",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "Steam is coming from the engine and the temperature keeps climbing. What should you do?",
+      "answer": "Pull over, stop the car and shut off the ignition at once.",
+      "explanation": "Once an engine starts steaming, the heater trick is no longer enough. Stopping and switching off the ignition lets it cool without doing more damage.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 85
+      },
+      "tags": ["overheating", "engine"],
+      "quiz": {
+        "type": "tf",
+        "statement": "When steam shows and the engine temperature keeps rising, the right move is to pull over, stop and turn off the ignition.",
+        "answer": true
+      }
+    },
+    {
+      "id": "emergencies-033",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "Your headlights go dead while you are driving. What should you try for light?",
+      "answer": "Parking lights, hazard lights or turn signals.",
+      "explanation": "One of the other lamps may still work and give you enough glow to find the shoulder. On a busy or well-lit road, the street lighting alone may be enough to guide you off.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 86
+      },
+      "tags": ["headlights", "failure"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Parking lights, hazard lights or turn signals.",
+          "High beams only, held back on the stalk",
+          "The interior dome light",
+          "Pumping the brake pedal to cycle the lamps"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "emergencies-034",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "Every light fails on a dark, empty road. Should you brake and stop where you are?",
+      "answer": "No. Ease off the gas and stay in the roadway until a shoulder stop is safe.",
+      "explanation": "Stopping where no one can see you is how a breakdown turns into a crash. Slow first, feel your way to the shoulder, and only then leave the roadway.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 86
+      },
+      "tags": ["headlights", "night"],
+      "quiz": {
+        "type": "tf",
+        "statement": "With every light out on an unlit road, the best move is to ease off the gas and hold the roadway until a shoulder stop is safe.",
+        "answer": true
+      }
+    },
+    {
+      "id": "emergencies-035",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "The hood flies open and blocks your view. How can you see the road?",
+      "answer": "Look through the gap under the hood, or lean out the side window.",
+      "explanation": "A thin strip of road is often visible in the gap below the hood. If not, roll the window down and lean out to see past the hood, then put on your hazards, slow down and steer off safely.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 86
+      },
+      "tags": ["hood", "visibility"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Look through the gap under the hood, or lean out the side window.",
+          "Stretch up and look over the top of the hood",
+          "Use the rearview mirror and hold your lane",
+          "Hit the brakes hard and stop where you are"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "emergencies-036",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "The gas pedal sticks. What is the first thing to try?",
+      "answer": "Slide your toe beneath the pedal and pull it up.",
+      "explanation": "If lifting does not free it, brake and shift into neutral so the engine stops driving the car. Pick a safe path to the shoulder; if it is unpaved, put your hazards on and hold a straight line until you can pull off.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 86
+      },
+      "tags": ["stuck-pedal", "accelerator"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Slide your toe beneath the pedal and pull it up.",
+          "Turn the key off and shift into park",
+          "Pull the emergency brake at full force",
+          "Press the clutch and coast in neutral"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "emergencies-037",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "Your car hits a utility pole and comes to rest with power lines on it. What should you do?",
+      "answer": "Stay inside the car and dial 911.",
+      "explanation": "Leave only if the car catches fire. To escape, leap clear with both feet held together and slide your feet along the road as you go. Treat every wire, pole and box as live.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 86
+      },
+      "tags": ["utility-pole", "electric"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Stay inside the car and dial 911.",
+          "Get out at once and walk to the nearest house",
+          "Get out and pull the wires off the car",
+          "Hurry your passengers out the far doors"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "emergencies-038",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "What is carbon monoxide, and what is the only cure for it?",
+      "answer": "An odorless, colorless engine gas, cleared only by fresh air.",
+      "explanation": "Carbon monoxide has no smell and no color, so you cannot sense it building up. Fresh air is the one thing that clears it from your body, which is why idling with the windows closed is so dangerous.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 86
+      },
+      "tags": ["carbon-monoxide", "exhaust"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "An odorless, colorless engine gas, cleared only by fresh air.",
+          "A sweet-smelling exhaust gas that burns off with heat",
+          "A visible grey smoke that clears with open windows",
+          "An oily exhaust vapor cured by running the engine"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "emergencies-039",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "Which symptoms may be the first signs of carbon monoxide poisoning?",
+      "answer": "A sudden wave of tiredness, plus headache, dizziness and nausea.",
+      "explanation": "If these hit you in a closed car or a garage, open the windows, shut off the ignition and get into fresh air right away. A suspected exhaust leak should be checked by a mechanic.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 86
+      },
+      "tags": ["carbon-monoxide", "symptoms"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "A sudden wave of tiredness, plus headache, dizziness and nausea.",
+          "Numb fingers and a racing pulse",
+          "A sore throat and a dry cough",
+          "Blurred vision and ringing ears"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "emergencies-040",
+      "topic": "emergencies",
+      "kind": "recall",
+      "question": "Does an open garage door always keep carbon monoxide out of the garage?",
+      "answer": "No. Cold weather can trap it indoors even with the door wide open, and it can drift into a house that shares a wall.",
+      "explanation": "Cold weather and shut windows are when most cases happen, and an open door is no guarantee: the gas can gather anyway and spread into the house, where it can knock someone out within minutes.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 87
+      },
+      "tags": ["carbon-monoxide", "garage"],
+      "quiz": {
+        "type": "tf",
+        "statement": "With the garage door all the way open, carbon monoxide cannot build up inside during cold weather.",
+        "answer": false
+      }
     }
   ]
 }

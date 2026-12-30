@@ -22,7 +22,7 @@
         "timedMinutes": 20
       },
       "live": true,
-      "cardCount": 437,
+      "cardCount": 450,
       "topics": [
         {
           "id": "signs",
@@ -76,7 +76,7 @@
           "id": "emergencies",
           "name": "Emergencies & vehicle failures",
           "pages": "82–87",
-          "cards": 27
+          "cards": 40
         }
       ]
     }
