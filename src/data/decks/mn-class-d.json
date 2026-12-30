@@ -3764,7 +3764,7 @@
       "kind": "recall",
       "question": "How far back must you stay when you follow a fire truck that is responding to an emergency?",
       "answer": "At least 500 feet.",
-      "explanation": "Just official emergency vehicles may trail a fire engine within 500 feet while it responds to a call. Also, never drive across an unprotected fire hose unless a police officer or fire official tells you to.",
+      "explanation": "Only emergency units on official business may trail a fire engine within 500 feet while it responds to a call. Also, never drive across an unprotected fire hose unless a police officer or fire official tells you to.",
       "cite": {
         "edition": "2026-06",
         "page": 44
