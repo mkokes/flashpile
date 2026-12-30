@@ -7,13 +7,23 @@ import { Link } from "../router.tsx";
 import { DECK_INDEX, loadDeck } from "../data/decks.ts";
 import { SignArt } from "../components/SignArt.tsx";
 import { localStorageBackend, readJSON, writeJSON } from "../kernel/storage.ts";
-import { loadProgress, saveProgress } from "../kernel/sessionManager.ts";
+import {
+  loadProgress,
+  saveProgress,
+  loadMeta,
+  saveMeta,
+  isNewSession,
+  newSessionId,
+} from "../kernel/sessionManager.ts";
 import {
   drawQuiz,
   type DrawnItem,
   type QuizConfig,
   type TimerState,
   timerRemaining,
+  scoreQuiz,
+  perTopicBreakdown,
+  type Answer,
 } from "../kernel/quiz.ts";
 import { mulberry32 } from "../kernel/rng.ts";
 import type { CardProgress } from "../kernel/progress.ts";
@@ -99,6 +109,7 @@ export function Quiz({ deckId }: { deckId: string }) {
   });
   const [timeExpired, setTimeExpired] = useState(false);
   const [progress, setProgress] = useState<Record<string, CardProgress>>({});
+  const [sessionId, setSessionId] = useState("");
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
 
   const deck = useMemo(() => {
@@ -175,42 +186,29 @@ export function Quiz({ deckId }: { deckId: string }) {
     const allAnswers = [...answers, ...remainingAnswers];
     setAnswers(allAnswers);
 
-    const finalCorrect = allAnswers.filter((a) => a.isCorrect).length;
-
-    const perTopic = new Map<string, { correct: number; asked: number }>();
-    for (const a of allAnswers) {
-      const topic = drawn.find((d) => d.cardId === a.cardId)?.topic ?? "unknown";
-      const prev = perTopic.get(topic) ?? { correct: 0, asked: 0 };
-      prev.asked++;
-      if (a.isCorrect) prev.correct++;
-      perTopic.set(topic, prev);
-    }
+    // M6: use kernel scoring — single implementation
+    const rawAnswers: Answer[] = allAnswers.map((a) => ({
+      cardId: a.cardId,
+      selected: a.selected,
+    }));
+    const score = scoreQuiz(rawAnswers, drawn, cfg.passPercent);
+    const topicNames = new Map((entry?.topics ?? []).map((t) => [t.id, t.name]));
+    const perTopic = perTopicBreakdown(rawAnswers, drawn, topicNames);
 
     const history = loadHistory(storage, deckId);
     history.push({
       date: now,
-      correct: finalCorrect,
-      total: allAnswers.length,
-      percent: allAnswers.length === 0 ? 0 : Math.round((finalCorrect / allAnswers.length) * 100),
-      passed: finalCorrect >= passThreshold,
+      correct: score.correct,
+      total: score.total,
+      percent: score.percent,
+      passed: score.passed,
       timeMs: totalTime,
-      perTopic: [...perTopic.entries()].map(([topic, v]) => ({ topic, ...v })),
+      perTopic: perTopic.map((r) => ({ topic: r.topic, correct: r.correct, asked: r.asked })),
       missed: allAnswers.filter((a) => !a.isCorrect).map((a) => a.cardId),
     });
     saveHistory(storage, deckId, history);
     setPhase("results");
-  }, [
-    phase,
-    drawn,
-    cursor,
-    answers,
-    progress,
-    cardMap,
-    storage,
-    deckId,
-    timerState,
-    passThreshold,
-  ]);
+  }, [phase, drawn, cursor, answers, progress, cardMap, storage, deckId, timerState, cfg, entry]);
 
   // Time expired effect
   useEffect(() => {
@@ -223,6 +221,13 @@ export function Quiz({ deckId }: { deckId: string }) {
     if (!deck) return;
     const storedProgress = loadProgress(storage, deckId);
     setProgress(storedProgress);
+    // M1: load/mint a session id so quiz-correct answers bump sessionCount
+    const meta = loadMeta(storage, deckId);
+    const now = Date.now();
+    const newSess = isNewSession(meta, now);
+    const sid = newSess || !meta.sessionId ? newSessionId() : meta.sessionId;
+    setSessionId(sid);
+    saveMeta(storage, deckId, { ...meta, sessionId: sid, lastSessionAt: now });
     const seed = Date.now();
     const rng = mulberry32(seed);
     const items = drawQuiz(deck.cards, storedProgress, cfg, rng);
@@ -265,7 +270,7 @@ export function Quiz({ deckId }: { deckId: string }) {
       if (card) {
         const prev = progress[card.id] ?? defaultProgress();
         if (isCorrect) {
-          const updated = applyKnow(prev, Date.now(), null);
+          const updated = applyKnow(prev, Date.now(), sessionId);
           const next = { ...progress, [card.id]: updated };
           setProgress(next);
           saveProgress(storage, deckId, next);
@@ -286,7 +291,7 @@ export function Quiz({ deckId }: { deckId: string }) {
       setAnswers((a) => [...a, record]);
       setPhase("feedback");
     },
-    [drawn, cursor, cardMap, progress, storage, deckId],
+    [drawn, cursor, cardMap, progress, storage, deckId, sessionId],
   );
 
   const advance = useCallback(() => {
@@ -294,30 +299,25 @@ export function Quiz({ deckId }: { deckId: string }) {
     setLocked(false);
     if (cursor + 1 >= drawn.length) {
       setPhase("results");
-      // Save history
+      // Save history — use kernel scoring (M6)
+      const allAnswers = answers.length > cursor ? answers : [...answers];
+      const rawAnswers: Answer[] = allAnswers.map((a) => ({
+        cardId: a.cardId,
+        selected: a.selected,
+      }));
+      const score = scoreQuiz(rawAnswers, drawn, cfg.passPercent);
+      const topicNames = new Map((entry?.topics ?? []).map((t) => [t.id, t.name]));
+      const perTopic = perTopicBreakdown(rawAnswers, drawn, topicNames);
+
       const history = loadHistory(storage, deckId);
-      // Recalculate after final answer has been added
-      const allAnswers = answers.length > cursor ? answers : [...answers]; // answers is already updated
-      const finalCorrect = allAnswers.filter((a) => a.isCorrect).length;
-      const totalTime = Date.now() - timerState.startedAt;
-
-      const perTopic = new Map<string, { correct: number; asked: number }>();
-      for (const a of allAnswers) {
-        const topic = drawn.find((d) => d.cardId === a.cardId)?.topic ?? "unknown";
-        const prev = perTopic.get(topic) ?? { correct: 0, asked: 0 };
-        prev.asked++;
-        if (a.isCorrect) prev.correct++;
-        perTopic.set(topic, prev);
-      }
-
       history.push({
         date: Date.now(),
-        correct: finalCorrect,
-        total: allAnswers.length,
-        percent: allAnswers.length === 0 ? 0 : Math.round((finalCorrect / allAnswers.length) * 100),
-        passed: finalCorrect >= passThreshold,
-        timeMs: totalTime,
-        perTopic: [...perTopic.entries()].map(([topic, v]) => ({ topic, ...v })),
+        correct: score.correct,
+        total: score.total,
+        percent: score.percent,
+        passed: score.passed,
+        timeMs: Date.now() - timerState.startedAt,
+        perTopic: perTopic.map((r) => ({ topic: r.topic, correct: r.correct, asked: r.asked })),
         missed: allAnswers.filter((a) => !a.isCorrect).map((a) => a.cardId),
       });
       saveHistory(storage, deckId, history);
@@ -325,7 +325,45 @@ export function Quiz({ deckId }: { deckId: string }) {
       setCursor((c) => c + 1);
       setPhase("running");
     }
-  }, [cursor, drawn.length, storage, deckId, answers, timerState, passThreshold]);
+  }, [cursor, drawn, storage, deckId, answers, timerState, cfg, entry]);
+
+  // Derived values needed by the M5 keyboard handler
+  const item = drawn[cursor];
+  const currentCard = item ? cardMap.get(item.cardId) : null;
+  const spec = item?.item;
+
+  // M5: keyboard handler for 1-4 (select option) and Enter (submit)
+  // Ignored while focus is in a button (the Submit button itself).
+  const optionsRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const handler = (e: KeyboardEvent) => {
+      if (phase !== "running") return;
+      if (e.target instanceof HTMLButtonElement || e.target instanceof HTMLInputElement) return;
+      const key = e.key;
+      if (spec?.type === "mc" && key >= "1" && key <= "4" && !locked) {
+        e.preventDefault();
+        setSelected(Number(key) - 1);
+      } else if (key === "Enter" && selected !== null && !locked) {
+        e.preventDefault();
+        setLocked(true);
+        handleSubmit(selected as number | boolean);
+      }
+    };
+    window.addEventListener("keydown", handler);
+    return () => window.removeEventListener("keydown", handler);
+  }, [phase, spec, locked, selected, handleSubmit]);
+
+  // M5: focus first option on each new question (cursor change)
+  useEffect(() => {
+    if (phase !== "running" || !optionsRef.current) return;
+    // Small delay to let the DOM settle after phase/cursor change
+    const timer = setTimeout(() => {
+      const first = optionsRef.current?.querySelector<HTMLElement>('[role="radio"]');
+      first?.focus();
+    }, 50);
+    return () => clearTimeout(timer);
+  }, [phase, cursor]);
 
   if (!deck) {
     return (
@@ -414,10 +452,6 @@ export function Quiz({ deckId }: { deckId: string }) {
   }
 
   // ---- RUNNING ----
-  const item = drawn[cursor];
-  const currentCard = item ? cardMap.get(item.cardId) : null;
-  const spec = item?.item;
-
   if (phase === "running" && spec) {
     return (
       <main className="screen-main">
@@ -453,32 +487,44 @@ export function Quiz({ deckId }: { deckId: string }) {
               alt={currentCard.sign.alt}
               name={currentCard.sign.name}
             />
-            <h2 className="quiz-question">{currentCard.question}</h2>
+            <h2 className="quiz-question" id="quiz-question-heading">
+              {currentCard.question}
+            </h2>
           </div>
         ) : spec.type === "tf" ? (
-          <h2 className="quiz-question">{(spec as { statement: string }).statement}</h2>
+          <h2 className="quiz-question" id="quiz-question-heading">
+            {(spec as { statement: string }).statement}
+          </h2>
         ) : (
-          <h2 className="quiz-question">{currentCard?.question ?? ""}</h2>
+          <h2 className="quiz-question" id="quiz-question-heading">
+            {currentCard?.question ?? ""}
+          </h2>
         )}
 
-        {/* MC options */}
+        {/* MC options — M5: proper radio group semantics */}
         {spec.type === "mc" && (
-          <div className="quiz-options" role="radiogroup" aria-label="Answer options">
+          <div
+            ref={optionsRef}
+            className="quiz-options"
+            role="radiogroup"
+            aria-labelledby="quiz-question-heading"
+          >
             {spec.options.map((opt, i) => (
               <button
                 key={i}
                 type="button"
+                role="radio"
+                aria-checked={selected === i}
+                tabIndex={selected === i ? 0 : -1}
                 className={`quiz-opt${selected === i ? " quiz-opt-selected" : ""}`}
                 onClick={() => {
                   if (!locked) setSelected(i);
                 }}
-                // FP-9-09: double-click or Enter submits immediately
                 onDoubleClick={() => {
                   if (selected === i && !locked) {
                     handleSubmit(i);
                   }
                 }}
-                aria-pressed={selected === i}
               >
                 <span>{opt}</span>
                 <span className="quiz-opt-letter">{String.fromCharCode(65 + i)}</span>
@@ -487,11 +533,19 @@ export function Quiz({ deckId }: { deckId: string }) {
           </div>
         )}
 
-        {/* TF options — clicking True/False submits immediately */}
+        {/* TF options — M5: proper radio group semantics */}
         {spec.type === "tf" && (
-          <div className="quiz-tf-grid" role="radiogroup" aria-label="True or false">
+          <div
+            ref={optionsRef}
+            className="quiz-tf-grid"
+            role="radiogroup"
+            aria-labelledby="quiz-question-heading"
+          >
             <button
               type="button"
+              role="radio"
+              aria-checked={selected === true}
+              tabIndex={selected === true ? 0 : -1}
               className={`quiz-opt${selected === true ? " quiz-opt-selected" : ""}`}
               onClick={() => {
                 if (!locked) {
@@ -500,12 +554,14 @@ export function Quiz({ deckId }: { deckId: string }) {
                   handleSubmit(true);
                 }
               }}
-              aria-pressed={selected === true}
             >
               True
             </button>
             <button
               type="button"
+              role="radio"
+              aria-checked={selected === false}
+              tabIndex={selected === false ? 0 : -1}
               className={`quiz-opt${selected === false ? " quiz-opt-selected" : ""}`}
               onClick={() => {
                 if (!locked) {
@@ -514,7 +570,6 @@ export function Quiz({ deckId }: { deckId: string }) {
                   handleSubmit(false);
                 }
               }}
-              aria-pressed={selected === false}
             >
               False
             </button>
@@ -588,22 +643,20 @@ export function Quiz({ deckId }: { deckId: string }) {
   }
 
   // ---- RESULTS ----
-  const correctCount = answers.filter((a) => a.isCorrect).length;
-  const totalTimeMs = Date.now() - timerState.startedAt;
-  const scorePercent = answers.length === 0 ? 0 : Math.round((correctCount / answers.length) * 100);
-  const passed = correctCount >= passThreshold;
-
-  // Per-topic
-  const perTopic = new Map<string, { correct: number; asked: number; name: string }>();
-  for (const a of answers) {
-    const topic = drawn.find((d) => d.cardId === a.cardId)?.topic ?? "unknown";
-    const name = entry?.topics.find((t) => t.id === topic)?.name ?? topic;
-    const prev = perTopic.get(topic) ?? { correct: 0, asked: 0, name };
-    prev.asked++;
-    if (a.isCorrect) prev.correct++;
-    perTopic.set(topic, prev);
-  }
-
+  // M6: use kernel scoring — single source of truth
+  const rawAnswers: Answer[] = answers.map((a) => ({ cardId: a.cardId, selected: a.selected }));
+  const quizScore = useMemo(
+    () => scoreQuiz(rawAnswers, drawn, cfg.passPercent),
+    [rawAnswers, drawn, cfg.passPercent],
+  );
+  const topicNames = useMemo(
+    () => new Map((entry?.topics ?? []).map((t) => [t.id, t.name])),
+    [entry],
+  );
+  const perTopic = useMemo(
+    () => perTopicBreakdown(rawAnswers, drawn, topicNames),
+    [rawAnswers, drawn, topicNames],
+  );
   const missedIds = answers.filter((a) => !a.isCorrect).map((a) => a.cardId);
 
   if (phase === "results") {
@@ -615,10 +668,10 @@ export function Quiz({ deckId }: { deckId: string }) {
         </div>
 
         <div className="quiz-score-num">
-          {correctCount}/{answers.length}
+          {quizScore.correct}/{quizScore.total}
         </div>
         <div className="quiz-pass-line">
-          {scorePercent}% &middot; {passed ? "PASS" : "did not pass"}
+          {quizScore.percent}% &middot; {quizScore.passed ? "PASS" : "did not pass"}
         </div>
         <div className="quiz-pass-sub">
           Pass mark {cfg.passPercent}% ({passThreshold} correct &middot; practice format)
@@ -627,23 +680,25 @@ export function Quiz({ deckId }: { deckId: string }) {
         <div
           className="quiz-pass-meter"
           role="img"
-          aria-label={`Score ${scorePercent} percent, pass mark ${cfg.passPercent} percent`}
+          aria-label={`Score ${quizScore.percent} percent, pass mark ${cfg.passPercent} percent`}
         >
           <div
             className="quiz-pass-meter-fill"
-            style={{ width: `${Math.min(100, scorePercent)}%` }}
+            style={{ width: `${Math.min(100, quizScore.percent)}%` }}
           />
           <div className="quiz-pass-meter-mark" style={{ left: `${cfg.passPercent}%` }} />
         </div>
 
-        <div className="quiz-results-time">Time: {formatTime(totalTimeMs)}</div>
+        <div className="quiz-results-time">
+          Time: {formatTime(Date.now() - timerState.startedAt)}
+        </div>
 
         {/* Per-topic table */}
         <div style={{ marginBottom: "var(--space-5)" }}>
           <h4>By topic</h4>
           <ul className="topic-list">
-            {[...perTopic.values()].map((t) => (
-              <li key={t.name} className="topic-list-item">
+            {perTopic.map((t) => (
+              <li key={t.topic} className="topic-list-item">
                 <span className="topic-list-item-name">{t.name}</span>
                 <span className="topic-list-item-count">
                   {t.correct}/{t.asked}
