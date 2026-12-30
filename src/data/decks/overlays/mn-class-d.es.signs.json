@@ -1,0 +1,1284 @@
+{
+  "schemaVersion": 1,
+  "deckId": "mn-class-d",
+  "locale": "es",
+  "topic": "signs",
+  "sourceHash": "451c2b9d",
+  "cards": {
+    "signs-001": {
+      "question": "¿Qué le indica este letrero que debe hacer?",
+      "answer": "Deténgase por completo y luego avance solo cuando sea seguro.",
+      "explanation": "El letrero rojo octagonal de ALTO exige que los conductores se detengan por completo en la línea de detención, el cruce peatonal o la entrada de la intersección antes de avanzar cuando sea seguro.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Detenerse por completo",
+          "Reducir la velocidad y avanzar con precaución",
+          "Ceder el paso solo al tráfico transversal",
+          "Detenerse solo si hay tráfico"
+        ]
+      },
+      "sign": {
+        "name": "Alto",
+        "alt": "Letrero rojo octagonal con letras blancas: STOP"
+      }
+    },
+    "signs-002": {
+      "question": "¿Qué significa este letrero triangular?",
+      "answer": "Reduzca la velocidad y ceda el paso a los vehículos de la carretera que se cruza.",
+      "explanation": "El letrero CEDA EL PASO, un triángulo que apunta hacia abajo, indica a los conductores que reduzcan la velocidad y dejen pasar primero a los demás usuarios de la carretera. Solo se requiere una detención completa si el tráfico hace que avanzar no sea seguro.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Reducir la velocidad y ceder el paso a otros vehículos",
+          "Detener el vehículo por completo",
+          "La carretera más adelante está cerrada",
+          "Incorporarse de inmediato sin reducir la velocidad"
+        ]
+      },
+      "sign": {
+        "name": "Ceda el paso",
+        "alt": "Triángulo que apunta hacia abajo, con borde rojo y centro blanco: YIELD"
+      }
+    },
+    "signs-003": {
+      "question": "¿Qué prohíbe este letrero?",
+      "answer": "No debe entrar a esta carretera desde esta dirección.",
+      "explanation": "El círculo rojo con una barra horizontal blanca significa NO ENTRE. Suele colocarse en el extremo equivocado de una calle de un solo sentido o de una rampa de salida para evitar choques frontales.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "No entrar desde esta dirección",
+          "No se permite estacionar",
+          "Calle de un solo sentido más adelante",
+          "Carretera cerrada a todos los vehículos"
+        ]
+      },
+      "sign": {
+        "name": "No entrar",
+        "alt": "Círculo rojo con una barra horizontal blanca: DO NOT ENTER"
+      }
+    },
+    "signs-004": {
+      "question": "¿Qué forma y color tiene un letrero de ALTO y qué debe hacer en él?",
+      "answer": "Letrero rojo de ocho lados con letras blancas; debe detenerse por completo.",
+      "explanation": "El letrero de ALTO es el único letrero de ocho lados en la carretera. Su forma única ayuda a los conductores a reconocerlo incluso desde atrás o con poca visibilidad.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Rojo de ocho lados; se requiere detención completa",
+          "Rojo circular; se requiere ceder el paso",
+          "Rojo triangular; reducir la velocidad",
+          "Rojo cuadrado; detenerse si es necesario"
+        ]
+      }
+    },
+    "signs-005": {
+      "question": "¿Qué indican los letreros de tráfico amarillos o amarillo verdoso?",
+      "answer": "Una advertencia general sobre las condiciones de la carretera o los peligros más adelante.",
+      "explanation": "El amarillo se usa para advertencias permanentes, como curvas e intersecciones. El amarillo verdoso es una versión fluorescente de mayor visibilidad que se usa para advertencias de zonas peatonales y escolares.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Una advertencia general sobre las condiciones más adelante",
+          "Una orden reglamentaria que debe obedecerse",
+          "Información sobre servicios como gasolina o comida",
+          "Actividad de construcción y mantenimiento"
+        ]
+      }
+    },
+    "signs-006": {
+      "question": "¿Qué indica una línea blanca continua entre carriles?",
+      "answer": "Los cambios de carril se desaconsejan y no deben hacerse.",
+      "explanation": "Las líneas blancas continuas marcan el borde de un carril de circulación o separan carriles que avanzan en la misma dirección cuando cruzarlas no es seguro. Las líneas blancas discontinuas permiten cambiar de carril cuando está despejado.",
+      "quiz": null
+    },
+    "signs-007": {
+      "question": "Ve un letrero rectangular rojo con las palabras WRONG WAY en letras blancas. ¿Qué significa?",
+      "answer": "Va en contra del tráfico en una carretera de un solo sentido; circula en dirección equivocada.",
+      "explanation": "El letrero WRONG WAY se coloca al otro lado de una rampa de entrada o de la salida de una calle de un solo sentido para alertar a los conductores que tomaron la rampa equivocada. Oríllese en el acotamiento y dé la vuelta en U en la primera oportunidad segura.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Va en dirección equivocada por una carretera de un solo sentido",
+          "La carretera más adelante está cerrada al tráfico de paso",
+          "Debe hacer una vuelta en U en la próxima intersección",
+          "El carril más adelante está reservado solo para autobuses"
+        ]
+      },
+      "sign": {
+        "name": "Dirección equivocada",
+        "alt": "Letrero rectangular rojo con texto blanco: WRONG WAY"
+      }
+    },
+    "signs-008": {
+      "question": "Se acerca a un letrero con un círculo rojo y una diagonal sobre una flecha de giro a la izquierda. ¿Qué prohíbe este letrero?",
+      "answer": "Girar a la izquierda en este lugar.",
+      "explanation": "Un anillo rojo cruzado por una barra diagonal roja sobre un símbolo significa que esa acción está prohibida. Este letrero indica que no se permiten giros a la izquierda en esta intersección o entrada de vehículos.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "No se permiten giros a la izquierda aquí",
+          "Los giros a la izquierda deben ceder el paso al tráfico que viene de frente",
+          "Solo se permiten giros a la derecha desde el carril izquierdo",
+          "Los giros a la izquierda solo se permiten con flecha verde"
+        ]
+      },
+      "sign": {
+        "name": "Prohibido girar a la izquierda",
+        "alt": "Círculo rojo con una barra diagonal roja sobre una flecha negra de giro a la izquierda"
+      }
+    },
+    "signs-009": {
+      "question": "Ve un círculo rojo con una diagonal sobre una flecha de giro a la derecha. ¿Qué debe hacer?",
+      "answer": "No gire a la derecha en esta intersección.",
+      "explanation": "El símbolo de círculo rojo con diagonal significa que la acción representada está prohibida. El letrero de prohibido girar a la derecha se coloca donde los giros a la derecha crearían un peligro, como al entrar a una calle de un solo sentido que va en dirección contraria.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "No girar a la derecha aquí",
+          "Girar a la derecha solo cuando la luz esté verde",
+          "Los giros a la derecha deben ceder el paso a los peatones",
+          "El carril derecho es solo de salida"
+        ]
+      },
+      "sign": {
+        "name": "Prohibido girar a la derecha",
+        "alt": "Círculo rojo con una barra diagonal roja sobre una flecha negra de giro a la derecha"
+      }
+    },
+    "signs-010": {
+      "question": "Ve un círculo rojo con una diagonal sobre una flecha en forma de U. ¿Qué regla aplica este letrero?",
+      "answer": "No debe hacer una vuelta en U en este lugar.",
+      "explanation": "Los letreros de prohibida la vuelta en U marcan lugares donde dar vuelta es ilegal, incluidas las cimas de colinas y las curvas que lo mantienen fuera de la vista de otros conductores durante 1,000 pies. Las autopistas interestatales también prohíben las vueltas en U.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Las vueltas en U están prohibidas aquí",
+          "Las vueltas en U solo se permiten durante el día",
+          "Las vueltas en U deben ceder el paso al tráfico que viene de frente",
+          "Solo los vehículos comerciales pueden hacer vueltas en U"
+        ]
+      },
+      "sign": {
+        "name": "Prohibida la vuelta en U",
+        "alt": "Círculo rojo con una barra diagonal roja sobre una flecha negra de vuelta en U"
+      }
+    },
+    "signs-011": {
+      "question": "Ve un círculo rojo con una diagonal sobre la letra P. ¿Qué le indica este letrero?",
+      "answer": "No se permite estacionar en esta zona.",
+      "explanation": "El letrero de prohibido estacionar usa el mismo símbolo de círculo rojo con diagonal para prohibir el estacionamiento. Puede aplicarse a una zona de la banqueta, a un lado de la calle o a un área designada durante ciertas horas.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "No puede estacionar aquí",
+          "Solo se permite estacionar por 15 minutos",
+          "Solo pueden estacionar los vehículos con permiso",
+          "Se permite estacionar pero no permanecer detenido"
+        ]
+      },
+      "sign": {
+        "name": "Prohibido estacionar",
+        "alt": "Círculo rojo con una barra diagonal roja sobre la letra P negra"
+      }
+    },
+    "signs-012": {
+      "question": "Ve un letrero rectangular blanco que dice SPEED LIMIT y muestra el número 30. ¿Qué significa?",
+      "answer": "La velocidad máxima legal permitida en esta carretera es de 30 mph.",
+      "explanation": "Los letreros de límite de velocidad muestran la velocidad máxima legal para la carretera en condiciones ideales. Debe obedecer el límite publicado. La ley básica de velocidad sigue aplicando: conduzca más despacio cuando el clima, el tráfico o las condiciones de la carretera lo exijan.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "La velocidad máxima legal aquí es de 30 mph",
+          "Debe conducir a exactamente 30 mph",
+          "La velocidad recomendada es de 30 mph pero se permite ir más rápido",
+          "La velocidad mínima es de 30 mph"
+        ]
+      },
+      "sign": {
+        "name": "Límite de velocidad",
+        "alt": "Letrero rectangular blanco con borde y texto negros: SPEED LIMIT 30"
+      }
+    },
+    "signs-014": {
+      "question": "Ve un letrero rectangular negro con una flecha blanca que apunta hacia arriba y las palabras ONE WAY. ¿Qué le indica?",
+      "answer": "Los vehículos en este carril solo pueden avanzar en la dirección que indica la flecha.",
+      "explanation": "Los letreros ONE WAY indican que solo puede circular en la dirección que apunta la flecha. Entrar a una calle de un solo sentido en dirección contraria es extremadamente peligroso e ilegal.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "El tráfico circula solo en la dirección que indica la flecha",
+          "Este carril es solo para tráfico de paso",
+          "Debe seguir la flecha y girar aquí",
+          "El carril termina más adelante"
+        ]
+      },
+      "sign": {
+        "name": "Un solo sentido",
+        "alt": "Letrero rectangular negro con una flecha blanca y el texto: ONE WAY"
+      }
+    },
+    "signs-015": {
+      "question": "Encuentra un letrero rectangular blanco con una flecha negra que apunta hacia arriba y a la derecha junto a una barra vertical negra. ¿Qué debe hacer?",
+      "answer": "Manténgase a la derecha de cualquier isleta, camellón u obstáculo más adelante.",
+      "explanation": "El letrero MANTÉNGASE A LA DERECHA le indica que rodee un obstáculo, como una isleta elevada o un camellón, por su lado derecho. Nunca pase a la izquierda de este letrero.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Pasar la isleta u obstrucción por su lado derecho",
+          "El carril derecho termina más adelante",
+          "Debe girar a la derecha en la próxima intersección",
+          "Solo se permiten giros a la derecha desde este carril"
+        ]
+      },
+      "sign": {
+        "name": "Manténgase a la derecha",
+        "alt": "Letrero rectangular blanco con una flecha negra que rodea una barra vertical"
+      }
+    },
+    "signs-016": {
+      "question": "Ve un letrero que dice NO TURN ON RED. ¿Qué debe hacer ante un semáforo en rojo aquí?",
+      "answer": "Permanecer detenido hasta que la luz cambie a verde; entonces puede girar.",
+      "explanation": "El letrero NO TURN ON RED anula la regla general de que se permite girar a la derecha en rojo después de detenerse. Cuando este letrero está colocado, permanezca detenido en el semáforo en rojo hasta que cambie a verde.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Esperar a la luz verde antes de girar",
+          "Girar a la derecha después de detenerse y revisar el tráfico",
+          "Girar a la derecha solo si no hay peatones",
+          "Girar a la derecha solo durante el día"
+        ]
+      },
+      "sign": {
+        "name": "No girar en rojo",
+        "alt": "Letrero rectangular blanco con texto negro: NO TURN ON RED, y un círculo rojo con la letra R"
+      }
+    },
+    "signs-017": {
+      "question": "Ve un letrero que dice CENTER LANE con una flecha de giro a la izquierda y la palabra ONLY. ¿Para qué se usa ese carril central?",
+      "answer": "Solo para giros a la izquierda, compartido por el tráfico de ambos sentidos.",
+      "explanation": "Un carril central marcado solo para giros a la izquierda está reservado para conductores que vienen de cualquiera de los dos sentidos y necesitan entrar a una calle lateral o a una entrada de vehículos girando a la izquierda. No debe usarlo para rebasar ni para recorrer más de una distancia corta.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "El carril central es compartido por ambos sentidos solo para girar a la izquierda",
+          "El carril central está reservado solo para el tráfico que gira a la izquierda desde su sentido",
+          "Puede usar el carril central para rebasar al tráfico más lento",
+          "El carril central es solo para vehículos de emergencia"
+        ]
+      },
+      "sign": {
+        "name": "Carril central: solo giro a la izquierda",
+        "alt": "Letrero rectangular blanco que dice CENTER LANE con una flecha de giro a la izquierda y la palabra ONLY"
+      }
+    },
+    "signs-018": {
+      "question": "Ve un letrero rectangular blanco que dice REDUCED SPEED AHEAD. ¿Qué debe hacer?",
+      "answer": "Comenzar a reducir la velocidad porque más adelante hay un límite de velocidad más bajo.",
+      "explanation": "El letrero REDUCED SPEED AHEAD advierte que el límite de velocidad bajará pronto, a menudo al acercarse a un pueblo, una curva o una zona escolar. Empiece a desacelerar para ir a la velocidad más baja cuando llegue al nuevo límite.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Reducir la velocidad ahora porque se acerca un límite más bajo",
+          "El límite de velocidad ya cambió",
+          "Está entrando a una zona de velocidad mínima",
+          "Reducir la velocidad solo si el tráfico es pesado"
+        ]
+      },
+      "sign": {
+        "name": "Reduzca la velocidad más adelante",
+        "alt": "Letrero rectangular blanco con texto negro: REDUCED SPEED AHEAD"
+      }
+    },
+    "signs-019": {
+      "question": "Se acerca a un letrero blanco en forma de X con letras negras que dice RAIL ROAD. ¿Qué identifica este letrero?",
+      "answer": "Un cruce de vías del tren.",
+      "explanation": "El letrero en forma de X es el estándar que identifica un cruce de vías del tren. Si más de un par de vías cruza la carretera, un letrero más pequeño debajo muestra el número de vías. Siempre mire en ambos sentidos y escuche si vienen trenes antes de cruzar.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Un cruce de vías del tren",
+          "Una intersección más adelante",
+          "Un cruce de carretera dividida",
+          "Un cruce peatonal de vías del tren"
+        ]
+      },
+      "sign": {
+        "name": "Cruce de vías del tren",
+        "alt": "Letrero blanco en forma de X con texto negro: RAIL ROAD"
+      }
+    },
+    "signs-020": {
+      "question": "Ve un letrero amarillo en forma de pentágono que dice SCHOOL. ¿De qué le advierte?",
+      "answer": "Se acerca a una escuela o a un cruce peatonal escolar designado. Esté atento a los niños.",
+      "explanation": "La forma de pentágono se usa solo para letreros de advertencia escolar. Cuando vea este letrero, reduzca la velocidad, esté atento a los niños que caminan o van en bicicleta y prepárese para frenar. En la zona también pueden aplicarse límites de velocidad más bajos publicados.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Una escuela o un cruce peatonal escolar más adelante",
+          "Debe detenerse por cualquier autobús escolar en esta zona",
+          "No se permite rebasar cerca de una escuela",
+          "El límite de velocidad es de 15 mph en todo momento"
+        ]
+      },
+      "sign": {
+        "name": "Zona escolar",
+        "alt": "Letrero amarillo en forma de pentágono con texto negro: SCHOOL"
+      }
+    },
+    "signs-021": {
+      "question": "Encuentra un letrero amarillo en forma de pentágono que dice SCHOOL CROSSING. ¿Qué debe hacer?",
+      "answer": "Estar atento a los niños que usan el cruce peatonal y prepárese para frenar.",
+      "explanation": "El letrero SCHOOL CROSSING marca un cruce peatonal designado cerca de una escuela. Los conductores deben ceder el paso a todo peatón que esté dentro de un cruce peatonal. Los niños pueden cruzar de forma impredecible, así que reduzca la velocidad y prepárese para frenar.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Estar atento a los niños que cruzan y prepárese para detenerse",
+          "Detenerse y esperar hasta que no se vea ningún niño",
+          "Avanzar a 15 mph sin detenerse",
+          "Tocar el claxon para avisar a los niños"
+        ]
+      },
+      "sign": {
+        "name": "Cruce escolar",
+        "alt": "Letrero amarillo en forma de pentágono con texto negro: SCHOOL CROSSING"
+      }
+    },
+    "signs-022": {
+      "question": "Ve un letrero amarillo en forma de rombo con la figura de una persona caminando. ¿Qué le indica que haga?",
+      "answer": "Estar atento a los peatones que puedan estar cruzando y prepárese para detenerse.",
+      "explanation": "El letrero de cruce peatonal advierte que puede haber personas caminando por la carretera más adelante. Déles prioridad en las intersecciones y en los cruces peatonales.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Estar listo para los peatones y ceder el paso en los cruces peatonales",
+          "Solo los peatones con señal de caminar pueden cruzar aquí",
+          "Los peatones deben ceder el paso a los vehículos en este lugar",
+          "Esta zona es solo para tráfico peatonal"
+        ]
+      },
+      "sign": {
+        "name": "Cruce peatonal",
+        "alt": "Letrero amarillo en forma de rombo con la figura negra de una persona caminando"
+      }
+    },
+    "signs-023": {
+      "question": "Un letrero amarillo en forma de banderín aparece en el acotamiento izquierdo de una carretera de doble sentido. ¿De qué le advierte?",
+      "answer": "El inicio de una zona de no rebasar. No intente rebasar.",
+      "explanation": "El banderín de zona de no rebasar se coloca en el lado izquierdo de la carretera para advertir a los conductores del carril más a la izquierda que no se permite rebasar. Marca dónde empieza una zona de no rebasar, a menudo acompañado de marcas amarillas continuas en el pavimento.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Está entrando a una zona de no rebasar",
+          "Debe reducir la velocidad de inmediato",
+          "El carril izquierdo termina más adelante",
+          "Se acerca a una zona escolar"
+        ]
+      },
+      "sign": {
+        "name": "Zona de no rebasar",
+        "alt": "Letrero amarillo en forma de banderín con texto negro: NO PASSING ZONE"
+      }
+    },
+    "signs-024": {
+      "question": "Ve un triángulo naranja con borde rojo en la parte trasera de un vehículo que va delante. ¿Qué significa este emblema?",
+      "answer": "El vehículo circula a 30 millas por hora o menos y está usando una carretera pública.",
+      "explanation": "El emblema de vehículo de movimiento lento es obligatorio en implementos agrícolas, vehículos tirados por animales y otros vehículos que no pueden superar las 30 mph. Cuando lo vea, suelte el acelerador o prepárese para cambiar a otro carril.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "El vehículo de adelante circula a 30 mph o menos",
+          "El vehículo transporta materiales peligrosos",
+          "El vehículo tiene el derecho de paso en las intersecciones",
+          "El vehículo es un autobús escolar que recoge niños"
+        ]
+      },
+      "sign": {
+        "name": "Vehículo de movimiento lento",
+        "alt": "Emblema de vehículo de movimiento lento: triángulo naranja con borde rojo"
+      }
+    },
+    "signs-025": {
+      "question": "Ve un rombo amarillo con una cruz negra. ¿Qué indica este letrero?",
+      "answer": "Una intersección más adelante. Prepárese para ceder el paso si es necesario.",
+      "explanation": "El letrero de cruce de caminos es uno de varios letreros de advertencia de intersección. Le avisa que otra carretera cruza la suya más adelante. Esté atento al tráfico que entra por los lados y prepárese para ceder el paso si es necesario.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Una intersección más adelante",
+          "Un cruce de vías del tren más adelante",
+          "La carretera termina más adelante",
+          "Una parada de cuatro sentidos más adelante"
+        ]
+      },
+      "sign": {
+        "name": "Cruce de caminos",
+        "alt": "Letrero amarillo en forma de rombo con una cruz negra"
+      }
+    },
+    "signs-026": {
+      "question": "Ve un rombo amarillo con una forma de T negra. ¿Qué debe esperar?",
+      "answer": "Vehículos que pueden acercarse por la derecha. Esté atento a los autos que se incorporan a su carretera.",
+      "explanation": "El letrero de camino lateral advierte que una carretera se une a la suya por un lado más adelante. Esté atento a los vehículos que entran a su trayectoria y prepárese para ajustar su velocidad.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Una carretera se une por el lado más adelante",
+          "La carretera más adelante forma una T y debe girar",
+          "El tráfico se incorpora desde ambos lados",
+          "La carretera se reduce a un carril"
+        ]
+      },
+      "sign": {
+        "name": "Camino lateral",
+        "alt": "Letrero amarillo en forma de rombo con una carretera vertical y un camino lateral que se une por la derecha"
+      }
+    },
+    "signs-027": {
+      "question": "Ve un rombo amarillo con una línea vertical y una barra horizontal en la parte inferior. ¿De qué advierte este letrero de intersección en T?",
+      "answer": "Su carretera termina en una calle transversal más adelante. Prepárese para ir a la izquierda o a la derecha.",
+      "explanation": "El letrero de intersección en T le avisa que su carretera está a punto de terminar en una calle transversal. Tendrá que elegir una dirección en la intersección. Deje pasar primero al tráfico transversal.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Su carretera terminará en una calle transversal más adelante",
+          "Dos carreteras se unen más adelante",
+          "La carretera gira bruscamente a la derecha",
+          "Un camino lateral se une por la izquierda"
+        ]
+      },
+      "sign": {
+        "name": "Intersección en T más adelante",
+        "alt": "Letrero amarillo en forma de rombo con un trazo vertical que termina en una barra horizontal (forma de T)"
+      }
+    },
+    "signs-028": {
+      "question": "Ve un letrero amarillo en forma de rombo con una flecha negra que se curva a la derecha. ¿Qué debe hacer?",
+      "answer": "Reducir la velocidad porque la carretera se curva más adelante.",
+      "explanation": "Los letreros de advertencia de curva muestran la dirección en que se dobla la carretera. Si el letrero incluye una velocidad sugerida, reduzca a esa velocidad antes de entrar a la curva. Manténgase a la derecha y no rebase en las curvas.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Reducir la velocidad porque la carretera se curva más adelante",
+          "Girar a la derecha en la próxima intersección",
+          "El carril derecho termina más adelante",
+          "Incorporarse a la derecha de inmediato"
+        ]
+      },
+      "sign": {
+        "name": "Curva",
+        "alt": "Letrero amarillo en forma de rombo con una flecha negra que se curva a la derecha"
+      }
+    },
+    "signs-029": {
+      "question": "Ve un rombo amarillo con una flecha negra serpenteante. ¿De qué advierte este letrero?",
+      "answer": "La carretera se retuerce en ambos sentidos más adelante. Reduzca su velocidad a un nivel seguro.",
+      "explanation": "El letrero de camino sinuoso indica una serie de curvas más adelante, no solo una. Reduzca la velocidad, manténgase a la derecha y no intente rebasar en esta zona.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "La carretera más adelante tiene varias curvas",
+          "Debe girar a la derecha y luego a la izquierda de inmediato",
+          "La superficie de la carretera es desigual",
+          "El tráfico debe incorporarse alternando direcciones"
+        ]
+      },
+      "sign": {
+        "name": "Camino sinuoso más adelante",
+        "alt": "Letrero amarillo en forma de rombo con una flecha negra serpenteante"
+      }
+    },
+    "signs-030": {
+      "question": "Ve un letrero amarillo en forma de rombo con dos flechas negras que apuntan en direcciones opuestas. ¿Qué significa?",
+      "answer": "Está pasando de una calle de un solo sentido a una carretera con tráfico en dos sentidos. Manténgase a la derecha.",
+      "explanation": "El letrero de tráfico en dos sentidos le avisa que el tráfico que viene de frente estará en el carril a su izquierda después de un tramo de carretera dividida o de un solo sentido. Ajuste su posición en el carril y prepárese para vehículos en sentido contrario.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Está entrando a una carretera con tráfico en sentido contrario",
+          "La carretera se divide en dos direcciones más adelante",
+          "Dos carriles se convierten en uno",
+          "El tráfico debe circular en ambos sentidos por el mismo carril"
+        ]
+      },
+      "sign": {
+        "name": "Tráfico en dos sentidos más adelante",
+        "alt": "Letrero amarillo en forma de rombo con dos flechas negras en direcciones opuestas"
+      }
+    },
+    "signs-031": {
+      "question": "Ve un rombo amarillo que muestra dos flechas curvas que se separan alrededor de un camellón. ¿Qué indica este letrero?",
+      "answer": "La carretera se está dividiendo en una autopista dividida. Manténgase a la derecha.",
+      "explanation": "El letrero de comienzo de autopista dividida le indica que la calzada se separará en dos calzadas distintas separadas por un camellón. Cada sentido de circulación permanece de su propio lado.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "La carretera más adelante se convierte en una autopista dividida",
+          "Debe incorporarse al carril derecho",
+          "La autopista termina más adelante",
+          "Dos carreteras convergen más adelante"
+        ]
+      },
+      "sign": {
+        "name": "Comienza la autopista dividida",
+        "alt": "Letrero amarillo en forma de rombo con dos flechas que se separan alrededor de un camellón"
+      }
+    },
+    "signs-032": {
+      "question": "Ve un letrero amarillo en forma de rombo que muestra dos carriles que convergen. ¿De qué advierte este letrero?",
+      "answer": "La autopista dividida termina más adelante. A partir de ese punto, los carriles opuestos comparten una carretera sin un camellón que los separe.",
+      "explanation": "El letrero de fin de autopista dividida advierte que la barrera física o el camellón que separa los sentidos opuestos de circulación está a punto de terminar. Esté atento al tráfico que viene de frente en el carril a su izquierda.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "La autopista dividida termina y el tráfico contrario irá a su lado",
+          "Dos carriles se unen en uno más adelante",
+          "La superficie de la carretera cambia más adelante",
+          "Debe salir de la autopista pronto"
+        ]
+      },
+      "sign": {
+        "name": "Termina la autopista dividida",
+        "alt": "Letrero amarillo en forma de rombo con dos flechas que convergen"
+      }
+    },
+    "signs-034": {
+      "question": "Ve un rombo amarillo con una flecha negra que hace un giro brusco en ángulo recto. ¿Qué significa este letrero?",
+      "answer": "La carretera se desvía abruptamente más adelante. Reduzca su velocidad a un nivel seguro.",
+      "explanation": "El letrero de curva cerrada indica un cambio repentino en la dirección de la carretera que exige una reducción importante de la velocidad. A diferencia de una curva suave, este giro requiere toda su atención y un acercamiento más lento.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "La carretera cambia bruscamente de dirección más adelante",
+          "Debe girar a la derecha de inmediato",
+          "La carretera termina más adelante",
+          "Una curva en horquilla está a 500 pies de distancia"
+        ]
+      },
+      "sign": {
+        "name": "Curva cerrada",
+        "alt": "Letrero amarillo en forma de rombo con una flecha negra de giro brusco"
+      }
+    },
+    "signs-035": {
+      "question": "Un letrero amarillo en forma de rombo muestra un auto con líneas onduladas detrás. ¿De qué condición de la carretera advierte?",
+      "answer": "El pavimento se vuelve resbaladizo con clima húmedo. Reduzca la velocidad.",
+      "explanation": "El letrero de pavimento resbaladizo suele colocarse cerca de puentes y pasos elevados, que se congelan antes que el resto de la carretera. Cuando vea este letrero, reduzca la velocidad y evite frenar o girar el volante bruscamente.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "El pavimento se vuelve resbaladizo cuando está mojado",
+          "La carretera tiene grava suelta",
+          "La carretera está en construcción",
+          "Puede haber hielo en el puente"
+        ]
+      },
+      "sign": {
+        "name": "Pavimento resbaladizo",
+        "alt": "Letrero amarillo en forma de rombo con un auto y marcas onduladas de derrape"
+      }
+    },
+    "signs-036": {
+      "question": "Un letrero amarillo en forma de rombo muestra un camión en una pendiente hacia abajo. ¿De qué advierte este letrero?",
+      "answer": "La carretera más adelante baja de forma pronunciada. Verifique que sus frenos funcionen.",
+      "explanation": "El letrero de pendiente pronunciada advierte de una bajada importante. Antes de descender, verifique que sus frenos funcionen correctamente.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Una bajada pronunciada está más adelante",
+          "La carretera sube bruscamente más adelante",
+          "Los camiones deben usar una marcha más baja más adelante",
+          "La carretera está cerrada a los vehículos pesados"
+        ]
+      },
+      "sign": {
+        "name": "Pendiente pronunciada",
+        "alt": "Letrero amarillo en forma de rombo con un camión en una pendiente hacia abajo"
+      }
+    },
+    "signs-037": {
+      "question": "Un rombo amarillo muestra dos carriles donde el carril derecho se estrecha hasta desaparecer. ¿Qué le indica este letrero?",
+      "answer": "El carril derecho termina más adelante. Los autos de ese carril deben incorporarse a la izquierda.",
+      "explanation": "El letrero de fin de carril advierte que dos carriles se convertirán en uno. Los conductores del carril que termina deben ceder el paso al tráfico del carril que continúa e incorporarse cuando sea seguro. Use la técnica de incorporación en cremallera cerca del punto de unión.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "El carril derecho termina y el tráfico debe incorporarse a la izquierda",
+          "La carretera se amplía a tres carriles más adelante",
+          "El carril izquierdo es solo de salida",
+          "Comienza la construcción en el carril derecho"
+        ]
+      },
+      "sign": {
+        "name": "Fin del carril",
+        "alt": "Letrero amarillo en forma de rombo que muestra un carril que termina"
+      }
+    },
+    "signs-038": {
+      "question": "Un letrero amarillo en forma de rombo muestra una flecha que entra a la carretera principal desde un lado. ¿De qué advierte?",
+      "answer": "Vehículos se incorporarán a la carretera desde el lado. Prepárese para dejarlos pasar.",
+      "explanation": "El letrero de tráfico que se incorpora advierte que otra carretera se une a la suya más adelante y que los vehículos de esa carretera entrarán a su carril. Ajuste su velocidad o cambie de carril si es posible para facilitar la incorporación.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Vehículos entrarán a su carril desde un camino lateral más adelante",
+          "Su carril termina y debe incorporarse",
+          "Dos carreteras se cruzan más adelante",
+          "Debe salir de la carretera pronto"
+        ]
+      },
+      "sign": {
+        "name": "Tráfico que se incorpora",
+        "alt": "Letrero amarillo en forma de rombo que muestra una carretera que se une a la carretera principal"
+      }
+    },
+    "signs-039": {
+      "question": "Un letrero amarillo en forma de rombo muestra un carril que se agrega junto a los carriles existentes. ¿Qué significa esto para usted?",
+      "answer": "Se abre un carril adicional más adelante y los autos que entran a él no necesitan incorporarse.",
+      "explanation": "El letrero de carril adicional indica que aparecerá un carril extra en la carretera más adelante. A diferencia de una incorporación, esto significa más espacio sin que los vehículos tengan que encajarse. Aun así, esté atento a los conductores que entran al nuevo carril.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Se abre un carril adicional más adelante sin necesidad de incorporarse",
+          "Debe incorporarse al carril derecho",
+          "La carretera se estrecha más adelante",
+          "Comienza un carril de rebase más adelante"
+        ]
+      },
+      "sign": {
+        "name": "Carril adicional",
+        "alt": "Letrero amarillo en forma de rombo que muestra un carril que se agrega"
+      }
+    },
+    "signs-040": {
+      "question": "Un letrero amarillo en forma de rombo muestra un camión bajo un puente bajo con una medida de altura. ¿Qué significa este letrero?",
+      "answer": "La altura libre más adelante es limitada. Un vehículo más alto que la altura publicada no puede pasar y necesita otra ruta.",
+      "explanation": "El letrero de altura libre reducida advierte que un paso elevado o puente tiene un espacio vertical limitado. Si su vehículo, incluida cualquier carga o parrilla de techo, supera la altura indicada en el letrero, debe buscar una ruta alterna para evitar quedarse atascado o provocar una colisión.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "El puente más adelante tiene una altura libre restringida",
+          "La carretera más adelante tiene un límite de peso",
+          "La carretera se estrecha más adelante",
+          "Los vehículos demasiado altos deben usar el carril izquierdo"
+        ]
+      },
+      "sign": {
+        "name": "Altura libre reducida",
+        "alt": "Letrero amarillo en forma de rombo con un camión y el símbolo de altura libre de un puente bajo"
+      }
+    },
+    "signs-041": {
+      "question": "Un letrero amarillo en forma de rombo muestra la carretera estrechándose con barreras laterales. ¿De qué advierte este letrero?",
+      "answer": "El puente al que se acerca es más angosto que la carretera. Conduzca con cuidado.",
+      "explanation": "El letrero de puente angosto advierte que el puente al que se acerca no es tan ancho como la carretera por la que circula. Reduzca la velocidad y esté atento al tráfico que viene de frente y que puede necesitar espacio adicional.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "El próximo puente es más angosto que la carretera actual",
+          "El puente más adelante está cerrado",
+          "Se aplican límites de peso en el puente",
+          "Un carril del puente está cerrado"
+        ]
+      },
+      "sign": {
+        "name": "Puente angosto",
+        "alt": "Letrero amarillo en forma de rombo que muestra un puente angosto"
+      }
+    },
+    "signs-042": {
+      "question": "Ve un letrero naranja en forma de rombo con una persona que sostiene una bandera. ¿Qué debe hacer en una zona de obras activa?",
+      "answer": "Conducir con precaución. Un banderillero dirige el tráfico más adelante.",
+      "explanation": "El letrero de banderillero adelante advierte que una persona con una bandera o un letrero controla el tráfico en una zona de obras. Reduzca la velocidad, prepárese para detenerse y siga las indicaciones del banderillero. La multa por exceso de velocidad en una zona de obras con trabajadores presentes es de 300 dólares.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Un banderillero controla el tráfico en una zona de obras más adelante",
+          "Un oficial de policía dirige el tráfico más adelante",
+          "La carretera está cerrada más adelante",
+          "Un guardia de cruce escolar más adelante"
+        ]
+      },
+      "sign": {
+        "name": "Banderillero más adelante",
+        "alt": "Letrero naranja en forma de rombo con la figura negra de una persona que sostiene una bandera"
+      }
+    },
+    "signs-043": {
+      "question": "Un letrero naranja en forma de rombo muestra una persona trabajando. ¿Qué significa este letrero para los conductores?",
+      "answer": "Cuadrillas realizan trabajos en la carretera más adelante. Reduzca la velocidad y déles espacio.",
+      "explanation": "El letrero de trabajadores adelante le avisa que cuadrillas de la carretera trabajan sobre la carretera o cerca de ella. Reduzca la velocidad y cambie de carril para que la cuadrilla tenga todo el espacio posible. Las multas por exceso de velocidad son más altas mientras hay trabajadores en el lugar.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Hay trabajadores de la carretera más adelante; reduzca la velocidad y déles espacio",
+          "Debe detenerse y esperar a un vehículo piloto",
+          "La carretera más adelante está cerrada a todo el tráfico",
+          "Desvío más adelante; siga los letreros naranjas"
+        ]
+      },
+      "sign": {
+        "name": "Trabajadores más adelante",
+        "alt": "Letrero naranja en forma de rombo con la figura negra de un trabajador"
+      }
+    },
+    "signs-044": {
+      "question": "Ve un letrero blanco que dice ROUNDABOUT. ¿Qué regla aplica al entrar a una glorieta?",
+      "answer": "Ceda el paso a los autos que ya están circulando y luego avance en sentido antihorario hasta su salida.",
+      "explanation": "Las glorietas mejoran el flujo del tráfico y son más seguras que las paradas de cuatro sentidos. Siempre ceda el paso al tráfico que ya circula desde su izquierda. Nunca se detenga, rebase ni cambie de carril dentro del círculo.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Ceder el paso a los autos que ya circulan y luego entrar en sentido antihorario",
+          "Detenerse y esperar a que la glorieta quede completamente libre antes de entrar",
+          "Los vehículos dentro de la glorieta deben ceder el paso a usted",
+          "Entrar a toda velocidad e incorporarse al tráfico"
+        ]
+      },
+      "sign": {
+        "name": "Glorieta",
+        "alt": "Letrero rectangular blanco que dice ROUNDABOUT con un símbolo de flecha circular"
+      }
+    },
+    "signs-045": {
+      "question": "Ve un letrero amarillo en forma de rombo con el símbolo de un octágono rojo y la palabra AHEAD impresa debajo. ¿Qué le indica esta combinación?",
+      "answer": "Hay un letrero de ALTO más adelante. Prepárese para detenerse por completo.",
+      "explanation": "El letrero de ALTO más adelante advierte que se acerca un letrero de ALTO, a menudo en una curva o detrás de una colina donde el letrero aún no es visible. Empiece a reducir la velocidad para poder detenerse por completo en la línea de detención.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Hay un letrero de ALTO más adelante; prepárese para detenerse",
+          "Debe detenerse de inmediato",
+          "La carretera termina más adelante",
+          "Hay un letrero de CEDA EL PASO más adelante"
+        ]
+      },
+      "sign": {
+        "name": "Alto más adelante",
+        "alt": "Letrero amarillo en forma de rombo con un octágono rojo de STOP y la palabra AHEAD"
+      }
+    },
+    "signs-046": {
+      "question": "Ve un rombo amarillo con el símbolo de un semáforo y la palabra AHEAD debajo. ¿Qué debe hacer?",
+      "answer": "Hay un semáforo más adelante. Prepárese para detenerse si la luz está roja.",
+      "explanation": "El letrero de semáforo más adelante advierte que se acerca a un semáforo que puede no ser visible todavía. Revise su velocidad y prepárese para detenerse en rojo. No acelere para alcanzar a pasar con la luz amarilla.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Un semáforo controla la intersección más adelante",
+          "El semáforo está fuera de servicio",
+          "Debe detenerse sin importar el color de la luz",
+          "Hay una señal de cruce peatonal más adelante"
+        ]
+      },
+      "sign": {
+        "name": "Semáforo más adelante",
+        "alt": "Letrero amarillo en forma de rombo con el símbolo de un semáforo y la palabra AHEAD"
+      }
+    },
+    "signs-047": {
+      "question": "Ve un letrero amarillo en forma de rombo con la silueta de un venado. ¿De qué advierte este letrero?",
+      "answer": "Animales pueden estar cruzando la carretera más adelante. Esté atento a los venados y prepárese para detenerse.",
+      "explanation": "Los letreros de cruce de venados se colocan en zonas donde se sabe que los venados cruzan la carretera con frecuencia. Los venados son más activos al amanecer y al atardecer. Si ve un venado, espere más. Reduzca la velocidad y use los faros altos cuando no haya tráfico que venga de frente.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Los venados pueden cruzar la carretera más adelante; reduzca la velocidad y observe con atención",
+          "Hay un refugio de vida silvestre más adelante",
+          "Se permite cazar en esta zona",
+          "No alimente a los animales"
+        ]
+      },
+      "sign": {
+        "name": "Cruce de venados",
+        "alt": "Letrero amarillo en forma de rombo con la silueta negra de un venado"
+      }
+    },
+    "signs-049": {
+      "question": "¿Qué le indican generalmente los letreros rojos en la carretera?",
+      "answer": "Los letreros rojos prohíben un movimiento o le ordenan detenerse.",
+      "explanation": "El rojo se usa para letreros reglamentarios que exigen una acción inmediata: ALTO, CEDA EL PASO, NO ENTRE, WRONG WAY. Un círculo rojo con una diagonal significa que la acción mostrada está prohibida.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Prohíben una acción u ordenan detenerse",
+          "Advierten de un peligro más adelante",
+          "Dan indicaciones hacia servicios",
+          "Marcan una zona de construcción"
+        ]
+      }
+    },
+    "signs-050": {
+      "question": "¿Qué indican los letreros amarillos o amarillo verdoso?",
+      "answer": "Una advertencia general sobre las condiciones de la carretera, peligros o zonas escolares y peatonales.",
+      "explanation": "El amarillo se usa para letreros de advertencia permanentes, como curvas e intersecciones. El amarillo verdoso es una versión fluorescente de mayor visibilidad para advertencias de zonas peatonales, de bicicletas y escolares.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Los letreros fluorescentes amarillo verdoso se usan para advertencias de zona escolar y de cruce peatonal."
+      }
+    },
+    "signs-051": {
+      "question": "¿Qué le indica un letrero naranja en la carretera?",
+      "answer": "Construcción o zona de obras más adelante. Reduzca la velocidad y esté atento a los trabajadores y al equipo.",
+      "explanation": "Los letreros naranjas y negros marcan zonas de construcción y mantenimiento, así que reduzca su velocidad y manténgase alerta.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Construcción o zona de obras más adelante",
+          "Una ruta de desvío para camiones",
+          "Un área recreativa más adelante",
+          "Una carretera cerrada a todo el tráfico"
+        ]
+      }
+    },
+    "signs-052": {
+      "question": "¿Sobre qué le informa un letrero verde?",
+      "answer": "Orientación e información, incluidas distancias a salidas, nombres de ciudades, nombres de calles y rutas para bicicletas.",
+      "explanation": "Los letreros verdes proporcionan orientación direccional. Muestran distancias a ciudades, marcan los enlaces de las interestatales e indican nombres de calles o rutas. El verde nunca se usa para advertencias ni prohibiciones.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Los letreros verdes proporcionan orientación e información, como distancias a ciudades y nombres de salidas."
+      }
+    },
+    "signs-053": {
+      "question": "¿Qué tipo de información proporcionan los letreros azules?",
+      "answer": "Servicios para el conductor, como gasolina, comida, alojamiento, hospitales y áreas de descanso.",
+      "explanation": "Los letreros azules señalan servicios para viajeros. Son informativos, no reglamentarios. Ejemplos comunes incluyen ÁREA DE DESCANSO, HOSPITAL y letreros de información vial y del clima.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Ubicaciones de servicios como gasolina, comida y hospitales",
+          "Rutas pintorescas y sitios históricos",
+          "Regulaciones de tráfico que debe obedecer",
+          "Desvíos por construcción más adelante"
+        ]
+      }
+    },
+    "signs-054": {
+      "question": "¿Hacia qué le dirigen los letreros marrones?",
+      "answer": "Sitios históricos, culturales o recreativos, como parques estatales y puntos de interés.",
+      "explanation": "Los letreros marrones destacan destinos de turismo y recreación. Son informativos y aparecen a lo largo de las autopistas para guiar a los viajeros a monumentos, parques y sitios históricos.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Los letreros marrones marcan sitios históricos, parques estatales y áreas recreativas."
+      }
+    },
+    "signs-055": {
+      "question": "¿Qué significa siempre la forma octagonal de ocho lados en un letrero de la carretera?",
+      "answer": "Alto. El octágono se usa solo para letreros de ALTO.",
+      "explanation": "El octágono está reservado exclusivamente para el letrero de ALTO. Aunque las letras estén descoloridas o el letrero se vea desde atrás, la forma de ocho lados le indica que debe detenerse.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Debe detener el vehículo por completo",
+          "Debe ceder el paso al tráfico transversal",
+          "Una zona escolar más adelante",
+          "La carretera termina más adelante"
+        ]
+      }
+    },
+    "signs-056": {
+      "question": "¿Qué indica siempre un letrero en forma de triángulo?",
+      "answer": "Ceda el paso. Debe reducir la velocidad y ceder el derecho de paso.",
+      "explanation": "El triángulo que apunta hacia abajo se usa solo para letreros de CEDA EL PASO. Igual que el octágono para ALTO, la forma triangular le permite reconocerlo aun a distancia o si las letras están desgastadas.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un letrero de la carretera en forma de triángulo siempre significa ceder el paso."
+      }
+    },
+    "signs-057": {
+      "question": "¿De qué le advierten los letreros en forma de rombo?",
+      "answer": "Peligros más adelante. La mayoría de los letreros de advertencia tienen forma de rombo.",
+      "explanation": "Los letreros en forma de rombo se usan para advertencias como curvas, intersecciones y pavimento resbaladizo. Suelen ser amarillos o naranjas. Un rombo nunca se usa para letreros reglamentarios o de guía.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Un peligro o una condición de la carretera más adelante",
+          "Un cambio en el límite de velocidad",
+          "Un próximo número de salida",
+          "Un área de descanso más adelante"
+        ]
+      }
+    },
+    "signs-058": {
+      "question": "¿Qué tipo de letreros usan la forma rectangular?",
+      "answer": "Letreros reglamentarios, de guía y de información.",
+      "explanation": "Los letreros rectangulares cumplen muchas funciones: límites de velocidad, instrucciones de uso de carriles, distancias a destinos y marcadores de ruta. La forma en sí no indica un significado específico, pero los letreros rectangulares nunca son de advertencia.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Los letreros rectangulares pueden servir como letreros reglamentarios, de guía o de información."
+      }
+    },
+    "signs-059": {
+      "question": "¿Qué indica un letrero en forma de pentágono?",
+      "answer": "Una zona escolar o un área de cruce escolar más adelante.",
+      "explanation": "La forma de pentágono se usa exclusivamente para letreros de advertencia relacionados con escuelas. Siempre se acompaña de un símbolo escolar o de la palabra SCHOOL sobre un fondo amarillo o amarillo verdoso fluorescente.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Una zona escolar o un cruce escolar",
+          "Un marcador de carretera del condado",
+          "Un área recreativa",
+          "Un puente peatonal más adelante"
+        ]
+      }
+    },
+    "signs-060": {
+      "question": "¿De qué tipo de cruce le advierte un letrero circular?",
+      "answer": "Un cruce de vías del tren. La forma redonda se usa para advertencia anticipada de un cruce de vías del tren más adelante.",
+      "explanation": "El círculo corresponde al letrero amarillo redondo de advertencia anticipada de ferrocarril que aparece en la tabla de formas de esa página, marcado con una X negra y las letras RR. Es un letrero de advertencia, no reglamentario. El letrero en X del propio cruce tiene forma de X, no redonda.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Un cruce de vías del tren más adelante",
+          "Una glorieta más adelante",
+          "Un círculo de tránsito más adelante",
+          "Una zona de prohibido entrar"
+        ]
+      }
+    },
+    "signs-061": {
+      "question": "¿Cómo puede distinguir un letrero reglamentario de otros tipos de letreros?",
+      "answer": "Los letreros reglamentarios suelen ser rectángulos blancos con letras negras, o diseños rojos y blancos. Indican lo que exige la ley.",
+      "explanation": "Los letreros reglamentarios como ALTO, CEDA EL PASO, SPEED LIMIT y NO ENTRE le indican lo que debe o no debe hacer. Desobedecerlos puede resultar en una multa. Suelen ser blancos, negros, rojos o una combinación.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Suelen ser blancos o rojos e indican un requisito legal",
+          "Siempre tienen forma de rombo y son amarillos",
+          "Tienen fondo verde y lo dirigen a las salidas",
+          "Son naranjas y advierten de construcción más adelante"
+        ]
+      }
+    },
+    "signs-062": {
+      "question": "¿Cuál es el propósito de los letreros de advertencia?",
+      "answer": "Le avisan con anticipación de un peligro para que pueda reducir la velocidad o tomar otras precauciones.",
+      "explanation": "Los letreros de advertencia le dan tiempo para reaccionar. La mayoría son rombos amarillos que muestran un símbolo del peligro, como una curva, una intersección o un cruce peatonal. No crean una regla legal por sí mismos, pero ignorarlos puede ser conducción insegura.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Alertarle sobre peligros más adelante",
+          "Indicarle el límite de velocidad",
+          "Dirigirle al hospital más cercano",
+          "Identificar rutas de carreteras estatales"
+        ]
+      }
+    },
+    "signs-063": {
+      "question": "¿Qué colores y formas tienen los letreros de construcción y zonas de obras?",
+      "answer": "Naranjas con letras y símbolos negros, a menudo en forma de rombo o rectangulares.",
+      "explanation": "Los letreros de construcción siempre son naranjas para distinguirse de las advertencias permanentes amarillas. Advierten de cierres de carriles, desvíos, banderilleros y trabajadores. Siempre reduzca la velocidad en las zonas de obras.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Los letreros de construcción y zonas de obras son naranjas con letras negras."
+      }
+    },
+    "signs-064": {
+      "question": "¿Qué le indican los letreros verdes de guía en la autopista?",
+      "answer": "Distancias a las próximas ciudades, números de salida y nombres de las rutas que se cruzan.",
+      "explanation": "Los letreros de guía en las autopistas usan fondos verdes con letras blancas. Se colocan antes de las salidas y los enlaces para que pueda planear su posición en el carril y prepararse para salir con seguridad.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Distancias a ciudades e información de salidas",
+          "Límites de velocidad y reglas de rebase",
+          "Peligros en la carretera más adelante",
+          "Servicios como gasolina y comida"
+        ]
+      }
+    },
+    "signs-065": {
+      "question": "¿Dónde vería típicamente un letrero azul?",
+      "answer": "A lo largo de autopistas e interestatales, para dirigirlo a servicios para el conductor como comida, combustible, alojamiento y hospitales.",
+      "explanation": "Los letreros azules de servicio se colocan en la autopista principal antes de las salidas donde esos servicios están disponibles. Usan símbolos y letras blancas sobre fondo azul y no son reglamentarios.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Los letreros azules a lo largo de las autopistas lo dirigen a servicios para el conductor como gasolina, comida y hospitales."
+      }
+    },
+    "signs-066": {
+      "question": "¿Qué debe hacer ante un semáforo con luz roja fija?",
+      "answer": "Detenerse por completo en la línea de detención, el cruce peatonal o antes de la intersección, y permanecer allí hasta que el semáforo cambie.",
+      "explanation": "Ante una luz roja fija, deténgase y permanezca allí. Si nada lo prohíbe y el camino está despejado, se permite girar a la derecha después de detenerse. También se permite después de detenerse: girar a la izquierda en rojo donde se encuentran dos calles de un solo sentido.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Detenerse por completo y esperar a la luz verde",
+          "Reducir la velocidad y avanzar con precaución",
+          "Detenerse solo si hay peatones",
+          "Avanzar si no se ve tráfico"
+        ]
+      }
+    },
+    "signs-067": {
+      "question": "¿Cómo debe tratar un semáforo con luz roja parpadeante?",
+      "answer": "Responder igual que ante un letrero de ALTO: detenerse, dejar pasar a quienes llegaron primero y avanzar solo cuando el camino esté despejado.",
+      "explanation": "Una luz roja parpadeante funciona como un letrero de ALTO. Deténgase por completo, ceda el paso a quien haya llegado antes y continúe solo cuando el cruce esté vacío.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Cuando un semáforo parpadea en rojo, usted se detiene por completo y espera a que el cruce esté vacío antes de continuar."
+      }
+    },
+    "signs-068": {
+      "question": "¿Qué le indica un semáforo con luz amarilla fija?",
+      "answer": "La luz está cambiando a rojo. Deténgase si puede hacerlo con seguridad; si no, continúe con cuidado.",
+      "explanation": "Una luz amarilla significa precaución. La luz roja sigue de inmediato. No acelere para alcanzar a pasar. Si ya está en la intersección esperando para girar a la izquierda, complete el giro cuando sea seguro.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "La luz está a punto de ponerse roja; deténgase si es seguro",
+          "Acelere para despejar la intersección",
+          "La intersección está cerrada",
+          "Avance con normalidad sin reducir la velocidad"
+        ]
+      }
+    },
+    "signs-069": {
+      "question": "¿Qué significa una flecha amarilla parpadeante en una intersección?",
+      "answer": "Avance con cuidado. Ceda el paso a los autos que vienen de frente y a los peatones que ya están cruzando.",
+      "explanation": "Una flecha amarilla parpadeante significa que girar hacia donde apunta está permitido, pero solo después de ceder el paso. Su giro no está protegido como lo está con una flecha verde. Espere a que haya un espacio seguro en el tráfico que viene de frente.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Una flecha amarilla parpadeante significa que puede girar después de ceder el paso al tráfico que viene de frente y a los peatones."
+      }
+    },
+    "signs-070": {
+      "question": "¿Qué significa una flecha verde en un semáforo?",
+      "answer": "Se permite girar hacia donde apunta la flecha y su giro está protegido del tráfico transversal y del que viene de frente.",
+      "explanation": "Una flecha verde significa que el tráfico que viene de frente y el transversal está detenido. Puede girar sin ceder el paso, aunque debe seguir atento a los peatones y a los conductores que no obedezcan su semáforo.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Puede girar en la dirección de la flecha con protección",
+          "Debe detenerse y luego girar",
+          "Debe ceder el paso antes de girar",
+          "La flecha indica un cambio de carril más adelante"
+        ]
+      }
+    },
+    "signs-071": {
+      "question": "¿Qué debe hacer en un cruce donde las luces del semáforo están apagadas o averiadas?",
+      "answer": "Tratarlo como cualquier cruce sin marcas y sin controles: ceda el paso y luego avance con cuidado.",
+      "explanation": "Cuando los semáforos están apagados, todos los conductores deben tratar la intersección como no controlada. El conductor de la izquierda cede el paso al de la derecha. Si la intersección tiene letreros de parada de cuatro sentidos como respaldo, sígalos.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Tratarla como una intersección sin control y ceder el paso",
+          "Avanzar a toda velocidad",
+          "Tratarla como una parada de cuatro sentidos en todo momento",
+          "Esperar a que llegue un oficial de policía"
+        ]
+      }
+    },
+    "signs-072": {
+      "question": "¿Qué debe hacer un peatón cuando la señal de caminar está visible?",
+      "answer": "Verificar primero si hay peligro y luego cruzar la calle caminando.",
+      "explanation": "Los peatones deben obedecer las señales peatonales. La señal de caminar significa que el peatón puede cruzar, pero debe verificar que no haya vehículos girando antes de entrar a la calzada. Una vez en la intersección, el peatón puede continuar hasta el otro lado.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Mirar si es seguro y luego cruzar la calle",
+          "Cruzar corriendo de inmediato",
+          "Esperar el siguiente ciclo",
+          "Cruzar solo si no se ven vehículos"
+        ]
+      }
+    },
+    "signs-073": {
+      "question": "¿Qué significa una señal de no caminar parpadeante para los peatones?",
+      "answer": "No empezar a cruzar la calle. Quien ya va a mitad de camino debe seguir a paso normal.",
+      "explanation": "Una mano levantada parpadeante (no caminar) significa que los peatones no deben empezar a cruzar. No baje de la banqueta; si ya está en la calle, siga avanzando a su paso habitual.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Si la mano levantada está parpadeando, quien ya empezó a cruzar debe seguir a paso normal."
+      }
+    },
+    "signs-074": {
+      "question": "¿Qué exige una señal de no caminar fija para los peatones?",
+      "answer": "No entrar a la calle. Quien ya esté en ella debe llegar de inmediato al lugar seguro más cercano.",
+      "explanation": "Una mano levantada fija (no caminar) significa que no debe cruzar. Quien ya esté cruzando debe llegar al lugar seguro más cercano —una acera o un refugio en el camellón, por ejemplo— sin demora.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "No cruzar; desplazarse al lugar seguro más cercano si ya está cruzando",
+          "Cruzar a paso normal",
+          "Cruzar corriendo antes de que el tráfico empiece a moverse",
+          "Esperar la siguiente señal de caminar y luego cruzar"
+        ]
+      }
+    },
+    "signs-075": {
+      "question": "¿Qué significa una flecha verde fija que apunta hacia abajo sobre un carril?",
+      "answer": "El carril bajo la flecha verde está abierto para que usted circule por él.",
+      "explanation": "Las señales de control de uso de carriles administran qué carriles están abiertos en las autopistas y en algunas intersecciones. Una flecha verde fija significa que el carril está abierto y que puede usarlo con normalidad.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Puede conducir en ese carril",
+          "El carril está a punto de cerrarse",
+          "Debe salir del carril de inmediato",
+          "El carril es solo para autobuses"
+        ]
+      }
+    },
+    "signs-076": {
+      "question": "¿Qué indica una X roja fija sobre un carril?",
+      "answer": "No puede conducir en ese carril.",
+      "explanation": "Una X roja significa que el carril está cerrado al tráfico. No debe ocuparlo. Esta señal se usa a menudo en las autopistas para cerrar un carril por construcción o durante la hora pico en sentido contrario.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Una X roja fija sobre un carril de la autopista significa que no debe conducir en ese carril."
+      }
+    },
+    "signs-077": {
+      "question": "¿Qué le indica una X amarilla fija sobre un carril?",
+      "answer": "El carril está a punto de cerrarse, así que prepárese para cambiar de carril cuando pueda.",
+      "explanation": "La X amarilla advierte que el carril está a punto de cerrarse. Cámbiese en la primera oportunidad segura. Una X roja vendrá después y para entonces debe haber salido del carril.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Cámbiese a otro carril; el carril está a punto de cerrarse",
+          "Acelere para despejar el carril",
+          "El carril está abierto solo para giros a la izquierda",
+          "El carril está reservado para vehículos de alta ocupación"
+        ]
+      }
+    },
+    "signs-078": {
+      "question": "¿Qué son los medidores de rampa y qué hacen?",
+      "answer": "Luces en las rampas de entrada a la autopista que regulan el ritmo de la incorporación y alivian la congestión.",
+      "explanation": "Los medidores de rampa usan luces rojas, amarillas y verdes como semáforos. Un solo vehículo pasa con cada luz verde. Ayudan a evitar la congestión espaciando los vehículos que entran a la autopista.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Luces en las rampas de entrada que controlan el flujo del tráfico que se incorpora",
+          "Letreros de límite de velocidad en las rampas de entrada a la autopista",
+          "Cámaras que leen el registro del vehículo",
+          "Sensores que pesan vehículos comerciales"
+        ]
+      }
+    },
+    "signs-079": {
+      "question": "¿Cuántos autos pueden avanzar cada vez que una luz del medidor de rampa se pone verde?",
+      "answer": "Un vehículo por cada luz verde.",
+      "explanation": "Con los medidores de rampa en funcionamiento, los conductores se incorporan a la autopista de uno en uno en su turno. Solo un vehículo avanza por cada verde. No es necesario alternar entre carriles, ya que cada carril tiene su propia señal.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un medidor de rampa deja pasar solo un vehículo por cada luz verde."
+      }
+    },
+    "signs-080": {
+      "question": "¿Qué separan las líneas centrales amarillas en una calzada?",
+      "answer": "El tráfico que circula en direcciones opuestas.",
+      "explanation": "Las líneas amarillas siempre dividen flujos de tráfico opuestos. Una línea amarilla continua significa que no se permite rebasar. Las líneas amarillas discontinuas permiten rebasar cuando es seguro. Las líneas amarillas dobles continuas prohíben rebasar en cualquiera de los dos sentidos.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Tráfico que circula en direcciones opuestas",
+          "Tráfico que circula en la misma dirección",
+          "Carriles para bicicletas de carriles para vehículos",
+          "Carriles de autopista de carriles de salida"
+        ]
+      }
+    },
+    "signs-081": {
+      "question": "¿Qué separan las líneas blancas en una calzada?",
+      "answer": "Carriles de tráfico que avanzan en la misma dirección.",
+      "explanation": "Las líneas blancas dividen carriles que avanzan en la misma dirección. Las líneas blancas discontinuas permiten cambiar de carril. Las líneas blancas continuas desaconsejan cambiar de carril. Las líneas blancas dobles continuas significan que los cambios de carril están prohibidos.",
+      "quiz": {
+        "type": "tf",
+        "statement": "La pintura blanca delimita los carriles cuyo tráfico avanza en la misma dirección."
+      }
+    },
+    "signs-082": {
+      "question": "¿Qué marca una línea blanca continua que atraviesa su carril en una intersección?",
+      "answer": "La línea de detención. Debe detenerse detrás de ella ante un semáforo en rojo o un letrero de ALTO.",
+      "explanation": "Las líneas blancas continuas pintadas en el pavimento de las intersecciones marcan dónde debe detenerse. Se encuentran antes de los cruces peatonales y de los semáforos. Deténgase con su defensa delantera detrás de la línea.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Dónde debe detenerse ante un semáforo o un letrero",
+          "El inicio de una zona de rebase",
+          "El borde de un carril para bicicletas",
+          "Un carril que permite estacionar"
+        ]
+      }
+    },
+    "signs-083": {
+      "question": "¿De qué advierten las letras RR y una X pintadas en el pavimento?",
+      "answer": "Un cruce de vías del tren más adelante. Prepárese para detenerse si viene un tren.",
+      "explanation": "En muchos cruces, el pavimento lleva una X grande, las letras RR y una línea de detención antes de las vías. Estas marcas indican a los conductores que un ferrocarril cruza la carretera.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Las marcas pintadas en la carretera que usan una X más las letras RR señalan un cruce de vías del tren."
+      }
+    },
+    "signs-084": {
+      "question": "¿Qué significa que la línea central sea amarilla continua en su lado?",
+      "answer": "No debe rebasar. Está prohibido rebasar.",
+      "explanation": "Cuando el lado de su carril en el par central es amarillo continuo, no puede rebasar. Si aparecen segmentos discontinuos del otro lado, los conductores que vienen de frente pueden rebasar cuando es seguro, pero usted no. Dos líneas amarillas continuas prohíben rebasar en ambos sentidos.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "No se permite rebasar desde su sentido de circulación",
+          "Puede rebasar cuando el tráfico está despejado",
+          "Solo se permite rebasar a los camiones",
+          "La carretera es de un solo sentido"
+        ]
+      }
+    },
+    "signs-085": {
+      "question": "¿Qué permite un carril central de giro marcado con una línea amarilla continua y una discontinua?",
+      "answer": "Los vehículos que viajan en cualquiera de los dos sentidos pueden usar el carril para girar a la izquierda.",
+      "explanation": "Un carril central para girar a la izquierda se marca con líneas amarillas paralelas —continua y discontinua— y a veces con flechas blancas en el pavimento. Es compartido por el tráfico de ambos sentidos solo para giros a la izquierda. No debe usarlo para rebasar ni para circular.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Ambos sentidos lo usan solo para girar a la izquierda",
+          "Solo su sentido lo usa para girar a la izquierda",
+          "Es un carril de rebase para ambos sentidos",
+          "Está reservado para vehículos de emergencia"
+        ]
+      }
+    },
+    "signs-086": {
+      "question": "Cuando un oficial de la ley dirige el tráfico, ¿qué instrucción debe seguir?",
+      "answer": "Las señales de mano del oficial, aunque difieran de los semáforos, los letreros o las marcas del pavimento.",
+      "explanation": "Cuando hay un oficial presente dirigiendo el tráfico, debe obedecer sus señales de mano por encima de cualquier otro dispositivo de control del tráfico. Un oficial que quiere que usted se detenga suele levantar la mano abierta con la palma hacia su auto.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Las señales de mano del oficial",
+          "Los semáforos de la intersección",
+          "El letrero del límite de velocidad",
+          "Las marcas del pavimento de la carretera"
+        ]
+      }
+    },
+    "signs-087": {
+      "question": "¿Cómo indica típicamente un oficial de tráfico a los conductores que se detengan?",
+      "answer": "El oficial levanta la palma abierta hacia el auto y hace sonar un silbatazo largo.",
+      "explanation": "Los oficiales usan señales estandarizadas de mano y de silbato. Para detener el tráfico, levantan una mano con la palma hacia afuera y dan un silbatazo largo. Para que el tráfico avance, hacen señas con la mano y dan silbatazos cortos.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Para detener el tráfico, un oficial levanta una mano con la palma hacia afuera hacia los autos que se acercan."
+      }
+    },
+    "signs-088": {
+      "question": "¿Cuál es la diferencia entre una línea amarilla discontinua y una línea amarilla continua?",
+      "answer": "Una línea amarilla discontinua permite rebasar; una línea amarilla continua prohíbe rebasar.",
+      "explanation": "Las líneas amarillas separan el tráfico opuesto. Los segmentos discontinuos significan que puede rebasar cuando es seguro. Una línea continua en su lado significa que no puede rebasar. La marca siempre aplica al carril de su lado.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "La discontinua permite rebasar; la continua prohíbe rebasar",
+          "La continua permite rebasar; la discontinua prohíbe rebasar",
+          "Ambas permiten rebasar en momentos distintos",
+          "Ninguna tiene relación con el rebase"
+        ]
+      }
+    }
+  }
+}
