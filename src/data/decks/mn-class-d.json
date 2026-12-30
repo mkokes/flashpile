@@ -16,10 +16,7 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": [
-        "stop",
-        "regulatory"
-      ],
+      "tags": ["stop", "regulatory"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -47,10 +44,7 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": [
-        "yield",
-        "regulatory"
-      ],
+      "tags": ["yield", "regulatory"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -78,10 +72,7 @@
         "edition": "2026-06",
         "page": 57
       },
-      "tags": [
-        "do-not-enter",
-        "regulatory"
-      ],
+      "tags": ["do-not-enter", "regulatory"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -109,10 +100,7 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": [
-        "stop",
-        "shape"
-      ],
+      "tags": ["stop", "shape"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -135,10 +123,7 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": [
-        "warning",
-        "color"
-      ],
+      "tags": ["warning", "color"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -161,10 +146,7 @@
         "edition": "2026-06",
         "page": 66
       },
-      "tags": [
-        "pavement-markings",
-        "lane"
-      ],
+      "tags": ["pavement-markings", "lane"],
       "quiz": null
     },
     {
@@ -178,18 +160,10 @@
         "edition": "2026-06",
         "page": 4
       },
-      "tags": [
-        "permit",
-        "age"
-      ],
+      "tags": ["permit", "age"],
       "quiz": {
         "type": "mc",
-        "options": [
-          "15 years old",
-          "14 years old",
-          "16 years old",
-          "15 and a half years old"
-        ],
+        "options": ["15 years old", "14 years old", "16 years old", "15 and a half years old"],
         "correct": 0
       }
     },
@@ -204,10 +178,7 @@
         "edition": "2026-06",
         "page": 10
       },
-      "tags": [
-        "test",
-        "attempts"
-      ],
+      "tags": ["test", "attempts"],
       "quiz": {
         "type": "tf",
         "statement": "You may take only one written knowledge test per day in Minnesota.",
@@ -225,10 +196,7 @@
         "edition": "2026-06",
         "page": 10
       },
-      "tags": [
-        "test",
-        "passing"
-      ],
+      "tags": ["test", "passing"],
       "quiz": {
         "type": "tf",
         "statement": "You must score 70 percent to pass the Minnesota written knowledge test.",
@@ -246,10 +214,7 @@
         "edition": "2026-06",
         "page": 10
       },
-      "tags": [
-        "test",
-        "fee"
-      ],
+      "tags": ["test", "fee"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -272,18 +237,10 @@
         "edition": "2026-06",
         "page": 14
       },
-      "tags": [
-        "permit",
-        "waiting-period"
-      ],
+      "tags": ["permit", "waiting-period"],
       "quiz": {
         "type": "mc",
-        "options": [
-          "Three months",
-          "Six months",
-          "One month",
-          "Twelve months"
-        ],
+        "options": ["Three months", "Six months", "One month", "Twelve months"],
         "correct": 0
       }
     },
@@ -298,10 +255,7 @@
         "edition": "2026-06",
         "page": 15
       },
-      "tags": [
-        "provisional",
-        "passenger"
-      ],
+      "tags": ["provisional", "passenger"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -324,10 +278,7 @@
         "edition": "2026-06",
         "page": 26
       },
-      "tags": [
-        "speed",
-        "basic-law"
-      ],
+      "tags": ["speed", "basic-law"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -350,10 +301,7 @@
         "edition": "2026-06",
         "page": 26
       },
-      "tags": [
-        "passing",
-        "speed"
-      ],
+      "tags": ["passing", "speed"],
       "quiz": {
         "type": "tf",
         "statement": "When passing on a two-lane road, you may drive up to 10 mph over the posted speed limit.",
@@ -371,18 +319,10 @@
         "edition": "2026-06",
         "page": 26
       },
-      "tags": [
-        "speed",
-        "urban"
-      ],
+      "tags": ["speed", "urban"],
       "quiz": {
         "type": "mc",
-        "options": [
-          "30 mph",
-          "25 mph",
-          "35 mph",
-          "20 mph"
-        ],
+        "options": ["30 mph", "25 mph", "35 mph", "20 mph"],
         "correct": 0
       }
     },
@@ -397,10 +337,7 @@
         "edition": "2026-06",
         "page": 43
       },
-      "tags": [
-        "intersection",
-        "right-of-way"
-      ],
+      "tags": ["intersection", "right-of-way"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -423,18 +360,10 @@
         "edition": "2026-06",
         "page": 33
       },
-      "tags": [
-        "u-turn",
-        "distance"
-      ],
+      "tags": ["u-turn", "distance"],
       "quiz": {
         "type": "mc",
-        "options": [
-          "1,000 feet",
-          "500 feet",
-          "750 feet",
-          "1,500 feet"
-        ],
+        "options": ["1,000 feet", "500 feet", "750 feet", "1,500 feet"],
         "correct": 0
       }
     },
@@ -449,10 +378,7 @@
         "edition": "2026-06",
         "page": 54
       },
-      "tags": [
-        "zipper-merge",
-        "lane"
-      ],
+      "tags": ["zipper-merge", "lane"],
       "quiz": null
     },
     {
@@ -466,10 +392,7 @@
         "edition": "2026-06",
         "page": 42
       },
-      "tags": [
-        "school-bus",
-        "distance"
-      ],
+      "tags": ["school-bus", "distance"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -492,10 +415,7 @@
         "edition": "2026-06",
         "page": 42
       },
-      "tags": [
-        "school-bus",
-        "divided-highway"
-      ],
+      "tags": ["school-bus", "divided-highway"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -518,10 +438,7 @@
         "edition": "2026-06",
         "page": 42
       },
-      "tags": [
-        "school-bus",
-        "stop-arm"
-      ],
+      "tags": ["school-bus", "stop-arm"],
       "quiz": {
         "type": "tf",
         "statement": "You must stop for a school bus with red lights even if its stop arm does not swing out.",
@@ -539,10 +456,7 @@
         "edition": "2026-06",
         "page": 44
       },
-      "tags": [
-        "move-over",
-        "emergency"
-      ],
+      "tags": ["move-over", "emergency"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -565,10 +479,7 @@
         "edition": "2026-06",
         "page": 41
       },
-      "tags": [
-        "school-bus",
-        "warning"
-      ],
+      "tags": ["school-bus", "warning"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -591,10 +502,7 @@
         "edition": "2026-06",
         "page": 47
       },
-      "tags": [
-        "pedestrian",
-        "crosswalk"
-      ],
+      "tags": ["pedestrian", "crosswalk"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -617,18 +525,10 @@
         "edition": "2026-06",
         "page": 93
       },
-      "tags": [
-        "dwi",
-        "bac"
-      ],
+      "tags": ["dwi", "bac"],
       "quiz": {
         "type": "mc",
-        "options": [
-          "0.08 percent",
-          "0.10 percent",
-          "0.05 percent",
-          "0.04 percent"
-        ],
+        "options": ["0.08 percent", "0.10 percent", "0.05 percent", "0.04 percent"],
         "correct": 0
       }
     },
@@ -643,10 +543,7 @@
         "edition": "2026-06",
         "page": 93
       },
-      "tags": [
-        "dwi",
-        "commercial"
-      ],
+      "tags": ["dwi", "commercial"],
       "quiz": {
         "type": "tf",
         "statement": "A commercial driver can be arrested for DWI with a BAC of 0.04 percent or higher.",
@@ -664,11 +561,7 @@
         "edition": "2026-06",
         "page": 95
       },
-      "tags": [
-        "dwi",
-        "commercial",
-        "out-of-service"
-      ],
+      "tags": ["dwi", "commercial", "out-of-service"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -691,18 +584,10 @@
         "edition": "2026-06",
         "page": 95
       },
-      "tags": [
-        "dwi",
-        "aggravated"
-      ],
+      "tags": ["dwi", "aggravated"],
       "quiz": {
         "type": "mc",
-        "options": [
-          "0.16 percent",
-          "0.20 percent",
-          "0.12 percent",
-          "0.24 percent"
-        ],
+        "options": ["0.16 percent", "0.20 percent", "0.12 percent", "0.24 percent"],
         "correct": 0
       }
     },
@@ -717,10 +602,7 @@
         "edition": "2026-06",
         "page": 94
       },
-      "tags": [
-        "dwi",
-        "implied-consent"
-      ],
+      "tags": ["dwi", "implied-consent"],
       "quiz": {
         "type": "tf",
         "statement": "Under implied consent, driving on Minnesota roads means you agree to chemical testing if an officer has probable cause.",
@@ -738,19 +620,818 @@
         "edition": "2026-06",
         "page": 94
       },
-      "tags": [
-        "dwi",
-        "underage"
-      ],
+      "tags": ["dwi", "underage"],
+      "quiz": {
+        "type": "mc",
+        "options": ["Any detectable amount", "0.02 percent", "0.04 percent", "0.08 percent"],
+        "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-007",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "Can you be arrested for DWI while sitting in a parked car with the engine off?",
+      "answer": "Yes. A driver sitting in a parked car at 0.08 percent or higher can be arrested.",
+      "explanation": "The DWI statute reaches a driver in control of a vehicle whether it is moving or standing still. Parking does not create a safe place to sober up, and the commercial threshold of 0.04 percent works the same way.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 93
+      },
+      "tags": ["dwi", "parked-vehicle", "bac"],
       "quiz": {
         "type": "mc",
         "options": [
-          "Any detectable amount",
-          "0.02 percent",
-          "0.04 percent",
-          "0.08 percent"
+          "Yes, a driver in control of a parked vehicle can be arrested",
+          "No, the engine must be running",
+          "No, only moving vehicles count",
+          "Yes, but only when the keys are in the ignition"
         ],
         "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-008",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "If an officer can show that alcohol caused your driving errors, how low can your BAC be for a DWI arrest?",
+      "answer": "As low as 0.04 percent.",
+      "explanation": "When a driving mistake can be tied to alcohol, the arrest threshold drops below the usual 0.08 percent. Erratic driving is evidence that impairment is already affecting control of the vehicle.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 93
+      },
+      "tags": ["dwi", "bac", "driving-errors"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "As low as 0.04 percent",
+          "As low as 0.02 percent",
+          "As low as 0.06 percent",
+          "As low as 0.10 percent"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-009",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "Does the DWI law reach vehicles other than passenger cars?",
+      "answer": "Yes. It covers off-road recreational vehicles and motorboats too.",
+      "explanation": "The same impairment standard applies when you operate an off-road recreational vehicle or a motorboat. A license sanction for an impaired boating or riding arrest is not limited to highway driving.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 93
+      },
+      "tags": ["dwi", "off-road", "boating"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Minnesota's DWI law applies to motorboats and off-road recreational vehicles, not only to cars.",
+        "answer": true
+      }
+    },
+    {
+      "id": "impaired-driving-010",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "How long can your driving privileges be revoked for refusing a chemical test?",
+      "answer": "Between one and six years, based on how many offenses appear on your record.",
+      "explanation": "A refusal is treated as its own offense. The length of the revocation grows with the number of prior offenses on record, and the refusal itself can be charged as a crime.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 93
+      },
+      "tags": ["implied-consent", "refusal", "revocation"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "One to six years, depending on prior offenses",
+          "Always exactly one year",
+          "Ninety days for a first refusal",
+          "Six months to two years"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-011",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "Is refusing a chemical test a crime in Minnesota?",
+      "answer": "Yes. Refusing a test when an officer has probable cause is a crime.",
+      "explanation": "Drivers must cooperate with chemical testing once an officer has probable cause. A refusal brings both a criminal charge and a separate revocation of driving privileges.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 93
+      },
+      "tags": ["implied-consent", "refusal"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Refusing a chemical test after an officer has probable cause is a crime in Minnesota.",
+        "answer": true
+      }
+    },
+    {
+      "id": "impaired-driving-012",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "What is the purpose of the roadside breath screening device an officer may use before an arrest?",
+      "answer": "It gives the officer an indication of alcohol level and has limited value as evidence in court.",
+      "explanation": "The preliminary breath test helps the officer decide whether to make an arrest. Its reading is not the evidentiary test, so a separate blood, breath or urine sample is required after an arrest.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 93
+      },
+      "tags": ["implied-consent", "roadside-test"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "It indicates alcohol level and is only limited evidence in court",
+          "It replaces the test taken after arrest",
+          "It measures blood alcohol exactly for use at trial",
+          "It is used only when a driver admits to drinking"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-013",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "If you turn down the roadside breath screening, does the officer have to drop the matter?",
+      "answer": "No. A refusal or a failed screening is itself a reason to ask for a chemical test.",
+      "explanation": "An officer may request a chemical test when a driver refuses the preliminary screening, fails it, is arrested for DWI, or is in an alcohol-related crash.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 93
+      },
+      "tags": ["implied-consent", "roadside-test"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Once a driver refuses the roadside breath screening, the officer cannot require any further chemical test.",
+        "answer": false
+      }
+    },
+    {
+      "id": "impaired-driving-014",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "Which situation allows an officer to ask you to submit to chemical testing?",
+      "answer": "Being part of a crash involving alcohol where someone was hurt, property was damaged, or a life was lost.",
+      "explanation": "A test request is allowed after a DWI arrest, when a driver refuses or fails the roadside screening, or after a crash involving alcohol that caused harm, damage or death.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 93
+      },
+      "tags": ["implied-consent", "test-request"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Being in an alcohol-related crash with injury or damage",
+          "Being stopped for a burned-out headlight",
+          "Crossing a lane line once",
+          "Parking illegally on a city street"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-015",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "What reinstatement fee applies after an alcohol-related license revocation?",
+      "answer": "$680.",
+      "explanation": "Regaining a license after an alcohol-related revocation means paying the reinstatement fee and applying for a new license, and the state may also require enrollment in the interlock program.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 94
+      },
+      "tags": ["dwi", "reinstatement", "fees"],
+      "quiz": {
+        "type": "mc",
+        "options": ["$680", "$250", "$1,000", "$400"],
+        "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-016",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "Which circumstance makes DWI penalties more severe?",
+      "answer": "Carrying a passenger younger than 16 when you are stopped.",
+      "explanation": "The law lists several facts that raise the penalty: prior DWI arrests, a BAC of 0.16 percent or higher, a child under 16 in the car, being under 21, or refusing the roadside breath test.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 94
+      },
+      "tags": ["dwi", "aggravated", "child-passenger"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "A child younger than 16 in the vehicle",
+          "Driving on a gravel road",
+          "Driving after dark",
+          "A first offense with no priors"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-017",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "If you test at 0.08 percent or higher, or refuse testing, what temporary document may you receive?",
+      "answer": "A seven-day temporary license, after which the license is revoked.",
+      "explanation": "The paper allows you to drive briefly while the revocation process moves forward. When the seven days end, the revocation takes effect.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 94
+      },
+      "tags": ["dwi", "temporary-license"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "A seven-day temporary license",
+          "A thirty-day temporary permit",
+          "A ninety-day provisional license",
+          "A fifteen-day work permit"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-018",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "What is the minimum license revocation for a first DWI offense in Minnesota?",
+      "answer": "90 days, cut to 30 days when the driver pleads guilty to the DWI early.",
+      "explanation": "A first offense brings at least a 90-day revocation. Pleading guilty to the DWI reduces the revocation period to 30 days.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 94
+      },
+      "tags": ["dwi", "first-offense", "revocation"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "90 days, or 30 days with an early guilty plea",
+          "30 days, or 15 days with an early guilty plea",
+          "One year, or 90 days with an early guilty plea",
+          "180 days, or 90 days with an early guilty plea"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-019",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "When can a work permit be issued after a first DWI revocation?",
+      "answer": "Only after the first 15 days of the revocation have passed and reinstatement conditions are satisfied.",
+      "explanation": "A first-time offender must wait out the opening 15 days of the revocation and meet the reinstatement conditions before a work permit can be issued.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 94
+      },
+      "tags": ["dwi", "first-offense", "work-permit"],
+      "quiz": {
+        "type": "tf",
+        "statement": "A first-offense driver must wait 15 days of revocation before a work permit becomes available.",
+        "answer": true
+      }
+    },
+    {
+      "id": "impaired-driving-020",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "Can a first-time offender with a BAC of 0.16 percent or more get a work permit?",
+      "answer": "No. At 0.16 percent or higher, a work permit is unavailable.",
+      "explanation": "Drivers at 0.16 percent or above face a higher tier of penalties. They may instead have to use the ignition interlock program to regain driving privileges.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 94
+      },
+      "tags": ["dwi", "work-permit", "aggravated"],
+      "quiz": {
+        "type": "tf",
+        "statement": "A first-time offender arrested at 0.16 percent BAC can be issued a work permit as soon as the revocation begins.",
+        "answer": false
+      }
+    },
+    {
+      "id": "impaired-driving-021",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "What jail time and fine can a first DWI offense carry?",
+      "answer": "A fine of $1,000, up to 90 days in jail, or both.",
+      "explanation": "These are the criminal penalties that accompany the 90-day revocation for a first offense. Administrative sanctions like the revocation and fees apply on top of them.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 94
+      },
+      "tags": ["dwi", "first-offense", "penalties"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "A fine of $1,000, up to 90 days in jail, or both",
+          "A fine of $3,000, up to 90 days in jail, or both",
+          "A fine of $1,000, up to a year in jail, or both",
+          "A fine of $500, up to 30 days in jail, or both"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-022",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "If a second DWI comes within a decade of the first, what minimum revocation applies?",
+      "answer": "One year.",
+      "explanation": "A second offense inside the 10-year window carries at least a one-year revocation. The state may also require ignition interlock enrollment and will impound the license plates.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 94
+      },
+      "tags": ["dwi", "second-offense", "revocation"],
+      "quiz": {
+        "type": "mc",
+        "options": ["One year", "90 days", "Three years", "Six months"],
+        "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-023",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "What is the only thing that lowers your alcohol concentration?",
+      "answer": "Time. Your body clears about one drink per hour.",
+      "explanation": "Coffee, exercise and cold showers do not speed up oxidation, which handles most alcohol removal through the liver. Only waiting lets the concentration fall.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 92
+      },
+      "tags": ["alcohol", "elimination"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Waiting, at roughly one drink per hour",
+          "Drinking coffee",
+          "Taking a cold shower",
+          "Exercising"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-024",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "Does a second DWI stay within the same fine range as a first offense?",
+      "answer": "No. A second offense can mean a year behind bars and a fine of $3,000, or both.",
+      "explanation": "Second and third offenses are penalized more heavily than a first. A second conviction can also mean impounded plates and a required place in the interlock program.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 94
+      },
+      "tags": ["dwi", "second-offense", "penalties"],
+      "quiz": {
+        "type": "tf",
+        "statement": "A second DWI conviction carries a maximum fine of $1,000 and no jail time.",
+        "answer": false
+      }
+    },
+    {
+      "id": "impaired-driving-025",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "For a third DWI with two priors inside a decade, what is the minimum license loss?",
+      "answer": "At least three years.",
+      "explanation": "Repeat offenses across a decade escalate sharply. A third conviction also cancels the license and requires a chemical use assessment plus interlock enrollment.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 94
+      },
+      "tags": ["dwi", "third-offense", "revocation"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "At least three years",
+          "At least one year",
+          "At least four years",
+          "At least five years"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-026",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "What extras come with a third DWI besides the longer license loss?",
+      "answer": "A chemical use assessment and required ignition interlock enrollment.",
+      "explanation": "A third offense also cancels the license, forfeits the vehicle and impounds the plates. The court can order jail or maximum bail with electronic monitoring.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 94
+      },
+      "tags": ["dwi", "third-offense", "interlock"],
+      "quiz": {
+        "type": "tf",
+        "statement": "A third DWI requires a chemical use assessment and enrollment in the ignition interlock program.",
+        "answer": true
+      }
+    },
+    {
+      "id": "impaired-driving-027",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "What happens to the vehicle in a third DWI?",
+      "answer": "It is forfeited, and the license plates are impounded.",
+      "explanation": "Forfeiture is unique to the third offense tier. A second offense brings impounded plates, but vehicle forfeiture applies at the third.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 94
+      },
+      "tags": ["dwi", "third-offense", "forfeiture"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "The vehicle is forfeited and plates are impounded",
+          "The vehicle is impounded for 30 days",
+          "The vehicle is returned after a $500 fee",
+          "The vehicle must carry an interlock for one year"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-028",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "At what BAC does an ignition interlock block the engine from starting?",
+      "answer": "A reading of 0.02 percent or higher stops the vehicle from starting.",
+      "explanation": "The device is wired to the starter, so the driver has to blow into it before the engine will turn over. A reading at or above 0.02 percent keeps the car from starting.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 95
+      },
+      "tags": ["interlock", "bac"],
+      "quiz": {
+        "type": "tf",
+        "statement": "An ignition interlock still lets the engine start as long as the driver's reading stays below 0.08 percent.",
+        "answer": false
+      }
+    },
+    {
+      "id": "impaired-driving-029",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "How does alcohol typically affect an impaired driver's steering?",
+      "answer": "Alcohol makes drivers over-steer, so the car weaves and drifts off the roadway.",
+      "explanation": "Steering errors are among the observable signs an officer looks for. Alcohol also slows reaction time, narrows peripheral vision and hurts coordination.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 92
+      },
+      "tags": ["alcohol", "steering", "effects"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Over-steering, causing weaving and off-road drift",
+          "Steering too slowly, causing wide turns only",
+          "Holding the wheel perfectly steady",
+          "Braking too early before curves"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-030",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "Can a first-time offender at 0.16 percent use the interlock program to regain driving privileges?",
+      "answer": "Yes. Enrollment is an option for first-time offenders at that level.",
+      "explanation": "Drivers at 0.16 percent or above face harsher consequences, and enrollment in the ignition interlock program is the route available to them for getting driving privileges back.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 95
+      },
+      "tags": ["interlock", "aggravated"],
+      "quiz": {
+        "type": "tf",
+        "statement": "A first-time offender with a BAC of 0.16 percent or higher may regain driving privileges by enrolling in the ignition interlock program.",
+        "answer": true
+      }
+    },
+    {
+      "id": "impaired-driving-031",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "How long must a driver whose license was canceled as inimical to public safety stay in the interlock program?",
+      "answer": "Between three and six years before full privileges return.",
+      "explanation": "This group must complete a longer interlock term than other offenders. Enrollment is required, not optional, before full privileges return.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 95
+      },
+      "tags": ["interlock", "inimical-to-public-safety"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Three to six years",
+          "One to two years",
+          "Six months to one year",
+          "Seven to ten years"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-032",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "When does a fourth DWI arrest become a felony charge?",
+      "answer": "When the fourth arrest falls within a 10-year period.",
+      "explanation": "A fourth DWI in ten years, a prior felony DWI conviction, or a criminal vehicular homicide conviction while impaired can all support a felony charge.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 95
+      },
+      "tags": ["dwi", "felony", "repeat-offense"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "When the fourth arrest happens inside a 10-year period",
+          "When the fourth arrest happens inside a 5-year period",
+          "Only when a child was in the car",
+          "Only when the driver refuses testing"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-033",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "What prison time and fine can a felony DWI bring?",
+      "answer": "As much as seven years behind bars, a $14,000 fine, and five years of conditional release afterward.",
+      "explanation": "Felony DWI is the most serious tier. A fourth offense can also suspend the license for a four-year term while the driver completes rehabilitation.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 95
+      },
+      "tags": ["dwi", "felony", "penalties"],
+      "quiz": {
+        "type": "tf",
+        "statement": "A felony DWI carries a maximum of three years in prison and a $7,000 fine.",
+        "answer": false
+      }
+    },
+    {
+      "id": "impaired-driving-034",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "What is the license consequence of a fourth DWI?",
+      "answer": "A four-year license loss, which lasts until rehabilitation and reinstatement conditions are satisfied.",
+      "explanation": "The four-year loss is longer than the three-year minimum for a third offense. Regaining the license depends on completing rehabilitation and reinstatement conditions.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 95
+      },
+      "tags": ["dwi", "felony", "revocation"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Four years, plus rehabilitation and reinstatement requirements",
+          "Three years, plus a chemical use assessment",
+          "One year, plus interlock enrollment",
+          "Permanent loss of the license"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-035",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "What is the license penalty for a first under-21 drinking and driving conviction?",
+      "answer": "A 30-day suspension.",
+      "explanation": "Minnesota sets 21 as the legal drinking age and prohibits any detectable alcohol for drivers under it. The suspension lengthens for a repeat conviction.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 95
+      },
+      "tags": ["underage", "zero-tolerance", "suspension"],
+      "quiz": {
+        "type": "mc",
+        "options": ["30 days", "90 days", "180 days", "One year"],
+        "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-036",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "How long is the suspension for a second under-21 alcohol conviction?",
+      "answer": "180 days.",
+      "explanation": "A first under-21 conviction means 30 days without driving privileges. A second one raises the suspension to six months.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 95
+      },
+      "tags": ["underage", "zero-tolerance", "suspension"],
+      "quiz": {
+        "type": "tf",
+        "statement": "A second conviction for driving under 21 with any alcohol in the system brings a 180-day suspension.",
+        "answer": true
+      }
+    },
+    {
+      "id": "impaired-driving-037",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "What is the minimum commercial license loss for a first offense at 0.04 percent BAC or more in a commercial vehicle?",
+      "answer": "At least one year.",
+      "explanation": "A commercial driver loses the commercial license for at least a year for a first alcohol offense, including driving any vehicle at 0.08 percent or higher or refusing a test.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 95
+      },
+      "tags": ["commercial", "cdl", "revocation"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "At least one year",
+          "At least 90 days",
+          "At least three years",
+          "At least six months"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-038",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "Does a test refusal in your personal car affect your commercial license?",
+      "answer": "Yes. Refusing a test while driving any motor vehicle costs the commercial license for at least one year.",
+      "explanation": "The commercial license rules follow the driver, not just the truck. Refusing chemical testing while driving any motor vehicle is a first-offense disqualifier.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 95
+      },
+      "tags": ["commercial", "cdl", "refusal"],
+      "quiz": {
+        "type": "tf",
+        "statement": "A commercial driver who refuses a breath test while driving a personal car keeps the commercial license.",
+        "answer": false
+      }
+    },
+    {
+      "id": "impaired-driving-039",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "What is the minimum commercial license loss for an alcohol offense in a placarded hazardous-materials vehicle?",
+      "answer": "At least three years.",
+      "explanation": "Hazardous-materials drivers face a longer disqualification than the standard one-year first offense. A second such offense means permanent loss of the commercial license.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 95
+      },
+      "tags": ["commercial", "cdl", "hazardous-materials"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "At least three years",
+          "At least one year",
+          "At least two years",
+          "At least five years"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-040",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "What happens on a second offense in a placarded hazardous-materials commercial vehicle?",
+      "answer": "The commercial license is lost permanently.",
+      "explanation": "A first offense in a placarded hazmat vehicle costs three years or more. A second one ends the commercial license for good.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 95
+      },
+      "tags": ["commercial", "cdl", "hazardous-materials"],
+      "quiz": {
+        "type": "tf",
+        "statement": "A second alcohol offense in a placarded hazardous-materials commercial vehicle means permanent loss of the commercial license.",
+        "answer": true
+      }
+    },
+    {
+      "id": "impaired-driving-041",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "In Minnesota's alcohol-related crashes, which person is most frequently the one who dies?",
+      "answer": "The impaired driver.",
+      "explanation": "Impaired-driving crashes claim about 240 lives a year in Minnesota. Young men are the group most likely to take this deadly risk.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 91
+      },
+      "tags": ["alcohol", "crashes", "statistics"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "The impaired driver",
+          "Passengers in the other vehicle",
+          "Pedestrians on the shoulder",
+          "Bicyclists in the intersection"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-042",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "What does Minnesota law say about driving after using cannabis?",
+      "answer": "It is illegal to drive while impaired by cannabis, hemp products, or THC.",
+      "explanation": "The DWI law covers cannabis, hemp edibles and hemp-derived products, plus artificially derived cannabinoids and THC. Impairment by any of them is an offense.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 96
+      },
+      "tags": ["cannabis", "dwi"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "It is illegal to drive while impaired by cannabis or hemp products",
+          "It is legal as long as the driver stays under 0.08",
+          "It is legal if the product came from a licensed store",
+          "It is illegal only for drivers under 21"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-043",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "Can you use a cannabis product inside a car parked on a public street?",
+      "answer": "No. Using cannabis inside a vehicle while it sits on a public road is illegal.",
+      "explanation": "The ban covers cannabis, cannabis products, low-potency hemp edibles and hemp-derived goods used in a vehicle while it sits on a roadway.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 96
+      },
+      "tags": ["cannabis", "vehicle-use"],
+      "quiz": {
+        "type": "tf",
+        "statement": "A driver may legally use a cannabis product inside a vehicle parked along a public street.",
+        "answer": false
+      }
+    },
+    {
+      "id": "impaired-driving-044",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "Where should an opened cannabis package be kept while you drive?",
+      "answer": "In the trunk, or a spot in the car that passengers and the driver do not normally use.",
+      "explanation": "An opened or partly used cannabis package cannot sit within reach in the passenger area. The glove compartment and utility compartment are specifically off limits.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 96
+      },
+      "tags": ["cannabis", "storage"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "In the trunk or an area not normally occupied by people",
+          "In the glove compartment",
+          "In the center utility compartment",
+          "On the passenger seat within reach"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-045",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "Is it legal for a passenger to drink from an open beer can on a public highway?",
+      "answer": "No. Neither the driver nor any passenger may drink from an open container while the vehicle is on a public road.",
+      "explanation": "The open-container rule makes it unlawful for the driver to drink or allow a passenger to drink from an open alcoholic container while the car is on a public roadway.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 96
+      },
+      "tags": ["open-container", "alcohol"],
+      "quiz": {
+        "type": "tf",
+        "statement": "A passenger may legally drink from an open container of alcohol while the car is on a public highway.",
+        "answer": false
       }
     },
     {
@@ -764,10 +1445,7 @@
         "edition": "2026-06",
         "page": 57
       },
-      "tags": [
-        "wrong-way",
-        "regulatory"
-      ],
+      "tags": ["wrong-way", "regulatory"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -795,10 +1473,7 @@
         "edition": "2026-06",
         "page": 57
       },
-      "tags": [
-        "no-left-turn",
-        "regulatory"
-      ],
+      "tags": ["no-left-turn", "regulatory"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -826,10 +1501,7 @@
         "edition": "2026-06",
         "page": 57
       },
-      "tags": [
-        "no-right-turn",
-        "regulatory"
-      ],
+      "tags": ["no-right-turn", "regulatory"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -857,10 +1529,7 @@
         "edition": "2026-06",
         "page": 57
       },
-      "tags": [
-        "no-u-turn",
-        "regulatory"
-      ],
+      "tags": ["no-u-turn", "regulatory"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -888,10 +1557,7 @@
         "edition": "2026-06",
         "page": 57
       },
-      "tags": [
-        "no-parking",
-        "regulatory"
-      ],
+      "tags": ["no-parking", "regulatory"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -919,10 +1585,7 @@
         "edition": "2026-06",
         "page": 57
       },
-      "tags": [
-        "speed-limit",
-        "regulatory"
-      ],
+      "tags": ["speed-limit", "regulatory"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -950,10 +1613,7 @@
         "edition": "2026-06",
         "page": 58
       },
-      "tags": [
-        "one-way",
-        "regulatory"
-      ],
+      "tags": ["one-way", "regulatory"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -981,10 +1641,7 @@
         "edition": "2026-06",
         "page": 58
       },
-      "tags": [
-        "keep-right",
-        "regulatory"
-      ],
+      "tags": ["keep-right", "regulatory"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1012,10 +1669,7 @@
         "edition": "2026-06",
         "page": 58
       },
-      "tags": [
-        "no-turn-on-red",
-        "regulatory"
-      ],
+      "tags": ["no-turn-on-red", "regulatory"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1043,10 +1697,7 @@
         "edition": "2026-06",
         "page": 58
       },
-      "tags": [
-        "center-lane",
-        "left-turn"
-      ],
+      "tags": ["center-lane", "left-turn"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1074,10 +1725,7 @@
         "edition": "2026-06",
         "page": 59
       },
-      "tags": [
-        "reduced-speed",
-        "regulatory"
-      ],
+      "tags": ["reduced-speed", "regulatory"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1105,10 +1753,7 @@
         "edition": "2026-06",
         "page": 59
       },
-      "tags": [
-        "railroad",
-        "crossbuck"
-      ],
+      "tags": ["railroad", "crossbuck"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1136,10 +1781,7 @@
         "edition": "2026-06",
         "page": 60
       },
-      "tags": [
-        "school-zone",
-        "warning"
-      ],
+      "tags": ["school-zone", "warning"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1167,10 +1809,7 @@
         "edition": "2026-06",
         "page": 60
       },
-      "tags": [
-        "school-crossing",
-        "warning"
-      ],
+      "tags": ["school-crossing", "warning"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1198,10 +1837,7 @@
         "edition": "2026-06",
         "page": 60
       },
-      "tags": [
-        "pedestrian",
-        "warning"
-      ],
+      "tags": ["pedestrian", "warning"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1229,10 +1865,7 @@
         "edition": "2026-06",
         "page": 60
       },
-      "tags": [
-        "no-passing-zone",
-        "warning"
-      ],
+      "tags": ["no-passing-zone", "warning"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1260,10 +1893,7 @@
         "edition": "2026-06",
         "page": 61
       },
-      "tags": [
-        "slow-moving",
-        "warning"
-      ],
+      "tags": ["slow-moving", "warning"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1291,10 +1921,7 @@
         "edition": "2026-06",
         "page": 61
       },
-      "tags": [
-        "intersection",
-        "warning"
-      ],
+      "tags": ["intersection", "warning"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1322,10 +1949,7 @@
         "edition": "2026-06",
         "page": 61
       },
-      "tags": [
-        "side-road",
-        "warning"
-      ],
+      "tags": ["side-road", "warning"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1353,10 +1977,7 @@
         "edition": "2026-06",
         "page": 61
       },
-      "tags": [
-        "t-intersection",
-        "warning"
-      ],
+      "tags": ["t-intersection", "warning"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1384,10 +2005,7 @@
         "edition": "2026-06",
         "page": 61
       },
-      "tags": [
-        "curve",
-        "warning"
-      ],
+      "tags": ["curve", "warning"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1415,10 +2033,7 @@
         "edition": "2026-06",
         "page": 62
       },
-      "tags": [
-        "winding-road",
-        "warning"
-      ],
+      "tags": ["winding-road", "warning"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1446,10 +2061,7 @@
         "edition": "2026-06",
         "page": 62
       },
-      "tags": [
-        "two-way-traffic",
-        "warning"
-      ],
+      "tags": ["two-way-traffic", "warning"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1477,10 +2089,7 @@
         "edition": "2026-06",
         "page": 62
       },
-      "tags": [
-        "divided-highway",
-        "warning"
-      ],
+      "tags": ["divided-highway", "warning"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1508,10 +2117,7 @@
         "edition": "2026-06",
         "page": 62
       },
-      "tags": [
-        "divided-highway-ends",
-        "warning"
-      ],
+      "tags": ["divided-highway-ends", "warning"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1539,10 +2145,7 @@
         "edition": "2026-06",
         "page": 62
       },
-      "tags": [
-        "sharp-turn",
-        "warning"
-      ],
+      "tags": ["sharp-turn", "warning"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1570,10 +2173,7 @@
         "edition": "2026-06",
         "page": 63
       },
-      "tags": [
-        "slippery-road",
-        "warning"
-      ],
+      "tags": ["slippery-road", "warning"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1601,10 +2201,7 @@
         "edition": "2026-06",
         "page": 63
       },
-      "tags": [
-        "steep-hill",
-        "warning"
-      ],
+      "tags": ["steep-hill", "warning"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1632,10 +2229,7 @@
         "edition": "2026-06",
         "page": 63
       },
-      "tags": [
-        "lane-ends",
-        "warning"
-      ],
+      "tags": ["lane-ends", "warning"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1663,10 +2257,7 @@
         "edition": "2026-06",
         "page": 63
       },
-      "tags": [
-        "merging-traffic",
-        "warning"
-      ],
+      "tags": ["merging-traffic", "warning"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1694,10 +2285,7 @@
         "edition": "2026-06",
         "page": 63
       },
-      "tags": [
-        "added-lane",
-        "warning"
-      ],
+      "tags": ["added-lane", "warning"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1725,10 +2313,7 @@
         "edition": "2026-06",
         "page": 63
       },
-      "tags": [
-        "low-clearance",
-        "warning"
-      ],
+      "tags": ["low-clearance", "warning"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1756,10 +2341,7 @@
         "edition": "2026-06",
         "page": 63
       },
-      "tags": [
-        "narrow-bridge",
-        "warning"
-      ],
+      "tags": ["narrow-bridge", "warning"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1787,10 +2369,7 @@
         "edition": "2026-06",
         "page": 64
       },
-      "tags": [
-        "flagger",
-        "construction"
-      ],
+      "tags": ["flagger", "construction"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1818,10 +2397,7 @@
         "edition": "2026-06",
         "page": 64
       },
-      "tags": [
-        "workers",
-        "construction"
-      ],
+      "tags": ["workers", "construction"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1849,10 +2425,7 @@
         "edition": "2026-06",
         "page": 58
       },
-      "tags": [
-        "roundabout",
-        "regulatory"
-      ],
+      "tags": ["roundabout", "regulatory"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1880,10 +2453,7 @@
         "edition": "2026-06",
         "page": 61
       },
-      "tags": [
-        "stop-ahead",
-        "warning"
-      ],
+      "tags": ["stop-ahead", "warning"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1911,10 +2481,7 @@
         "edition": "2026-06",
         "page": 62
       },
-      "tags": [
-        "signal-ahead",
-        "warning"
-      ],
+      "tags": ["signal-ahead", "warning"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1942,10 +2509,7 @@
         "edition": "2026-06",
         "page": 63
       },
-      "tags": [
-        "deer",
-        "animal-crossing"
-      ],
+      "tags": ["deer", "animal-crossing"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -1973,11 +2537,7 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": [
-        "red",
-        "color",
-        "regulatory"
-      ],
+      "tags": ["red", "color", "regulatory"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2000,11 +2560,7 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": [
-        "yellow",
-        "color",
-        "warning"
-      ],
+      "tags": ["yellow", "color", "warning"],
       "quiz": {
         "type": "tf",
         "statement": "Yellow-green fluorescent signs are used for school zone and pedestrian crossing warnings.",
@@ -2022,11 +2578,7 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": [
-        "orange",
-        "color",
-        "construction"
-      ],
+      "tags": ["orange", "color", "construction"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2049,11 +2601,7 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": [
-        "green",
-        "color",
-        "guide"
-      ],
+      "tags": ["green", "color", "guide"],
       "quiz": {
         "type": "tf",
         "statement": "Green signs provide guidance and information, such as distances to cities and exit names.",
@@ -2071,11 +2619,7 @@
         "edition": "2026-06",
         "page": 65
       },
-      "tags": [
-        "blue",
-        "color",
-        "services"
-      ],
+      "tags": ["blue", "color", "services"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2098,11 +2642,7 @@
         "edition": "2026-06",
         "page": 64
       },
-      "tags": [
-        "brown",
-        "color",
-        "recreation"
-      ],
+      "tags": ["brown", "color", "recreation"],
       "quiz": {
         "type": "tf",
         "statement": "Brown signs mark historic sites, state parks, and recreational areas.",
@@ -2120,11 +2660,7 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": [
-        "octagon",
-        "shape",
-        "stop"
-      ],
+      "tags": ["octagon", "shape", "stop"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2147,11 +2683,7 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": [
-        "triangle",
-        "shape",
-        "yield"
-      ],
+      "tags": ["triangle", "shape", "yield"],
       "quiz": {
         "type": "tf",
         "statement": "A triangle-shaped road sign always means yield.",
@@ -2169,11 +2701,7 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": [
-        "diamond",
-        "shape",
-        "warning"
-      ],
+      "tags": ["diamond", "shape", "warning"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2196,10 +2724,7 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": [
-        "rectangle",
-        "shape"
-      ],
+      "tags": ["rectangle", "shape"],
       "quiz": {
         "type": "tf",
         "statement": "Rectangular signs can serve as regulatory, guide, or information signs.",
@@ -2217,11 +2742,7 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": [
-        "pentagon",
-        "shape",
-        "school"
-      ],
+      "tags": ["pentagon", "shape", "school"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2244,11 +2765,7 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": [
-        "circle",
-        "shape",
-        "railroad"
-      ],
+      "tags": ["circle", "shape", "railroad"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2271,10 +2788,7 @@
         "edition": "2026-06",
         "page": 57
       },
-      "tags": [
-        "regulatory",
-        "category"
-      ],
+      "tags": ["regulatory", "category"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2297,10 +2811,7 @@
         "edition": "2026-06",
         "page": 56
       },
-      "tags": [
-        "warning",
-        "category"
-      ],
+      "tags": ["warning", "category"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2323,11 +2834,7 @@
         "edition": "2026-06",
         "page": 64
       },
-      "tags": [
-        "construction",
-        "orange",
-        "category"
-      ],
+      "tags": ["construction", "orange", "category"],
       "quiz": {
         "type": "tf",
         "statement": "Construction and work zone signs are orange with black letters.",
@@ -2345,11 +2852,7 @@
         "edition": "2026-06",
         "page": 65
       },
-      "tags": [
-        "guide",
-        "green",
-        "category"
-      ],
+      "tags": ["guide", "green", "category"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2372,11 +2875,7 @@
         "edition": "2026-06",
         "page": 65
       },
-      "tags": [
-        "blue",
-        "services",
-        "category"
-      ],
+      "tags": ["blue", "services", "category"],
       "quiz": {
         "type": "tf",
         "statement": "Blue signs along highways direct you to motorist services like gas, food, and hospitals.",
@@ -2394,10 +2893,7 @@
         "edition": "2026-06",
         "page": 66
       },
-      "tags": [
-        "red-light",
-        "signal"
-      ],
+      "tags": ["red-light", "signal"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2420,10 +2916,7 @@
         "edition": "2026-06",
         "page": 66
       },
-      "tags": [
-        "flashing-red",
-        "signal"
-      ],
+      "tags": ["flashing-red", "signal"],
       "quiz": {
         "type": "tf",
         "statement": "A flashing red traffic light means you must stop completely and then proceed when the intersection is clear.",
@@ -2441,10 +2934,7 @@
         "edition": "2026-06",
         "page": 66
       },
-      "tags": [
-        "yellow-light",
-        "signal"
-      ],
+      "tags": ["yellow-light", "signal"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2467,10 +2957,7 @@
         "edition": "2026-06",
         "page": 67
       },
-      "tags": [
-        "flashing-yellow-arrow",
-        "signal"
-      ],
+      "tags": ["flashing-yellow-arrow", "signal"],
       "quiz": {
         "type": "tf",
         "statement": "A flashing yellow arrow means you may turn after yielding to oncoming traffic and pedestrians.",
@@ -2488,10 +2975,7 @@
         "edition": "2026-06",
         "page": 67
       },
-      "tags": [
-        "green-arrow",
-        "signal"
-      ],
+      "tags": ["green-arrow", "signal"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2514,10 +2998,7 @@
         "edition": "2026-06",
         "page": 65
       },
-      "tags": [
-        "dark-signal",
-        "signal"
-      ],
+      "tags": ["dark-signal", "signal"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2540,10 +3021,7 @@
         "edition": "2026-06",
         "page": 67
       },
-      "tags": [
-        "walk-signal",
-        "pedestrian"
-      ],
+      "tags": ["walk-signal", "pedestrian"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2561,15 +3039,12 @@
       "kind": "recall",
       "question": "What does a flashing Don't Walk signal mean for pedestrians?",
       "answer": "Pedestrians should not begin to cross. Those already in the intersection may continue walking to the other side at a normal pace.",
-      "explanation": "A flashing raised hand or Don't Walk signal warns that the light is about to change. Do not start crossing. If you are already crossing, continue to the other side at a normal pace \u2014 do not stop or turn back.",
+      "explanation": "A flashing raised hand or Don't Walk signal warns that the light is about to change. Do not start crossing. If you are already crossing, continue to the other side at a normal pace — do not stop or turn back.",
       "cite": {
         "edition": "2026-06",
         "page": 67
       },
-      "tags": [
-        "dont-walk",
-        "pedestrian"
-      ],
+      "tags": ["dont-walk", "pedestrian"],
       "quiz": {
         "type": "tf",
         "statement": "When the Don't Walk signal is flashing, pedestrians already in the intersection may continue crossing at a normal pace.",
@@ -2587,10 +3062,7 @@
         "edition": "2026-06",
         "page": 67
       },
-      "tags": [
-        "dont-walk-steady",
-        "pedestrian"
-      ],
+      "tags": ["dont-walk-steady", "pedestrian"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2613,10 +3085,7 @@
         "edition": "2026-06",
         "page": 68
       },
-      "tags": [
-        "lane-control",
-        "green-arrow"
-      ],
+      "tags": ["lane-control", "green-arrow"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2639,10 +3108,7 @@
         "edition": "2026-06",
         "page": 68
       },
-      "tags": [
-        "lane-control",
-        "red-x"
-      ],
+      "tags": ["lane-control", "red-x"],
       "quiz": {
         "type": "tf",
         "statement": "A steady red X above a freeway lane means you must not drive in that lane.",
@@ -2660,10 +3126,7 @@
         "edition": "2026-06",
         "page": 68
       },
-      "tags": [
-        "lane-control",
-        "yellow-x"
-      ],
+      "tags": ["lane-control", "yellow-x"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2686,9 +3149,7 @@
         "edition": "2026-06",
         "page": 68
       },
-      "tags": [
-        "ramp-meter"
-      ],
+      "tags": ["ramp-meter"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2711,10 +3172,7 @@
         "edition": "2026-06",
         "page": 68
       },
-      "tags": [
-        "ramp-meter",
-        "one-car"
-      ],
+      "tags": ["ramp-meter", "one-car"],
       "quiz": {
         "type": "tf",
         "statement": "Only one car may proceed each time a ramp meter light turns green.",
@@ -2732,10 +3190,7 @@
         "edition": "2026-06",
         "page": 69
       },
-      "tags": [
-        "yellow-lines",
-        "pavement"
-      ],
+      "tags": ["yellow-lines", "pavement"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2758,10 +3213,7 @@
         "edition": "2026-06",
         "page": 69
       },
-      "tags": [
-        "white-lines",
-        "pavement"
-      ],
+      "tags": ["white-lines", "pavement"],
       "quiz": {
         "type": "tf",
         "statement": "White lines separate lanes of traffic traveling in the same direction.",
@@ -2779,10 +3231,7 @@
         "edition": "2026-06",
         "page": 69
       },
-      "tags": [
-        "stop-line",
-        "pavement"
-      ],
+      "tags": ["stop-line", "pavement"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2805,10 +3254,7 @@
         "edition": "2026-06",
         "page": 59
       },
-      "tags": [
-        "railroad",
-        "pavement"
-      ],
+      "tags": ["railroad", "pavement"],
       "quiz": {
         "type": "tf",
         "statement": "Pavement markings with an X and the letters RR indicate a railroad crossing ahead.",
@@ -2826,11 +3272,7 @@
         "edition": "2026-06",
         "page": 69
       },
-      "tags": [
-        "solid-yellow",
-        "pavement",
-        "passing"
-      ],
+      "tags": ["solid-yellow", "pavement", "passing"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2848,15 +3290,12 @@
       "kind": "recall",
       "question": "What does a center turn lane with parallel solid and dashed yellow lines allow?",
       "answer": "Vehicles traveling in either direction may use the lane to make left turns.",
-      "explanation": "A center left-turn lane is marked by parallel yellow lines \u2014 solid and dashed \u2014 and sometimes white arrows on the pavement. It is shared by traffic from both directions for left turns only. You must not use it to pass or travel.",
+      "explanation": "A center left-turn lane is marked by parallel yellow lines — solid and dashed — and sometimes white arrows on the pavement. It is shared by traffic from both directions for left turns only. You must not use it to pass or travel.",
       "cite": {
         "edition": "2026-06",
         "page": 71
       },
-      "tags": [
-        "center-turn-lane",
-        "pavement"
-      ],
+      "tags": ["center-turn-lane", "pavement"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2879,10 +3318,7 @@
         "edition": "2026-06",
         "page": 71
       },
-      "tags": [
-        "traffic-officer",
-        "hand-signals"
-      ],
+      "tags": ["traffic-officer", "hand-signals"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2905,10 +3341,7 @@
         "edition": "2026-06",
         "page": 71
       },
-      "tags": [
-        "traffic-officer",
-        "stop-signal"
-      ],
+      "tags": ["traffic-officer", "stop-signal"],
       "quiz": {
         "type": "tf",
         "statement": "A traffic officer signals drivers to stop by holding up one hand with the palm facing the vehicle.",
@@ -2926,11 +3359,7 @@
         "edition": "2026-06",
         "page": 69
       },
-      "tags": [
-        "broken-yellow",
-        "solid-yellow",
-        "passing"
-      ],
+      "tags": ["broken-yellow", "solid-yellow", "passing"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2953,11 +3382,7 @@
         "edition": "2026-06",
         "page": 41
       },
-      "tags": [
-        "school-bus",
-        "yellow-lights",
-        "distance"
-      ],
+      "tags": ["school-bus", "yellow-lights", "distance"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -2980,11 +3405,7 @@
         "edition": "2026-06",
         "page": 41
       },
-      "tags": [
-        "school-bus",
-        "passing",
-        "yellow-lights"
-      ],
+      "tags": ["school-bus", "passing", "yellow-lights"],
       "quiz": {
         "type": "tf",
         "statement": "It is legal to pass a school bus on the right side while its yellow lights are flashing.",
@@ -3002,19 +3423,10 @@
         "edition": "2026-06",
         "page": 42
       },
-      "tags": [
-        "school-bus",
-        "fine",
-        "penalty"
-      ],
+      "tags": ["school-bus", "fine", "penalty"],
       "quiz": {
         "type": "mc",
-        "options": [
-          "At least $500",
-          "At least $200",
-          "At least $100",
-          "At least $1,000"
-        ],
+        "options": ["At least $500", "At least $200", "At least $100", "At least $1,000"],
         "correct": 0
       }
     },
@@ -3029,11 +3441,7 @@
         "edition": "2026-06",
         "page": 42
       },
-      "tags": [
-        "school-bus",
-        "arrest",
-        "penalty"
-      ],
+      "tags": ["school-bus", "arrest", "penalty"],
       "quiz": {
         "type": "tf",
         "statement": "A police officer can arrest you within four hours of illegally passing a stopped school bus.",
@@ -3051,11 +3459,7 @@
         "edition": "2026-06",
         "page": 42
       },
-      "tags": [
-        "school-bus",
-        "multilane",
-        "nondivided"
-      ],
+      "tags": ["school-bus", "multilane", "nondivided"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3078,11 +3482,7 @@
         "edition": "2026-06",
         "page": 42
       },
-      "tags": [
-        "school-bus",
-        "red-lights",
-        "duration"
-      ],
+      "tags": ["school-bus", "red-lights", "duration"],
       "quiz": {
         "type": "tf",
         "statement": "You may proceed as soon as the school bus retracts its stop arm, even if its red lights are still flashing.",
@@ -3100,10 +3500,7 @@
         "edition": "2026-06",
         "page": 43
       },
-      "tags": [
-        "school-bus",
-        "owner-liability"
-      ],
+      "tags": ["school-bus", "owner-liability"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3126,10 +3523,7 @@
         "edition": "2026-06",
         "page": 43
       },
-      "tags": [
-        "safety-patrol",
-        "stop"
-      ],
+      "tags": ["safety-patrol", "stop"],
       "quiz": {
         "type": "tf",
         "statement": "You must stop for a student safety patrol helping children cross the road.",
@@ -3147,18 +3541,10 @@
         "edition": "2026-06",
         "page": 43
       },
-      "tags": [
-        "safety-patrol",
-        "penalty"
-      ],
+      "tags": ["safety-patrol", "penalty"],
       "quiz": {
         "type": "mc",
-        "options": [
-          "A gross misdemeanor",
-          "A petty misdemeanor",
-          "A felony",
-          "A civil infraction"
-        ],
+        "options": ["A gross misdemeanor", "A petty misdemeanor", "A felony", "A civil infraction"],
         "correct": 0
       }
     },
@@ -3173,10 +3559,7 @@
         "edition": "2026-06",
         "page": 43
       },
-      "tags": [
-        "school-bus-flagger",
-        "stop"
-      ],
+      "tags": ["school-bus-flagger", "stop"],
       "quiz": {
         "type": "tf",
         "statement": "You may proceed past a school bus flagger as soon as the bus has cleared your path.",
@@ -3194,11 +3577,7 @@
         "edition": "2026-06",
         "page": 43
       },
-      "tags": [
-        "license",
-        "certification",
-        "school-bus"
-      ],
+      "tags": ["license", "certification", "school-bus"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3221,10 +3600,7 @@
         "edition": "2026-06",
         "page": 43
       },
-      "tags": [
-        "all-way-stop",
-        "yield"
-      ],
+      "tags": ["all-way-stop", "yield"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3247,10 +3623,7 @@
         "edition": "2026-06",
         "page": 43
       },
-      "tags": [
-        "left-turn",
-        "yield"
-      ],
+      "tags": ["left-turn", "yield"],
       "quiz": {
         "type": "tf",
         "statement": "When making a left turn, you must yield to oncoming vehicles that are close enough to be a hazard.",
@@ -3268,10 +3641,7 @@
         "edition": "2026-06",
         "page": 43
       },
-      "tags": [
-        "t-intersection",
-        "yield"
-      ],
+      "tags": ["t-intersection", "yield"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3294,11 +3664,7 @@
         "edition": "2026-06",
         "page": 41
       },
-      "tags": [
-        "driveway",
-        "yield",
-        "stop"
-      ],
+      "tags": ["driveway", "yield", "stop"],
       "quiz": {
         "type": "tf",
         "statement": "When entering a public road from a private driveway, you must stop and yield to pedestrians and traffic.",
@@ -3316,10 +3682,7 @@
         "edition": "2026-06",
         "page": 43
       },
-      "tags": [
-        "transit-bus",
-        "yield"
-      ],
+      "tags": ["transit-bus", "yield"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3342,10 +3705,7 @@
         "edition": "2026-06",
         "page": 44
       },
-      "tags": [
-        "emergency-vehicle",
-        "one-way"
-      ],
+      "tags": ["emergency-vehicle", "one-way"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3368,10 +3728,7 @@
         "edition": "2026-06",
         "page": 44
       },
-      "tags": [
-        "emergency-vehicle",
-        "intersection"
-      ],
+      "tags": ["emergency-vehicle", "intersection"],
       "quiz": {
         "type": "tf",
         "statement": "When an emergency vehicle approaches while you are in an intersection, you should stop immediately in the intersection.",
@@ -3389,10 +3746,7 @@
         "edition": "2026-06",
         "page": 44
       },
-      "tags": [
-        "emergency-vehicle",
-        "barrier"
-      ],
+      "tags": ["emergency-vehicle", "barrier"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3415,10 +3769,7 @@
         "edition": "2026-06",
         "page": 44
       },
-      "tags": [
-        "firefighting",
-        "following-distance"
-      ],
+      "tags": ["firefighting", "following-distance"],
       "quiz": {
         "type": "tf",
         "statement": "You must maintain at least 500 feet of distance when following a firefighting vehicle on an emergency run.",
@@ -3436,10 +3787,7 @@
         "edition": "2026-06",
         "page": 44
       },
-      "tags": [
-        "move-over",
-        "parked-vehicles"
-      ],
+      "tags": ["move-over", "parked-vehicles"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3462,10 +3810,7 @@
         "edition": "2026-06",
         "page": 44
       },
-      "tags": [
-        "careless-driving",
-        "definition"
-      ],
+      "tags": ["careless-driving", "definition"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3488,10 +3833,7 @@
         "edition": "2026-06",
         "page": 44
       },
-      "tags": [
-        "reckless-driving",
-        "definition"
-      ],
+      "tags": ["reckless-driving", "definition"],
       "quiz": {
         "type": "tf",
         "statement": "Racing another vehicle is considered reckless driving, even if both vehicles stay under the speed limit.",
@@ -3509,10 +3851,7 @@
         "edition": "2026-06",
         "page": 44
       },
-      "tags": [
-        "following-distance",
-        "safe"
-      ],
+      "tags": ["following-distance", "safe"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3535,10 +3874,7 @@
         "edition": "2026-06",
         "page": 45
       },
-      "tags": [
-        "traffic-stop",
-        "procedure"
-      ],
+      "tags": ["traffic-stop", "procedure"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3561,10 +3897,7 @@
         "edition": "2026-06",
         "page": 45
       },
-      "tags": [
-        "traffic-stop",
-        "hands"
-      ],
+      "tags": ["traffic-stop", "hands"],
       "quiz": {
         "type": "tf",
         "statement": "During a traffic stop, you should keep your hands on the steering wheel so the officer can see them.",
@@ -3582,10 +3915,7 @@
         "edition": "2026-06",
         "page": 45
       },
-      "tags": [
-        "traffic-stop",
-        "firearm"
-      ],
+      "tags": ["traffic-stop", "firearm"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3603,15 +3933,12 @@
       "kind": "recall",
       "question": "Does accepting a traffic citation mean you are admitting guilt?",
       "answer": "No. Accepting a citation means you acknowledge receipt of it and promise to appear in court if required, not that you admit to the violation.",
-      "explanation": "A citation requires your signature to acknowledge receipt, not guilt. You have the right to contest the citation in court. If you disagree, do not argue with the officer at the scene \u2014 present your case before a judge.",
+      "explanation": "A citation requires your signature to acknowledge receipt, not guilt. You have the right to contest the citation in court. If you disagree, do not argue with the officer at the scene — present your case before a judge.",
       "cite": {
         "edition": "2026-06",
         "page": 46
       },
-      "tags": [
-        "traffic-stop",
-        "citation"
-      ],
+      "tags": ["traffic-stop", "citation"],
       "quiz": {
         "type": "tf",
         "statement": "Accepting a traffic citation means you are admitting guilt and waiving your right to contest it.",
@@ -3629,10 +3956,7 @@
         "edition": "2026-06",
         "page": 46
       },
-      "tags": [
-        "fleeing-police",
-        "penalty"
-      ],
+      "tags": ["fleeing-police", "penalty"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3655,10 +3979,7 @@
         "edition": "2026-06",
         "page": 46
       },
-      "tags": [
-        "fleeing-police",
-        "death-penalty"
-      ],
+      "tags": ["fleeing-police", "death-penalty"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3681,10 +4002,7 @@
         "edition": "2026-06",
         "page": 45
       },
-      "tags": [
-        "traffic-stop",
-        "night"
-      ],
+      "tags": ["traffic-stop", "night"],
       "quiz": {
         "type": "tf",
         "statement": "When pulled over after dark, you should turn on your vehicle's interior light.",
@@ -3702,10 +4020,7 @@
         "edition": "2026-06",
         "page": 47
       },
-      "tags": [
-        "pedestrian",
-        "passing"
-      ],
+      "tags": ["pedestrian", "passing"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3728,10 +4043,7 @@
         "edition": "2026-06",
         "page": 47
       },
-      "tags": [
-        "pedestrian",
-        "blind"
-      ],
+      "tags": ["pedestrian", "blind"],
       "quiz": {
         "type": "tf",
         "statement": "You should honk your horn to alert a blind pedestrian of your presence.",
@@ -3744,16 +4056,12 @@
       "kind": "recall",
       "question": "What is the difference between a marked crosswalk and an unmarked crosswalk?",
       "answer": "A marked crosswalk has solid white lines painted on the road. An unmarked crosswalk exists wherever a sidewalk meets a road, even without painted lines.",
-      "explanation": "Both marked and unmarked crosswalks have the same legal force. Drivers must yield to pedestrians at both types. When stopping at any crosswalk, do not block it with your vehicle \u2014 stop behind the stop line or before the crosswalk begins.",
+      "explanation": "Both marked and unmarked crosswalks have the same legal force. Drivers must yield to pedestrians at both types. When stopping at any crosswalk, do not block it with your vehicle — stop behind the stop line or before the crosswalk begins.",
       "cite": {
         "edition": "2026-06",
         "page": 47
       },
-      "tags": [
-        "crosswalk",
-        "marked",
-        "unmarked"
-      ],
+      "tags": ["crosswalk", "marked", "unmarked"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3776,10 +4084,7 @@
         "edition": "2026-06",
         "page": 47
       },
-      "tags": [
-        "pedestrian",
-        "rules"
-      ],
+      "tags": ["pedestrian", "rules"],
       "quiz": {
         "type": "tf",
         "statement": "Pedestrians must yield to vehicles when crossing a road without a crosswalk.",
@@ -3797,10 +4102,7 @@
         "edition": "2026-06",
         "page": 47
       },
-      "tags": [
-        "pedestrian",
-        "penalty"
-      ],
+      "tags": ["pedestrian", "penalty"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3823,10 +4125,7 @@
         "edition": "2026-06",
         "page": 48
       },
-      "tags": [
-        "bicycle-lane",
-        "restriction"
-      ],
+      "tags": ["bicycle-lane", "restriction"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3849,10 +4148,7 @@
         "edition": "2026-06",
         "page": 48
       },
-      "tags": [
-        "bicycle",
-        "passing-distance"
-      ],
+      "tags": ["bicycle", "passing-distance"],
       "quiz": {
         "type": "tf",
         "statement": "You must keep at least 3 feet between your vehicle and a bicyclist when passing.",
@@ -3870,11 +4166,7 @@
         "edition": "2026-06",
         "page": 48
       },
-      "tags": [
-        "bicycle",
-        "center-line",
-        "passing"
-      ],
+      "tags": ["bicycle", "center-line", "passing"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -3897,18 +4189,10 @@
         "edition": "2026-06",
         "page": 26
       },
-      "tags": [
-        "speed-limit",
-        "alley"
-      ],
+      "tags": ["speed-limit", "alley"],
       "quiz": {
         "type": "mc",
-        "options": [
-          "10 mph",
-          "15 mph",
-          "20 mph",
-          "25 mph"
-        ],
+        "options": ["10 mph", "15 mph", "20 mph", "25 mph"],
         "correct": 0
       }
     },
@@ -3923,11 +4207,7 @@
         "edition": "2026-06",
         "page": 27
       },
-      "tags": [
-        "flag-persons",
-        "barricades",
-        "slow-down"
-      ],
+      "tags": ["flag-persons", "barricades", "slow-down"],
       "quiz": {
         "type": "tf",
         "statement": "You must slow down when you see flag persons, barricades, flares, or reflectors on the road.",
@@ -3945,18 +4225,10 @@
         "edition": "2026-06",
         "page": 26
       },
-      "tags": [
-        "speed-limit",
-        "default"
-      ],
+      "tags": ["speed-limit", "default"],
       "quiz": {
         "type": "mc",
-        "options": [
-          "55 mph",
-          "45 mph",
-          "65 mph",
-          "50 mph"
-        ],
+        "options": ["55 mph", "45 mph", "65 mph", "50 mph"],
         "correct": 0
       }
     },
@@ -3971,10 +4243,7 @@
         "edition": "2026-06",
         "page": 26
       },
-      "tags": [
-        "school-zone",
-        "speed"
-      ],
+      "tags": ["school-zone", "speed"],
       "quiz": {
         "type": "tf",
         "statement": "You must slow down in a school zone only during school hours.",
@@ -3992,10 +4261,7 @@
         "edition": "2026-06",
         "page": 27
       },
-      "tags": [
-        "speeding",
-        "fines"
-      ],
+      "tags": ["speeding", "fines"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4018,11 +4284,7 @@
         "edition": "2026-06",
         "page": 27
       },
-      "tags": [
-        "speeding",
-        "100mph",
-        "revocation"
-      ],
+      "tags": ["speeding", "100mph", "revocation"],
       "quiz": {
         "type": "tf",
         "statement": "If you drive over 100 mph in Minnesota, your license is revoked for at least six months.",
@@ -4040,18 +4302,10 @@
         "edition": "2026-06",
         "page": 27
       },
-      "tags": [
-        "emergency-vehicle",
-        "surcharge"
-      ],
+      "tags": ["emergency-vehicle", "surcharge"],
       "quiz": {
         "type": "mc",
-        "options": [
-          "At least $25",
-          "At least $50",
-          "At least $100",
-          "At least $10"
-        ],
+        "options": ["At least $25", "At least $50", "At least $100", "At least $10"],
         "correct": 0
       }
     },
@@ -4066,10 +4320,7 @@
         "edition": "2026-06",
         "page": 26
       },
-      "tags": [
-        "right-of-way",
-        "unlawful-speed"
-      ],
+      "tags": ["right-of-way", "unlawful-speed"],
       "quiz": {
         "type": "tf",
         "statement": "You keep your right-of-way privilege even if you approach an intersection above the speed limit.",
@@ -4087,10 +4338,7 @@
         "edition": "2026-06",
         "page": 27
       },
-      "tags": [
-        "gravel",
-        "reduced-speed"
-      ],
+      "tags": ["gravel", "reduced-speed"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4113,11 +4361,7 @@
         "edition": "2026-06",
         "page": 27
       },
-      "tags": [
-        "reduced-speed",
-        "curves",
-        "hilltops"
-      ],
+      "tags": ["reduced-speed", "curves", "hilltops"],
       "quiz": {
         "type": "tf",
         "statement": "You should slow down when approaching a curve, hilltop, or railroad crossing.",
@@ -4135,10 +4379,7 @@
         "edition": "2026-06",
         "page": 27
       },
-      "tags": [
-        "speed",
-        "field-of-vision"
-      ],
+      "tags": ["speed", "field-of-vision"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4161,10 +4402,7 @@
         "edition": "2026-06",
         "page": 27
       },
-      "tags": [
-        "signaling",
-        "distance"
-      ],
+      "tags": ["signaling", "distance"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4187,10 +4425,7 @@
         "edition": "2026-06",
         "page": 27
       },
-      "tags": [
-        "hand-signals",
-        "daylight"
-      ],
+      "tags": ["hand-signals", "daylight"],
       "quiz": {
         "type": "tf",
         "statement": "You may use hand and arm signals instead of turn signals during daylight hours.",
@@ -4208,18 +4443,10 @@
         "edition": "2026-06",
         "page": 27
       },
-      "tags": [
-        "hand-signals",
-        "left-turn"
-      ],
+      "tags": ["hand-signals", "left-turn"],
       "quiz": {
         "type": "mc",
-        "options": [
-          "A left turn",
-          "A right turn",
-          "A stop",
-          "A lane change"
-        ],
+        "options": ["A left turn", "A right turn", "A stop", "A lane change"],
         "correct": 0
       }
     },
@@ -4234,10 +4461,7 @@
         "edition": "2026-06",
         "page": 27
       },
-      "tags": [
-        "lane-discipline",
-        "weaving"
-      ],
+      "tags": ["lane-discipline", "weaving"],
       "quiz": {
         "type": "tf",
         "statement": "You must stay within a single lane even when lane markings are not painted on the road.",
@@ -4255,10 +4479,7 @@
         "edition": "2026-06",
         "page": 26
       },
-      "tags": [
-        "right-side",
-        "exceptions"
-      ],
+      "tags": ["right-side", "exceptions"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4281,10 +4502,7 @@
         "edition": "2026-06",
         "page": 28
       },
-      "tags": [
-        "turn",
-        "wheels-straight"
-      ],
+      "tags": ["turn", "wheels-straight"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4307,10 +4525,7 @@
         "edition": "2026-06",
         "page": 28
       },
-      "tags": [
-        "left-turn",
-        "positioning"
-      ],
+      "tags": ["left-turn", "positioning"],
       "quiz": {
         "type": "tf",
         "statement": "When waiting to turn left at a green light, you should position your vehicle with your body even with the curb line.",
@@ -4328,10 +4543,7 @@
         "edition": "2026-06",
         "page": 28
       },
-      "tags": [
-        "right-on-red",
-        "procedure"
-      ],
+      "tags": ["right-on-red", "procedure"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4354,10 +4566,7 @@
         "edition": "2026-06",
         "page": 28
       },
-      "tags": [
-        "left-on-red",
-        "one-way"
-      ],
+      "tags": ["left-on-red", "one-way"],
       "quiz": {
         "type": "tf",
         "statement": "You may turn left on a red light from a one-way street onto another one-way street after stopping and yielding.",
@@ -4375,10 +4584,7 @@
         "edition": "2026-06",
         "page": 30
       },
-      "tags": [
-        "multiple-turn-lanes",
-        "stay-in-lane"
-      ],
+      "tags": ["multiple-turn-lanes", "stay-in-lane"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4401,10 +4607,7 @@
         "edition": "2026-06",
         "page": 28
       },
-      "tags": [
-        "left-turn",
-        "car-ahead"
-      ],
+      "tags": ["left-turn", "car-ahead"],
       "quiz": {
         "type": "tf",
         "statement": "If the vehicle ahead signals a left turn, you should slow down and prepare to stop.",
@@ -4422,10 +4625,7 @@
         "edition": "2026-06",
         "page": 30
       },
-      "tags": [
-        "roundabout",
-        "multi-lane"
-      ],
+      "tags": ["roundabout", "multi-lane"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4448,10 +4648,7 @@
         "edition": "2026-06",
         "page": 30
       },
-      "tags": [
-        "roundabout",
-        "direction"
-      ],
+      "tags": ["roundabout", "direction"],
       "quiz": {
         "type": "tf",
         "statement": "Vehicles in a roundabout must drive counterclockwise.",
@@ -4469,10 +4666,7 @@
         "edition": "2026-06",
         "page": 30
       },
-      "tags": [
-        "roundabout",
-        "emergency-vehicle"
-      ],
+      "tags": ["roundabout", "emergency-vehicle"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4495,10 +4689,7 @@
         "edition": "2026-06",
         "page": 30
       },
-      "tags": [
-        "roundabout",
-        "large-vehicles"
-      ],
+      "tags": ["roundabout", "large-vehicles"],
       "quiz": {
         "type": "tf",
         "statement": "A vehicle longer than 40 feet may cross lane lines within a roundabout to complete its turn.",
@@ -4516,11 +4707,7 @@
         "edition": "2026-06",
         "page": 30
       },
-      "tags": [
-        "roundabout",
-        "large-vehicles",
-        "yield"
-      ],
+      "tags": ["roundabout", "large-vehicles", "yield"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4543,10 +4730,7 @@
         "edition": "2026-06",
         "page": 30
       },
-      "tags": [
-        "roundabout",
-        "pedestrians"
-      ],
+      "tags": ["roundabout", "pedestrians"],
       "quiz": {
         "type": "tf",
         "statement": "You must yield to pedestrians and bicyclists at roundabout crosswalks.",
@@ -4564,10 +4748,7 @@
         "edition": "2026-06",
         "page": 32
       },
-      "tags": [
-        "j-turn",
-        "procedure"
-      ],
+      "tags": ["j-turn", "procedure"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4590,10 +4771,7 @@
         "edition": "2026-06",
         "page": 32
       },
-      "tags": [
-        "j-turn",
-        "crossing"
-      ],
+      "tags": ["j-turn", "crossing"],
       "quiz": {
         "type": "tf",
         "statement": "At a J-turn, you may cross both highway lanes and enter the left-turn lane in one continuous motion.",
@@ -4611,10 +4789,7 @@
         "edition": "2026-06",
         "page": 32
       },
-      "tags": [
-        "divided-highway",
-        "crossing"
-      ],
+      "tags": ["divided-highway", "crossing"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4637,10 +4812,7 @@
         "edition": "2026-06",
         "page": 32
       },
-      "tags": [
-        "divided-highway",
-        "left-turn"
-      ],
+      "tags": ["divided-highway", "left-turn"],
       "quiz": {
         "type": "tf",
         "statement": "When turning left onto a divided highway, you must leave enough space for oncoming traffic so you do not impede them.",
@@ -4658,10 +4830,7 @@
         "edition": "2026-06",
         "page": 33
       },
-      "tags": [
-        "u-turn",
-        "interstate"
-      ],
+      "tags": ["u-turn", "interstate"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4684,10 +4853,7 @@
         "edition": "2026-06",
         "page": 33
       },
-      "tags": [
-        "u-turn",
-        "shoulder"
-      ],
+      "tags": ["u-turn", "shoulder"],
       "quiz": {
         "type": "tf",
         "statement": "On a multi-lane road, you may temporarily use the shoulder to complete a U-turn if necessary.",
@@ -4705,10 +4871,7 @@
         "edition": "2026-06",
         "page": 33
       },
-      "tags": [
-        "u-turn",
-        "general-rule"
-      ],
+      "tags": ["u-turn", "general-rule"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4731,10 +4894,7 @@
         "edition": "2026-06",
         "page": 33
       },
-      "tags": [
-        "right-lane",
-        "slow-vehicles"
-      ],
+      "tags": ["right-lane", "slow-vehicles"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4757,10 +4917,7 @@
         "edition": "2026-06",
         "page": 33
       },
-      "tags": [
-        "right-lane",
-        "keep-right"
-      ],
+      "tags": ["right-lane", "keep-right"],
       "quiz": {
         "type": "tf",
         "statement": "On a multilane highway, you should normally drive in the right-hand lane.",
@@ -4778,10 +4935,7 @@
         "edition": "2026-06",
         "page": 33
       },
-      "tags": [
-        "right-lane",
-        "exceptions"
-      ],
+      "tags": ["right-lane", "exceptions"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4804,10 +4958,7 @@
         "edition": "2026-06",
         "page": 34
       },
-      "tags": [
-        "passing",
-        "return"
-      ],
+      "tags": ["passing", "return"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4830,10 +4981,7 @@
         "edition": "2026-06",
         "page": 34
       },
-      "tags": [
-        "passing",
-        "100-feet"
-      ],
+      "tags": ["passing", "100-feet"],
       "quiz": {
         "type": "tf",
         "statement": "After passing, you must return to the right lane before coming within 100 feet of oncoming traffic.",
@@ -4851,10 +4999,7 @@
         "edition": "2026-06",
         "page": 34
       },
-      "tags": [
-        "passing",
-        "sight-distance"
-      ],
+      "tags": ["passing", "sight-distance"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4872,15 +5017,12 @@
       "kind": "recall",
       "question": "What should you do if another driver is trying to pass you on a two-lane road?",
       "answer": "Stay in your own lane and do not increase speed.",
-      "explanation": "When you are being passed, maintain your speed and lane position. Speeding up is illegal and dangerous \u2014 it extends the passing distance and could trap the passing driver in the oncoming lane. Let the driver complete the pass safely.",
+      "explanation": "When you are being passed, maintain your speed and lane position. Speeding up is illegal and dangerous — it extends the passing distance and could trap the passing driver in the oncoming lane. Let the driver complete the pass safely.",
       "cite": {
         "edition": "2026-06",
         "page": 34
       },
-      "tags": [
-        "passing",
-        "being-passed"
-      ],
+      "tags": ["passing", "being-passed"],
       "quiz": {
         "type": "tf",
         "statement": "When another driver is passing you, you must stay in your lane and not speed up.",
@@ -4898,10 +5040,7 @@
         "edition": "2026-06",
         "page": 34
       },
-      "tags": [
-        "passing",
-        "prohibited"
-      ],
+      "tags": ["passing", "prohibited"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4924,10 +5063,7 @@
         "edition": "2026-06",
         "page": 34
       },
-      "tags": [
-        "passing",
-        "on-right"
-      ],
+      "tags": ["passing", "on-right"],
       "quiz": {
         "type": "tf",
         "statement": "You may pass on the right by driving on the paved shoulder of the road.",
@@ -4945,10 +5081,7 @@
         "edition": "2026-06",
         "page": 34
       },
-      "tags": [
-        "passing",
-        "signals"
-      ],
+      "tags": ["passing", "signals"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -4971,10 +5104,7 @@
         "edition": "2026-06",
         "page": 34
       },
-      "tags": [
-        "passing",
-        "double-yellow"
-      ],
+      "tags": ["passing", "double-yellow"],
       "quiz": {
         "type": "tf",
         "statement": "Double solid yellow center lines prohibit passing in both directions.",
@@ -4992,10 +5122,7 @@
         "edition": "2026-06",
         "page": 34
       },
-      "tags": [
-        "backing-up",
-        "freeway"
-      ],
+      "tags": ["backing-up", "freeway"],
       "quiz": {
         "type": "mc",
         "options": [
@@ -5018,10 +5145,7 @@
         "edition": "2026-06",
         "page": 34
       },
-      "tags": [
-        "backing-up",
-        "driveway"
-      ],
+      "tags": ["backing-up", "driveway"],
       "quiz": {
         "type": "tf",
         "statement": "When backing out of a driveway onto a public road, you should back all the way into the farthest lane before driving forward.",
@@ -5034,15 +5158,12 @@
       "kind": "recall",
       "question": "Before backing up, what should you do to ensure the area behind your vehicle is clear?",
       "answer": "Walk around your vehicle to check for obstacles, then continue looking out the rear window while backing.",
-      "explanation": "Walk around to check for children, pets, toys, or objects that may not be visible from the driver's seat. While backing, look over your shoulder out the rear window \u2014 do not rely solely on mirrors or a backup camera. Back slowly.",
+      "explanation": "Walk around to check for children, pets, toys, or objects that may not be visible from the driver's seat. While backing, look over your shoulder out the rear window — do not rely solely on mirrors or a backup camera. Back slowly.",
       "cite": {
         "edition": "2026-06",
         "page": 35
       },
-      "tags": [
-        "backing-up",
-        "procedure"
-      ],
+      "tags": ["backing-up", "procedure"],
       "quiz": {
         "type": "mc",
         "options": [
