@@ -10116,6 +10116,216 @@
         ],
         "correct": 0
       }
+    },
+    {
+      "id": "privileges-001",
+      "topic": "privileges",
+      "kind": "recall",
+      "question": "What are the three ways DPS may withdraw a Minnesota driver's license?",
+      "answer": "Suspension, revocation or cancellation.",
+      "explanation": "Every license withdrawal falls under one of these three headings. DPS sends a notice of withdrawal that names the action and lists the requirements for reinstatement.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 88
+      },
+      "tags": ["withdrawal", "overview"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Suspension, revocation or cancellation",
+          "Warning, probation or forfeiture",
+          "Impoundment, forfeiture or recall",
+          "Arrest, citation or forfeiture"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "privileges-002",
+      "topic": "privileges",
+      "kind": "recall",
+      "question": "Which withdrawal applies when you had no legal right to the license DPS issued you?",
+      "answer": "Cancellation.",
+      "explanation": "Cancellation is separate from the suspension and revocation lists. It covers cases where the license should not have been issued or you no longer qualify for one.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 90
+      },
+      "tags": ["cancellation", "withdrawal"],
+      "quiz": {
+        "type": "mc",
+        "options": ["Cancellation", "Suspension", "Revocation", "Impoundment"],
+        "correct": 0
+      }
+    },
+    {
+      "id": "privileges-003",
+      "topic": "privileges",
+      "kind": "recall",
+      "question": "How do you clear a suspension that began because you gave the state or a license agent a bad check?",
+      "answer": "Pay off the bounced check plus any related charges.",
+      "explanation": "The suspension stays in place until the check and the related charges are completely paid, so partial payment does not lift it.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 89
+      },
+      "tags": ["suspension", "bad-check", "reinstatement"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Pay off the bounced check plus any related charges",
+          "Wait 30 days from the date of the check",
+          "Retake the written license test",
+          "Pay back only the original check amount"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "privileges-004",
+      "topic": "privileges",
+      "kind": "recall",
+      "question": "Which failure is listed as a reason DPS may suspend your license?",
+      "answer": "Not paying court-ordered child support.",
+      "explanation": "The suspension grounds cover several court and payment failures, including missing a required court appearance or leaving a motor vehicle fine unpaid.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 88
+      },
+      "tags": ["suspension", "child-support"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Not paying court-ordered child support",
+          "Forgetting to renew your license tabs on time",
+          "Driving with a noisy muffler",
+          "Failing to signal a lane change"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "privileges-005",
+      "topic": "privileges",
+      "kind": "recall",
+      "question": "What can happen if you let someone else use your license or permit to buy alcohol for a person under 21?",
+      "answer": "Your license may be suspended.",
+      "explanation": "The rule also applies when the document is lent to buy tobacco for anyone under 18. Letting another person use it for an illegal purchase is itself a violation.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 88
+      },
+      "tags": ["suspension", "license-use", "alcohol"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Your license may be suspended",
+          "You receive a written warning only",
+          "Your license is canceled for 60 days",
+          "You must retake the road test"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "privileges-006",
+      "topic": "privileges",
+      "kind": "recall",
+      "question": "A school-bus stop-arm violation leads to suspension when it occurs within how many years of an earlier conviction for the same offense?",
+      "answer": "Five years.",
+      "explanation": "Skipping a stopped school bus that has its red lights flashing is a suspension ground when a prior conviction for the same offense falls inside the five-year window.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 88
+      },
+      "tags": ["suspension", "school-bus"],
+      "quiz": {
+        "type": "mc",
+        "options": ["Five years", "Two years", "Three years", "Ten years"],
+        "correct": 0
+      }
+    },
+    {
+      "id": "privileges-007",
+      "topic": "privileges",
+      "kind": "recall",
+      "question": "What happens to your license if you take the license examination in place of another person, in whole or in part?",
+      "answer": "Your license may be suspended.",
+      "explanation": "The rule covers both taking the exam for someone else and letting someone else take it for you. Falsifying an application or giving a false identity to an officer also appears on the suspension list.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 88
+      },
+      "tags": ["suspension", "exams", "fraud"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Your license may be suspended",
+          "You receive a warning letter from DVS",
+          "Only the other person's exam is canceled",
+          "Your license is revoked for 90 days"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "privileges-008",
+      "topic": "privileges",
+      "kind": "recall",
+      "question": "What license action can DPS take if you refuse an alcohol or controlled substance test, or fail it?",
+      "answer": "Revocation.",
+      "explanation": "Refusing the test and failing it are named on the same revocation ground. Revocation ends only after the revocation period and every reinstatement requirement on the notice are satisfied.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 89
+      },
+      "tags": ["revocation", "chemical-test"],
+      "quiz": {
+        "type": "mc",
+        "options": ["Revocation", "Suspension", "Cancellation", "Probation"],
+        "correct": 0
+      }
+    },
+    {
+      "id": "privileges-009",
+      "topic": "privileges",
+      "kind": "recall",
+      "question": "How many qualifying traffic violations within one year, if you plead guilty or forfeit bail, can revoke your license?",
+      "answer": "Three.",
+      "explanation": "They must fall under a state traffic law carrying a jail term on conviction.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 89
+      },
+      "tags": ["revocation", "repeat-violations"],
+      "quiz": {
+        "type": "mc",
+        "options": ["Three", "Two", "Four", "Five"],
+        "correct": 0
+      }
+    },
+    {
+      "id": "privileges-010",
+      "topic": "privileges",
+      "kind": "recall",
+      "question": "You own an uninsured car and know it lacks no-fault coverage. What license action can follow if you drive it?",
+      "answer": "Your license may be revoked.",
+      "explanation": "The revocation ground covers both driving the uninsured vehicle yourself and allowing others to drive it. A driver who knowingly operates a vehicle whose owner lacks no-fault coverage can be convicted of a misdemeanor.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 89
+      },
+      "tags": ["revocation", "no-fault-insurance"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Your license may be revoked",
+          "Your license is suspended until you buy insurance",
+          "You receive only a fine with no license effect",
+          "Your license is canceled after 60 days"
+        ],
+        "correct": 0
+      }
     }
   ]
 }
