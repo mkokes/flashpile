@@ -35,8 +35,12 @@
 
 :root {
   /* Shared tokens: typography (system UI + UI mono only — no webfonts) */
-  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI Variable", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  --font-display: -apple-system, BlinkMacSystemFont, "Segoe UI Variable", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-body:
+    -apple-system, BlinkMacSystemFont, "Segoe UI Variable", "Segoe UI", Roboto, Helvetica, Arial,
+    sans-serif;
+  --font-display:
+    -apple-system, BlinkMacSystemFont, "Segoe UI Variable", "Segoe UI", Roboto, Helvetica, Arial,
+    sans-serif;
   --font-mono: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
 
   --text-xs: 12px;
@@ -94,37 +98,37 @@
 /* Dark theme — default (obsidian / ink / sage / coral) */
 :root,
 [data-theme="dark"] {
-  --color-bg: #101013;            /* --phone (obsidian): app canvas */
-  --color-surface: #17171C;       /* --surface: raised fill, hover, selected option */
-  --color-surface-2: #09090B;     /* --board: outer backdrop / deepest inset well */
-  --color-text: #F4F4F6;          /* --ink: primary text */
-  --color-text-muted: #B0B0BC;    /* --muted: secondary text, selected borders */
-  --color-text-faint: #9898A5;    /* --faint: citations, counters, hints */
-  --color-accent: #F4F4F6;        /* --btn-bg / bar fill: monochrome primary accent */
+  --color-bg: #101013; /* --phone (obsidian): app canvas */
+  --color-surface: #17171c; /* --surface: raised fill, hover, selected option */
+  --color-surface-2: #09090b; /* --board: outer backdrop / deepest inset well */
+  --color-text: #f4f4f6; /* --ink: primary text */
+  --color-text-muted: #b0b0bc; /* --muted: secondary text, selected borders */
+  --color-text-faint: #9898a5; /* --faint: citations, counters, hints */
+  --color-accent: #f4f4f6; /* --btn-bg / bar fill: monochrome primary accent */
   --color-accent-contrast: #101013; /* --btn-ink: text on accent fill */
-  --color-good: #7EE3AC;          /* --know: sage */
-  --color-bad: #FF968E;           /* --dont: coral */
+  --color-good: #7ee3ac; /* --know: sage */
+  --color-bad: #ff968e; /* --dont: coral */
   --color-good-bg: rgba(126, 227, 172, 0.08);
   --color-bad-bg: rgba(255, 150, 142, 0.08);
-  --border: #2A2A33;              /* --line: decorative hairline */
+  --border: #2a2a33; /* --line: decorative hairline */
   color-scheme: dark;
 }
 
 /* Light theme — explicit alternate (paper / ink / deep sage / brick coral) */
 [data-theme="light"] {
-  --color-bg: #FAFAFC;            /* --phone (paper) */
-  --color-surface: #F0F0F4;       /* --surface */
-  --color-surface-2: #ECECEF;     /* --board */
-  --color-text: #17171C;          /* --ink */
-  --color-text-muted: #4F4F5C;    /* --muted */
-  --color-text-faint: #626270;    /* --faint */
-  --color-accent: #17171C;        /* --btn-bg */
-  --color-accent-contrast: #FAFAFC; /* --btn-ink */
-  --color-good: #136B40;          /* --know (darkened sage for 6.29:1 on paper) */
-  --color-bad: #B42318;           /* --dont (brick red for 6.31:1 on paper) */
+  --color-bg: #fafafc; /* --phone (paper) */
+  --color-surface: #f0f0f4; /* --surface */
+  --color-surface-2: #ececef; /* --board */
+  --color-text: #17171c; /* --ink */
+  --color-text-muted: #4f4f5c; /* --muted */
+  --color-text-faint: #626270; /* --faint */
+  --color-accent: #17171c; /* --btn-bg */
+  --color-accent-contrast: #fafafc; /* --btn-ink */
+  --color-good: #136b40; /* --know (darkened sage for 6.29:1 on paper) */
+  --color-bad: #b42318; /* --dont (brick red for 6.31:1 on paper) */
   --color-good-bg: rgba(19, 107, 64, 0.06);
   --color-bad-bg: rgba(180, 35, 24, 0.06);
-  --border: #DCDCE4;              /* --line */
+  --border: #dcdce4; /* --line */
   color-scheme: light;
 }
 
@@ -132,18 +136,18 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --color-bg: #101013;
-    --color-surface: #17171C;
-    --color-surface-2: #09090B;
-    --color-text: #F4F4F6;
-    --color-text-muted: #B0B0BC;
-    --color-text-faint: #9898A5;
-    --color-accent: #F4F4F6;
+    --color-surface: #17171c;
+    --color-surface-2: #09090b;
+    --color-text: #f4f4f6;
+    --color-text-muted: #b0b0bc;
+    --color-text-faint: #9898a5;
+    --color-accent: #f4f4f6;
     --color-accent-contrast: #101013;
-    --color-good: #7EE3AC;
-    --color-bad: #FF968E;
+    --color-good: #7ee3ac;
+    --color-bad: #ff968e;
     --color-good-bg: rgba(126, 227, 172, 0.08);
     --color-bad-bg: rgba(255, 150, 142, 0.08);
-    --border: #2A2A33;
+    --border: #2a2a33;
     color-scheme: dark;
   }
 }

@@ -14,7 +14,8 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run --coverage",
     "validate:deck": "tsx scripts/validate-deck.mts",
-    "check": "npm run lint && npm run typecheck && npm run test && npm run validate:deck"
+    "check:colors": "node scripts/check-colors.mjs",
+    "check": "npm run lint && npm run typecheck && npm run test && npm run validate:deck && npm run check:colors"
   },
   "dependencies": {
     "react": "^19.0.0",

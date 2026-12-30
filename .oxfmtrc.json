@@ -1,3 +1,4 @@
 {
-  "indent": { "width": 2 }
+  "indent": { "width": 2 },
+  "ignorePatterns": ["docs/**"]
 }
