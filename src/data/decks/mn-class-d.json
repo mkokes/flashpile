@@ -408,7 +408,7 @@
       "id": "school-bus-emergency-pedestrians-002",
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
-      "question": "On a divided highway with a physical barrier, do you have to stop for a school bus on the opposite side?",
+      "question": "On a divided highway behind a physical barrier, must you stop when a school bus is on the other side?",
       "answer": "No. Only vehicles traveling the same direction as the bus must stop.",
       "explanation": "When a school bus stops on a road divided by a median or physical barrier, traffic on the opposite side is not required to stop. On undivided roadways all lanes in both directions must stop.",
       "cite": {
@@ -441,7 +441,7 @@
       "tags": ["school-bus", "stop-arm"],
       "quiz": {
         "type": "tf",
-        "statement": "You must stop for a school bus with red lights even if its stop arm does not swing out.",
+        "statement": "A bus with red lights flashing means you must stop, even when the stop arm does not extend.",
         "answer": true
       }
     },
@@ -495,9 +495,9 @@
       "id": "school-bus-emergency-pedestrians-006",
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
-      "question": "At a marked or unmarked crosswalk, who must you yield to?",
+      "question": "Whether a crosswalk is painted or unmarked, who must you yield to?",
       "answer": "Pedestrians crossing the roadway.",
-      "explanation": "Drivers must stop and yield to pedestrians at every crosswalk, whether marked with paint or not. An unmarked crosswalk exists at every intersection where sidewalks meet, even without painted lines.",
+      "explanation": "Drivers have to halt and give way to anyone on foot at every crosswalk, whether it is painted or not. An intersection where sidewalks meet counts as an unmarked crosswalk, even with no painted lines.",
       "cite": {
         "edition": "2026-06",
         "page": 47
@@ -3377,7 +3377,7 @@
       "kind": "recall",
       "question": "At what distance must a school bus activate its flashing yellow lights in a speed zone over 35 mph?",
       "answer": "At least 300 feet before stopping.",
-      "explanation": "Bus drivers activate amber lights at 100 feet in zones of 35 mph or less, and 300 feet in faster zones. These lights warn other drivers that the bus is about to stop. Passing on the right side of a school bus with flashing yellow or red lights is illegal.",
+      "explanation": "Bus drivers switch on amber lights 100 feet ahead of the stop in zones of 35 mph or less, and 300 feet in faster zones. These lights warn other drivers that the bus is about to stop. Passing a school bus along its right side while the yellow or red lights flash is illegal.",
       "cite": {
         "edition": "2026-06",
         "page": 41
@@ -3399,7 +3399,7 @@
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
       "question": "Is it legal to pass a school bus on its right side while its yellow lights are flashing?",
-      "answer": "No. Passing on the right side of a school bus displaying red or yellow flashing lights is against the law.",
+      "answer": "No. Passing a school bus along its right side while the red or yellow lights are flashing breaks the law.",
       "explanation": "The law prohibits passing a school bus on the right when its lights are flashing, regardless of whether the lights are yellow (about to stop) or red (already stopped). This protects children who may be walking along the right side of the bus.",
       "cite": {
         "edition": "2026-06",
@@ -3416,9 +3416,9 @@
       "id": "school-bus-emergency-pedestrians-009",
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
-      "question": "What is the minimum fine for a first conviction of failing to stop for a school bus with flashing red lights?",
+      "question": "What is the minimum fine for a first conviction of illegally passing a school bus whose red lights are flashing?",
       "answer": "At least 500 dollars, plus loss of driving privileges.",
-      "explanation": "Violating the school bus stop law is a misdemeanor. A conviction carries a minimum fine of $500 and suspension of your driver's license. Law enforcement can arrest you within four hours of the violation based on probable cause.",
+      "explanation": "Breaking the school bus stop rule is a misdemeanor. On conviction, the minimum fine is $500 and your license is suspended. If probable cause exists, an officer has four hours from the offense to make an arrest.",
       "cite": {
         "edition": "2026-06",
         "page": 42
@@ -3435,7 +3435,7 @@
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
       "question": "Within how many hours can a law enforcement officer arrest you for illegally passing a school bus?",
-      "answer": "Within four hours of the violation, based on probable cause.",
+      "answer": "Inside a four-hour window after the offense, if probable cause exists.",
       "explanation": "This four-hour arrest window allows officers to act on witness reports or video evidence. The same four-hour window applies to failure-to-yield violations for emergency vehicles.",
       "cite": {
         "edition": "2026-06",
@@ -3444,7 +3444,7 @@
       "tags": ["school-bus", "arrest", "penalty"],
       "quiz": {
         "type": "tf",
-        "statement": "A police officer can arrest you within four hours of illegally passing a stopped school bus.",
+        "statement": "After a driver illegally passes a stopped school bus, an officer has four hours to make an arrest.",
         "answer": true
       }
     },
@@ -3452,9 +3452,9 @@
       "id": "school-bus-emergency-pedestrians-011",
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
-      "question": "On a multilane road that is not divided by a physical barrier, must drivers in all lanes stop for a school bus with flashing red lights?",
+      "question": "On a road with several lanes and no physical barrier down the middle, must every lane's traffic halt for a school bus whose red lights are on?",
       "answer": "Yes. All lanes in both directions must stop on a non-divided roadway.",
-      "explanation": "On any undivided road, regardless of the number of lanes, traffic traveling in BOTH directions must stop for a school bus with flashing red lights. The divided-highway exception only applies when there is a physical median or barrier separating opposing traffic.",
+      "explanation": "On any road that is not divided, no matter how many lanes it has, traffic moving in BOTH directions has to halt for a school bus whose red lights are flashing. The exception for divided highways applies only where a median or barrier physically separates opposing traffic.",
       "cite": {
         "edition": "2026-06",
         "page": 42
@@ -3476,7 +3476,7 @@
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
       "question": "How long must you remain stopped after a school bus stops flashing its red lights?",
-      "answer": "Until the red lights stop flashing, then proceed with caution.",
+      "answer": "Wait until the bus switches its red lights off, then move ahead carefully.",
       "explanation": "You must remain stopped and not move until the bus deactivates its flashing red lights and retracts the stop arm. Proceed only when it is safe and watch for children who may still be in the area.",
       "cite": {
         "edition": "2026-06",
@@ -3516,9 +3516,9 @@
       "id": "school-bus-emergency-pedestrians-014",
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
-      "question": "What must you do when you see a student safety patrol helping schoolmates cross a street?",
-      "answer": "Come to a complete stop and wait until they have crossed.",
-      "explanation": "You must stop for student safety patrol members and for adult crossing guards displaying a stop sign or flag. Driving through a line of children crossing the road, even without a patrol present, is a misdemeanor. A second violation within a year is a gross misdemeanor.",
+      "question": "What are you required to do when student safety patrol members are guiding classmates across the road?",
+      "answer": "Come to a full halt and hold there until they finish crossing.",
+      "explanation": "You must halt for student safety patrol members, and for adult crossing guards holding a stop sign or flag. Driving past a column of children in the roadway is a misdemeanor, even when no patrol is present. A repeat offense in twelve months is a gross misdemeanor.",
       "cite": {
         "edition": "2026-06",
         "page": 43
@@ -3534,9 +3534,9 @@
       "id": "school-bus-emergency-pedestrians-015",
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
-      "question": "What is the penalty for a second violation within one year of failing to stop for a school safety patrol?",
+      "question": "What penalty applies to a driver convicted twice in one year of ignoring a school safety patrol?",
       "answer": "A gross misdemeanor.",
-      "explanation": "Violating the school safety patrol stop requirement is a misdemeanor on first offense. A second violation within a year elevates to a gross misdemeanor, which carries more severe penalties including potential jail time and larger fines.",
+      "explanation": "A first breach of the school safety patrol stop rule is a misdemeanor. Getting caught twice in twelve months raises it to a gross misdemeanor, which brings harsher punishment, including possible jail time and bigger fines.",
       "cite": {
         "edition": "2026-06",
         "page": 43
@@ -3552,9 +3552,9 @@
       "id": "school-bus-emergency-pedestrians-016",
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
-      "question": "What must you do when stopped by a school bus flagger directing traffic on school property?",
-      "answer": "Stop and do not proceed until directed by the flagger or a police officer.",
-      "explanation": "School bus flaggers control traffic to allow buses to leave school property safely. You must obey their directions and remain stopped until the flagger or a police officer signals you to proceed.",
+      "question": "A school bus flagger is directing traffic so buses can leave school grounds. What does that mean for you?",
+      "answer": "Halt, and remain there until a flagger or an officer signals you to move.",
+      "explanation": "Flaggers who work for school buses direct traffic so buses can leave school grounds safely. Obey them: after being halted, stay where you are until a flagger or an officer signals you to go.",
       "cite": {
         "edition": "2026-06",
         "page": 43
@@ -3571,8 +3571,8 @@
       "topic": "school-bus-emergency-pedestrians",
       "kind": "recall",
       "question": "What do you certify when you sign your Minnesota driver's license application?",
-      "answer": "That you understand the requirement to stop for a school bus and are aware of the penalties.",
-      "explanation": "When applying for a driver's license, you must sign a certification acknowledging the school bus stop law. This makes you legally accountable for understanding the rules before you even get behind the wheel.",
+      "answer": "That you know the rule about halting for a school bus and understand what happens if you break it.",
+      "explanation": "Signing the application for your license is a certification that you grasp the school bus stop law. It makes you legally responsible for knowing these rules before you ever sit behind the wheel.",
       "cite": {
         "edition": "2026-06",
         "page": 43
