@@ -23,6 +23,18 @@ function renderCitation(page: number, storage?: StorageBackend) {
   );
 }
 
+function renderCitationWithLocale(
+  page: number,
+  locale: Parameters<typeof Citation>[0]["locale"],
+  storage?: StorageBackend,
+) {
+  return render(
+    <I18nProvider storage={storage}>
+      <Citation page={page} locale={locale} />
+    </I18nProvider>,
+  );
+}
+
 const ENGLISH_URL = "https://assets.dps.mn.gov/files/dvs/dvs-class-d-drivers-manual-english.pdf";
 const SPANISH_URL = "https://assets.dps.mn.gov/files/dvs/dvs-class-d-drivers-manual-spanish.pdf";
 
@@ -61,5 +73,25 @@ describe("Citation", () => {
     expect(link.textContent).toBe(
       "Manual del conductor de Minnesota (junio de 2026), pág. 1 del manual en inglés",
     );
+  });
+
+  describe("locale prop override", () => {
+    it("renders in Spanish when locale=es even though the provider is English", () => {
+      renderCitationWithLocale(56, "es");
+      const link = screen.getByRole("link");
+      expect(link.textContent).toBe(
+        "Manual del conductor de Minnesota (junio de 2026), pág. 56 del manual en inglés",
+      );
+      expect(link.getAttribute("href")).toBe(SPANISH_URL);
+    });
+
+    it("renders in English when locale=en even though the provider is Spanish", () => {
+      const storage = memoryBackend();
+      storage.setItem("flashpile:v1:locale", '{"locale":"es"}');
+      renderCitationWithLocale(56, "en", storage);
+      const link = screen.getByRole("link");
+      expect(link.textContent).toBe("Minnesota Driver's Manual (June 2026), p. 56");
+      expect(link.getAttribute("href")).toBe(ENGLISH_URL);
+    });
   });
 });

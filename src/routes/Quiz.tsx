@@ -34,6 +34,7 @@ import { shuffleQuizItem } from "../data/quizItem.ts";
 import { useI18n } from "../i18n/I18nProvider.tsx";
 import type { Locale } from "../i18n/locales.ts";
 import { localizedTopic } from "../i18n/helpers.ts";
+import { translate } from "../i18n/index.ts";
 
 type Phase = "setup" | "running" | "feedback" | "results";
 
@@ -119,6 +120,8 @@ export function Quiz({ deckId }: { deckId: string }) {
 
   // DEF-2: pin quiz locale at start so all in-flight content stays consistent
   const [quizLocale, setQuizLocale] = useState<Locale | null>(null);
+  // Resolved locale for quiz-content widgets: pinned at start, never follows live toggle
+  const quizL = quizLocale ?? locale;
 
   const deck = useMemo(() => {
     try {
@@ -527,7 +530,7 @@ export function Quiz({ deckId }: { deckId: string }) {
 
   // ---- RUNNING ----
   if (phase === "running" && spec) {
-    const topicName = entry ? localizedTopic(entry, item.topic, locale) : item.topic;
+    const topicName = entry ? localizedTopic(entry, item.topic, quizL) : item.topic;
 
     return (
       <main className="screen-main">
@@ -539,7 +542,9 @@ export function Quiz({ deckId }: { deckId: string }) {
             })}
           </span>
           <span className="quiz-badge">
-            {spec.type === "tf" ? t("quiz.trueFalse") : t("quiz.practiceTest")}
+            {spec.type === "tf"
+              ? translate(quizL, "quiz.trueFalse")
+              : translate(quizL, "quiz.practiceTest")}
           </span>
         </div>
         <div className="quiz-timer-row">
@@ -632,7 +637,7 @@ export function Quiz({ deckId }: { deckId: string }) {
                 }
               }}
             >
-              {t("quiz.true")}
+              {translate(quizL, "quiz.true")}
             </button>
             <button
               type="button"
@@ -648,7 +653,7 @@ export function Quiz({ deckId }: { deckId: string }) {
                 }
               }}
             >
-              {t("quiz.false")}
+              {translate(quizL, "quiz.false")}
             </button>
           </div>
         )}
@@ -702,7 +707,7 @@ export function Quiz({ deckId }: { deckId: string }) {
             <div className="quiz-feedback-answer">{fbCard.answer}</div>
             <div className="quiz-feedback-explanation">{fbCard.explanation}</div>
             <div className="quiz-feedback-citation">
-              <Citation page={fbCard.cite.page} />
+              <Citation page={fbCard.cite.page} locale={quizLocale ?? undefined} />
             </div>
           </>
         )}
@@ -800,7 +805,7 @@ export function Quiz({ deckId }: { deckId: string }) {
                   <div className="quiz-miss-q">{card.question}</div>
                   <div className="quiz-miss-a">{card.answer}</div>
                   <div className="quiz-miss-cite">
-                    <Citation page={card.cite.page} />
+                    <Citation page={card.cite.page} locale={quizLocale ?? undefined} />
                   </div>
                   <details className="quiz-miss-details">
                     <summary>{t("quiz.explanation")}</summary>
