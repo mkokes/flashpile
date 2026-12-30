@@ -2,6 +2,8 @@
 // Copyright (C) 2026 Marty Kokes
 // SPDX-License-Identifier: GPL-3.0-or-later
 
+import type { Locale } from "../i18n/locales.ts";
+
 export type CardKind = "recall" | "sign";
 
 export interface Citation {
@@ -34,12 +36,21 @@ export interface Deck {
   cards: Card[];
 }
 
+/** Per-locale overrides for a deck index topic's display name. */
+export type TopicI18n = Partial<Record<Locale, { name: string }>>;
+
 export interface DeckIndexTopic {
   id: string;
   name: string;
   pages: string;
   cards: number;
+  i18n?: TopicI18n;
 }
+
+/** Per-locale overrides for a deck entry's display strings. */
+export type DeckEntryI18n = Partial<
+  Record<Locale, { title: string; shortTitle: string; subject: string }>
+>;
 
 export interface DeckIndexEntry {
   id: string;
@@ -52,7 +63,13 @@ export interface DeckIndexEntry {
   live: boolean;
   cardCount: number;
   topics: DeckIndexTopic[];
+  i18n?: DeckEntryI18n;
 }
+
+/** Per-locale overrides for the manual metadata. */
+export type ManualI18n = Partial<
+  Record<Locale, { title: string; editionLabel: string; url: string }>
+>;
 
 export interface DeckIndex {
   schemaVersion: 1;
@@ -63,6 +80,7 @@ export interface DeckIndex {
     edition: string;
     editionLabel: string;
     url: string;
+    i18n?: ManualI18n;
   };
   decks: DeckIndexEntry[];
 }

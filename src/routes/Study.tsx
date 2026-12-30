@@ -7,6 +7,7 @@ import { Link, useRoute } from "../router.tsx";
 import { DECK_INDEX, loadDeck } from "../data/decks.ts";
 import { FlashCard } from "../components/Card.tsx";
 import { SignArt } from "../components/SignArt.tsx";
+import { Citation } from "../components/Citation.tsx";
 import { ProgressBar } from "../components/ProgressBar.tsx";
 import { localStorageBackend } from "../kernel/storage.ts";
 import {
@@ -23,6 +24,8 @@ import { applyKnow, applyDontKnow, defaultProgress } from "../kernel/progress.ts
 import type { CardProgress } from "../kernel/progress.ts";
 import type { Card } from "../data/types.ts";
 import { useToast } from "../components/Toast.tsx";
+import { useI18n } from "../i18n/I18nProvider.tsx";
+import { localizedTopic } from "../i18n/helpers.ts";
 
 type Phase = "running" | "summary";
 
@@ -36,6 +39,7 @@ type StudyMode = "normal" | "learning" | "ids";
 export function Study({ deckId }: { deckId: string }) {
   const storage = useMemo(() => localStorageBackend(), []);
   const toast = useToast();
+  const { t, locale } = useI18n();
   const { params } = useRoute();
   const [phase, setPhase] = useState<Phase>("running");
   const [cursor, setCursor] = useState(0);
@@ -73,18 +77,7 @@ export function Study({ deckId }: { deckId: string }) {
     return m;
   }, [deck]);
 
-  const topicNames = useMemo(() => {
-    const m = new Map<string, string>();
-    const entry = DECK_INDEX.decks.find((d) => d.id === deckId);
-    if (!entry) return m;
-    for (const t of entry.topics) {
-      m.set(t.id, t.name);
-    }
-    return m;
-  }, [deckId]);
-
-  const citationLabel = (card: Card) =>
-    `Minnesota Driver's Manual (${DECK_INDEX.manual.editionLabel}), p. ${card.cite.page}`;
+  const deckEntry = useMemo(() => DECK_INDEX.decks.find((d) => d.id === deckId), [deckId]);
 
   useEffect(() => {
     if (!deck) return;
@@ -109,9 +102,6 @@ export function Study({ deckId }: { deckId: string }) {
     let q = resume ? meta.queue! : buildQueue(stored, deckCardIds, seed, mode, idsList);
 
     // M3: PLAN §4.2 — auto new cycle when every card is retired.
-    // If a normal study pass starts and the queue is empty because every
-    // card is retired, resurface them automatically so the deck starts a
-    // fresh cycle (the user can still use Resurface later).
     if (q.length === 0 && mode === "normal") {
       const allRetired = deckCardIds.every(
         (id) => (stored[id] ?? defaultProgress()).status === "retired",
@@ -130,7 +120,6 @@ export function Study({ deckId }: { deckId: string }) {
     setSessionId(sid);
     setSessionStartedAt(now);
     setCursor(startCursor);
-    // NEW-1: explicitly set phase + reset session counters when re-initialising
     setPhase(q.length > 0 ? "running" : "summary");
     setUndoStack([]);
     setSessionKnowCount(0);
@@ -155,15 +144,13 @@ export function Study({ deckId }: { deckId: string }) {
   const persistProgress = useCallback(
     (p: Record<string, CardProgress>) => {
       const ok = saveProgress(storage, deckId, p);
-      if (!ok) toast.show("Progress can't be saved in this browser.");
+      if (!ok) toast.show(t("toast.progressNotSaved"));
     },
-    [storage, deckId, toast],
+    [storage, deckId, toast, t],
   );
 
   const persistCursor = useCallback(
     (q: string[], c: number) => {
-      // Only persist queue/cursor for normal mode so a half-finished
-      // Still-learning or ?ids= pass doesn't leak into the next normal study.
       if (mode !== "normal") return;
       saveMeta(storage, deckId, {
         sessionId,
@@ -204,7 +191,6 @@ export function Study({ deckId }: { deckId: string }) {
   const handleKnow = useCallback(() => {
     if (!currentCardId) return;
     const prev = currentProgress;
-    // NEW-2: pass sessionId so sessionCount bumps once per distinct session
     const updated = applyKnow(prev, Date.now(), sessionId);
     setSessionKnowCount((c) => c + 1);
     setSessionSeen((c) => c + 1);
@@ -276,9 +262,9 @@ export function Study({ deckId }: { deckId: string }) {
   if (!deck) {
     return (
       <main className="screen-main">
-        <h1>Deck not found</h1>
+        <h1>{t("deck.notFound")}</h1>
         <p>
-          <Link to="/">Go home</Link>
+          <Link to="/">{t("nav.goHome")}</Link>
         </p>
       </main>
     );
@@ -299,6 +285,12 @@ export function Study({ deckId }: { deckId: string }) {
     );
   }
 
+  const topicName = currentCard
+    ? deckEntry
+      ? localizedTopic(deckEntry, currentCard.topic, locale)
+      : currentCard.topic
+    : "";
+
   return (
     <main className="screen-main">
       <div className="topline">
@@ -306,9 +298,9 @@ export function Study({ deckId }: { deckId: string }) {
           href={`#/decks/${deckId}`}
           style={{ color: "var(--color-text-muted)", textDecoration: "none" }}
         >
-          &lsaquo; Exit
+          {t("study.exit")}
         </a>
-        <span>{mode === "learning" ? "Still learning" : "Study"}</span>
+        <span>{mode === "learning" ? t("study.stillLearning") : t("study.study")}</span>
       </div>
 
       {currentCard && (
@@ -341,8 +333,8 @@ export function Study({ deckId }: { deckId: string }) {
             }
             answer={currentCard.answer}
             explanation={currentCard.explanation}
-            citation={citationLabel(currentCard)}
-            topic={topicNames.get(currentCard.topic) ?? currentCard.topic}
+            citation={<Citation page={currentCard.cite.page} />}
+            topic={topicName}
             cardIndex={cursor}
             totalCards={queue.length}
             onKnow={handleKnow}
@@ -375,6 +367,8 @@ function SessionSummary({
   isPile: boolean;
   onStudyAgain: () => void;
 }) {
+  const { t, tn } = useI18n();
+
   const known = useMemo(() => {
     let c = 0;
     for (const p of Object.values(progress)) {
@@ -397,10 +391,10 @@ function SessionSummary({
     <main className="screen-main">
       <div className="session-summary">
         <h2 className="session-summary-title">
-          {clearedPile ? "Don't know pile cleared" : "Session complete"}
+          {clearedPile ? t("study.dontKnowCleared") : t("study.sessionComplete")}
         </h2>
         <p className="session-summary-sub">
-          {seen === 0 ? "Nothing to review" : `${seen} card${seen === 1 ? "" : "s"} reviewed`}
+          {seen === 0 ? t("study.nothingToReview") : tn("cards.reviewed", seen)}
         </p>
 
         <div className="session-summary-stats">
@@ -408,13 +402,13 @@ function SessionSummary({
             <div className="session-summary-stat-value" style={{ color: "var(--color-good)" }}>
               {knowCount}
             </div>
-            <div className="session-summary-stat-label">Know it</div>
+            <div className="session-summary-stat-label">{t("study.knowIt")}</div>
           </div>
           <div className="session-summary-stat">
             <div className="session-summary-stat-value" style={{ color: "var(--color-bad)" }}>
               {dontKnowCount}
             </div>
-            <div className="session-summary-stat-label">Don&rsquo;t know</div>
+            <div className="session-summary-stat-label">{t("study.dontKnow")}</div>
           </div>
         </div>
 
@@ -427,7 +421,7 @@ function SessionSummary({
               className="icon-btn icon-btn-primary"
               style={{ textDecoration: "none", justifyContent: "center" }}
             >
-              Still learning ({learningCount} card{learningCount === 1 ? "" : "s"})
+              {tn("study.stillLearning", learningCount)}
             </Link>
           )}
           <button
@@ -436,14 +430,14 @@ function SessionSummary({
             onClick={onStudyAgain}
             style={{ justifyContent: "center" }}
           >
-            Study again
+            {t("study.studyAgain")}
           </button>
           <Link
             to={`/decks/${deckId}`}
             className="icon-btn"
             style={{ textDecoration: "none", justifyContent: "center" }}
           >
-            Back to deck
+            {t("study.backToDeck")}
           </Link>
         </div>
       </div>

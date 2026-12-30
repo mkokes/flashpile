@@ -21,6 +21,8 @@ export const es: Record<MessageKey, string> = {
   "picker.sub": "Tu mazo est\u00e1 listo cuando t\u00fa lo est\u00e9s.",
   "picker.meta": "{cards} tarjetas \u00b7 {topics} temas",
   "picker.whatsInside": "Qu\u00e9 incluye",
+  "picker.blurb":
+    "L\u00edmites de velocidad, autobuses escolares, derecho de paso, se\u00f1ales de tr\u00e1nsito y conducci\u00f3n bajo influencia, con citas de p\u00e1gina del manual.",
   "picker.startStudying": "Comenzar a estudiar",
   "picker.moreSoon": "M\u00e1s temas pronto",
   "picker.refresh": "Actualizar",
@@ -107,7 +109,7 @@ export const es: Record<MessageKey, string> = {
   "about.about": "Acerca de",
   "about.sources": "Fuentes",
   "about.sourcesText":
-    "Todas las tarjetas est\u00e1n escritas a partir del {manualLink}, publicado por {publisher}. Cada tarjeta incluye una cita de p\u00e1gina para que puedas verificar cualquier dato. No se copia texto del manual ni de ning\u00fan banco de preguntas de terceros \u2014 cada tarjeta es original.",
+    "Todas las tarjetas est\u00e1n escritas a partir del {primaryLink}, publicado por {publisher}. Tambi\u00e9n est\u00e1 disponible el {secondaryLink}. Cada tarjeta incluye una cita de p\u00e1gina para que puedas verificar cualquier dato. No se copia texto del manual ni de ning\u00fan banco de preguntas de terceros \u2014 cada tarjeta es original.",
   "about.disclaimer": "Aviso sobre el formato de pr\u00e1ctica",
   "about.disclaimerText":
     "El modo examen usa un formato de pr\u00e1ctica de 40 preguntas con una nota de aprobaci\u00f3n del 80%. El umbral del 80% proviene del manual (p\u00e1g.\u00a010) y las normas administrativas estatales. Las 40 preguntas siguen una auditor\u00eda estatal de 2021 de las estaciones de examen; no es una publicaci\u00f3n del DVS. El examen real en una estaci\u00f3n del DPS no tiene l\u00edmite de tiempo. El temporizador es solo para realismo de pr\u00e1ctica.",
@@ -120,6 +122,8 @@ export const es: Record<MessageKey, string> = {
   "about.privacy": "Privacidad",
   "about.privacyText":
     "Sin cuentas. Sin rastreo. Tu progreso de estudio vive en este navegador y nunca se env\u00eda a ninguna parte. Si borras los datos de tu navegador o cambias de dispositivo, perder\u00e1s tu progreso.",
+  "about.paginationNote":
+    "Los n\u00fameros de p\u00e1gina corresponden a la edici\u00f3n en ingl\u00e9s de junio de 2026; la paginaci\u00f3n del manual en espa\u00f1ol puede variar.",
   "about.backToDecks": "Volver a los mazos",
 
   // ── NotFound ──
@@ -150,7 +154,8 @@ export const es: Record<MessageKey, string> = {
   "toast.progressNotSaved": "No se pudo guardar el progreso en este navegador.",
 
   // ── Citation ──
-  "citation.full": "{manual} ({edition}), p\u00e1g. {page}",
+  "citation.full": "{manual} ({edition}), p\u00e1g. {page} del manual en ingl\u00e9s",
+  "citation.link": "Abrir el manual en espa\u00f1ol (PDF)",
 
   // ── Meta ──
   "meta.description":

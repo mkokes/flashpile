@@ -16,18 +16,21 @@ import {
 } from "../kernel/sessionManager.ts";
 import { hasLearningCards } from "../kernel/session.ts";
 import { readJSON } from "../kernel/storage.ts";
+import { useI18n } from "../i18n/I18nProvider.tsx";
+import { deckTitle, deckShortTitle, localizedTopic } from "../i18n/helpers.ts";
 
 export function DeckHome({ deckId }: { deckId: string }) {
   const storage = useMemo(() => localStorageBackend(), []);
+  const { t, tn, formatDate, locale } = useI18n();
   const [confirmReset, setConfirmReset] = useState(false);
 
   const entry = DECK_INDEX.decks.find((d) => d.id === deckId);
   if (!entry) {
     return (
       <main className="screen-main">
-        <h1>Deck not found</h1>
+        <h1>{t("deck.notFound")}</h1>
         <p>
-          <Link to="/">Go home</Link>
+          <Link to="/">{t("nav.goHome")}</Link>
         </p>
       </main>
     );
@@ -94,14 +97,14 @@ export function DeckHome({ deckId }: { deckId: string }) {
     <main className="screen-main">
       <div className="topline">
         <Link to="/">
-          <span className="topline-back">&lsaquo; Decks</span>
+          <span className="topline-back">{t("nav.backDecks")}</span>
         </Link>
-        <span>{entry.shortTitle}</span>
+        <span>{deckShortTitle(entry, locale)}</span>
       </div>
 
-      <h1 className="page-title">{entry.title}</h1>
+      <h1 className="page-title">{deckTitle(entry, locale)}</h1>
       <p className="page-subtitle">
-        {entry.cardCount} cards &middot; {entry.topics.length} topics
+        {tn("cards.count", entry.cardCount)} &middot; {tn("quiz.questions", entry.topics.length)}
       </p>
 
       <div style={{ margin: "var(--space-6) 0" }}>
@@ -113,7 +116,7 @@ export function DeckHome({ deckId }: { deckId: string }) {
             marginBottom: "var(--space-1)",
           }}
         >
-          {known} of {entry.cardCount} known
+          {t("deck.knownCount", { known: String(known), total: String(entry.cardCount) })}
         </div>
         <ProgressBar known={known} total={entry.cardCount} label="" />
       </div>
@@ -125,7 +128,7 @@ export function DeckHome({ deckId }: { deckId: string }) {
           style={{ textDecoration: "none", justifyContent: "space-between" }}
         >
           <span className="icon-btn-label">
-            {hasQueue ? "Continue session" : "Study flashcards"}
+            {hasQueue ? t("deck.continueSession") : t("deck.studyFlashcards")}
           </span>
           <span className="icon-btn-sub">&rarr;</span>
         </Link>
@@ -139,10 +142,8 @@ export function DeckHome({ deckId }: { deckId: string }) {
               justifyContent: "space-between",
             }}
           >
-            <span className="icon-btn-label">Still learning</span>
-            <span className="icon-btn-sub">
-              {learningCount} card{learningCount === 1 ? "" : "s"}
-            </span>
+            <span className="icon-btn-label">{t("deck.stillLearning")}</span>
+            <span className="icon-btn-sub">{tn("cards.count", learningCount)}</span>
           </Link>
         ) : (
           <button
@@ -151,8 +152,8 @@ export function DeckHome({ deckId }: { deckId: string }) {
             disabled
             style={{ justifyContent: "space-between" }}
           >
-            <span className="icon-btn-label">Still learning</span>
-            <span className="icon-btn-sub">Nothing in your Don&rsquo;t know pile</span>
+            <span className="icon-btn-label">{t("deck.stillLearning")}</span>
+            <span className="icon-btn-sub">{t("deck.dontKnowPileEmpty")}</span>
           </button>
         )}
 
@@ -161,8 +162,8 @@ export function DeckHome({ deckId }: { deckId: string }) {
           className="icon-btn"
           style={{ textDecoration: "none", justifyContent: "space-between" }}
         >
-          <span className="icon-btn-label">Practice test</span>
-          <span className="icon-btn-sub">40 questions</span>
+          <span className="icon-btn-label">{t("deck.practiceTest")}</span>
+          <span className="icon-btn-sub">{t("deck.questions40")}</span>
         </Link>
       </div>
 
@@ -170,7 +171,7 @@ export function DeckHome({ deckId }: { deckId: string }) {
       <ul className="topic-list">
         {entry.topics.map((t) => (
           <li key={t.id} className="topic-list-item">
-            <span className="topic-list-item-name">{t.name}</span>
+            <span className="topic-list-item-name">{localizedTopic(entry, t.id, locale)}</span>
             <span className="topic-list-item-count">
               {topicKnown.get(t.id)?.known ?? 0}/{t.cards}
             </span>
@@ -180,19 +181,19 @@ export function DeckHome({ deckId }: { deckId: string }) {
 
       {/* Quiz history */}
       <div style={{ marginBottom: "var(--space-5)" }}>
-        <h4>Last quiz results</h4>
+        <h4>{t("deck.lastQuizResults")}</h4>
         {historyEntries.length === 0 ? (
           <p style={{ color: "var(--color-text-faint)", fontSize: "var(--text-sm)" }}>
-            No quiz results yet. Take a practice test to see your scores here.
+            {t("deck.noQuizYet")}
           </p>
         ) : (
           <ul className="quiz-history-list">
             {[...historyEntries].reverse().map((h, i) => (
               <li key={i} className="quiz-history-item">
                 <span>
-                  {h.correct}/{h.total} &middot; {h.percent}% {h.passed ? "PASS" : ""}
+                  {h.correct}/{h.total} &middot; {h.percent}% {h.passed ? t("deck.passLabel") : ""}
                 </span>
-                <span className="quiz-history-date">{new Date(h.date).toLocaleDateString()}</span>
+                <span className="quiz-history-date">{formatDate(h.date)}</span>
               </li>
             ))}
           </ul>
@@ -201,12 +202,12 @@ export function DeckHome({ deckId }: { deckId: string }) {
 
       {/* Foot */}
       <div className="deck-home-foot">
-        <Link to="/about">About Flashpile</Link>
+        <Link to="/about">{t("deck.aboutFlashpile")}</Link>
         <button type="button" onClick={handleResurface}>
-          Resurface retired
+          {t("deck.resurfaceRetired")}
         </button>
         <button type="button" onClick={() => setConfirmReset(true)}>
-          Reset progress
+          {t("deck.resetProgress")}
         </button>
       </div>
 
@@ -214,15 +215,13 @@ export function DeckHome({ deckId }: { deckId: string }) {
       {confirmReset && (
         <div className="confirm-overlay" onClick={() => setConfirmReset(false)}>
           <div className="confirm-box" onClick={(e) => e.stopPropagation()}>
-            <p>
-              Reset all progress for this deck? Your known cards and session state will be lost.
-            </p>
+            <p>{t("deck.resetConfirm")}</p>
             <div className="confirm-box-buttons">
               <button type="button" className="icon-btn" onClick={() => setConfirmReset(false)}>
-                Cancel
+                {t("deck.cancel")}
               </button>
               <button type="button" className="icon-btn icon-btn-primary" onClick={handleReset}>
-                Reset
+                {t("deck.reset")}
               </button>
             </div>
           </div>

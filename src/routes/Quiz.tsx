@@ -6,6 +6,7 @@ import { useState, useEffect, useMemo, useCallback, useRef } from "react";
 import { Link } from "../router.tsx";
 import { DECK_INDEX, loadDeck } from "../data/decks.ts";
 import { SignArt } from "../components/SignArt.tsx";
+import { Citation } from "../components/Citation.tsx";
 import { localStorageBackend, readJSON, writeJSON } from "../kernel/storage.ts";
 import {
   loadProgress,
@@ -30,6 +31,8 @@ import type { CardProgress } from "../kernel/progress.ts";
 import { applyDontKnow, applyKnow, defaultProgress } from "../kernel/progress.ts";
 import type { Card } from "../data/types.ts";
 import { shuffleQuizItem } from "../data/quizItem.ts";
+import { useI18n } from "../i18n/I18nProvider.tsx";
+import { localizedTopic } from "../i18n/helpers.ts";
 
 type Phase = "setup" | "running" | "feedback" | "results";
 
@@ -95,6 +98,7 @@ function saveHistory(
 
 export function Quiz({ deckId }: { deckId: string }) {
   const storage = useMemo(() => localStorageBackend(), []);
+  const { t, locale } = useI18n();
   const [phase, setPhase] = useState<Phase>("setup");
   const [timerMode, setTimerMode] = useState<"timed" | "untimed">(() => loadPrefs(storage));
   const [drawn, setDrawn] = useState<DrawnItem[]>([]);
@@ -192,7 +196,9 @@ export function Quiz({ deckId }: { deckId: string }) {
       selected: a.selected,
     }));
     const score = scoreQuiz(rawAnswers, drawn, cfg.passPercent);
-    const topicNames = new Map((entry?.topics ?? []).map((t) => [t.id, t.name]));
+    const topicNames = new Map(
+      (entry?.topics ?? []).map((tp) => [tp.id, localizedTopic(entry!, tp.id, locale)]),
+    );
     const perTopic = perTopicBreakdown(rawAnswers, drawn, topicNames);
 
     const history = loadHistory(storage, deckId);
@@ -208,7 +214,20 @@ export function Quiz({ deckId }: { deckId: string }) {
     });
     saveHistory(storage, deckId, history);
     setPhase("results");
-  }, [phase, drawn, cursor, answers, progress, cardMap, storage, deckId, timerState, cfg, entry]);
+  }, [
+    phase,
+    drawn,
+    cursor,
+    answers,
+    progress,
+    cardMap,
+    storage,
+    deckId,
+    timerState,
+    cfg,
+    entry,
+    locale,
+  ]);
 
   // Time expired effect
   useEffect(() => {
@@ -232,8 +251,6 @@ export function Quiz({ deckId }: { deckId: string }) {
     const rng = mulberry32(seed);
     const items = drawQuiz(deck.cards, storedProgress, cfg, rng);
     // FP-9-05: shuffle MC item options so correct answer is not always A.
-    // Seed per item by index (items are already shuffled by drawQuiz) so
-    // every card gets an independent permutation — not gated on id length.
     const shuffled = items.map((d, i) =>
       d.item.type === "mc"
         ? { ...d, item: shuffleQuizItem(d.item, mulberry32(seed + i * 7919)) }
@@ -306,7 +323,9 @@ export function Quiz({ deckId }: { deckId: string }) {
         selected: a.selected,
       }));
       const score = scoreQuiz(rawAnswers, drawn, cfg.passPercent);
-      const topicNames = new Map((entry?.topics ?? []).map((t) => [t.id, t.name]));
+      const topicNames = new Map(
+        (entry?.topics ?? []).map((tp) => [tp.id, localizedTopic(entry!, tp.id, locale)]),
+      );
       const perTopic = perTopicBreakdown(rawAnswers, drawn, topicNames);
 
       const history = loadHistory(storage, deckId);
@@ -325,7 +344,7 @@ export function Quiz({ deckId }: { deckId: string }) {
       setCursor((c) => c + 1);
       setPhase("running");
     }
-  }, [cursor, drawn, storage, deckId, answers, timerState, cfg, entry]);
+  }, [cursor, drawn, storage, deckId, answers, timerState, cfg, entry, locale]);
 
   // Derived values needed by the M5 keyboard handler
   const item = drawn[cursor];
@@ -333,7 +352,6 @@ export function Quiz({ deckId }: { deckId: string }) {
   const spec = item?.item;
 
   // M5: keyboard handler for 1-4 (select option) and Enter (submit)
-  // Ignored while focus is in a button (the Submit button itself).
   const optionsRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -368,9 +386,9 @@ export function Quiz({ deckId }: { deckId: string }) {
   if (!deck) {
     return (
       <main className="screen-main">
-        <h1>Deck not found</h1>
+        <h1>{t("deck.notFound")}</h1>
         <p>
-          <Link to="/">Go home</Link>
+          <Link to="/">{t("nav.goHome")}</Link>
         </p>
       </main>
     );
@@ -382,23 +400,31 @@ export function Quiz({ deckId }: { deckId: string }) {
       <main className="screen-main">
         <div className="topline">
           <Link to={`/decks/${deckId}`}>
-            <span className="topline-back">&lsaquo; Back</span>
+            <span className="topline-back">{t("quiz.back")}</span>
           </Link>
-          <span>Practice test</span>
+          <span>{t("quiz.practiceTest")}</span>
         </div>
 
-        <h1 className="page-title">Practice test</h1>
+        <h1 className="page-title">{t("quiz.practiceTest")}</h1>
         <p className="page-subtitle">
           {drawCount < cfg.questionCount
-            ? `This deck has ${poolSize} quiz items. Practice format: ${cfg.questionCount} questions · drawn ${drawCount} · ${cfg.passPercent}% to pass (${passThreshold} correct).`
-            : `Practice format: ${cfg.questionCount} questions, ${cfg.passPercent}% to pass (${passThreshold} correct).`}
+            ? t("quiz.formatShortfall", {
+                poolSize: String(poolSize),
+                questions: String(cfg.questionCount),
+                drawn: String(drawCount),
+                passPercent: String(cfg.passPercent),
+                passThreshold: String(passThreshold),
+              })
+            : t("quiz.formatShort", {
+                questions: String(cfg.questionCount),
+                passPercent: String(cfg.passPercent),
+                passThreshold: String(passThreshold),
+              })}
         </p>
 
         <div className="quiz-format-notes">
           <p className="quiz-note">
-            The {cfg.passPercent}% pass mark comes from the manual (p.&nbsp;10) and state
-            administrative rules. The 40-question length follows a 2021 state audit of driver
-            examination stations; it is not a DVS publication.
+            {t("quiz.passMarkNote", { passPercent: String(cfg.passPercent) })}
           </p>
         </div>
 
@@ -413,7 +439,7 @@ export function Quiz({ deckId }: { deckId: string }) {
                 savePrefs(storage, "timed");
               }}
             />
-            <span>Timed — {cfg.timedMinutes}:00 countdown</span>
+            <span>{t("quiz.timedLabel", { minutes: String(cfg.timedMinutes) })}</span>
           </label>
           <label className="quiz-timer-label">
             <input
@@ -425,11 +451,9 @@ export function Quiz({ deckId }: { deckId: string }) {
                 savePrefs(storage, "untimed");
               }}
             />
-            <span>Untimed — clock counts up</span>
+            <span>{t("quiz.untimedLabel")}</span>
           </label>
-          <p className="quiz-note">
-            The timer is practice realism. Exam stations do not time the knowledge test.
-          </p>
+          <p className="quiz-note">{t("quiz.timerNote")}</p>
         </div>
 
         <div style={{ marginTop: "var(--space-5)" }}>
@@ -444,7 +468,7 @@ export function Quiz({ deckId }: { deckId: string }) {
             }}
             onClick={startQuiz}
           >
-            Start test
+            {t("quiz.startTest")}
           </button>
         </div>
       </main>
@@ -453,18 +477,23 @@ export function Quiz({ deckId }: { deckId: string }) {
 
   // ---- RUNNING ----
   if (phase === "running" && spec) {
+    const topicName = entry ? localizedTopic(entry, item.topic, locale) : item.topic;
+
     return (
       <main className="screen-main">
         <div className="quiz-meta-header">
           <span>
-            Question {cursor + 1} of {drawn.length}
+            {t("quiz.questionCounter", {
+              current: String(cursor + 1),
+              total: String(drawn.length),
+            })}
           </span>
           <span className="quiz-badge">
-            {spec.type === "tf" ? "True / False" : "Practice test"}
+            {spec.type === "tf" ? t("quiz.trueFalse") : t("quiz.practiceTest")}
           </span>
         </div>
         <div className="quiz-timer-row">
-          <span>{timerMode === "timed" ? "Practice timer" : "Elapsed"}</span>
+          <span>{timerMode === "timed" ? t("quiz.practiceTimer") : t("quiz.elapsed")}</span>
           <strong className="quiz-timer-value mono">
             {formatTimer(timerRemaining(timerState, Date.now()))}
           </strong>
@@ -475,9 +504,7 @@ export function Quiz({ deckId }: { deckId: string }) {
             style={{ width: `${(cursor / drawn.length) * 100}%` }}
           />
         </div>
-        <span className="quiz-topic-chip">
-          {entry?.topics.find((t) => t.id === item.topic)?.name ?? item.topic}
-        </span>
+        <span className="quiz-topic-chip">{topicName}</span>
 
         {/* Prompt */}
         {currentCard?.kind === "sign" && currentCard?.sign ? (
@@ -555,7 +582,7 @@ export function Quiz({ deckId }: { deckId: string }) {
                 }
               }}
             >
-              True
+              {t("quiz.true")}
             </button>
             <button
               type="button"
@@ -571,7 +598,7 @@ export function Quiz({ deckId }: { deckId: string }) {
                 }
               }}
             >
-              False
+              {t("quiz.false")}
             </button>
           </div>
         )}
@@ -588,7 +615,7 @@ export function Quiz({ deckId }: { deckId: string }) {
                 handleSubmit(selected as number);
               }}
             >
-              Submit
+              {t("quiz.submit")}
             </button>
           </div>
         )}
@@ -605,16 +632,19 @@ export function Quiz({ deckId }: { deckId: string }) {
       <main className="screen-main">
         <div className="topline">
           <span>
-            Question {answers.length} of {drawn.length}
+            {t("quiz.questionCounter", {
+              current: String(answers.length),
+              total: String(drawn.length),
+            })}
           </span>
-          <span>Feedback</span>
+          <span>{t("quiz.feedback")}</span>
         </div>
 
         <div
           className={`quiz-feedback-banner ${lastAnswer?.isCorrect ? "quiz-feedback-correct" : "quiz-feedback-wrong"}`}
           role="status"
         >
-          {lastAnswer?.isCorrect ? "Correct" : "Incorrect"}
+          {lastAnswer?.isCorrect ? t("quiz.correct") : t("quiz.incorrect")}
         </div>
 
         {fbCard && (
@@ -622,7 +652,7 @@ export function Quiz({ deckId }: { deckId: string }) {
             <div className="quiz-feedback-answer">{fbCard.answer}</div>
             <div className="quiz-feedback-explanation">{fbCard.explanation}</div>
             <div className="quiz-feedback-citation">
-              Minnesota Driver's Manual ({DECK_INDEX.manual.editionLabel}), p. {fbCard.cite.page}
+              <Citation page={fbCard.cite.page} />
             </div>
           </>
         )}
@@ -635,7 +665,7 @@ export function Quiz({ deckId }: { deckId: string }) {
             onClick={advance}
             autoFocus
           >
-            {cursor + 1 >= drawn.length ? "See results" : "Next"}
+            {cursor + 1 >= drawn.length ? t("quiz.seeResults") : t("quiz.next")}
           </button>
         </div>
       </main>
@@ -650,8 +680,9 @@ export function Quiz({ deckId }: { deckId: string }) {
     [rawAnswers, drawn, cfg.passPercent],
   );
   const topicNames = useMemo(
-    () => new Map((entry?.topics ?? []).map((t) => [t.id, t.name])),
-    [entry],
+    () =>
+      new Map((entry?.topics ?? []).map((tp) => [tp.id, localizedTopic(entry!, tp.id, locale)])),
+    [entry, locale],
   );
   const perTopic = useMemo(
     () => perTopicBreakdown(rawAnswers, drawn, topicNames),
@@ -660,27 +691,38 @@ export function Quiz({ deckId }: { deckId: string }) {
   const missedIds = answers.filter((a) => !a.isCorrect).map((a) => a.cardId);
 
   if (phase === "results") {
+    const pluralSuffix = (n: number) => (n === 1 ? "" : "s");
+
     return (
       <main className="screen-main">
         <div className="topline">
-          <span>Practice test</span>
-          <span>Results</span>
+          <span>{t("quiz.practiceTest")}</span>
+          <span>{t("quiz.results")}</span>
         </div>
 
         <div className="quiz-score-num">
           {quizScore.correct}/{quizScore.total}
         </div>
         <div className="quiz-pass-line">
-          {quizScore.percent}% &middot; {quizScore.passed ? "PASS" : "did not pass"}
+          {t("quiz.passLine", {
+            percent: String(quizScore.percent),
+            result: quizScore.passed ? t("quiz.pass") : t("quiz.didNotPass"),
+          })}
         </div>
         <div className="quiz-pass-sub">
-          Pass mark {cfg.passPercent}% ({passThreshold} correct &middot; practice format)
+          {t("quiz.passMarkLine", {
+            percent: String(cfg.passPercent),
+            threshold: String(passThreshold),
+          })}
         </div>
 
         <div
           className="quiz-pass-meter"
           role="img"
-          aria-label={`Score ${quizScore.percent} percent, pass mark ${cfg.passPercent} percent`}
+          aria-label={t("quiz.scoreAria", {
+            percent: String(quizScore.percent),
+            passMark: String(cfg.passPercent),
+          })}
         >
           <div
             className="quiz-pass-meter-fill"
@@ -690,18 +732,18 @@ export function Quiz({ deckId }: { deckId: string }) {
         </div>
 
         <div className="quiz-results-time">
-          Time: {formatTime(Date.now() - timerState.startedAt)}
+          {t("quiz.time", { time: formatTime(Date.now() - timerState.startedAt) })}
         </div>
 
         {/* Per-topic table */}
         <div style={{ marginBottom: "var(--space-5)" }}>
-          <h4>By topic</h4>
+          <h4>{t("quiz.byTopic")}</h4>
           <ul className="topic-list">
-            {perTopic.map((t) => (
-              <li key={t.topic} className="topic-list-item">
-                <span className="topic-list-item-name">{t.name}</span>
+            {perTopic.map((tp) => (
+              <li key={tp.topic} className="topic-list-item">
+                <span className="topic-list-item-name">{tp.name}</span>
                 <span className="topic-list-item-count">
-                  {t.correct}/{t.asked}
+                  {tp.correct}/{tp.asked}
                 </span>
               </li>
             ))}
@@ -712,7 +754,10 @@ export function Quiz({ deckId }: { deckId: string }) {
         {missedIds.length > 0 && (
           <div style={{ marginBottom: "var(--space-5)" }}>
             <h4>
-              Missed &middot; {missedIds.length} question{missedIds.length !== 1 ? "s" : ""}
+              {t("quiz.missed", {
+                count: String(missedIds.length),
+                plural: pluralSuffix(missedIds.length),
+              })}
             </h4>
             {missedIds.map((id) => {
               const card = cardMap.get(id);
@@ -722,11 +767,10 @@ export function Quiz({ deckId }: { deckId: string }) {
                   <div className="quiz-miss-q">{card.question}</div>
                   <div className="quiz-miss-a">{card.answer}</div>
                   <div className="quiz-miss-cite">
-                    Minnesota Driver's Manual ({DECK_INDEX.manual.editionLabel}), p.{" "}
-                    {card.cite.page}
+                    <Citation page={card.cite.page} />
                   </div>
                   <details className="quiz-miss-details">
-                    <summary>Explanation</summary>
+                    <summary>{t("quiz.explanation")}</summary>
                     <p>{card.explanation}</p>
                   </details>
                 </div>
@@ -742,7 +786,10 @@ export function Quiz({ deckId }: { deckId: string }) {
               className="icon-btn icon-btn-primary"
               style={{ textDecoration: "none", justifyContent: "center" }}
             >
-              Study {missedIds.length} missed card{missedIds.length !== 1 ? "s" : ""}
+              {t("quiz.studyMissed", {
+                count: String(missedIds.length),
+                plural: pluralSuffix(missedIds.length),
+              })}
             </Link>
           )}
           <button
@@ -756,14 +803,14 @@ export function Quiz({ deckId }: { deckId: string }) {
               setCursor(0);
             }}
           >
-            Retake
+            {t("quiz.retake")}
           </button>
           <Link
             to={`/decks/${deckId}`}
             className="icon-btn"
             style={{ textDecoration: "none", justifyContent: "center" }}
           >
-            Back to deck
+            {t("quiz.backToDeck")}
           </Link>
         </div>
       </main>

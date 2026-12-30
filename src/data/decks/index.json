@@ -6,7 +6,14 @@
     "publisher": "Minnesota Department of Public Safety, Driver and Vehicle Services",
     "edition": "2026-06",
     "editionLabel": "June 2026",
-    "url": "https://assets.dps.mn.gov/files/dvs/dvs-class-d-drivers-manual-english.pdf"
+    "url": "https://assets.dps.mn.gov/files/dvs/dvs-class-d-drivers-manual-english.pdf",
+    "i18n": {
+      "es": {
+        "title": "Manual del conductor de Minnesota",
+        "editionLabel": "junio de 2026",
+        "url": "https://assets.dps.mn.gov/files/dvs/dvs-class-d-drivers-manual-spanish.pdf"
+      }
+    }
   },
   "decks": [
     {
@@ -23,72 +30,134 @@
       },
       "live": true,
       "cardCount": 495,
+      "i18n": {
+        "es": {
+          "title": "Examen de conocimientos de Clase D de Minnesota",
+          "shortTitle": "Minnesota Clase D",
+          "subject": "Licencia de conducir — Minnesota"
+        }
+      },
       "topics": [
         {
           "id": "signs",
           "name": "Signs, signals & pavement markings",
           "pages": "56–71",
-          "cards": 85
+          "cards": 85,
+          "i18n": {
+            "es": {
+              "name": "Señales, semáforos y marcas en el pavimento"
+            }
+          }
         },
         {
           "id": "licensing",
           "name": "Licensing, permits & the tests",
           "pages": "1–21",
-          "cards": 50
+          "cards": 50,
+          "i18n": {
+            "es": {
+              "name": "Licencias, permisos y exámenes"
+            }
+          }
         },
         {
           "id": "speed-lanes-intersections",
           "name": "Speed limits, lanes & intersections",
           "pages": "26–34",
-          "cards": 55
+          "cards": 55,
+          "i18n": {
+            "es": {
+              "name": "Límites de velocidad, carriles e intersecciones"
+            }
+          }
         },
         {
           "id": "parking-passengers",
           "name": "Parking, seat belts & passengers",
           "pages": "35–40",
-          "cards": 40
+          "cards": 40,
+          "i18n": {
+            "es": {
+              "name": "Estacionamiento, cinturones de seguridad y pasajeros"
+            }
+          }
         },
         {
           "id": "school-bus-emergency-pedestrians",
           "name": "School buses, emergency vehicles, pedestrians",
           "pages": "41–48",
-          "cards": 45
+          "cards": 45,
+          "i18n": {
+            "es": {
+              "name": "Autobuses escolares, vehículos de emergencia y peatones"
+            }
+          }
         },
         {
           "id": "impaired-driving",
           "name": "Impaired driving & DWI",
           "pages": "91–96",
-          "cards": 45
+          "cards": 45,
+          "i18n": {
+            "es": {
+              "name": "Conducir bajo influencia y DWI"
+            }
+          }
         },
         {
           "id": "cyclists-motorcycles-trucks-rails",
           "name": "Bicyclists, motorcycles, trucks & railroads",
           "pages": "49–55",
-          "cards": 45
+          "cards": 45,
+          "i18n": {
+            "es": {
+              "name": "Ciclistas, motocicletas, camiones y vías del tren"
+            }
+          }
         },
         {
           "id": "conditions-freeways",
           "name": "Driving conditions, freeways & winter",
           "pages": "72–81",
-          "cards": 45
+          "cards": 45,
+          "i18n": {
+            "es": {
+              "name": "Condiciones de manejo, autopistas e invierno"
+            }
+          }
         },
         {
           "id": "emergencies",
           "name": "Emergencies & vehicle failures",
           "pages": "82–87",
-          "cards": 40
+          "cards": 40,
+          "i18n": {
+            "es": {
+              "name": "Emergencias y fallas del vehículo"
+            }
+          }
         },
         {
           "id": "vehicle-equipment",
           "name": "Your vehicle: equipment",
           "pages": "22–25",
-          "cards": 25
+          "cards": 25,
+          "i18n": {
+            "es": {
+              "name": "Tu vehículo: equipo"
+            }
+          }
         },
         {
           "id": "privileges",
           "name": "Your driving privileges",
           "pages": "88–90",
-          "cards": 20
+          "cards": 20,
+          "i18n": {
+            "es": {
+              "name": "Tus privilegios de manejo"
+            }
+          }
         }
       ]
     }

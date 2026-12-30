@@ -19,6 +19,8 @@ export const en = {
   "picker.sub": "Your deck is ready whenever you are.",
   "picker.meta": "{cards} cards \u00b7 {topics} topics",
   "picker.whatsInside": "What\u2019s inside",
+  "picker.blurb":
+    "Speed limits, school buses, right-of-way, road signs and impaired driving, with manual page citations.",
   "picker.startStudying": "Start studying",
   "picker.moreSoon": "More subjects soon",
   "picker.refresh": "Refresh to update",
@@ -102,7 +104,7 @@ export const en = {
   "about.about": "About",
   "about.sources": "Sources",
   "about.sourcesText":
-    "All cards are written from the {manualLink}, published by {publisher}. Every card carries a page citation so you can verify any fact. No text is copied from the manual or from any third-party question bank \u2014 every card is original.",
+    "All cards are written from the {primaryLink}, published by {publisher}. A {secondaryLink} is also available. Every card carries a page citation so you can verify any fact. No text is copied from the manual or from any third-party question bank \u2014 every card is original.",
   "about.disclaimer": "Practice format disclaimer",
   "about.disclaimerText":
     "The quiz mode uses a practice format of 40 questions with a pass mark of 80%. The 80% threshold comes from the manual (p.\u00a010) and state administrative rules. The 40-question length follows a 2021 state audit of driver examination stations; it is not a DVS publication. The real test at a DPS exam station has no time limit. The timer is practice realism only.",
@@ -115,6 +117,8 @@ export const en = {
   "about.privacy": "Privacy",
   "about.privacyText":
     "No accounts. No tracking. Your study progress lives in this browser and is never sent anywhere. If you clear your browser data or switch devices, your progress is lost.",
+  "about.paginationNote":
+    "Page numbers refer to the June 2026 English edition; pagination in the Spanish manual may differ.",
   "about.backToDecks": "Back to decks",
 
   // ── NotFound ──
@@ -146,6 +150,7 @@ export const en = {
 
   // ── Citation ──
   "citation.full": "{manual} ({edition}), p. {page}",
+  "citation.link": "Open the manual (PDF)",
 
   // ── Meta ──
   "meta.description":

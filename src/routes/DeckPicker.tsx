@@ -9,10 +9,13 @@ import { DECK_INDEX } from "../data/decks.ts";
 import { ProgressBar } from "../components/ProgressBar.tsx";
 import { useToast } from "../components/Toast.tsx";
 import { localStorageBackend } from "../kernel/storage.ts";
+import { useI18n } from "../i18n/I18nProvider.tsx";
+import { deckShortTitle } from "../i18n/helpers.ts";
 
 export function DeckPicker() {
   const storage = useMemo(() => localStorageBackend(), []);
   const toast = useToast();
+  const { t, locale } = useI18n();
   const liveDeck = DECK_INDEX.decks.find((d) => d.live);
 
   // PWA update prompt — only on the deck picker so it never interrupts a session
@@ -37,10 +40,10 @@ export function DeckPicker() {
 
   useEffect(() => {
     if (needRefresh) {
-      toast.show("New version available — Refresh");
+      toast.show(t("toast.updateAvailable"));
       // Auto-dismiss after showing; user can click toast to refresh
     }
-  }, [needRefresh, toast]);
+  }, [needRefresh, toast, t]);
 
   const handleUpdate = () => {
     if (needRefresh) {
@@ -54,14 +57,17 @@ export function DeckPicker() {
         <span className="flash-card-counter">Flashpile</span>
         {liveDeck && <span style={{ fontFamily: "var(--font-mono)" }}>{liveDeck.cardCount}</span>}
       </div>
-      <h1 className="screen-root-title">Study one thing.</h1>
-      <p className="screen-root-sub">Your deck is ready whenever you are.</p>
+      <h1 className="screen-root-title">{t("picker.tagline")}</h1>
+      <p className="screen-root-sub">{t("picker.sub")}</p>
 
       {liveDeck && (
         <div className="deck-picker-card">
-          <h2 className="deck-picker-card-title">{liveDeck.shortTitle || liveDeck.title}</h2>
+          <h2 className="deck-picker-card-title">{deckShortTitle(liveDeck, locale)}</h2>
           <p className="deck-picker-card-meta">
-            {liveDeck.cardCount} cards &middot; {liveDeck.topics.length} topics
+            {t("picker.meta", {
+              cards: String(liveDeck.cardCount),
+              topics: String(liveDeck.topics.length),
+            })}
           </p>
           <div className="deck-picker-card-inside">
             <strong
@@ -70,10 +76,9 @@ export function DeckPicker() {
                 fontWeight: "var(--font-weight-medium)",
               }}
             >
-              What&rsquo;s inside
+              {t("picker.whatsInside")}
             </strong>{" "}
-            &mdash; Speed limits, school buses, right-of-way, road signs and impaired driving, with
-            manual page citations.
+            &mdash; {t("picker.blurb")}
           </div>
           <DeckProgress deckId={liveDeck.id} total={liveDeck.cardCount} storage={storage} />
           <Link
@@ -85,13 +90,13 @@ export function DeckPicker() {
               marginTop: "var(--space-4)",
             }}
           >
-            Start studying
+            {t("picker.startStudying")}
           </Link>
         </div>
       )}
 
       <div className="deck-picker-disabled" aria-disabled="true">
-        <span>More subjects soon</span>
+        <span>{t("picker.moreSoon")}</span>
       </div>
 
       {/* Subtle update toast handler */}
@@ -107,7 +112,7 @@ export function DeckPicker() {
             }}
             onClick={handleUpdate}
           >
-            Refresh to update
+            {t("picker.refresh")}
           </button>
         </div>
       )}
