@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "manual": {
+    "id": "mn-drivers-manual",
+    "title": "Minnesota Driver's Manual",
+    "publisher": "Minnesota Department of Public Safety, Driver and Vehicle Services",
+    "edition": "2026-06",
+    "editionLabel": "June 2026",
+    "url": "https://assets.dps.mn.gov/files/dvs/dvs-class-d-drivers-manual-english.pdf"
+  },
+  "decks": [
+    {
+      "id": "mn-class-d",
+      "title": "Minnesota Class D knowledge test",
+      "shortTitle": "Minnesota Class D",
+      "subject": "Driver's license — Minnesota",
+      "manualId": "mn-drivers-manual",
+      "file": "mn-class-d.json",
+      "quiz": { "questionCount": 40, "passPercent": 80, "timedMinutes": 20 },
+      "live": true,
+      "cardCount": 30,
+      "topics": [
+        {
+          "id": "signs",
+          "name": "Signs, signals & pavement markings",
+          "pages": "56–71",
+          "cards": 6
+        },
+        {
+          "id": "licensing",
+          "name": "Licensing, permits & the tests",
+          "pages": "1–21",
+          "cards": 6
+        },
+        {
+          "id": "speed-lanes-intersections",
+          "name": "Speed limits, lanes & intersections",
+          "pages": "26–34",
+          "cards": 6
+        },
+        {
+          "id": "school-bus-emergency-pedestrians",
+          "name": "School buses, emergency vehicles, pedestrians",
+          "pages": "41–48",
+          "cards": 6
+        },
+        { "id": "impaired-driving", "name": "Impaired driving & DWI", "pages": "91–96", "cards": 6 }
+      ]
+    }
+  ]
+}

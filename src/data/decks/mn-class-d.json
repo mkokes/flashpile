@@ -1,0 +1,535 @@
+{
+  "schemaVersion": 1,
+  "id": "mn-class-d",
+  "manual": { "edition": "2026-06" },
+  "cards": [
+    {
+      "id": "signs-001",
+      "topic": "signs",
+      "kind": "sign",
+      "question": "What does this sign tell you to do?",
+      "answer": "Come to a complete stop before proceeding.",
+      "explanation": "The eight-sided red STOP sign requires drivers to stop fully at the stop line, crosswalk, or intersection entrance before moving forward when safe.",
+      "cite": { "edition": "2026-06", "page": 56 },
+      "tags": ["stop", "regulatory"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Come to a complete stop",
+          "Slow down and proceed with caution",
+          "Yield to cross traffic only",
+          "Stop only if traffic is present"
+        ],
+        "correct": 0
+      },
+      "sign": {
+        "file": "stop.svg",
+        "alt": "Eight-sided red sign with white letters: STOP",
+        "name": "Stop"
+      }
+    },
+    {
+      "id": "signs-002",
+      "topic": "signs",
+      "kind": "sign",
+      "question": "What does this sign mean?",
+      "answer": "Slow down and give way to vehicles on the intersecting road.",
+      "explanation": "The downward-pointing triangle YIELD sign tells drivers to reduce speed and let other road users go first. A full stop is only required if traffic makes it unsafe to proceed.",
+      "cite": { "edition": "2026-06", "page": 56 },
+      "tags": ["yield", "regulatory"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Slow down and give way to other traffic",
+          "Come to a complete stop",
+          "The road ahead is closed",
+          "Merge immediately without slowing"
+        ],
+        "correct": 0
+      },
+      "sign": {
+        "file": "yield.svg",
+        "alt": "Downward-pointing triangle with red border and white center: YIELD",
+        "name": "Yield"
+      }
+    },
+    {
+      "id": "signs-003",
+      "topic": "signs",
+      "kind": "sign",
+      "question": "What does this sign prohibit?",
+      "answer": "You must not enter this road from this direction.",
+      "explanation": "The red circle with a white horizontal bar means do not enter. It is typically placed at the wrong end of a one-way street or exit ramp to prevent head-on collisions.",
+      "cite": { "edition": "2026-06", "page": 57 },
+      "tags": ["do-not-enter", "regulatory"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Do not enter from this direction",
+          "No parking allowed",
+          "One-way street ahead",
+          "Road closed to all vehicles"
+        ],
+        "correct": 0
+      },
+      "sign": {
+        "file": "do-not-enter.svg",
+        "alt": "Red circle with white horizontal bar: DO NOT ENTER",
+        "name": "Do Not Enter"
+      }
+    },
+    {
+      "id": "signs-004",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What shape and color is a stop sign, and what must you do at one?",
+      "answer": "Eight-sided red sign with white letters; you must come to a full stop.",
+      "explanation": "The stop sign is the only eight-sided sign on the road. Its unique shape helps drivers recognize it even from behind or in poor visibility.",
+      "cite": { "edition": "2026-06", "page": 56 },
+      "tags": ["stop", "shape"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Eight-sided red; full stop required",
+          "Circular red; yield required",
+          "Triangular red; slow down",
+          "Square red; stop if needed"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "signs-005",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What do yellow or yellow-green traffic signs indicate?",
+      "answer": "A general warning about road conditions or hazards ahead.",
+      "explanation": "Yellow is used for permanent warnings like curves and intersections. Yellow-green is a higher-visibility fluorescent version used for pedestrian and school zone warnings.",
+      "cite": { "edition": "2026-06", "page": 56 },
+      "tags": ["warning", "color"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "A general warning about conditions ahead",
+          "A regulatory order that must be obeyed",
+          "Information about services like gas or food",
+          "Construction and maintenance activity"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "signs-006",
+      "topic": "signs",
+      "kind": "recall",
+      "question": "What does a solid white line between lanes indicate?",
+      "answer": "Lane changes are discouraged and should not be made.",
+      "explanation": "Solid white lines mark the edge of a travel lane or separate lanes moving in the same direction where crossing is unsafe. Dashed white lines allow lane changes when clear.",
+      "cite": { "edition": "2026-06", "page": 66 },
+      "tags": ["pavement-markings", "lane"],
+      "quiz": null
+    },
+    {
+      "id": "licensing-001",
+      "topic": "licensing",
+      "kind": "recall",
+      "question": "What is the minimum age to apply for an instruction permit in Minnesota if you are under 18?",
+      "answer": "15 years old, with a completed driver education enrollment form.",
+      "explanation": "Minnesota allows 15-year-olds to start the permit process provided they are enrolled in a state-approved driver education course and have a parent or guardian signature.",
+      "cite": { "edition": "2026-06", "page": 4 },
+      "tags": ["permit", "age"],
+      "quiz": {
+        "type": "mc",
+        "options": ["15 years old", "14 years old", "16 years old", "15 and a half years old"],
+        "correct": 0
+      }
+    },
+    {
+      "id": "licensing-002",
+      "topic": "licensing",
+      "kind": "recall",
+      "question": "Can you take the written knowledge test more than once in a single day?",
+      "answer": "No. You may take only one written test per day.",
+      "explanation": "State rules limit test attempts to one per day regardless of the outcome. If you fail, you must return on a later date to retake the test.",
+      "cite": { "edition": "2026-06", "page": 10 },
+      "tags": ["test", "attempts"],
+      "quiz": {
+        "type": "tf",
+        "statement": "You may take only one written knowledge test per day in Minnesota.",
+        "answer": true
+      }
+    },
+    {
+      "id": "licensing-003",
+      "topic": "licensing",
+      "kind": "recall",
+      "question": "What score must you earn to pass the Minnesota written knowledge test?",
+      "answer": "80 percent or higher.",
+      "explanation": "The passing threshold is 80 percent correct. If the test has 40 questions that means at least 32 must be answered correctly. This threshold is set by both the manual and state administrative rules.",
+      "cite": { "edition": "2026-06", "page": 10 },
+      "tags": ["test", "passing"],
+      "quiz": {
+        "type": "tf",
+        "statement": "You must score 70 percent to pass the Minnesota written knowledge test.",
+        "answer": false
+      }
+    },
+    {
+      "id": "licensing-004",
+      "topic": "licensing",
+      "kind": "recall",
+      "question": "What happens if you fail two consecutive written tests in Minnesota?",
+      "answer": "A $10 fee is charged for the third and any later attempts.",
+      "explanation": "The first two test attempts are free. After two consecutive failures, each subsequent attempt costs a $10 fee. Third-party testing sites may also charge their own fee.",
+      "cite": { "edition": "2026-06", "page": 10 },
+      "tags": ["test", "fee"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "A $10 fee for the third and later attempts",
+          "A 30-day waiting period",
+          "A $25 fee for the third attempt",
+          "You must retake driver education"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "licensing-005",
+      "topic": "licensing",
+      "kind": "recall",
+      "question": "How long must a 19-year-old hold an instruction permit before taking the road test?",
+      "answer": "At least three months (90 days).",
+      "explanation": "Drivers aged 19 and older must hold their instruction permit for a minimum of three months. Drivers 18 years old must hold it for six months. These holding periods ensure adequate supervised practice.",
+      "cite": { "edition": "2026-06", "page": 14 },
+      "tags": ["permit", "waiting-period"],
+      "quiz": {
+        "type": "mc",
+        "options": ["Three months", "Six months", "One month", "Twelve months"],
+        "correct": 0
+      }
+    },
+    {
+      "id": "licensing-006",
+      "topic": "licensing",
+      "kind": "recall",
+      "question": "During the first six months of holding a provisional license, how many passengers under 20 may you carry?",
+      "answer": "Only one, unless accompanied by a parent or guardian.",
+      "explanation": "Minnesota's graduated licensing law restricts new drivers from carrying multiple teen passengers during the first six months. After six months the limit rises to three passengers under 20.",
+      "cite": { "edition": "2026-06", "page": 15 },
+      "tags": ["provisional", "passenger"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "One passenger under 20",
+          "No passengers under 20",
+          "Two passengers under 20",
+          "Three passengers under 20"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-001",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "What does Minnesota's basic speed law require of every driver?",
+      "answer": "Drive at a speed that is reasonable for current conditions.",
+      "explanation": "The basic speed law means you may not drive faster than is safe for the weather, traffic, road surface, and visibility, even if you are traveling below the posted limit.",
+      "cite": { "edition": "2026-06", "page": 26 },
+      "tags": ["speed", "basic-law"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Drive at a speed reasonable for conditions",
+          "Never drive below the posted limit",
+          "Always drive at the posted maximum",
+          "Drive at least 5 mph below the limit in rain"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-002",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "When passing another vehicle on a two-lane highway, how much over the speed limit may you legally drive?",
+      "answer": "Up to 10 miles per hour over the posted limit, when lawful to pass.",
+      "explanation": "Minnesota law allows a driver to briefly exceed the speed limit by 10 mph when overtaking and passing another vehicle on a two-lane road, but only where passing is permitted and safe to do so.",
+      "cite": { "edition": "2026-06", "page": 26 },
+      "tags": ["passing", "speed"],
+      "quiz": {
+        "type": "tf",
+        "statement": "When passing on a two-lane road, you may drive up to 10 mph over the posted speed limit.",
+        "answer": true
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-003",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "What is the default speed limit on a street in a Minnesota urban district unless otherwise posted?",
+      "answer": "30 miles per hour.",
+      "explanation": "Unless a sign shows a different limit, the default speed in a city or town is 30 mph. In alleys the limit drops to 10 mph, and on most highways the default outside urban areas is 55 mph.",
+      "cite": { "edition": "2026-06", "page": 26 },
+      "tags": ["speed", "urban"],
+      "quiz": { "type": "mc", "options": ["30 mph", "25 mph", "35 mph", "20 mph"], "correct": 0 }
+    },
+    {
+      "id": "speed-lanes-intersections-004",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "At an intersection with no traffic signs or signals, which driver must yield?",
+      "answer": "The driver on the left yields to the driver on the right.",
+      "explanation": "At an uncontrolled intersection where two vehicles arrive at roughly the same time, Minnesota law says the driver on the left side must give the right of way to the driver on the right.",
+      "cite": { "edition": "2026-06", "page": 43 },
+      "tags": ["intersection", "right-of-way"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "The driver on the left",
+          "The driver on the right",
+          "The driver going straight",
+          "The driver who arrived first"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-005",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "How far away must an approaching vehicle be for a U-turn to be legal?",
+      "answer": "At least 1,000 feet away so the driver can see you.",
+      "explanation": "U-turns are illegal near hill crests and on curves where other drivers cannot see you from 1,000 feet away. This distance ensures approaching traffic has time to react.",
+      "cite": { "edition": "2026-06", "page": 33 },
+      "tags": ["u-turn", "distance"],
+      "quiz": {
+        "type": "mc",
+        "options": ["1,000 feet", "500 feet", "750 feet", "1,500 feet"],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-006",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "What is the zipper merge and when should you use it?",
+      "answer": "Use both lanes until the merge point, then alternate one car from each lane.",
+      "explanation": "The zipper merge reduces backups at lane closures by keeping traffic flowing in both lanes to the actual merge point. Drivers take turns, like teeth of a zipper, rather than merging early and creating one long queue.",
+      "cite": { "edition": "2026-06", "page": 54 },
+      "tags": ["zipper-merge", "lane"],
+      "quiz": null
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-001",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "How close may you stop to a school bus that has its red lights flashing and stop arm extended?",
+      "answer": "No closer than 20 feet from the bus.",
+      "explanation": "When a school bus activates its flashing red lights, all traffic on the same roadway must stop at least 20 feet away. This applies even if the stop arm does not swing out. The zone protects children crossing the road.",
+      "cite": { "edition": "2026-06", "page": 42 },
+      "tags": ["school-bus", "distance"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "At least 20 feet",
+          "At least 10 feet",
+          "At least 50 feet",
+          "At least 100 feet"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-002",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "On a divided highway with a physical barrier, do you have to stop for a school bus on the opposite side?",
+      "answer": "No. Only vehicles traveling the same direction as the bus must stop.",
+      "explanation": "When a school bus stops on a road divided by a median or physical barrier, traffic on the opposite side is not required to stop. On undivided roadways all lanes in both directions must stop.",
+      "cite": { "edition": "2026-06", "page": 42 },
+      "tags": ["school-bus", "divided-highway"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "No, only same-direction traffic must stop",
+          "Yes, all traffic must stop",
+          "Only if pedestrians are present",
+          "Only during school hours"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-003",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "Does the school-bus stop rule apply even if the stop arm does not swing out?",
+      "answer": "Yes. You must stop 20 feet away regardless.",
+      "explanation": "The law requires drivers to stop for flashing red lights. The physical stop arm may malfunction, but the red lights alone trigger the legal obligation to stop and remain stopped.",
+      "cite": { "edition": "2026-06", "page": 42 },
+      "tags": ["school-bus", "stop-arm"],
+      "quiz": {
+        "type": "tf",
+        "statement": "You must stop for a school bus with red lights even if its stop arm does not swing out.",
+        "answer": true
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-004",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "What does Minnesota's move-over law require drivers to do?",
+      "answer": "Move over one lane, or slow down if moving over is not possible.",
+      "explanation": "The Ted Foss Move-Over Law requires drivers approaching a stopped emergency vehicle, tow truck, or maintenance vehicle with flashing lights to change lanes away from it. If a lane change is unsafe, the driver must reduce speed.",
+      "cite": { "edition": "2026-06", "page": 44 },
+      "tags": ["move-over", "emergency"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Move over one lane or slow down",
+          "Stop completely until the vehicle leaves",
+          "Honk and proceed carefully",
+          "Speed up to pass quickly"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-005",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "At what distance does a school bus activate flashing yellow lights before it stops?",
+      "answer": "At least 100 feet in zones with a speed limit of 35 mph or less.",
+      "explanation": "School bus drivers activate amber lights to warn other drivers that the bus is about to stop. In higher-speed zones the activation distance increases to 300 feet.",
+      "cite": { "edition": "2026-06", "page": 41 },
+      "tags": ["school-bus", "warning"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "At least 100 feet in 35 mph zones",
+          "At least 50 feet always",
+          "At least 200 feet in all zones",
+          "Only when children are visible"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "school-bus-emergency-pedestrians-006",
+      "topic": "school-bus-emergency-pedestrians",
+      "kind": "recall",
+      "question": "At a marked or unmarked crosswalk, who must you yield to?",
+      "answer": "Pedestrians crossing the roadway.",
+      "explanation": "Drivers must stop and yield to pedestrians at every crosswalk, whether marked with paint or not. An unmarked crosswalk exists at every intersection where sidewalks meet, even without painted lines.",
+      "cite": { "edition": "2026-06", "page": 47 },
+      "tags": ["pedestrian", "crosswalk"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Pedestrians crossing the road",
+          "Only pedestrians with a walk signal",
+          "Only pedestrians in a marked crosswalk",
+          "Only children and elderly pedestrians"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-001",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "What is the legal blood alcohol concentration limit for a regular driver 21 or older in Minnesota?",
+      "answer": "0.08 percent.",
+      "explanation": "A driver with a BAC of 0.08 percent or higher can be arrested for driving while impaired, even if the vehicle is parked. For commercial drivers the limit is 0.04 percent.",
+      "cite": { "edition": "2026-06", "page": 93 },
+      "tags": ["dwi", "bac"],
+      "quiz": {
+        "type": "mc",
+        "options": ["0.08 percent", "0.10 percent", "0.05 percent", "0.04 percent"],
+        "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-002",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "At what BAC can a commercial vehicle driver be arrested for DWI in Minnesota?",
+      "answer": "0.04 percent or higher.",
+      "explanation": "Commercial drivers are held to a stricter standard: the legal limit is 0.04 percent BAC, half the limit for non-commercial drivers. Operating any motor vehicle above this threshold while controlling a commercial vehicle is an offense.",
+      "cite": { "edition": "2026-06", "page": 93 },
+      "tags": ["dwi", "commercial"],
+      "quiz": {
+        "type": "tf",
+        "statement": "A commercial driver can be arrested for DWI with a BAC of 0.04 percent or higher.",
+        "answer": true
+      }
+    },
+    {
+      "id": "impaired-driving-003",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "What happens if a commercial driver's BAC is detectable but below 0.04?",
+      "answer": "The driver is placed out of service for 24 hours.",
+      "explanation": "Even a small amount of alcohol below the legal commercial limit results in a mandatory 24-hour out-of-service order. The driver cannot operate a commercial vehicle during that period.",
+      "cite": { "edition": "2026-06", "page": 95 },
+      "tags": ["dwi", "commercial", "out-of-service"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Out of service for 24 hours",
+          "A warning only",
+          "Out of service for 8 hours",
+          "A fine but no service suspension"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-004",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "What is the enhanced-penalty BAC threshold for an aggravated DWI in Minnesota?",
+      "answer": "0.16 percent, which is twice the legal limit.",
+      "explanation": "If a driver's BAC is 0.16 or higher, the offense becomes an aggravated DWI, which carries harsher penalties including longer license revocation, higher fines, and potentially more jail time than a standard first-offense DWI.",
+      "cite": { "edition": "2026-06", "page": 95 },
+      "tags": ["dwi", "aggravated"],
+      "quiz": {
+        "type": "mc",
+        "options": ["0.16 percent", "0.20 percent", "0.12 percent", "0.24 percent"],
+        "correct": 0
+      }
+    },
+    {
+      "id": "impaired-driving-005",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "What does Minnesota's implied consent law mean for drivers?",
+      "answer": "By driving on public roads, you have already agreed to submit to a chemical test if an officer has probable cause.",
+      "explanation": "Implied consent means that the act of driving itself constitutes consent to a breath, blood, or urine test. Refusing the test carries its own separate penalties including license revocation.",
+      "cite": { "edition": "2026-06", "page": 94 },
+      "tags": ["dwi", "implied-consent"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Under implied consent, driving on Minnesota roads means you agree to chemical testing if an officer has probable cause.",
+        "answer": true
+      }
+    },
+    {
+      "id": "impaired-driving-006",
+      "topic": "impaired-driving",
+      "kind": "recall",
+      "question": "What is the alcohol limit for drivers under 21 in Minnesota?",
+      "answer": "Any detectable amount of alcohol is illegal.",
+      "explanation": "Minnesota's zero-tolerance law makes it illegal for anyone under 21 to drive with any measurable alcohol in their system. This is stricter than the 0.08 adult limit and reflects the fact that underage drinking and driving is prohibited entirely.",
+      "cite": { "edition": "2026-06", "page": 94 },
+      "tags": ["dwi", "underage"],
+      "quiz": {
+        "type": "mc",
+        "options": ["Any detectable amount", "0.02 percent", "0.04 percent", "0.08 percent"],
+        "correct": 0
+      }
+    }
+  ]
+}
