@@ -1524,7 +1524,7 @@
       "kind": "sign",
       "question": "You see a red circle with a slash over a U-shaped arrow. What rule does this sign enforce?",
       "answer": "You must not make a U-turn at this location.",
-      "explanation": "No U-Turn signs are placed where U-turns are illegal, such as near hill crests and on curves where other drivers cannot see you from 1,000 feet away. U-turns are also banned on interstate freeways.",
+      "explanation": "No U-Turn signs mark places where turning around is unlawful, including hilltops and bends that keep you out of sight of other drivers for 1,000 feet. Interstate freeways ban U-turns as well.",
       "cite": {
         "edition": "2026-06",
         "page": 57
@@ -1607,7 +1607,7 @@
       "topic": "signs",
       "kind": "sign",
       "question": "You see a black rectangular sign with a white arrow pointing up and the words ONE WAY. What does it tell you?",
-      "answer": "Traffic in the specified lane flows only in the direction of the arrow.",
+      "answer": "Cars in this lane may move only the way the arrow points.",
       "explanation": "One Way signs indicate that you may only travel in the direction the arrow points. Entering a one-way street from the wrong direction is extremely dangerous and illegal.",
       "cite": {
         "edition": "2026-06",
@@ -1619,7 +1619,7 @@
         "options": [
           "Traffic moves only in the direction the arrow points",
           "This lane is for through traffic only",
-          "You must turn in the direction of the arrow",
+          "You have to follow the arrow and turn here",
           "The lane ends ahead"
         ],
         "correct": 0
@@ -1635,8 +1635,8 @@
       "topic": "signs",
       "kind": "sign",
       "question": "You encounter a white rectangular sign with a black arrow pointing up and to the right beside a vertical black bar. What must you do?",
-      "answer": "Stay to the right of a traffic island, median, or obstruction ahead.",
-      "explanation": "The Keep Right sign directs you to pass on the right side of an obstacle, such as a raised traffic island or a median. Do not drive to the left of this sign.",
+      "answer": "Keep to the right of any island, median, or obstacle ahead.",
+      "explanation": "The Keep Right sign tells you to go around an obstacle, such as a raised island or median, on its right-hand side. Never pass to the left of this sign.",
       "cite": {
         "edition": "2026-06",
         "page": 58
@@ -1645,7 +1645,7 @@
       "quiz": {
         "type": "mc",
         "options": [
-          "Stay to the right of a traffic island or obstruction ahead",
+          "Pass the island or obstruction on its right side",
           "The right lane ends ahead",
           "You must turn right at the next intersection",
           "Only right turns are permitted from this lane"
@@ -1692,7 +1692,7 @@
       "kind": "sign",
       "question": "You see a sign reading CENTER LANE with a left-turn arrow and the word ONLY. What is that center lane used for?",
       "answer": "Left turns only, shared by traffic from both directions.",
-      "explanation": "A center lane marked for left turns only is reserved for vehicles traveling in either direction to make left turns onto another roadway or a driveway. You must not use it to pass or to travel more than a short distance.",
+      "explanation": "A center lane marked for left turns only is reserved for drivers coming from either direction who need to enter a side street or driveway with a left turn. You must not use it to pass or to travel more than a short distance.",
       "cite": {
         "edition": "2026-06",
         "page": 58
@@ -1775,8 +1775,8 @@
       "topic": "signs",
       "kind": "sign",
       "question": "You see a yellow pentagon-shaped sign that reads SCHOOL. What does it warn you about?",
-      "answer": "A school or an approved school crosswalk is ahead. Watch for children.",
-      "explanation": "The pentagon shape is used only for school warning signs. When you see this sign, slow down, be alert for children walking or biking, and be prepared to stop. School zone speed limits may also apply.",
+      "answer": "You are approaching a school or a designated school crosswalk. Watch for children.",
+      "explanation": "The pentagon shape is used only for school warning signs. When you see this sign, slow down, be alert for children walking or biking, and be ready to brake. Posted lower speed limits may also apply in the zone.",
       "cite": {
         "edition": "2026-06",
         "page": 60
@@ -1786,7 +1786,7 @@
         "type": "mc",
         "options": [
           "A school or school crosswalk is ahead",
-          "You must stop for a school bus here",
+          "You must halt for any school bus in this area",
           "No passing is allowed near a school",
           "The speed limit is 15 mph at all times"
         ],
@@ -1943,7 +1943,7 @@
       "topic": "signs",
       "kind": "sign",
       "question": "You see a yellow diamond with a black T shape. What should you expect?",
-      "answer": "Traffic is coming from your right. Watch for vehicles entering the roadway.",
+      "answer": "Vehicles may approach from the right. Look out for cars pulling onto your road.",
       "explanation": "The side road sign warns that a road joins your road from the side ahead. Watch for vehicles entering your path and be prepared to adjust your speed.",
       "cite": {
         "edition": "2026-06",
@@ -1971,8 +1971,8 @@
       "topic": "signs",
       "kind": "sign",
       "question": "You see a yellow diamond with a vertical line and a horizontal bar at the bottom. What does this T-intersection sign warn?",
-      "answer": "The road you are traveling on will end soon. Prepare to turn right or left.",
-      "explanation": "The T-intersection sign alerts you that your road is about to end at a cross street. You will need to turn either right or left. Yield to cross traffic before proceeding.",
+      "answer": "Your road dead-ends at a cross street ahead. Be ready to go left or right.",
+      "explanation": "The T-intersection sign alerts you that your road is about to end at a cross street. You will need to choose a direction at the junction. Let cross traffic go first.",
       "cite": {
         "edition": "2026-06",
         "page": 61
@@ -2027,7 +2027,7 @@
       "topic": "signs",
       "kind": "sign",
       "question": "You see a yellow diamond with a black serpentine arrow. What does this sign warn about?",
-      "answer": "The road ahead winds back and forth. Slow to a safe speed.",
+      "answer": "The road twists back and forth ahead. Reduce your speed to something safe.",
       "explanation": "The winding road sign indicates a series of curves ahead, not just one. Reduce your speed, stay to the right, and do not attempt to pass in this area.",
       "cite": {
         "edition": "2026-06",
@@ -2055,7 +2055,7 @@
       "topic": "signs",
       "kind": "sign",
       "question": "You see a yellow diamond-shaped sign with two black arrows pointing in opposite directions. What does it mean?",
-      "answer": "You are leaving a one-way road and entering a two-way road. Stay to the right.",
+      "answer": "You are moving off a one-way street onto a road with two-way traffic. Keep right.",
       "explanation": "The two-way traffic sign alerts you that oncoming traffic will be in the lane to your left after a stretch of divided or one-way road. Adjust your lane position and be ready for opposing vehicles.",
       "cite": {
         "edition": "2026-06",
@@ -2139,7 +2139,7 @@
       "topic": "signs",
       "kind": "sign",
       "question": "You see a yellow diamond with a black arrow making a sharp right-angle turn. What does this sign mean?",
-      "answer": "The road ahead sharply changes direction. Slow to a safe speed.",
+      "answer": "The road bends abruptly ahead. Cut your speed to a safe level.",
       "explanation": "The sharp turn sign indicates a sudden change in road direction that requires a significant reduction in speed. Unlike a gentle curve, this turn needs your full attention and a slower approach.",
       "cite": {
         "edition": "2026-06",
@@ -2307,7 +2307,7 @@
       "topic": "signs",
       "kind": "sign",
       "question": "A yellow diamond warning sign shows a truck under a low bridge with a height measurement. What does this sign mean?",
-      "answer": "The clearance ahead is limited. Do not proceed if your vehicle is taller than the posted height.",
+      "answer": "Clearance ahead is limited. A vehicle taller than the posted height cannot pass and needs another route.",
       "explanation": "The low clearance sign warns that an overpass or bridge has limited vertical clearance. If your vehicle, including any cargo or roof rack, exceeds the height shown on the sign, you must find an alternate route to avoid becoming stuck or causing a collision.",
       "cite": {
         "edition": "2026-06",
@@ -2419,8 +2419,8 @@
       "topic": "signs",
       "kind": "sign",
       "question": "You see a white sign reading ROUNDABOUT. What rule applies when entering a roundabout?",
-      "answer": "Yield to vehicles already in the roundabout and drive counterclockwise until your exit.",
-      "explanation": "Roundabouts improve traffic flow and are safer than four-way stops. Always yield to traffic already circulating from your left. Do not stop, pass, or change lanes within a roundabout.",
+      "answer": "Give way to cars that are already circling, then travel counterclockwise to your exit.",
+      "explanation": "Roundabouts improve traffic flow and are safer than four-way stops. Always yield to traffic already circulating from your left. Never halt, overtake, or switch lanes inside the circle.",
       "cite": {
         "edition": "2026-06",
         "page": 58
@@ -2429,7 +2429,7 @@
       "quiz": {
         "type": "mc",
         "options": [
-          "Yield to vehicles already in the circle, then enter counterclockwise",
+          "Give way to cars already circling, then enter counterclockwise",
           "Stop and wait for the roundabout to clear completely before entering",
           "Vehicles inside the roundabout must yield to you",
           "Enter at full speed and merge into traffic"
@@ -2664,7 +2664,7 @@
       "quiz": {
         "type": "mc",
         "options": [
-          "You must come to a complete stop",
+          "You must bring the car to a full halt",
           "You must yield to cross traffic",
           "A school zone is ahead",
           "The road ends ahead"
@@ -2887,8 +2887,8 @@
       "topic": "signs",
       "kind": "recall",
       "question": "What must you do at a steady red traffic light?",
-      "answer": "Come to a complete stop at the stop line, crosswalk, or intersection. Wait for the light to turn green.",
-      "explanation": "A steady red light means stop. You may make a right turn on red after stopping if no sign prohibits it and the way is clear. A left turn on red from a one-way street onto another one-way street is also allowed after stopping.",
+      "answer": "Halt fully at the stop line, crosswalk, or before the intersection, and stay until the signal changes.",
+      "explanation": "At a steady red, halt and stay put. If nothing forbids it and the way is clear, a right turn after stopping is allowed. Also permitted after stopping: a left turn on red where two one-way streets meet.",
       "cite": {
         "edition": "2026-06",
         "page": 66
@@ -2969,7 +2969,7 @@
       "topic": "signs",
       "kind": "recall",
       "question": "What does a green arrow at a traffic signal mean?",
-      "answer": "You can safely turn in the direction of the arrow. Your turn is protected from conflicting traffic.",
+      "answer": "Turning the way the arrow points is permitted, and your turn has protection from crossing and oncoming traffic.",
       "explanation": "A green arrow means oncoming and crossing traffic is stopped. You may turn without yielding, though you should still watch for pedestrians and drivers who may not obey their signal.",
       "cite": {
         "edition": "2026-06",
@@ -2991,8 +2991,8 @@
       "id": "signs-071",
       "topic": "signs",
       "kind": "recall",
-      "question": "What should you do when a traffic signal is not functioning?",
-      "answer": "Treat the intersection like an uncontrolled intersection. Yield and proceed with caution.",
+      "question": "What should you do at a junction where the signal lights are dark or broken?",
+      "answer": "Handle it as you would any unmarked junction with no controls: yield, then go carefully.",
       "explanation": "When traffic signals are dark, all drivers must treat the intersection as uncontrolled. The driver on the left yields to the driver on the right. If the intersection has four-way stop signs as backup, follow those.",
       "cite": {
         "edition": "2026-06",
@@ -3038,8 +3038,8 @@
       "topic": "signs",
       "kind": "recall",
       "question": "What does a flashing Don't Walk signal mean for pedestrians?",
-      "answer": "Pedestrians should not begin to cross. Those already in the intersection may continue walking to the other side at a normal pace.",
-      "explanation": "A flashing raised hand or Don't Walk signal warns that the light is about to change. Do not start crossing. If you are already crossing, continue to the other side at a normal pace — do not stop or turn back.",
+      "answer": "Do not start out across the street. Anyone halfway through should keep going at a normal pace.",
+      "explanation": "A flashing raised hand (Don't Walk) means pedestrians should not start to cross. Don't step off the curb; if you are already in the street, keep moving at your usual pace.",
       "cite": {
         "edition": "2026-06",
         "page": 67
@@ -3047,7 +3047,7 @@
       "tags": ["dont-walk", "pedestrian"],
       "quiz": {
         "type": "tf",
-        "statement": "When the Don't Walk signal is flashing, pedestrians already in the intersection may continue crossing at a normal pace.",
+        "statement": "If the raised hand is blinking, someone who has already started across should keep going at a normal pace.",
         "answer": true
       }
     },
@@ -3056,8 +3056,8 @@
       "topic": "signs",
       "kind": "recall",
       "question": "What does a steady Don't Walk signal require of pedestrians?",
-      "answer": "Pedestrians should not attempt to cross. Those already in the intersection should walk to the nearest safe location quickly.",
-      "explanation": "A steady raised hand or Don't Walk signal means do not cross. Pedestrians already crossing must move to the nearest safe location, such as the closest sidewalk or a median refuge, as quickly and safely as possible.",
+      "answer": "Do not step into the street. Anyone already out there should get to the closest safe spot right away.",
+      "explanation": "A steady raised hand (Don't Walk) means do not cross. Anyone already crossing has to reach the nearest safe spot — a sidewalk or median refuge, for instance — without delay.",
       "cite": {
         "edition": "2026-06",
         "page": 67
@@ -3079,7 +3079,7 @@
       "topic": "signs",
       "kind": "recall",
       "question": "What does a steady downward green arrow above a lane mean?",
-      "answer": "You are allowed to drive in the lane below the green arrow.",
+      "answer": "The lane beneath the green arrow is open for you to drive in.",
       "explanation": "Lane-use control signals manage which lanes are open on freeways and at some intersections. A steady green arrow means the lane is open and you may use it normally.",
       "cite": {
         "edition": "2026-06",
@@ -3216,7 +3216,7 @@
       "tags": ["white-lines", "pavement"],
       "quiz": {
         "type": "tf",
-        "statement": "White lines separate lanes of traffic traveling in the same direction.",
+        "statement": "White paint marks off lanes whose traffic moves the same way.",
         "answer": true
       }
     },
@@ -3265,9 +3265,9 @@
       "id": "signs-084",
       "topic": "signs",
       "kind": "recall",
-      "question": "What does a solid yellow line on your side of the center line mean?",
+      "question": "What does it mean when the center line is solid yellow on your side?",
       "answer": "You must not pass. Passing is prohibited.",
-      "explanation": "A solid yellow line on your side means no passing. If the opposite side has dashed yellow lines, oncoming traffic may pass when safe, but you cannot. A double solid center line prohibits passing for both directions.",
+      "explanation": "When your edge of the center pair is solid yellow, you cannot pass. If dashes appear on the other side, oncoming drivers may pass when it is safe, but you still may not. Two solid yellow lines ban passing in both directions.",
       "cite": {
         "edition": "2026-06",
         "page": 69
@@ -3276,7 +3276,7 @@
       "quiz": {
         "type": "mc",
         "options": [
-          "You must not pass from your direction",
+          "Passing from your direction is not allowed",
           "You may pass when traffic is clear",
           "Passing is allowed only for trucks",
           "The road is one way only"
@@ -3335,7 +3335,7 @@
       "topic": "signs",
       "kind": "recall",
       "question": "How does a traffic officer typically signal drivers to stop?",
-      "answer": "By holding up one hand with the palm facing the vehicle and giving a long blast on a whistle.",
+      "answer": "The officer raises an open palm toward the car and sounds one long whistle blast.",
       "explanation": "Officers use standardized hand and whistle signals. To stop traffic, they hold up one hand palm-out with a long whistle blast. To start traffic moving, they motion with their hand and give short whistle blasts.",
       "cite": {
         "edition": "2026-06",
@@ -3344,7 +3344,7 @@
       "tags": ["traffic-officer", "stop-signal"],
       "quiz": {
         "type": "tf",
-        "statement": "A traffic officer signals drivers to stop by holding up one hand with the palm facing the vehicle.",
+        "statement": "To halt traffic, an officer raises a hand palm-out toward approaching cars.",
         "answer": true
       }
     },
