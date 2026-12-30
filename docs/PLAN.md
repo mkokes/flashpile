@@ -7,7 +7,7 @@
 
 ## 0. Summary
 
-Flashpile is an installable, offline-capable PWA for studying for the Minnesota Class D knowledge test (and, later, other subjects). It has a free-recall flip-card study mode with Know it / Don't know sorting, a 40-question practice quiz in the real test's mixed multiple-choice / true-or-false format, and browser-local progress. The first deck is ~495 original cards written from the June 2026 *Minnesota Driver's Manual*, each with an explanation, a page citation and a topic tag, including ~60 sign cards with our own SVG artwork.
+Flashpile is an installable, offline-capable PWA for studying for the Minnesota Class D knowledge test (and, later, other subjects). It has a free-recall flip-card study mode with Know it / Don't know sorting, a 40-question practice quiz in the real test's mixed multiple-choice / true-or-false format, and browser-local progress. The first deck is ~495 original cards written from the June 2026 *Minnesota Driver's Manual*, each with an explanation, a page citation and a topic tag, including 42 sign cards with our own SVG artwork.
 
 Four milestones: M1 scaffold + kernel, M2 study mode, M3 quiz mode, M4 full deck + signs + PWA polish + deploy to `https://flashpile.martykokes.com`.
 
@@ -52,7 +52,7 @@ src/
     NotFound.tsx
 public/
   CNAME                    flashpile.martykokes.com
-  signs/*.svg              ~60 originals, named in the deck JSON
+  signs/*.svg              42 originals, named in the deck JSON
 scripts/
   validate-deck.mts        npm run validate:deck
   extract-manual.mjs       PDF → local page-text files (git-ignored)
@@ -337,7 +337,7 @@ Components use `var(--…)` only. Semantic names (`good`, `bad`, `surface`) rath
 | **M1 — Scaffold + kernel** | Vite React-TS project, `oxlint`/`oxfmt`, Vitest, GPL headers; `data/types.ts`, `decks.ts`, `validateDeck.ts`; `kernel/*` (progress, session, quiz, storage, rng) with unit tests; `router.ts`; `tokens.css` skeleton; `App` shell with placeholder routes; CI workflow; ~30-card seed deck covering every card shape (recall, sign, mc, tf, study-only) and 3 sample SVGs; `validate:deck` script. | `npm run format`, `npm run check`, `npm run build` all green locally and in CI. Kernel coverage ≥ 90% lines. Every rule in §3 has a failing-case test. A 30-card seed deck validates. |
 | **M2 — Study mode** | Deck picker, deck home, study session, flip card, piles, Still learning, undo, session summary, progress bar, persistence, resume-after-reload; swipe and keyboard; a11y list in §6. | Manual walk-through on desktop and a phone-sized viewport: flip, sort, refresh mid-pass and resume, retire a card after 3 recalls across 2 sessions, reset. No hard-coded style values. Picasso's token values merged. |
 | **M3 — Quiz mode** | `drawQuiz` wired, setup screen with timer toggle, running/feedback/results phases, timer, quiz → Don't know, per-topic results, quiz history. | A 40-item draw is mixed (≥ 12 of each type), stratified, and seeded-reproducible in tests; the 80% threshold and the 32-correct number are asserted; timer expiry is tested with a fake clock; labels say "practice format" and never call 40 or the timer a DPS rule. |
-| **M4 — Deck + signs + PWA + deploy** | All 495 cards across 11 topics; ~60 sign SVGs; manifest, icons, `registerType: 'prompt'` service-worker update toast; offline audit; `public/CNAME`; deploy workflow; README updated with layout and commands; About page. | `validate:deck` passes on the full deck with topic counts equal to the outline; every topic passed the review gate (§10); Lighthouse PWA installable + offline: studying and a quiz run with the network disabled on a fresh install; `https://flashpile.martykokes.com` serves the built app (curl + browser check); HTTPS enforced once the certificate issues. |
+| **M4 — Deck + signs + PWA + deploy** | All 495 cards across 11 topics; 42 sign SVGs; manifest, icons, `registerType: 'prompt'` service-worker update toast; offline audit; `public/CNAME`; deploy workflow; README updated with layout and commands; About page. | `validate:deck` passes on the full deck with topic counts equal to the outline; every topic passed the review gate (§10); Lighthouse PWA installable + offline: studying and a quiz run with the network disabled on a fresh install; `https://flashpile.martykokes.com` serves the built app (curl + browser check); HTTPS enforced once the certificate issues. |
 
 **Branching:** one branch per milestone task (`feat/m2-study-session`), PR, CI green, squash-merge. Content lands per topic as its own PR (`deck/signs`) so a reviewer can review one topic at a time.
 

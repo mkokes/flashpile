@@ -16,9 +16,9 @@ all cards work without a connection.
 
 ## Status
 
-✅ **M1–M3 complete.** Scaffold, kernel, study mode, quiz mode, and PWA shell
-all built. 91 tests, ~98 % line coverage. The full 495-card, 11-topic deck
-validates in CI.
+✅ **M1–M4 complete.** Scaffold, kernel, study mode, quiz mode, PWA shell,
+and full deck all built. 98 tests, ~98 % line coverage on kernel + validator.
+The full 495-card, 11-topic deck validates in CI.
 
 ## Commands
 
