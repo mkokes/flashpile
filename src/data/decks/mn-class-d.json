@@ -4952,8 +4952,8 @@
       "topic": "speed-lanes-intersections",
       "kind": "recall",
       "question": "After passing another vehicle on a two-lane road, when should you return to the right lane?",
-      "answer": "When you can see the entire vehicle you have just passed in your rearview mirror.",
-      "explanation": "Wait until the passed vehicle fills your rearview mirror before pulling back right. This ensures you have enough clearance. You must also return to the right side before coming within 100 feet of an oncoming vehicle.",
+      "answer": "Once the whole car you overtook is visible in your center mirror.",
+      "explanation": "Wait until the passed vehicle fills your rearview mirror before pulling back right. This ensures you have enough clearance. Also, finish moving back right before an oncoming car gets within 100 feet of you.",
       "cite": {
         "edition": "2026-06",
         "page": 34
@@ -4975,7 +4975,7 @@
       "topic": "speed-lanes-intersections",
       "kind": "recall",
       "question": "How close can you be to an oncoming vehicle when returning to the right lane after passing?",
-      "answer": "You must return to the right side before coming within 100 feet of an oncoming vehicle.",
+      "answer": "Get back onto the right side before any vehicle coming the other way is within 100 feet.",
       "explanation": "This 100-foot rule ensures you are safely back in your lane well before meeting opposing traffic. If you cannot complete the pass and return within this distance, you must not attempt the pass.",
       "cite": {
         "edition": "2026-06",
@@ -4984,7 +4984,7 @@
       "tags": ["passing", "100-feet"],
       "quiz": {
         "type": "tf",
-        "statement": "After passing, you must return to the right lane before coming within 100 feet of oncoming traffic.",
+        "statement": "After a pass, ease back over into the right-hand lane while the nearest vehicle coming toward you is still more than 100 feet off.",
         "answer": true
       }
     },
@@ -4992,7 +4992,7 @@
       "id": "speed-lanes-intersections-047",
       "topic": "speed-lanes-intersections",
       "kind": "recall",
-      "question": "What is the minimum sight distance you must have ahead to legally pass on a curve or hill?",
+      "question": "How far ahead must you be able to see before passing near a bend or the crest of a hill?",
       "answer": "At least 700 feet.",
       "explanation": "You must be able to see clearly for 700 feet ahead before passing on a curve or hill. If your view is blocked within this distance, passing is illegal. This is measured from your position when you begin the passing maneuver.",
       "cite": {
@@ -5015,8 +5015,8 @@
       "id": "speed-lanes-intersections-048",
       "topic": "speed-lanes-intersections",
       "kind": "recall",
-      "question": "What should you do if another driver is trying to pass you on a two-lane road?",
-      "answer": "Stay in your own lane and do not increase speed.",
+      "question": "What should you do when a driver behind you has started to overtake on a two-lane road?",
+      "answer": "Hold your lane and do not speed up.",
       "explanation": "When you are being passed, maintain your speed and lane position. Speeding up is illegal and dangerous — it extends the passing distance and could trap the passing driver in the oncoming lane. Let the driver complete the pass safely.",
       "cite": {
         "edition": "2026-06",
@@ -5034,7 +5034,7 @@
       "topic": "speed-lanes-intersections",
       "kind": "recall",
       "question": "In which of these locations is passing prohibited?",
-      "answer": "Within 100 feet of an intersection, underpass, tunnel, or railroad crossing.",
+      "answer": "Closer than 100 feet from a junction, underpass, tunnel, or set of tracks.",
       "explanation": "Passing is forbidden within 100 feet of intersections, underpasses, tunnels, and railroad crossings. It is also banned on curves or hills with less than 700 feet of visibility, in no-passing zones marked by signs or solid yellow lines, and when meeting oncoming traffic.",
       "cite": {
         "edition": "2026-06",
@@ -5044,7 +5044,7 @@
       "quiz": {
         "type": "mc",
         "options": [
-          "Within 100 feet of an intersection, tunnel, or railroad crossing",
+          "Closer than 100 feet from a junction, tunnel, or rail crossing",
           "On any straight, flat section of highway",
           "When the vehicle ahead is traveling under the speed limit",
           "On roads with paved shoulders"
@@ -5057,7 +5057,7 @@
       "topic": "speed-lanes-intersections",
       "kind": "recall",
       "question": "Under what condition may you pass another vehicle on the right?",
-      "answer": "When the vehicle ahead is making or about to make a left turn, or on a road with two or more lanes in your direction.",
+      "answer": "When the car in front is turning left or about to, or on a street that has two or more lanes going your way.",
       "explanation": "Passing on the right is only allowed in specific situations: the vehicle ahead is turning left, the road has multiple lanes in your direction, or you are on a one-way street. You must never pass on the right by driving on the shoulder, in a bicycle lane, or off the pavement.",
       "cite": {
         "edition": "2026-06",
@@ -5075,7 +5075,7 @@
       "topic": "speed-lanes-intersections",
       "kind": "recall",
       "question": "What signals must you use before and after passing another vehicle?",
-      "answer": "Left turn signal before moving left to pass, and right turn signal before returning to the right lane.",
+      "answer": "Left blinker before pulling out to pass, and right blinker before pulling back over.",
       "explanation": "Signal your intention to leave your lane and to return to it. The left signal warns the driver ahead and any following traffic of your lane change. The right signal tells the passed driver it is safe to resume normal speed.",
       "cite": {
         "edition": "2026-06",
@@ -5099,7 +5099,7 @@
       "kind": "recall",
       "question": "What do double solid yellow lines in the center of the road mean for passing?",
       "answer": "No passing is allowed from either direction.",
-      "explanation": "Double solid yellow lines mean the no-passing restriction applies to both directions of traffic. You must not cross these lines for any reason except to enter a driveway or to pass a bicyclist when it is safe to do so.",
+      "explanation": "Double solid yellow lines mean the no-passing restriction applies to both directions of traffic. You must not cross these lines for any reason except to enter a driveway or to get around a bicyclist, and only if it can be done safely.",
       "cite": {
         "edition": "2026-06",
         "page": 34
@@ -5115,9 +5115,9 @@
       "id": "speed-lanes-intersections-053",
       "topic": "speed-lanes-intersections",
       "kind": "recall",
-      "question": "Where is backing up never permitted except for emergency vehicles on duty?",
+      "question": "Where is reversing banned outright, apart from emergency vehicles working?",
       "answer": "On freeways or expressways.",
-      "explanation": "Backing up on freeways or expressways is strictly prohibited, with the only exception being emergency vehicles actively on duty. Backing up on any public road can result in a charge of reckless or careless driving.",
+      "explanation": "Backing up on freeways or expressways is strictly prohibited, with the only exception being emergency vehicles actively on duty. Reversing anywhere on a public road may bring a careless or reckless driving charge.",
       "cite": {
         "edition": "2026-06",
         "page": 34
@@ -5138,8 +5138,8 @@
       "id": "speed-lanes-intersections-054",
       "topic": "speed-lanes-intersections",
       "kind": "recall",
-      "question": "What is the correct procedure when backing out of a driveway onto a public road?",
-      "answer": "Back into the nearest traffic lane and drive forward from there. Never back into or across lanes of traffic unless you are certain it is safe.",
+      "question": "What is the right way to reverse from a driveway out into a public street?",
+      "answer": "Reverse only as far as the closest lane, then pull ahead. Do not roll back into or across travel lanes unless you know the way is clear.",
       "explanation": "When leaving a driveway, back only as far as the nearest lane, then shift to drive and continue forward. Backing across multiple lanes is dangerous because oncoming drivers do not expect a vehicle moving in reverse across their path.",
       "cite": {
         "edition": "2026-06",
@@ -5148,7 +5148,7 @@
       "tags": ["backing-up", "driveway"],
       "quiz": {
         "type": "tf",
-        "statement": "When backing out of a driveway onto a public road, you should back all the way into the farthest lane before driving forward.",
+        "statement": "When leaving a driveway for a public street, you should reverse all the way into the far lane before driving on.",
         "answer": false
       }
     },
@@ -5157,7 +5157,7 @@
       "topic": "speed-lanes-intersections",
       "kind": "recall",
       "question": "Before backing up, what should you do to ensure the area behind your vehicle is clear?",
-      "answer": "Walk around your vehicle to check for obstacles, then continue looking out the rear window while backing.",
+      "answer": "Walk around the car first to look for obstacles, then keep watching through the back window as you reverse.",
       "explanation": "Walk around to check for children, pets, toys, or objects that may not be visible from the driver's seat. While backing, look over your shoulder out the rear window — do not rely solely on mirrors or a backup camera. Back slowly.",
       "cite": {
         "edition": "2026-06",
@@ -5167,7 +5167,7 @@
       "quiz": {
         "type": "mc",
         "options": [
-          "Walk around the vehicle first, then look out the rear window while backing",
+          "Walk around the vehicle first, then watch through the back window as you reverse",
           "Check the backup camera only",
           "Honk twice then back up quickly",
           "Rely on your side mirrors to scan behind you"
