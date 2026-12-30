@@ -1,0 +1,283 @@
+// Flashpile — quiz engine tests (PLAN §5)
+// Copyright (C) 2026 Marty Kokes
+// SPDX-License-Identifier: GPL-3.0-or-later
+
+import { describe, it, expect } from "vitest";
+import { drawQuiz, scoreQuiz, tick, timerRemaining } from "../quiz.ts";
+import type { Card, QuizSpec } from "../../data/types.ts";
+import type { CardProgress } from "../progress.ts";
+import { mulberry32 } from "../rng.ts";
+
+function makeCard(id: string, topic: string, quiz?: QuizSpec): Card {
+  return {
+    id,
+    topic,
+    kind: "recall",
+    question: `Q: ${id}`,
+    answer: `A: ${id}`,
+    explanation: `E: ${id}`,
+    cite: { edition: "2026-06", page: 10 },
+    tags: [],
+    quiz: quiz ?? null,
+  };
+}
+
+function mcCard(id: string, topic: string): Card {
+  return makeCard(id, topic, {
+    type: "mc",
+    options: [`opt-${id}-0`, `opt-${id}-1`, `opt-${id}-2`, `opt-${id}-3`],
+    correct: 0,
+  });
+}
+
+function tfCard(id: string, topic: string, answer: boolean = true): Card {
+  return makeCard(id, topic, {
+    type: "tf",
+    statement: `Statement for ${id}`,
+    answer,
+  });
+}
+
+describe("drawQuiz", () => {
+  it("returns the requested number of items", () => {
+    const cards: Card[] = [];
+    for (let i = 0; i < 50; i++) {
+      cards.push(mcCard(`card-${i}`, "topic-a"));
+    }
+    const progress: Record<string, CardProgress> = {};
+    const rng = mulberry32(42);
+    const drawn = drawQuiz(
+      cards,
+      progress,
+      { questionCount: 40, passPercent: 80, timedMinutes: 20 },
+      rng,
+    );
+    expect(drawn.length).toBe(40);
+  });
+
+  it("includes items from every topic with eligible cards", () => {
+    const cards: Card[] = [
+      mcCard("a-001", "alpha"),
+      mcCard("a-002", "alpha"),
+      mcCard("b-001", "bravo"),
+      mcCard("b-002", "bravo"),
+      mcCard("c-001", "charlie"),
+      mcCard("c-002", "charlie"),
+    ];
+    const progress: Record<string, CardProgress> = {};
+    const rng = mulberry32(99);
+    const drawn = drawQuiz(
+      cards,
+      progress,
+      { questionCount: 5, passPercent: 80, timedMinutes: 20 },
+      rng,
+    );
+    const topics = new Set(drawn.map((d) => d.topic));
+    expect(topics.has("alpha")).toBe(true);
+    expect(topics.has("bravo")).toBe(true);
+    expect(topics.has("charlie")).toBe(true);
+  });
+
+  it("is reproducible with the same seed", () => {
+    const cards: Card[] = [];
+    for (let i = 0; i < 60; i++) {
+      cards.push(mcCard(`card-${i}`, `topic-${i % 5}`));
+    }
+    const progress: Record<string, CardProgress> = {};
+    const d1 = drawQuiz(
+      cards,
+      progress,
+      { questionCount: 40, passPercent: 80, timedMinutes: 20 },
+      mulberry32(123),
+    );
+    const d2 = drawQuiz(
+      cards,
+      progress,
+      { questionCount: 40, passPercent: 80, timedMinutes: 20 },
+      mulberry32(123),
+    );
+    expect(d1.map((d) => d.cardId)).toEqual(d2.map((d) => d.cardId));
+  });
+
+  it("favors learning cards over unseen/know over retired", () => {
+    const cards: Card[] = [];
+    // 30 learning, 30 unseen, 30 retired — all in same topic
+    for (let i = 0; i < 30; i++) cards.push(mcCard(`learn-${i}`, "t"));
+    for (let i = 0; i < 30; i++) cards.push(mcCard(`unseen-${i}`, "t"));
+    for (let i = 0; i < 30; i++) cards.push(mcCard(`retired-${i}`, "t"));
+
+    const progress: Record<string, CardProgress> = {};
+    for (let i = 0; i < 30; i++) {
+      progress[`learn-${i}`] = {
+        status: "learning",
+        correctRecalls: 0,
+        sessionCount: 0,
+        lastResult: "dontknow",
+        lastSeenAt: null,
+      };
+      progress[`retired-${i}`] = {
+        status: "retired",
+        correctRecalls: 3,
+        sessionCount: 2,
+        lastResult: "know",
+        lastSeenAt: 2000,
+      };
+    }
+
+    const rng = mulberry32(555);
+    const drawn = drawQuiz(
+      cards,
+      progress,
+      { questionCount: 20, passPercent: 80, timedMinutes: 20 },
+      rng,
+    );
+    const learnCount = drawn.filter((d) => d.cardId.startsWith("learn")).length;
+    const retiredCount = drawn.filter((d) => d.cardId.startsWith("retired")).length;
+    expect(learnCount).toBeGreaterThan(retiredCount);
+  });
+
+  it("includes at least 12 mc and 12 tf when pool allows", () => {
+    const cards: Card[] = [];
+    for (let i = 0; i < 40; i++) cards.push(mcCard(`mc-${i}`, "t"));
+    for (let i = 0; i < 40; i++) cards.push(tfCard(`tf-${i}`, "t"));
+    const progress: Record<string, CardProgress> = {};
+    const rng = mulberry32(777);
+    const drawn = drawQuiz(
+      cards,
+      progress,
+      { questionCount: 40, passPercent: 80, timedMinutes: 20 },
+      rng,
+    );
+    const mcCount = drawn.filter((d) => d.item.type === "mc").length;
+    const tfCount = drawn.filter((d) => d.item.type === "tf").length;
+    expect(mcCount).toBeGreaterThanOrEqual(12);
+    expect(tfCount).toBeGreaterThanOrEqual(12);
+  });
+
+  it("triggers TF swap when initial draw has too few tf", () => {
+    // Many mc, exactly 12 tf — stratification may yield <12 tf initially
+    const cards: Card[] = [];
+    for (let i = 0; i < 60; i++) cards.push(mcCard(`mc-${i}`, "t"));
+    for (let i = 0; i < 12; i++) cards.push(tfCard(`tf-${i}`, "t"));
+    const progress: Record<string, CardProgress> = {};
+    for (let seed = 0; seed < 20; seed++) {
+      const rng = mulberry32(seed);
+      const drawn = drawQuiz(
+        cards,
+        progress,
+        { questionCount: 40, passPercent: 80, timedMinutes: 20 },
+        rng,
+      );
+      const tfCount = drawn.filter((d) => d.item.type === "tf").length;
+      expect(tfCount).toBeGreaterThanOrEqual(12);
+    }
+  });
+
+  it("triggers MC swap when initial draw has too few mc", () => {
+    // Many tf, exactly 12 mc
+    const cards: Card[] = [];
+    for (let i = 0; i < 12; i++) cards.push(mcCard(`mc-${i}`, "t"));
+    for (let i = 0; i < 60; i++) cards.push(tfCard(`tf-${i}`, "t"));
+    const progress: Record<string, CardProgress> = {};
+    for (let seed = 0; seed < 20; seed++) {
+      const rng = mulberry32(seed);
+      const drawn = drawQuiz(
+        cards,
+        progress,
+        { questionCount: 40, passPercent: 80, timedMinutes: 20 },
+        rng,
+      );
+      const mcCount = drawn.filter((d) => d.item.type === "mc").length;
+      expect(mcCount).toBeGreaterThanOrEqual(12);
+    }
+  });
+
+  it("does not include study-only cards", () => {
+    const cards: Card[] = [mcCard("a-001", "t"), makeCard("noquiz-001", "t")];
+    const progress: Record<string, CardProgress> = {};
+    const rng = mulberry32(1);
+    const drawn = drawQuiz(
+      cards,
+      progress,
+      { questionCount: 1, passPercent: 80, timedMinutes: 20 },
+      rng,
+    );
+    expect(drawn.every((d) => d.cardId !== "noquiz-001")).toBe(true);
+  });
+
+  it("draws from know-status cards", () => {
+    const cards: Card[] = [mcCard("know-001", "t")];
+    const progress: Record<string, CardProgress> = {
+      "know-001": {
+        status: "know",
+        correctRecalls: 1,
+        sessionCount: 1,
+        lastResult: "know",
+        lastSeenAt: 1000,
+      },
+    };
+    const rng = mulberry32(1);
+    const drawn = drawQuiz(
+      cards,
+      progress,
+      { questionCount: 1, passPercent: 80, timedMinutes: 20 },
+      rng,
+    );
+    expect(drawn.length).toBe(1);
+    expect(drawn[0]!.cardId).toBe("know-001");
+  });
+});
+
+describe("scoreQuiz", () => {
+  it("passes at ceil(80% of total)", () => {
+    const answers = Array.from({ length: 40 }, (_, i) => ({
+      cardId: `c-${i}`,
+      selected: 0,
+      isCorrect: i < 32,
+    }));
+    const s = scoreQuiz(answers);
+    expect(s.correct).toBe(32);
+    expect(s.total).toBe(40);
+    expect(s.percent).toBe(80);
+    expect(s.passed).toBe(true);
+  });
+
+  it("fails at 31 of 40", () => {
+    const answers = Array.from({ length: 40 }, (_, i) => ({
+      cardId: `c-${i}`,
+      selected: 0,
+      isCorrect: i < 31,
+    }));
+    const s = scoreQuiz(answers);
+    expect(s.passed).toBe(false);
+  });
+
+  it("handles empty answers", () => {
+    const s = scoreQuiz([]);
+    expect(s.total).toBe(0);
+    expect(s.percent).toBe(0);
+  });
+});
+
+describe("tick and timerRemaining", () => {
+  it("counts elapsed time", () => {
+    const state = { kind: "countdown" as const, startedAt: 1000, totalSeconds: 1200, elapsedMs: 0 };
+    const t1 = tick(state, 106000);
+    expect(t1.elapsedMs).toBe(105000);
+  });
+
+  it("countdown remaining decreases", () => {
+    const state = { kind: "countdown" as const, startedAt: 0, totalSeconds: 60, elapsedMs: 30000 };
+    expect(timerRemaining(state)).toBe(30000);
+  });
+
+  it("countdown remaining bottoms at zero", () => {
+    const state = { kind: "countdown" as const, startedAt: 0, totalSeconds: 10, elapsedMs: 20000 };
+    expect(timerRemaining(state)).toBe(0);
+  });
+
+  it("countup shows elapsed", () => {
+    const state = { kind: "countup" as const, startedAt: 0, totalSeconds: 0, elapsedMs: 45000 };
+    expect(timerRemaining(state)).toBe(45000);
+  });
+});
