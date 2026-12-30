@@ -2,7 +2,14 @@
 // Copyright (C) 2026 Marty Kokes
 // SPDX-License-Identifier: GPL-3.0-or-later
 
-import { useState, useEffect, useCallback, type ReactNode, type MouseEvent } from "react";
+import {
+  useState,
+  useEffect,
+  useCallback,
+  type ReactNode,
+  type MouseEvent,
+  type AnchorHTMLAttributes,
+} from "react";
 
 export interface RouteMatch {
   path: string;
@@ -49,7 +56,12 @@ export function navigate(to: string) {
   notify();
 }
 
-export function Link({ to, children }: { to: string; children: ReactNode }) {
+type LinkProps = { to: string; children: ReactNode } & Omit<
+  AnchorHTMLAttributes<HTMLAnchorElement>,
+  "href" | "onClick"
+>;
+
+export function Link({ to, children, ...rest }: LinkProps) {
   const handleClick = useCallback(
     (e: MouseEvent<HTMLAnchorElement>) => {
       e.preventDefault();
@@ -59,7 +71,7 @@ export function Link({ to, children }: { to: string; children: ReactNode }) {
   );
 
   return (
-    <a href={`#${to}`} onClick={handleClick}>
+    <a href={`#${to}`} onClick={handleClick} {...rest}>
       {children}
     </a>
   );

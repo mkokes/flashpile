@@ -1,4 +1,4 @@
-// Flashpile — app shell with error boundary and theme
+// Flashpile — app shell with error boundary, theme, toasts
 // Copyright (C) 2026 Marty Kokes
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -10,6 +10,8 @@ import { Study } from "./routes/Study.tsx";
 import { Quiz } from "./routes/Quiz.tsx";
 import { About } from "./routes/About.tsx";
 import { NotFound } from "./routes/NotFound.tsx";
+import { ToastProvider } from "./components/Toast.tsx";
+import { ThemeToggle } from "./components/ThemeToggle.tsx";
 
 class ErrorBoundary extends Component<{ children: ReactNode }, { error: Error | null }> {
   constructor(props: { children: ReactNode }) {
@@ -35,20 +37,27 @@ class ErrorBoundary extends Component<{ children: ReactNode }, { error: Error | 
   }
 }
 
-function ThemeProvider({ children }: { children: ReactNode }) {
-  const stored = localStorage.getItem("flashpile-c-theme");
-  const initial = stored === "light" || stored === "dark" ? stored : "dark";
-  if (typeof document !== "undefined") {
-    document.documentElement.dataset.theme = initial;
-  }
-
-  return <>{children}</>;
+function Shell({ children }: { children: ReactNode }) {
+  return (
+    <div style={{ minHeight: "100dvh" }}>
+      <div
+        style={{
+          position: "absolute",
+          top: "var(--space-2)",
+          right: "var(--space-2)",
+          zIndex: 10,
+        }}
+      >
+        <ThemeToggle />
+      </div>
+      {children}
+    </div>
+  );
 }
 
 function Routes() {
   const { path, params: _params } = useRoute();
 
-  // Match static routes
   if (path === "/") return <DeckPicker />;
   if (path === "/about") return <About />;
   if (path.startsWith("/decks/")) {
@@ -70,9 +79,11 @@ function Routes() {
 export default function App() {
   return (
     <ErrorBoundary>
-      <ThemeProvider>
-        <Routes />
-      </ThemeProvider>
+      <ToastProvider>
+        <Shell>
+          <Routes />
+        </Shell>
+      </ToastProvider>
     </ErrorBoundary>
   );
 }
