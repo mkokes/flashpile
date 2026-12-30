@@ -45,7 +45,8 @@ interface HistoryEntry {
   percent: number;
   passed: boolean;
   timeMs: number;
-  perTopic: { topic: string; correct: number; asked: number }[];
+  // topicId is the locale-independent topic id; localise on display (a8).
+  perTopic: { topicId: string; correct: number; asked: number }[];
   missed: string[];
 }
 
@@ -238,7 +239,7 @@ export function Quiz({ deckId }: { deckId: string }) {
       percent: score.percent,
       passed: score.passed,
       timeMs: totalTime,
-      perTopic: perTopic.map((r) => ({ topic: r.topic, correct: r.correct, asked: r.asked })),
+      perTopic: perTopic.map((r) => ({ topicId: r.topic, correct: r.correct, asked: r.asked })),
       missed: allAnswers.filter((a) => !a.isCorrect).map((a) => a.cardId),
     });
     saveHistory(storage, deckId, history);
@@ -367,7 +368,7 @@ export function Quiz({ deckId }: { deckId: string }) {
         percent: score.percent,
         passed: score.passed,
         timeMs: Date.now() - timerState.startedAt,
-        perTopic: perTopic.map((r) => ({ topic: r.topic, correct: r.correct, asked: r.asked })),
+        perTopic: perTopic.map((r) => ({ topicId: r.topic, correct: r.correct, asked: r.asked })),
         missed: allAnswers.filter((a) => !a.isCorrect).map((a) => a.cardId),
       });
       saveHistory(storage, deckId, history);
@@ -382,26 +383,103 @@ export function Quiz({ deckId }: { deckId: string }) {
   const currentCard = item ? activeCardMap.get(item.cardId) : null;
   const spec = item?.item;
 
-  // M5: keyboard handler for 1-4 (select option) and Enter (submit)
+  // M5: keyboard handler for 1-4 (select option), arrows (move selection + focus) and Enter (submit)
   const optionsRef = useRef<HTMLDivElement>(null);
 
+  // Move DOM focus to a specific option in the current radiogroup (roving tabindex).
+  const focusOption = useCallback((index: number | boolean) => {
+    const radios = optionsRef.current?.querySelectorAll<HTMLElement>('[role="radio"]');
+    if (!radios || radios.length === 0) return;
+    if (typeof index === "boolean") {
+      radios[index ? 0 : 1]?.focus();
+    } else {
+      radios[index]?.focus();
+    }
+  }, []);
+
   useEffect(() => {
+    const submit = (sel: number | boolean) => {
+      setLocked(true);
+      handleSubmit(sel);
+    };
+
     const handler = (e: KeyboardEvent) => {
       if (phase !== "running") return;
-      if (e.target instanceof HTMLButtonElement || e.target instanceof HTMLInputElement) return;
       const key = e.key;
-      if (spec?.type === "mc" && key >= "1" && key <= "4" && !locked) {
-        e.preventDefault();
-        setSelected(Number(key) - 1);
-      } else if (key === "Enter" && selected !== null && !locked) {
-        e.preventDefault();
-        setLocked(true);
-        handleSubmit(selected as number | boolean);
+      const target = e.target as HTMLElement | null;
+      const isRadio = target?.getAttribute("role") === "radio";
+
+      // 1-4 and the arrows work regardless of the focused element (a button holds
+      // focus by design in a roving radiogroup). Enter defers to a native button
+      // (Submit/Next) but submits directly when the target is a radio in the group.
+      if (spec?.type === "mc") {
+        if (!locked && key >= "1" && key <= "4") {
+          e.preventDefault();
+          const idx = Number(key) - 1;
+          setSelected(idx);
+          focusOption(idx);
+        } else if (!locked && (key === "ArrowDown" || key === "ArrowRight")) {
+          e.preventDefault();
+          const base = typeof selected === "number" ? selected : -1;
+          const next = Math.min(spec.options.length - 1, base + 1);
+          setSelected(next);
+          focusOption(next);
+        } else if (!locked && (key === "ArrowUp" || key === "ArrowLeft")) {
+          e.preventDefault();
+          const base = typeof selected === "number" ? selected : 0;
+          const next = Math.max(0, base - 1);
+          setSelected(next);
+          focusOption(next);
+        } else if (key === "Enter") {
+          if (isRadio) {
+            if (selected !== null && !locked) {
+              e.preventDefault();
+              submit(selected as number);
+            }
+            return;
+          }
+          if (target instanceof HTMLButtonElement || target instanceof HTMLInputElement) return;
+          if (selected !== null && !locked) {
+            e.preventDefault();
+            submit(selected as number);
+          }
+        }
+      } else if (spec?.type === "tf") {
+        if (!locked && key === "1") {
+          e.preventDefault();
+          setSelected(true);
+          focusOption(true);
+        } else if (!locked && key === "2") {
+          e.preventDefault();
+          setSelected(false);
+          focusOption(false);
+        } else if (
+          !locked &&
+          (key === "ArrowDown" || key === "ArrowRight" || key === "ArrowUp" || key === "ArrowLeft")
+        ) {
+          e.preventDefault();
+          const next = selected !== true;
+          setSelected(next);
+          focusOption(next);
+        } else if (key === "Enter") {
+          if (isRadio) {
+            if (selected !== null && !locked) {
+              e.preventDefault();
+              submit(selected as boolean);
+            }
+            return;
+          }
+          if (target instanceof HTMLButtonElement || target instanceof HTMLInputElement) return;
+          if (selected !== null && !locked) {
+            e.preventDefault();
+            submit(selected as boolean);
+          }
+        }
       }
     };
     window.addEventListener("keydown", handler);
     return () => window.removeEventListener("keydown", handler);
-  }, [phase, spec, locked, selected, handleSubmit]);
+  }, [phase, spec, locked, selected, handleSubmit, focusOption]);
 
   // M5: focus first option on each new question (cursor change)
   useEffect(() => {
@@ -597,7 +675,7 @@ export function Quiz({ deckId }: { deckId: string }) {
                 type="button"
                 role="radio"
                 aria-checked={selected === i}
-                tabIndex={selected === i ? 0 : -1}
+                tabIndex={selected === null ? (i === 0 ? 0 : -1) : selected === i ? 0 : -1}
                 className={`quiz-opt${selected === i ? " quiz-opt-selected" : ""}`}
                 onClick={() => {
                   if (!locked) setSelected(i);
@@ -627,7 +705,7 @@ export function Quiz({ deckId }: { deckId: string }) {
               type="button"
               role="radio"
               aria-checked={selected === true}
-              tabIndex={selected === true ? 0 : -1}
+              tabIndex={selected === false ? -1 : 0}
               className={`quiz-opt${selected === true ? " quiz-opt-selected" : ""}`}
               onClick={() => {
                 if (!locked) {
