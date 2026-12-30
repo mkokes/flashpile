@@ -6722,6 +6722,175 @@
         "statement": "Children and vulnerable adults should never be left alone in a motor vehicle.",
         "answer": true
       }
+    },
+    {
+      "id": "parking-passengers-033",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "What should you do when you leave your vehicle parked?",
+      "answer": "Lock the doors and carry your keys with you.",
+      "explanation": "Skipping the engine running, keys in the ignition, or valuables in sight also reduces the chance of theft.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 38
+      },
+      "tags": ["parking", "theft"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Lock the doors and carry your keys with you",
+          "Leave the engine running to keep the heater on",
+          "Leave the keys inside for a passenger",
+          "Keep the doors unlocked for quick re-entry"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "parking-passengers-034",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "At a crash scene, what should you do first with your vehicle?",
+      "answer": "Stop, pull onto the shoulder if possible, and shut off the ignition.",
+      "explanation": "Clearing the travel lane and cutting the ignition lowers the chance of fire and keeps following traffic from hitting the wreck.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 39
+      },
+      "tags": ["crash", "scene-safety"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Stop, pull onto the shoulder if possible, and turn off the ignition",
+          "Leave it in the lane with the flashers on",
+          "Drive on to the next exit before stopping",
+          "Keep the engine running for heat"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "parking-passengers-035",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "What information must you give other drivers after a crash?",
+      "answer": "Your name, address, birth date, and vehicle registration number.",
+      "explanation": "You also present your license to anyone who requests it, including the officer at the scene.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 39
+      },
+      "tags": ["crash", "information"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Your name, address, birth date, and vehicle registration number",
+          "Your name and phone number only",
+          "Your insurance policy number only",
+          "Your license number and home address only"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "parking-passengers-036",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "If you do not have your insurance details at a crash, when must you supply them?",
+      "answer": "Within 72 hours.",
+      "explanation": "Tell the investigating officer your insurer's name and address and your agent's name; if you lack that at the scene, the deadline is 72 hours.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 39
+      },
+      "tags": ["crash", "insurance"],
+      "quiz": {
+        "type": "tf",
+        "statement": "A driver who cannot provide insurance information at a crash scene must supply it within 72 hours.",
+        "answer": true
+      }
+    },
+    {
+      "id": "parking-passengers-037",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "Which coverage is required for a car driven on public streets?",
+      "answer": "No-fault and liability insurance, with valid proof kept in the vehicle.",
+      "explanation": "Drivers must show proof when an officer asks; failing to do so can lead to revocation of the license and vehicle registration.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 40
+      },
+      "tags": ["insurance", "registration"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "No-fault and liability insurance, with proof kept in the vehicle",
+          "Liability insurance only",
+          "Collision and theft insurance only",
+          "No insurance is required in Minnesota"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "parking-passengers-038",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "How long does a new Minnesota resident have to register a vehicle?",
+      "answer": "Up to 60 days.",
+      "explanation": "Bring the vehicle title or registration card, plus your license or other valid ID, to a deputy registrar office.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 40
+      },
+      "tags": ["registration", "residency"],
+      "quiz": {
+        "type": "mc",
+        "options": ["60 days", "30 days", "90 days", "6 months"],
+        "correct": 0
+      }
+    },
+    {
+      "id": "parking-passengers-039",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "What may you not do with a cell phone while driving?",
+      "answer": "Type, read or send electronic messages, or browse the internet.",
+      "explanation": "The ban covers emails, texts and instant messages plus internet access; voice-activated or hands-free use is allowed.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 40
+      },
+      "tags": ["cell-phones", "distracted-driving"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Compose, read or send messages, or access the internet",
+          "Talk using a hands-free device",
+          "Use voice-activated dialing",
+          "Call 911 to report a crash"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "parking-passengers-040",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "What extra fine applies to a driver convicted twice of cell phone message violations?",
+      "answer": "$275 on top of the court's own fine.",
+      "explanation": "The added penalty kicks in at the second or later conviction for composing, reading or sending messages behind the wheel.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 40
+      },
+      "tags": ["cell-phones", "penalty"],
+      "quiz": {
+        "type": "mc",
+        "options": ["$275", "$100", "$500", "$50"],
+        "correct": 0
+      }
     }
   ]
 }
