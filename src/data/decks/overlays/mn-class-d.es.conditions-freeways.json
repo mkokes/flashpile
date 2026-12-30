@@ -1,0 +1,544 @@
+{
+  "schemaVersion": 1,
+  "deckId": "mn-class-d",
+  "locale": "es",
+  "topic": "conditions-freeways",
+  "sourceHash": "141dad79",
+  "cards": {
+    "conditions-freeways-001": {
+      "question": "¿Cuáles son los cinco pasos de SIPDE, el sistema que usan los conductores para evaluar y manejar las situaciones de tráfico?",
+      "answer": "Escanear, Identificar, Predecir, Decidir, Ejecutar.",
+      "explanation": "SIPDE es una rutina que se repite, no una revisión que se hace una sola vez. El conductor examina toda la escena, ubica los peligros que hay en ella, determina lo que podría hacer cada uno, elige una respuesta y luego la lleva a cabo.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Escanear, Identificar, Predecir, Decidir, Ejecutar",
+          "Buscar, Inspeccionar, Planificar, Conducir, Escapar",
+          "Ver, Identificar, Predecir, Decidir, Salir",
+          "Escanear, Inspeccionar, Preparar, Decidir, Evaluar"
+        ]
+      }
+    },
+    "conditions-freeways-002": {
+      "question": "¿Qué le pide hacer el paso de escaneo de SIPDE?",
+      "answer": "Buscar mucho más adelante, a ambos lados y detrás, en busca de peligros y rutas de escape.",
+      "explanation": "Escanear significa mirar mucho más allá del automóvil de enfrente para detectar problemas a tiempo. Buscar espacios libres cerca de intersecciones, tiendas y escuelas le da un lugar hacia donde dirigirse si surge un peligro.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Buscar mucho más adelante, a ambos lados y detrás, en busca de peligros y rutas de escape",
+          "Vigilar solo el vehículo que va justo delante de usted",
+          "Revisar los espejos una vez cada pocos minutos",
+          "Fijar la vista en el pavimento justo delante de su defensa"
+        ]
+      }
+    },
+    "conditions-freeways-003": {
+      "question": "¿El paso de identificar de SIPDE abarca elegir lo que usted haría si un peligro se moviera de repente?",
+      "answer": "No. Identificar es encontrar peligros y conflictos; elegir una respuesta corresponde al paso de decidir.",
+      "explanation": "Identificar clasifica lo que hay allá afuera: vehículos en movimiento y peatones, niños y animales impredecibles, y objetos fijos como baches o barreras de protección. Determinar una respuesta viene después, en el paso de decidir.",
+      "quiz": {
+        "type": "tf",
+        "statement": "El paso de identificar de SIPDE es donde usted elige qué hacer si un peligro se mueve de repente."
+      }
+    },
+    "conditions-freeways-004": {
+      "question": "En SIPDE, ¿qué tipo de acciones corresponden al paso de ejecutar?",
+      "answer": "Usar las luces o la bocina, ajustar la velocidad y cambiar su posición o dirección.",
+      "explanation": "Ejecutar es donde el plan se lleva a cabo en realidad. Los conductores crean espacio y limitan el daño al hacerse notar, ajustar la velocidad a la situación y dirigir el vehículo o cambiarlo a un lugar más seguro.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Usar las luces o la bocina, ajustar la velocidad y cambiar su posición o dirección",
+          "Detectar peligros y calcular la rapidez con que se acerca cada uno",
+          "Revisar intersecciones y entradas de tiendas en busca de rutas de escape",
+          "Determinar qué haría usted si el tráfico cambiara de repente"
+        ]
+      }
+    },
+    "conditions-freeways-005": {
+      "question": "Cuando las carreteras están en mal estado o su vehículo es más largo de lo normal, ¿cuánto debe ser su espacio de seguimiento?",
+      "answer": "De cuatro o cinco segundos.",
+      "explanation": "La cuenta de tres segundos está pensada para vehículos de largo estándar en carreteras en buen estado. El pavimento resbaladizo o un largo adicional alargan la distancia de frenado, así que el espacio necesita una cuenta más larga.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "De cuatro o cinco segundos",
+          "Dos segundos",
+          "Tres segundos",
+          "De siete u ocho segundos"
+        ]
+      }
+    },
+    "conditions-freeways-006": {
+      "question": "¿Qué significa si su automóvil llega a la marca antes de que termine la cuenta de tres segundos?",
+      "answer": "Significa que usted está siguiendo demasiado cerca.",
+      "explanation": "Elija un objeto fijo, como un poste, un letrero o un puente. Cuando el vehículo de adelante pase ese punto, empiece a contar; si usted llega antes de que termine la cuenta, suelte el acelerador hasta que el espacio sea mayor.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Llegar a la marca antes de que termine la cuenta de tres segundos significa que su espacio de seguimiento es seguro."
+      }
+    },
+    "conditions-freeways-007": {
+      "question": "Si otro conductor lo está siguiendo demasiado cerca, ¿debe acelerar para abrir espacio adelante?",
+      "answer": "No. Reduzca un poco la velocidad y deje que ese conductor lo rebase.",
+      "explanation": "Acelerar para escapar de alguien que lo sigue de cerca solo aumenta el riesgo. Bajar la velocidad anima al conductor impaciente a rodearlo y también abre más espacio delante de su propio automóvil.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Cuando otro conductor lo sigue demasiado cerca, la respuesta recomendada es acelerar y abrir espacio."
+      }
+    },
+    "conditions-freeways-008": {
+      "question": "¿Aproximadamente cuánto tarda un conductor desde que ve un peligro hasta que pisa el freno?",
+      "answer": "Alrededor de tres cuartos de segundo.",
+      "explanation": "La distancia de frenado incluye el tiempo para notar un peligro más el tiempo para reaccionar. Solo esa reacción consume unos 0.75 segundos antes de que los frenos empiecen a actuar.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Alrededor de tres cuartos de segundo",
+          "Alrededor de un cuarto de segundo",
+          "Alrededor de segundo y medio",
+          "Alrededor de tres segundos"
+        ]
+      }
+    },
+    "conditions-freeways-009": {
+      "question": "¿Aproximadamente qué parte de los accidentes fatales de tránsito de Minnesota ocurre cuando está oscuro?",
+      "answer": "Casi la mitad.",
+      "explanation": "El tráfico suele ser más ligero de noche, pero las horas de oscuridad aún concentran cerca de la mitad de los accidentes mortales del estado. Preparar su vehículo y su ruta con anticipación importa más en esas horas.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Casi la mitad",
+          "Aproximadamente uno de cada diez",
+          "Aproximadamente uno de cada cinco",
+          "Alrededor de tres de cada cuatro"
+        ]
+      }
+    },
+    "conditions-freeways-010": {
+      "question": "¿Se requieren los faros entre el atardecer y el amanecer?",
+      "answer": "Sí. Deben estar encendidos desde el atardecer hasta el amanecer.",
+      "explanation": "Los faros también se requieren en niebla, lluvia, nieve, aguanieve, granizo o cualquier otro clima que no le permita ver con claridad a 500 pies.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Los conductores deben llevar los faros encendidos desde el atardecer hasta el amanecer."
+      }
+    },
+    "conditions-freeways-011": {
+      "question": "¿Cuándo deben estar sus faros en luz baja?",
+      "answer": "1,000 pies antes de cruzarse con el tráfico que viene de frente, o 200 pies detrás del automóvil de adelante.",
+      "explanation": "Los faros en luz alta pueden deslumbrar a otros conductores. Cambie a luz baja al acercarse al tráfico que viene de frente a 1,000 pies y siempre que siga a otro vehículo a 200 pies o menos.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "1,000 pies antes de cruzarse con el tráfico que viene de frente, o 200 pies detrás del automóvil de adelante",
+          "500 pies antes de cruzarse con el tráfico que viene de frente, o 300 pies detrás del automóvil de adelante",
+          "200 pies antes de cruzarse con el tráfico que viene de frente, o 1,000 pies detrás del automóvil de adelante",
+          "Solo cuando la lluvia, la nieve o la niebla reducen la visibilidad"
+        ]
+      }
+    },
+    "conditions-freeways-012": {
+      "question": "Cuando los faros del tráfico que viene de frente lo deslumbran de noche, ¿debe guiarse por la línea central?",
+      "answer": "No. Use como referencia la línea blanca del borde de la carretera.",
+      "explanation": "Mirar hacia la línea central atrae su automóvil hacia el tráfico que viene de frente. Si lo deslumbran las luces de atrás, cambie a un espejo de día y noche o incline su espejo normal.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Si los faros del tráfico que viene de frente lo deslumbran, la línea central es la mejor referencia para mantenerse en su carril."
+      }
+    },
+    "conditions-freeways-013": {
+      "question": "¿Para qué sirve el carril de aceleración al final de una rampa de entrada a la autopista?",
+      "answer": "Para ganar velocidad y equiparar el flujo del tráfico de la autopista antes de incorporarse.",
+      "explanation": "El carril le permite alcanzar la velocidad del tráfico en lugar de frenar la autopista. Usted debe ceder el paso a los vehículos que ya van por la autopista, así que ponga el direccional y deslícese a un espacio en el que pueda entrar con seguridad.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Ganar velocidad para equiparar el flujo del tráfico de la autopista antes de incorporarse",
+          "Esperar hasta que la autopista quede despejada antes de avanzar",
+          "Dejar que el tráfico de la autopista baje la velocidad para abrirle espacio",
+          "Rebasar vehículos más lentos antes de que empiecen los carriles principales"
+        ]
+      }
+    },
+    "conditions-freeways-014": {
+      "question": "¿Debe ceder el paso al tráfico que ya va por la autopista un conductor que sale de una rampa de entrada?",
+      "answer": "Sí. Los conductores que entran deben ceder el paso a los vehículos que ya están en la autopista.",
+      "explanation": "Incorporarse es responsabilidad del conductor que baja por la rampa. Iguale la velocidad del tráfico al que se une, indique su intención con el direccional y espere una abertura en la que pueda entrar sin obligar a otro conductor a frenar.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un conductor que se incorpora desde una rampa de entrada debe ceder el paso al tráfico que ya transita por la autopista."
+      }
+    },
+    "conditions-freeways-015": {
+      "question": "¿A qué velocidad debe ir en una autopista?",
+      "answer": "A la misma velocidad general del tráfico que lo rodea, sin superar nunca el límite indicado.",
+      "explanation": "Conducir cerca de la velocidad de los automóviles vecinos reduce las diferencias de velocidad que causan colisiones. El máximo indicado sigue aplicando aun cuando el tráfico a su alrededor vaya más rápido.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "A la misma velocidad general del tráfico que lo rodea, sin superar nunca el límite indicado",
+          "Siempre cinco millas por hora por debajo del tráfico que lo rodea",
+          "La velocidad que mantenga libre el carril izquierdo",
+          "Diez millas por hora por encima del límite al rebasar"
+        ]
+      }
+    },
+    "conditions-freeways-016": {
+      "question": "¿Qué tan lento debe ir el tráfico de la autopista antes de que un autobús de tránsito pueda usar el acotamiento?",
+      "answer": "A menos de 35 mph.",
+      "explanation": "Los autobuses de los sistemas de tránsito y movilidad metropolitana pueden usar el acotamiento de una autopista o de una autopista expresa, pero solo cuando la velocidad en los carriles principales baja de 35 mph.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "A menos de 35 mph",
+          "A menos de 25 mph",
+          "A menos de 45 mph",
+          "A cualquier velocidad si el acotamiento está despejado"
+        ]
+      }
+    },
+    "conditions-freeways-017": {
+      "question": "¿Hay una velocidad máxima para un autobús que usa el acotamiento de la autopista?",
+      "answer": "Sí. Un autobús en el acotamiento nunca puede superar 35 mph.",
+      "explanation": "El autobús tampoco puede ir más de 15 mph más rápido que el tráfico de los carriles principales. Los conductores de autobuses que usan el acotamiento deben ceder el paso al tráfico que entra, sale o se incorpora, y a cualquier otra cosa que use el acotamiento.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un autobús que viaja por el acotamiento de una autopista nunca puede ir a más de 35 mph."
+      }
+    },
+    "conditions-freeways-018": {
+      "question": "¿Para qué se pueden usar los letreros de mensajes de la autopista durante una Alerta AMBER?",
+      "answer": "Para mostrar detalles como la descripción de un vehículo y pedir a los conductores que se comuniquen con las autoridades.",
+      "explanation": "Los letreros al lado de la carretera normalmente avisan de accidentes, vehículos detenidos y demoras más adelante. Cuando se emite una Alerta AMBER por un niño secuestrado, los letreros difunden la descripción del vehículo involucrado.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Mostrar detalles como la descripción de un vehículo y pedir a los conductores que se comuniquen con las autoridades",
+          "Publicar los precios actuales de la gasolina en las próximas salidas",
+          "Nombrar a los conductores involucrados en un accidente cercano",
+          "Indicar el límite de velocidad del siguiente tramo de autopista"
+        ]
+      }
+    },
+    "conditions-freeways-019": {
+      "question": "¿Quiénes pueden circular legalmente por un carril para vehículos de alta ocupación?",
+      "answer": "Las motocicletas, los autobuses y cualquier automóvil con al menos dos ocupantes.",
+      "explanation": "Los carriles HOV están reservados para premiar los viajes compartidos y el transporte público. Un conductor solo en su automóvil no califica, y las motocicletas y los autobuses quedan incluidos sin importar cuántas personas lleven.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Las motocicletas, los autobuses y cualquier automóvil con al menos dos ocupantes",
+          "Solo autobuses y automóviles con tres o más ocupantes",
+          "Cualquier vehículo durante las horas indicadas para HOV",
+          "Automóviles con dos o más ocupantes, pero no motocicletas"
+        ]
+      }
+    },
+    "conditions-freeways-020": {
+      "question": "¿Puede un conductor solo usar un carril HOV cuando el tráfico general está congestionado?",
+      "answer": "No. Los carriles HOV están limitados a motocicletas, autobuses y automóviles con al menos dos personas a bordo.",
+      "explanation": "El tráfico pesado no abre un carril HOV a un conductor solitario. La restricción depende de cuántas personas van en el vehículo, no de cuánta demora haya en los otros carriles.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un conductor solo en su automóvil puede usar un carril HOV siempre que los otros carriles estén congestionados."
+      }
+    },
+    "conditions-freeways-021": {
+      "question": "¿Cómo circula el tráfico por un intercambiador en diamante divergente?",
+      "answer": "Los carriles cambian de lado a ambos lados del puente y los conductores se desvían a la izquierda hacia la rampa.",
+      "explanation": "El cruce a cada lado del puente elimina el giro brusco a la izquierda a través del tráfico que viene de frente. En lugar de esperar una abertura, los conductores se deslizan a la izquierda hacia el flujo de la rampa.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Los carriles cambian de lado a ambos lados del puente y los conductores se desvían a la izquierda hacia la rampa",
+          "Los conductores giran a la derecha a través del tráfico que viene de frente en cada extremo del puente",
+          "El tráfico usa una rampa en bucle a la derecha para cada giro",
+          "Los giros a la izquierda pasan por un camellón con semáforo en el puente"
+        ]
+      }
+    },
+    "conditions-freeways-022": {
+      "question": "¿Cuánto reduce un intercambiador en diamante divergente las demoras generales del tráfico?",
+      "answer": "Hasta 60 por ciento.",
+      "explanation": "Menos puntos de conflicto, puntos de conflicto distribuidos por todo el intercambiador y líneas de visión más largas en los giros permiten que el diseño mueva el tráfico con menos demoras y menos accidentes.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Hasta 60 por ciento",
+          "Hasta 20 por ciento",
+          "Hasta 40 por ciento",
+          "Hasta 80 por ciento"
+        ]
+      }
+    },
+    "conditions-freeways-023": {
+      "question": "¿Quedarse sin gasolina cuenta como una emergencia que le permite detenerse en una autopista interestatal?",
+      "answer": "No. La falta de combustible no es una emergencia y detenerse por ella puede resultar en una citación.",
+      "explanation": "Detenerse o estacionarse en una autopista interestatal es ilegal fuera de una emergencia real. Al conductor que se queda sin combustible se le trata como una infracción, no como una avería inevitable.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Quedarse sin combustible cuenta como una emergencia que permite detenerse en una autopista interestatal."
+      }
+    },
+    "conditions-freeways-024": {
+      "question": "Si debe detenerse en el acotamiento de una autopista, ¿a qué distancia detrás de su vehículo deben colocarse las bengalas o los reflectores?",
+      "answer": "Entre 100 y 500 pies detrás, a lo largo del borde derecho de la carretera.",
+      "explanation": "Advierta a los conductores que se acercan con tiempo. Coloque bengalas o reflectores entre 100 y 500 pies detrás del automóvil, a lo largo del borde derecho de la carretera, y encienda las luces de emergencia si el automóvil las tiene.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Entre 100 y 500 pies detrás",
+          "Entre 50 y 150 pies detrás",
+          "Entre 200 y 400 pies detrás",
+          "Entre 500 y 900 pies detrás"
+        ]
+      }
+    },
+    "conditions-freeways-025": {
+      "question": "¿Qué debe hacer si se pasa de su salida de la autopista?",
+      "answer": "Seguir avanzando y tomar la siguiente salida.",
+      "explanation": "Retroceder o hacer una vuelta en U en una autopista está prohibido para los conductores comunes. Continuar hasta la siguiente salida es la única forma legal de retomar su ruta.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Continuar hasta la siguiente salida",
+          "Retroceder por el acotamiento hasta la salida",
+          "Detenerse y esperar a que se despeje la rampa",
+          "Hacer una vuelta en U en el espacio del camellón central"
+        ]
+      }
+    },
+    "conditions-freeways-026": {
+      "question": "¿Qué tipo de distracción se describe como estar absorto en sus pensamientos?",
+      "answer": "La distracción cognitiva.",
+      "explanation": "Minnesota agrupa las distracciones en visuales (la vista fuera de la carretera), mecánicas o físicas (las manos fuera del volante) y cognitivas (la mente fuera de la tarea). Soñar despierto encaja en la categoría cognitiva.",
+      "quiz": {
+        "type": "mc",
+        "options": ["Cognitiva", "Visual", "Mecánica o física", "Auditiva"]
+      }
+    },
+    "conditions-freeways-027": {
+      "question": "¿Quitar las manos del volante es un ejemplo de distracción visual?",
+      "answer": "No. Quitar las manos es una distracción mecánica, o física.",
+      "explanation": "La distracción visual tiene que ver con hacia dónde van sus ojos, como mirar fijamente la escena de un accidente. Que las manos dejen el volante para alcanzar un teléfono o comida pertenece a la categoría mecánica.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Quitar las manos del volante es un ejemplo de distracción visual."
+      }
+    },
+    "conditions-freeways-028": {
+      "question": "¿Puede enviar legalmente un mensaje de texto mientras está detenido en un semáforo en rojo?",
+      "answer": "No. Minnesota prohíbe enviar mensajes de texto, correos electrónicos y navegar por internet mientras conduce, incluso detenido en el tráfico.",
+      "explanation": "La prohibición de usar un dispositivo inalámbrico para escribir mensajes, correos o navegar aplica incluso cuando el automóvil no se mueve, como en un semáforo o en el tráfico lento. Alcanzar el teléfono también le quita los ojos y las manos de la carretera.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Enviar un mensaje de texto es legal mientras está detenido en un semáforo en rojo, siempre que el automóvil no se esté moviendo."
+      }
+    },
+    "conditions-freeways-029": {
+      "question": "¿Qué uso de audífonos es ilegal para un conductor en Minnesota?",
+      "answer": "Conducir con audífonos o auriculares que cubren ambos oídos al mismo tiempo.",
+      "explanation": "Escuchar con dos auriculares bloquea las sirenas y otros sonidos que necesita oír. Cubrirse ambos oídos de esa manera mientras conduce va contra la ley.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Audífonos o auriculares que cubren ambos oídos a la vez",
+          "Un auricular para oír indicaciones giro a giro",
+          "Reproducir la radio por las bocinas del automóvil",
+          "Colocar un teléfono en un soporte del tablero"
+        ]
+      }
+    },
+    "conditions-freeways-030": {
+      "question": "¿Qué comportamiento es típico de un conductor agresivo?",
+      "answer": "Colarse entre otros automóviles por el acotamiento.",
+      "explanation": "La conducción agresiva suele venir de ir más rápido que quienes lo rodean, y se manifiesta en seguir demasiado cerca, cambios bruscos de carril sin direccional, rebases por el acotamiento y miradas furiosas o amenazas.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Colarse entre otros automóviles por el acotamiento",
+          "Poner el direccional antes de cambiar de carril",
+          "Mantener un espacio amplio detrás del siguiente automóvil",
+          "Ceder el paso cuando otro conductor se incorpora"
+        ]
+      }
+    },
+    "conditions-freeways-031": {
+      "question": "Cuando un conductor agresivo lo confronta, ¿es prudente sostenerle la mirada?",
+      "answer": "No. Evite el contacto visual, apártese de su camino y no lo desafíe.",
+      "explanation": "Tomar represalias o sostener la mirada puede agravar un encuentro tenso. Dejar ir al otro conductor y negarse a involucrarse evita que un mal momento se convierta en un accidente.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Si un conductor agresivo lo confronta, lo mejor es evitar el contacto visual y dejar pasar la situación."
+      }
+    },
+    "conditions-freeways-032": {
+      "question": "¿Es legal en Minnesota conducir con cuatro personas en el asiento delantero?",
+      "answer": "No. Acomodar a más de tres personas en el frente, o una carga que le bloquee la vista, obstruye la visibilidad.",
+      "explanation": "Los pasajeros o la carga que ocultan el parabrisas o los costados del automóvil, o que estorban los controles, constituyen una vista obstruida y violan la ley.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Conducir con cuatro personas en el asiento delantero es ilegal en Minnesota porque obstruye su vista."
+      }
+    },
+    "conditions-freeways-033": {
+      "question": "Cuando una carga sobresale cuatro pies o más por detrás de un vehículo, ¿qué advertencia debe colocarse?",
+      "answer": "Una bandera cuadrada de 16 pulgadas, roja, amarilla o naranja, en el extremo de la carga.",
+      "explanation": "De noche, la carga también necesita un farol o una lámpara roja que se pueda ver desde al menos 500 pies. El marcador avisa a los conductores de atrás que dejen espacio para lo que sobresale.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Una bandera cuadrada de 16 pulgadas de color rojo, amarillo o naranja",
+          "Una bandera cuadrada de 24 pulgadas de color rojo o naranja",
+          "Una bandera cuadrada de 12 pulgadas de color blanco o ámbar",
+          "Un reflector rojo de cuatro pulgadas"
+        ]
+      }
+    },
+    "conditions-freeways-034": {
+      "question": "¿Cuánto espacio debe dejar detrás de otros vehículos cuando remolca una casa rodante o un remolque?",
+      "answer": "Al menos 500 pies.",
+      "explanation": "El peso y la longitud adicionales hacen peligrosa una frenada repentina. Un espacio de 500 pies le permite evitar el frenado brusco que podría voltear el remolque y el vehículo que lo remolca.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Al menos 500 pies",
+          "Al menos 100 pies",
+          "Al menos 200 pies",
+          "Al menos 50 pies"
+        ]
+      }
+    },
+    "conditions-freeways-035": {
+      "question": "Cuando un remolque está cargado, ¿cuánto de su peso debe descansar sobre el enganche?",
+      "answer": "Entre 10 y 15 por ciento.",
+      "explanation": "El peso adecuado sobre el enganche evita que el remolque se balancee. Con la carga equilibrada, el piso del remolque también debe quedar a nivel.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "De 10 a 15 por ciento",
+          "De 2 a 6 por ciento",
+          "De 20 a 25 por ciento",
+          "De 35 a 40 por ciento"
+        ]
+      }
+    },
+    "conditions-freeways-036": {
+      "question": "¿Cuál es la longitud máxima permitida para un remolque en Minnesota?",
+      "answer": "45 pies.",
+      "explanation": "El mismo límite de 45 pies aplica a las casas rodantes tipo A, B y C, mientras que los vehículos de una sola unidad generalmente tienen un máximo de 40 pies.",
+      "quiz": {
+        "type": "mc",
+        "options": ["45 pies", "40 pies", "53 pies", "60 pies"]
+      }
+    },
+    "conditions-freeways-037": {
+      "question": "¿Un remolque que pesa 3,000 libras o más necesita sus propios frenos?",
+      "answer": "Sí. Un remolque con un peso bruto vehicular de 3,000 libras o más necesita sus propios frenos.",
+      "explanation": "Los frenos del vehículo que remolca probablemente no se diseñaron para una carga pesada. Frenar con fuerza desde la velocidad de la autopista puede voltear el remolque y el automóvil.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un remolque con un peso bruto de 3,000 libras o más debe estar equipado con frenos."
+      }
+    },
+    "conditions-freeways-038": {
+      "question": "¿Qué edad debe tener para operar una combinación de vehículos recreativos?",
+      "answer": "18 años.",
+      "explanation": "Una combinación empareja una camioneta o un tractocamión recreativo con un remolque de casa rodante, posiblemente con un segundo remolque detrás. La capacidad de remolque de la camioneta debe ser igual o mayor que el peso de todo lo que se remolca.",
+      "quiz": {
+        "type": "mc",
+        "options": ["18 años", "16 años", "21 años", "25 años"]
+      }
+    },
+    "conditions-freeways-039": {
+      "question": "Antes de conducir con clima invernal, ¿qué debe limpiar de su vehículo?",
+      "answer": "La nieve y el hielo del cofre, las ventanas y las luces.",
+      "explanation": "La nieve que queda puede deslizarse al parabrisas o volar hacia el tráfico detrás de usted, y unas luces cubiertas reducen lo bien que otros lo ven. La preparación invernal también incluye líquido limpiaparabrisas con anticongelante y una prueba suave de los frenos en el camino.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "La nieve y el hielo del cofre, las ventanas y las luces",
+          "La nieve solo del techo",
+          "El hielo solo del parabrisas y los espejos",
+          "La nieve solo de las luces y la placa"
+        ]
+      }
+    },
+    "conditions-freeways-040": {
+      "question": "¿Es buena idea usar el control de velocidad en una carretera invernal resbaladiza?",
+      "answer": "No. Evite el control de velocidad cuando la carretera esté congelada o cubierta de nieve.",
+      "explanation": "El control de velocidad sigue alimentando potencia cuando una llanta pierde agarre, lo que hace más difícil controlar un derrape. Los conductores también deben probar la superficie frenando suavemente mientras avanzan despacio.",
+      "quiz": {
+        "type": "tf",
+        "statement": "El control de velocidad ayuda al conductor a mantenerse estable en carreteras congeladas."
+      }
+    },
+    "conditions-freeways-041": {
+      "question": "¿Cuándo puede rebasar a un quitanieves en una carretera nevada?",
+      "answer": "Solo cuando el vehículo completo esté a la vista.",
+      "explanation": "Los quitanieves levantan nubes de nieve que pueden ocultar la carretera y otros peligros, así que rebasar antes de ver el vehículo completo es riesgoso. Manténgase bien atrás para evitar la arena, el hielo y la nieve que despide la hoja.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Solo cuando el quitanieves completo esté visible",
+          "Siempre que las luces del quitanieves estén encendidas",
+          "Tan pronto como la línea central lo permita",
+          "Solo cuando el quitanieves se aparte al acotamiento"
+        ]
+      }
+    },
+    "conditions-freeways-042": {
+      "question": "¿Puede una ciudad declarar una emergencia por nieve que restrinja dónde puede estacionarse?",
+      "answer": "Sí. Las reglas de estacionamiento pueden entrar en vigor mientras se limpian las calles, y quienes las violen pueden recibir multas o ser remolcados.",
+      "explanation": "Una nevada fuerte puede llevar a una ciudad a declarar una emergencia por nieve. Seguir las reglas temporales de estacionamiento permite que los quitanieves limpien las calles y evita una multa o un remolque.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Durante una emergencia por nieve declarada, las reglas de estacionamiento pueden cambiar y quienes las ignoran enfrentan multas o el remolque."
+      }
+    },
+    "conditions-freeways-043": {
+      "question": "¿Qué artículo recomienda Minnesota para un kit de supervivencia invernal?",
+      "answer": "Una bandera roja para sujetar a la antena de su vehículo.",
+      "explanation": "El kit también debe incluir una pala, arena o sal, ropa abrigadora, una cobija, comida y agua, cables para pasar corriente, bengalas y un botiquín de primeros auxilios. La bandera hace que un automóvil varado sea más fácil de ver.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Una bandera roja para la antena",
+          "Una lata de sellador de llantas",
+          "Un banco plegable",
+          "Un arrancador portátil"
+        ]
+      }
+    },
+    "conditions-freeways-044": {
+      "question": "Si está varado con clima frío, ¿por qué debe quedarse con su vehículo?",
+      "answer": "Porque la mayoría de las muertes ocurren entre personas que dejaron el automóvil, se perdieron y quedaron expuestas al frío.",
+      "explanation": "Su automóvil es un refugio y es más fácil de encontrar para los rescatistas que una persona a pie. Quedarse adentro también lo mantiene cerca de los suministros que guardó.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Salir es lo que mata a la mayoría de las personas varadas",
+          "Es el único lugar para cargar un teléfono",
+          "Caminar lo calienta más rápido que esperar",
+          "El combustible se acaba antes si se queda"
+        ]
+      }
+    },
+    "conditions-freeways-045": {
+      "question": "Mientras está varado, ¿cuánto tiempo sugiere Minnesota encender el motor cada hora?",
+      "answer": "Alrededor de 10 minutos.",
+      "explanation": "Caliente el interior con el motor y la calefacción, luego apáguelo y repita mientras dure el combustible. Diez minutos por hora es lo adecuado, y al menos una ventana debe quedar entreabierta para que no se acumule el monóxido de carbono.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Alrededor de 10 minutos",
+          "Alrededor de 30 minutos",
+          "Alrededor de 45 minutos",
+          "Alrededor de 60 minutos"
+        ]
+      }
+    }
+  }
+}
