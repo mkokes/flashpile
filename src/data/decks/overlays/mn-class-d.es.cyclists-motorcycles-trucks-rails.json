@@ -1,0 +1,549 @@
+{
+  "schemaVersion": 1,
+  "deckId": "mn-class-d",
+  "locale": "es",
+  "topic": "cyclists-motorcycles-trucks-rails",
+  "sourceHash": "40675cd5",
+  "cards": {
+    "cyclists-motorcycles-trucks-rails-001": {
+      "question": "¿En qué dirección debe andar un ciclista por una carretera de Minnesota?",
+      "answer": "En el mismo sentido que el tráfico, nunca en contra.",
+      "explanation": "Los ciclistas deben seguir las leyes de tránsito, y eso incluye avanzar en el mismo sentido en que se mueve el tráfico y no de frente. Venir hacia los autos en sentido contrario oculta al ciclista ante los conductores que salen de entradas de auto y calles laterales.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "En el mismo sentido que el tráfico",
+          "En contra del tráfico, de frente a los autos que vienen",
+          "Por la acera, en cualquier dirección",
+          "Por el borde izquierdo de la carretera"
+        ]
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-002": {
+      "question": "Un ciclista quiere indicar un giro a la derecha. ¿Qué señal con el brazo es la correcta?",
+      "answer": "Brazo izquierdo extendido con el codo doblado hacia arriba, o brazo derecho extendido recto.",
+      "explanation": "Las señales con el brazo de un ciclista coinciden con las que usan los conductores. Para un giro a la derecha, levante el brazo izquierdo con el codo doblado mientras lo mantiene extendido, o extienda el brazo derecho recto hacia el lado. El giro a la izquierda usa el brazo izquierdo recto, y la detención usa el brazo izquierdo doblado hacia abajo.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Brazo izquierdo extendido con el codo doblado hacia arriba, o brazo derecho recto",
+          "Brazo izquierdo extendido recto hacia el lado",
+          "Brazo izquierdo extendido con la mano apuntando al suelo",
+          "Brazo derecho levantado con el codo doblado hacia arriba"
+        ]
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-003": {
+      "question": "¿Debe un ciclista detenerse por completo en un letrero de ALTO cuando no hay tráfico cerca?",
+      "answer": "No. Al ciclista le basta con controlar la velocidad lo suficiente para detenerse ante la intersección y luego puede continuar si no hay ningún vehículo cerca.",
+      "explanation": "Los ciclistas deben obedecer los letreros de tránsito, pero la regla en un letrero de ALTO es reducir la velocidad lo suficiente para poder detenerse antes de la intersección o del cruce peatonal. Si no hay vehículos cerca, el ciclista puede girar o continuar sin detenerse por completo.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un ciclista tiene que detenerse por completo en un letrero de ALTO aunque no haya tráfico cerca."
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-004": {
+      "question": "¿Por dónde debe andar un ciclista cuando no hay peligros en el carril?",
+      "answer": "Por el lado derecho, junto al tráfico más rápido.",
+      "explanation": "Normalmente un ciclista se mantiene cerca del borde derecho de la carretera, junto al tráfico más rápido. Desplazarse hacia el centro del carril está permitido para esquivar peligros, al rebasar a alguien o para preparar un giro a la izquierda.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Por el lado derecho, junto al tráfico más rápido",
+          "Por el centro del carril en todo momento",
+          "Por el borde izquierdo junto al tráfico que viene de frente",
+          "Por el acotamiento aunque el carril esté despejado"
+        ]
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-005": {
+      "question": "¿Pueden dos ciclistas andar uno al lado del otro en una carretera de Minnesota?",
+      "answer": "Sí, si se mantienen dentro de un solo carril y no detienen el tráfico.",
+      "explanation": "Andar en dos hileras lado a lado está permitido siempre que la pareja permanezca dentro de un solo carril y no bloquee a los demás vehículos. Repartirse en más de un carril, o hacer que los autos reduzcan la velocidad sin necesidad, rompería la regla.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Dos ciclistas pueden viajar lado a lado si se mantienen en un solo carril y no detienen el tráfico."
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-006": {
+      "question": "Un semáforo nunca detecta una bicicleta y se queda en rojo durante un tiempo inusualmente largo. ¿Qué puede hacer el ciclista?",
+      "answer": "Detenerse, esperar un tiempo razonable y luego cruzar cuando sea claramente seguro.",
+      "explanation": "El ciclista que se ha detenido por completo puede pasar por un semáforo que parece averiado o que no detecta la bicicleta. Antes de hacerlo, la luz debe haber permanecido en rojo un tiempo irrazonable, no debe acercarse nadie y cualquier tráfico cercano debe estar lo bastante lejos para no representar un peligro.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Detenerse, esperar un tiempo razonable y luego cruzar cuando sea claramente seguro",
+          "Pasar con la luz roja sin detenerse",
+          "Esperar a que un agente de policía dirija el tráfico",
+          "Usar la acera por el resto del recorrido"
+        ]
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-007": {
+      "question": "¿La excepción para ciclistas por un semáforo que no detecta la bicicleta excusa otros cargos civiles o penales?",
+      "answer": "No. Solo excusa la infracción de pasar con la luz roja en sí.",
+      "explanation": "La excepción para una bicicleta que un semáforo nunca detectó se aplica únicamente a la infracción de entrar o cruzar una intersección con luz roja. No protege al ciclista de otras reclamaciones civiles ni de cargos penales.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un ciclista que pasa con la luz roja porque el semáforo no detectó la bicicleta queda protegido de cualquier otra acción civil o penal."
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-008": {
+      "question": "Además de las intersecciones, ¿dónde deben estar atentos los conductores al tráfico de bicicletas?",
+      "answer": "En las aceras y cerca de las salidas de callejones y entradas de auto.",
+      "explanation": "Las bicicletas pueden aparecer donde los conductores no las esperan, incluidas las aceras, las intersecciones y las salidas de callejones y entradas de auto. Los conductores también deben tener especial precaución con el tráfico de bicicletas cuando ya oscureció.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "En las aceras y cerca de callejones y entradas de auto",
+          "Solo en los senderos marcados para bicicletas",
+          "Solo en el centro del carril",
+          "En autopistas y distribuidores viales"
+        ]
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-009": {
+      "question": "¿Qué velocidad máxima define a una bicicleta motorizada, o ciclomotor, en Minnesota?",
+      "answer": "30 millas por hora o menos.",
+      "explanation": "Un ciclomotor cuenta como bicicleta motorizada según su velocidad máxima de 30 mph. Por lo general se le aplican las reglas de las bicicletas, pero una bicicleta con asistencia eléctrica cuyo motor ayuda a pedalear se trata como una bicicleta común.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "30 millas por hora",
+          "15 millas por hora",
+          "25 millas por hora",
+          "45 millas por hora"
+        ]
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-010": {
+      "question": "¿Dónde no está permitido andar en bicicletas motorizadas, o ciclomotores?",
+      "answer": "En aceras, autopistas y carriles o senderos apartados para peatones y bicicletas.",
+      "explanation": "Los ciclomotores siguen la mayoría de las reglas de las bicicletas, pero están prohibidos en aceras, autopistas y caminos o carriles designados para peatones y bicicletas. El conductor tiene que usar la calzada en su lugar.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Las bicicletas motorizadas se pueden manejar en aceras, autopistas y senderos apartados para peatones."
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-011": {
+      "question": "¿Cómo se compara su distancia de seguimiento detrás de una motocicleta con el espacio que deja detrás de un auto?",
+      "answer": "Igual o mayor.",
+      "explanation": "Un motociclista puede tener dificultades para controlar la motocicleta y podría zigzaguear, así que usted necesita espacio para maniobrar. Dejar al menos el mismo espacio que dejaría detrás de un auto le da tiempo para evitar chocar con el motociclista.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Igual o mayor",
+          "Menor, porque las motocicletas frenan más rápido",
+          "La mitad que detrás de un auto",
+          "Exactamente el largo de un auto"
+        ]
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-012": {
+      "question": "¿Qué debe hacer mientras una motocicleta lo está rebasando?",
+      "answer": "Mantener su posición en el carril y su velocidad hasta que el motociclista termine de rebasarlo.",
+      "explanation": "Acelerar o desviarse mientras una motocicleta va a un lado hace peligroso el rebase. Mantenerse estable permite que el motociclista complete la maniobra y regrese al carril con seguridad.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Cuando una motocicleta lo rebasa, mantenga su posición en el carril y su velocidad hasta que el motociclista termine."
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-013": {
+      "question": "¿Es legal conducir al lado de una motocicleta dentro del mismo carril?",
+      "answer": "Nunca lo haga; acorralar a un motociclista es ilegal y peligroso.",
+      "explanation": "Compartir un carril con una motocicleta lado a lado deja al motociclista sin espacio para reaccionar. Acorralar a un motociclista va contra la ley y es riesgoso, así que mantenga su vehículo fuera del espacio del motociclista.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Nunca lo haga; acorralar a un motociclista es ilegal y peligroso",
+          "Está bien si deja 3 pies de espacio",
+          "Se permite cuando el tráfico está detenido",
+          "Se exige cuando la motocicleta va a girar a la izquierda"
+        ]
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-014": {
+      "question": "Cuando una motocicleta se desplaza entre carriles en una carretera con tráfico en movimiento, ¿qué reglas de velocidad debe seguir el motociclista?",
+      "answer": "No más de 25 mph, y no más de 15 mph más rápido que el tráfico al que rebasa.",
+      "explanation": "El desplazamiento entre carriles se aplica solo donde dos o más carriles van en el mismo sentido y el tráfico está en movimiento. El motociclista mantiene la motocicleta a 25 mph o menos y no más de 15 mph por encima del ritmo de los carriles de alrededor.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Máximo 25 mph, y como mucho 15 mph sobre la velocidad del tráfico",
+          "Máximo 15 mph, y como mucho 25 mph sobre la velocidad del tráfico",
+          "Máximo 35 mph, y como mucho 10 mph sobre la velocidad del tráfico",
+          "Máximo 25 mph, y como mucho 5 mph sobre la velocidad del tráfico"
+        ]
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-015": {
+      "question": "¿Cuándo se permite que una motocicleta filtre entre carriles?",
+      "answer": "Cuando dos o más carriles van en el mismo sentido y el tráfico está detenido.",
+      "explanation": "Filtrar entre carriles permite que una motocicleta avance entre el tráfico que no se mueve, como en un semáforo en rojo o en un embotellamiento. Dos o más carriles deben ir en el mismo sentido, y el motociclista no puede ir más de 15 mph por encima del ritmo de esos carriles.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Dos o más carriles en el mismo sentido con el tráfico detenido",
+          "Un solo carril con el tráfico moviéndose despacio",
+          "Cualquier carretera de varios carriles con el tráfico en movimiento",
+          "Solo en autopistas con un acotamiento ancho"
+        ]
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-016": {
+      "question": "¿A qué velocidad puede viajar una motocicleta cuando filtra junto a tráfico detenido?",
+      "answer": "A no más de 15 mph por encima del ritmo de esos carriles.",
+      "explanation": "Filtrar entre carriles tiene una sola condición de velocidad: el motociclista no puede ir más de 15 mph más rápido que el ritmo de los carriles que usa. La cifra de 25 mph corresponde al desplazamiento entre carriles, no al filtrado.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Una motocicleta que filtra entre carriles puede viajar hasta 25 mph más rápido que el tráfico detenido."
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-017": {
+      "question": "¿Dónde y cómo ocurren la mayoría de los choques entre auto y motocicleta?",
+      "answer": "En intersecciones urbanas, a menudo cuando un conductor gira a la izquierda delante de una motocicleta que viene.",
+      "explanation": "Las motocicletas ofrecen mucha menos protección en un choque que los autos o los camiones. La colisión más común entre auto y motocicleta ocurre en una intersección de la ciudad, y muchas suceden cuando un conductor no cede el paso y gira a la izquierda delante del motociclista.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "En intersecciones urbanas, cuando un auto gira a la izquierda delante de la motocicleta",
+          "En autopistas rurales durante cambios de carril",
+          "En estacionamientos al dar marcha atrás",
+          "En cruces de vías del tren durante la hora pico"
+        ]
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-018": {
+      "question": "¿Puede un motociclista usar un carril para vehículos de alta ocupación?",
+      "answer": "Sí. Las motocicletas están permitidas en los carriles HOV.",
+      "explanation": "Las leyes de derecho de paso cubren a los motociclistas igual que a los demás conductores, y los carriles para vehículos de alta ocupación también están abiertos a ellos. Espere ver motocicletas allí.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Los motociclistas tienen permitido usar los carriles para vehículos de alta ocupación."
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-019": {
+      "question": "¿Qué viajeros se consideran usuarios vulnerables de la carretera?",
+      "answer": "Conductores de vehículos de dos o tres ruedas, usuarios de dispositivos de movilidad eléctricos, personas a caballo, caminantes y usuarios de patinetes motorizados.",
+      "explanation": "Estos viajeros usan las carreteras, los caminos para bicicletas, las aceras o los senderos y no tienen cinturones de seguridad ni bolsas de aire, por lo que un choque tiene más probabilidades de lesionarlos. Los conductores deben estar atentos a ellos y a cualquier persona que los acompañe.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Conductores de vehículos de dos o tres ruedas, dispositivos de movilidad eléctricos, jinetes y patinetes motorizados",
+          "Solo peatones y ciclistas",
+          "Solo niños y peatones mayores",
+          "Solo motociclistas y pasajeros de autobús"
+        ]
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-020": {
+      "question": "¿Qué es un Vehículo Eléctrico de Vecindario (NEV)?",
+      "answer": "Un auto eléctrico de baja velocidad con tres o cuatro ruedas, capaz de ir de 20 a 25 mph.",
+      "explanation": "Los NEV son vehículos eléctricos pequeños limitados a velocidades bajas. Tienen título de propiedad y registro del vehículo de DVS, y no se pueden usar para un examen de manejo.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Un vehículo eléctrico de tres o cuatro ruedas que alcanza de 20 a 25 mph",
+          "Un auto eléctrico capaz de velocidades de autopista",
+          "Un patinete motorizado de tres ruedas a gasolina",
+          "Una motocicleta de baja velocidad con dos ruedas"
+        ]
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-021": {
+      "question": "¿Dónde puede un conductor con licencia Clase D operar un Vehículo Eléctrico de Vecindario?",
+      "answer": "Solo en calles señalizadas a 35 mph o menos.",
+      "explanation": "Un NEV se limita a calles señalizadas a 35 mph o menos. Cualquier conductor con licencia Clase D puede operar uno, pero los NEV no se permiten durante el examen de manejo.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Calles señalizadas a 35 mph o menos",
+          "Cualquier calle, incluidas las autopistas",
+          "Calles señalizadas a 25 mph o menos",
+          "Solo caminos privados y entradas de auto"
+        ]
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-022": {
+      "question": "¿Qué vehículos entran en la definición de vehículo comercial?",
+      "answer": "Cualquier vehículo o combinación de más de 26,000 libras que transporte pasajeros o carga, más autobuses y vehículos con rótulos de materiales peligrosos.",
+      "explanation": "El umbral de peso es de más de 26,000 libras para un vehículo o combinación que se usa para transportar personas o mercancía. Los autobuses, incluidos los autobuses escolares de cualquier tamaño, y los vehículos más pequeños que muestran rótulos de materiales peligrosos también cuentan como comerciales.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Más de 26,000 libras que transporta pasajeros o carga, más autobuses y vehículos con rótulos de materiales peligrosos",
+          "Cualquier camión o camioneta usada para entregas comerciales",
+          "Vehículos de más de 10,000 libras que transportan carga",
+          "Solo tractocamiones y autobuses urbanos"
+        ]
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-023": {
+      "question": "En terreno plano, ¿cuánto más tarda en rebasar un camión o autobús que a un auto?",
+      "answer": "De tres a cinco segundos más.",
+      "explanation": "Un camión o autobús es largo, así que rebasarlo tarda más que a un auto. Planifique con anticipación para poder regresar al carril derecho mientras todavía esté a más de 100 pies de los vehículos que se acercan.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "De tres a cinco segundos más",
+          "De uno a dos segundos más",
+          "De seis a ocho segundos más",
+          "De diez a quince segundos más"
+        ]
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-024": {
+      "question": "¿Es más fácil o más difícil rebasar un vehículo comercial en una subida?",
+      "answer": "Más fácil, porque los camiones suelen perder velocidad al subir una pendiente.",
+      "explanation": "En una subida, un camión cargado puede reducir su velocidad, lo que acorta el tiempo que necesita para rodearlo. En una bajada ocurre lo contrario, así que deje una distancia adicional.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Subir una colina puede hacer que un camión reduzca su velocidad, lo que lo hace más fácil de rebasar que a un auto."
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-025": {
+      "question": "Después de rebasar un vehículo comercial, ¿cómo sabe cuándo tiene espacio para regresar a su carril?",
+      "answer": "Cuando todo el frente del camión o autobús se ve en su espejo retrovisor.",
+      "explanation": "El vehículo es mucho más largo que un auto, así que espere hasta que su frente completo aparezca en su espejo antes de regresar. Mantenga su velocidad después del rebase en lugar de quedarse a un lado.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Cuando el frente completo del vehículo comercial aparece en su espejo retrovisor",
+          "En cuanto su parachoques trasero despeja el parachoques delantero del otro vehículo",
+          "Cuando el conductor le hace destellos con los faros",
+          "Una vez que haya contado tres segundos"
+        ]
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-026": {
+      "question": "¿Qué debe hacer si un vehículo comercial lo está rebasando?",
+      "answer": "Moverse hacia el borde exterior de su carril y soltar un poco el acelerador; no acelere.",
+      "explanation": "Reducir un poco la velocidad y alejarse de un camión o autobús mientras pasa acorta el tiempo que pasa a su lado y deja espacio para los efectos del viento. Acelerar solo prolongaría el rebase.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Si un vehículo comercial lo está rebasando, acelerar lo ayuda a pasar más rápido."
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-027": {
+      "question": "A 55 mph, ¿en qué distancia puede detenerse un auto de pasajeros promedio?",
+      "answer": "De 130 a 140 pies.",
+      "explanation": "Un auto a 55 mph puede detenerse en aproximadamente 130 a 140 pies. Un tractocamión cargado, en cambio, puede necesitar más de 400 pies para detenerse por completo.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "De 130 a 140 pies",
+          "De 60 a 70 pies",
+          "De 200 a 220 pies",
+          "De 300 a 320 pies"
+        ]
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-028": {
+      "question": "A 55 mph, ¿cuánto espacio puede necesitar un tractocamión totalmente cargado para detenerse?",
+      "answer": "Más de 400 pies.",
+      "explanation": "Los camiones necesitan mucha más distancia de frenado que los autos. Un tractocamión cargado puede necesitar más de 400 pies para detenerse por completo, así que nunca se meta delante de uno esperando que reduzca la velocidad rápido.",
+      "quiz": {
+        "type": "mc",
+        "options": ["Más de 400 pies", "Unos 150 pies", "Unos 250 pies", "Unos 90 pies"]
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-029": {
+      "question": "¿Por qué es mala idea seguir demasiado cerca de un camión o autobús?",
+      "answer": "Le bloquea la vista de lo que hay adelante y le deja poco tiempo para reaccionar si el camión se detiene de repente.",
+      "explanation": "Ir justo detrás de un camión le oculta la carretera frente a usted y reduce su margen para una frenada repentina. Deje una distancia segura y manténgase donde el conductor del camión pueda verlo en los espejos laterales; de noche, use luz baja.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Le oculta la carretera adelante y le quita tiempo de reacción",
+          "Activa el limitador de velocidad del camión",
+          "Hace más difícil ajustar los espejos del camión",
+          "Solo es un problema cuando llueve"
+        ]
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-030": {
+      "question": "¿Qué ajuste de luz debe usar detrás de un camión o autobús cuando ya oscureció?",
+      "answer": "Luz baja, para que el resplandor en los grandes espejos del camión no ciegue a su conductor.",
+      "explanation": "Los vehículos comerciales llevan grandes espejos laterales que reflejan la luz. Detrás de uno, después de oscurecer, use luz baja en lugar de luz alta, que brillaría en los espejos del conductor.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Cuando sigue a un vehículo comercial después de oscurecer, encienda la luz alta para ver mejor."
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-031": {
+      "question": "¿Qué hace tan peligroso un giro amplio a la derecha de un camión para un conductor que está a su derecha?",
+      "answer": "El camión puede abrir un espacio a su derecha justo antes de girar, mientras que sus ruedas traseras siguen una trayectoria más corta por dentro de las delanteras.",
+      "explanation": "Los vehículos largos necesitan espacio adicional para un giro a la derecha y pueden abrir un espacio a la derecha antes de girar. Como las ruedas traseras siguen una trayectoria más cerrada que las delanteras, un auto que se cuela en ese espacio puede quedar atrapado. No rebase un camión por la derecha si podría estar girando.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "El camión abre un espacio a la derecha y sus ruedas traseras cortan por una trayectoria más cerrada",
+          "El camión siempre gira desde el carril izquierdo",
+          "Sus frenos se bloquean durante el giro",
+          "Su remolque se balancea hacia afuera sobre el bordillo"
+        ]
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-032": {
+      "question": "¿A qué distancia frente a la cabina algunos conductores de camión no pueden verlo?",
+      "answer": "Hasta 20 pies.",
+      "explanation": "Las zonas alrededor de un vehículo comercial que su conductor no puede ver se llaman zonas ciegas y están al frente, a ambos lados y atrás. Algunos conductores no ven nada dentro de los 20 pies delante de la cabina ni hasta 200 pies detrás del remolque.",
+      "quiz": {
+        "type": "mc",
+        "options": ["Hasta 20 pies", "Hasta 5 pies", "Hasta 50 pies", "Hasta 100 pies"]
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-033": {
+      "question": "¿Dónde debe detenerse cuando las luces, campanas o barreras de un cruce están activas?",
+      "answer": "Al menos 10 pies antes del riel o la barrera más cercana.",
+      "explanation": "Las luces parpadeantes, las campanas y las barreras indican que viene un tren o equipo que viaja sobre los rieles. Deténgase al menos 10 pies antes del riel o la barrera más cercana, y cruce solo después de que el tráfico de adelante haya avanzado para que no tenga que detenerse a menos de 10 pies más allá de los rieles.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Al menos 10 pies antes del riel o la barrera más cercana",
+          "Al menos 5 pies antes del riel más cercano",
+          "Al menos 25 pies antes del riel más cercano",
+          "Solo después de que una persona con bandera le indique que avance"
+        ]
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-034": {
+      "question": "¿Cuándo es seguro cruzar las vías del tren después de que se activa un dispositivo de advertencia?",
+      "answer": "Cuando el tráfico de adelante ha despejado y usted puede pasar sin tener que detenerse a menos de 10 pies más allá de los rieles.",
+      "explanation": "Espere a que los vehículos delante de usted se hayan movido lo suficiente para que su auto no tenga que detenerse sobre las vías ni justo después. Bloquear el cruce porque la carretera más allá está atascada es justo cuando un tren puede golpearlo.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Puede cruzar solo cuando el tráfico de adelante se ha movido lo suficiente para que no tenga que detenerse a menos de 10 pies más allá de los rieles."
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-035": {
+      "question": "¿Qué vehículos deben detenerse en cada cruce de vías del tren, aun cuando no haya ningún tren a la vista?",
+      "answer": "Furgonetas de pasajeros, autobuses y camiones más grandes; nunca los rebase.",
+      "explanation": "Ciertos vehículos, incluidos autobuses, furgonetas de pasajeros y camiones grandes, tienen que detenerse en cada par de rieles, con o sin un tren a la vista. Espere detrás de ellos en lugar de intentar rebasarlos.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Los autobuses, las furgonetas de pasajeros y los camiones grandes tienen que detenerse en cada cruce aunque no venga ningún tren."
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-036": {
+      "question": "¿Qué debe hacer con una transmisión manual antes de entrar a un cruce de vías del tren?",
+      "answer": "Cambiar a una marcha más baja antes del cruce, nunca sobre los rieles.",
+      "explanation": "No cambie de marcha mientras su vehículo esté dentro de un cruce, donde un cambio fallido podría dejarlo detenido sobre los rieles. Reduzca la marcha antes de llegar a las vías para que el motor siga acoplado y usted siga avanzando.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Si su auto tiene transmisión manual, reduzca la marcha antes de entrar a un cruce de vías del tren y no sobre los rieles."
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-037": {
+      "question": "¿Qué debe hacer después de que un tren ha despejado un cruce?",
+      "answer": "Esperar hasta estar seguro de que no viene otro tren por las otras vías.",
+      "explanation": "Más de un tren puede acercarse a un cruce al mismo tiempo por vías distintas. Mire en ambos sentidos en cada cruce, con o sin dispositivos de advertencia, antes de cruzar después de que un tren ha pasado.",
+      "quiz": {
+        "type": "tf",
+        "statement": "En cuanto un tren despeja un cruce, es seguro conducir sobre las vías."
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-038": {
+      "question": "El tráfico está congestionado a ambos lados de un cruce de vías del tren. ¿Qué debe hacer?",
+      "answer": "Mantenerse alejado del cruce hasta estar seguro de que puede despejarlo sin detenerse.",
+      "explanation": "Nunca entre a un cruce cuando el tráfico más allá podría dejarlo detenido sobre los rieles. Espere a que haya espacio del otro lado, y nunca intente ganarle a un tren que se acerca, porque los trenes necesitan mucha más distancia para detenerse que los autos.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Esperar antes de las vías hasta poder despejarlas sin detenerse",
+          "Seguir de cerca al auto de adelante para cruzar",
+          "Detenerse del otro lado de las vías para dejar que otros se incorporen",
+          "Tocar la bocina y cruzar rápido entre trenes"
+        ]
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-039": {
+      "question": "¿Qué ofrece el letrero azul del Sistema de Notificación de Emergencias en un cruce de vías del tren?",
+      "answer": "Un número de teléfono que contestan a toda hora para reportar un problema en ese cruce.",
+      "explanation": "Cada cruce de carretera y vías lleva un letrero ENS. El letrero azul muestra un número de teléfono de 24 horas, los 7 días de la semana, para reportar emergencias o problemas que podrían exigir detener trenes, como un obstáculo en el cruce.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Un número de teléfono de 24 horas, los 7 días de la semana, para reportar problemas en ese cruce",
+          "El número de trenes que usan el cruce cada día",
+          "La velocidad señalizada para los trenes",
+          "El nombre del agente local de la empresa ferroviaria"
+        ]
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-040": {
+      "question": "¿Dónde está montado el letrero azul ENS en un cruce de vías del tren?",
+      "answer": "En los postes del cruce, o en la caja metálica de control junto a las vías.",
+      "explanation": "El letrero cuelga de los postes del cruce o de una caja metálica de equipo junto a las vías. Llamar al número permite a los despachadores ubicar el cruce a nivel e indicar a los trenes en esa dirección que se detengan o reduzcan la velocidad.",
+      "quiz": {
+        "type": "tf",
+        "statement": "El letrero azul ENS cuelga de los postes del cruce o de una caja metálica de equipo junto a las vías."
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-041": {
+      "question": "¿Cuál es la multa por exceso de velocidad en una zona de obras de Minnesota?",
+      "answer": "300 dólares adicionales además de la multa normal por exceso de velocidad.",
+      "explanation": "Las multas en zonas de obras son altas: exceder la velocidad allí cuesta 300 dólares más de la multa habitual. Si no hay un límite más bajo señalizado en la zona, el límite señalizado de todos modos se aplica, e ignorar las indicaciones de una persona con bandera también trae una infracción y una sanción económica.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "300 dólares agregados a la multa normal por exceso de velocidad",
+          "100 dólares agregados a la multa normal por exceso de velocidad",
+          "500 dólares agregados a la multa normal por exceso de velocidad",
+          "1,000 dólares agregados a la multa normal por exceso de velocidad"
+        ]
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-042": {
+      "question": "Muchos conductores crecieron con la costumbre de cambiarse de carril en cuanto un carril está por terminar. ¿Qué problema crea ese hábito?",
+      "answer": "Atascos más largos, más colisiones y furia al volante.",
+      "explanation": "Incorporarse mucho antes de que el carril realmente se cierre acomoda los autos en un solo carril demasiado pronto. Ese hábito alarga las filas, aumenta el riesgo de choque y frustra a los conductores, y por eso los ingenieros de tráfico ahora impulsan el enfoque de incorporarse tarde.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Incorporarse temprano; alarga los atascos, causa choques y alimenta la furia al volante",
+          "Acelerar para adelantarse al auto de al lado",
+          "Frenar de golpe y abrirse un espacio de inmediato",
+          "Cambiarse de carril en cuanto aparece el letrero y quedarse ahí"
+        ]
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-043": {
+      "question": "¿Qué debe hacer cuando una advertencia dice que el carril de adelante se cierra y el tráfico se hace más lento?",
+      "answer": "Quedarse en su carril hasta llegar al punto de unión.",
+      "explanation": "Ambos carriles siguen en uso hasta el punto de unión, y entonces los conductores se turnan. Si la congestión es intensa y lenta, mantener su lugar en su carril hasta la unión permite que los vehículos alternen en orden en lugar de formar una sola fila larga.",
+      "quiz": {
+        "type": "tf",
+        "statement": "En tráfico intenso y lento en un cierre de carril, mantenga su posición en su carril hasta el punto de unión."
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-044": {
+      "question": "¿En cuánto puede la incorporación en cremallera acortar el largo total de un atasco de tráfico?",
+      "answer": "Hasta un 40 por ciento.",
+      "explanation": "La incorporación en cremallera puede reducir el largo de un atasco hasta en un 40 por ciento como máximo, junto con diferencias de velocidad menores entre carriles y mejor seguridad para los trabajadores de la carretera.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Hasta un 40 por ciento",
+          "Hasta un 10 por ciento",
+          "Hasta un 20 por ciento",
+          "Hasta un 60 por ciento"
+        ]
+      }
+    },
+    "cyclists-motorcycles-trucks-rails-045": {
+      "question": "¿Qué beneficio ofrece la incorporación en cremallera para los dos carriles?",
+      "answer": "Reduce la diferencia de velocidad entre los carriles, así que cambiar de carril resulta más fácil y seguro.",
+      "explanation": "Mantener ambos carriles ocupados iguala sus velocidades. Otros beneficios que se mencionan incluyen menos congestión en los enlaces de autopista, mejor seguridad para los trabajadores, una sensación de justicia y menos incidentes de furia al volante.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Reduce la diferencia de velocidad entre los carriles",
+          "Permite que el tráfico más rápido use el acotamiento",
+          "Despeja el carril que se cierra para los vehículos de emergencia",
+          "Elimina la necesidad de hacer señales antes de incorporarse"
+        ]
+      }
+    }
+  }
+}
