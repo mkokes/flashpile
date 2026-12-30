@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+
+  <polygon points="100,12 188,100 100,188 12,100" fill="#F7B500" stroke="#000000" stroke-width="3"/>
+  <rect x="82" y="44" width="36" height="80" rx="5" fill="#000000"/>
+  <circle cx="100" cy="62" r="8" fill="#B70400"/>
+  <circle cx="100" cy="84" r="8" fill="#F7B500"/>
+  <circle cx="100" cy="106" r="8" fill="#007A3D"/>
+  <text x="100" y="155" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="20" fill="#000000">AHEAD</text>
+
+</svg>

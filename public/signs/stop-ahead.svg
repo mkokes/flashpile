@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+
+  <polygon points="100,12 188,100 100,188 12,100" fill="#F7B500" stroke="#000000" stroke-width="3"/>
+  <polygon points="100,62 122,71 122,109 100,118 78,109 78,71" fill="#B70400" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="100" y="103" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="14" fill="#FFFFFF">STOP</text>
+  <text x="100" y="148" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="20" fill="#000000">AHEAD</text>
+
+</svg>

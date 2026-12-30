@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+
+  <rect x="15" y="30" width="170" height="140" rx="8" fill="#000000"/>
+  <polygon points="100,50 140,100 100,100" fill="#FFFFFF"/>
+  <rect x="60" y="95" width="80" height="40" fill="#FFFFFF"/>
+  <text x="100" y="180" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="16" fill="#000000">ONE WAY</text>
+
+</svg>
