@@ -12,11 +12,11 @@ function signExists(_f: string) {
   return true;
 }
 
-describe("seed deck mn-class-d", () => {
+describe("deck mn-class-d", () => {
   it("validates with no issues", () => {
     const index = loadDeckIndex();
     const deck = loadDeck("mn-class-d");
-    const issues = validateDeck(index, deck, signExists, { seedDeck: true });
+    const issues = validateDeck(index, deck, signExists);
     expect(issues).toEqual([]);
   });
 });

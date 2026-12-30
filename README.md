@@ -17,7 +17,8 @@ all cards work without a connection.
 ## Status
 
 ✅ **M1–M3 complete.** Scaffold, kernel, study mode, quiz mode, and PWA shell
-all built. 91 tests, ~98 % line coverage. The 30-card seed deck validates in CI.
+all built. 91 tests, ~98 % line coverage. The full 495-card, 11-topic deck
+validates in CI.
 
 ## Commands
 
