@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "locales": [],
+  "locales": ["es"],
   "manual": {
     "id": "mn-drivers-manual",
     "title": "Minnesota Driver's Manual",
