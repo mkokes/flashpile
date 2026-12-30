@@ -9179,6 +9179,366 @@
         ],
         "correct": 0
       }
+    },
+    {
+      "id": "conditions-freeways-001",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "Which five steps make up SIPDE, the system drivers use to judge and handle traffic situations?",
+      "answer": "Scan, Identify, Predict, Decide, Execute.",
+      "explanation": "SIPDE is a repeating routine rather than a one-time check. A driver searches the whole scene, spots the hazards in it, works out what each one might do, picks a response, and then carries that response out.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 72
+      },
+      "tags": [
+        "sipde",
+        "strategy"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Scan, Identify, Predict, Decide, Execute",
+          "Search, Inspect, Plan, Drive, Escape",
+          "See, Identify, Predict, Decide, Exit",
+          "Scan, Inspect, Prepare, Decide, Evaluate"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "conditions-freeways-002",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "What does the scan step of SIPDE ask you to do?",
+      "answer": "Search far ahead, to both sides, and behind for hazards and escape routes.",
+      "explanation": "Scanning means looking well past the car in front so trouble is spotted early. Hunting for gaps around intersections, stores, and schools gives you somewhere to steer if a hazard develops.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 72
+      },
+      "tags": [
+        "sipde",
+        "scanning"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Search far ahead, to both sides, and behind for hazards and escape routes",
+          "Watch only the vehicle immediately ahead of you",
+          "Check the mirrors once every few minutes",
+          "Focus on the pavement just past your front bumper"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "conditions-freeways-003",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "Does the identify step of SIPDE cover choosing what you would do if a hazard suddenly moved?",
+      "answer": "No. Identifying is finding hazards and conflicts; picking a response belongs to the decide step.",
+      "explanation": "Identify sorts what is out there: moving vehicles and pedestrians, unpredictable children and animals, and fixed objects such as potholes or guardrails. Working out a response comes later, in the decide step.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 72
+      },
+      "tags": [
+        "sipde",
+        "identify"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "The identify step of SIPDE is where you choose what to do if a hazard suddenly moves.",
+        "answer": false
+      }
+    },
+    {
+      "id": "conditions-freeways-004",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "In SIPDE, what kinds of actions belong to the execute step?",
+      "answer": "Using lights or horn, adjusting speed, and changing your position or direction.",
+      "explanation": "Executing is where the plan actually happens. Drivers create room and limit harm by making themselves noticed, matching speed to the situation, and steering or shifting into a safer spot.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 72
+      },
+      "tags": [
+        "sipde",
+        "execute"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Using lights or horn, adjusting speed, and changing your position or direction",
+          "Spotting hazards and judging how fast each is closing",
+          "Searching intersections and store entrances for escape routes",
+          "Working out what you would do if traffic changed suddenly"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "conditions-freeways-005",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "When the roads are poor or your vehicle is longer than standard, how long should your following gap be?",
+      "answer": "Four or five seconds.",
+      "explanation": "The three-second count is meant for standard-length vehicles on ideal roads. Slick pavement or extra length stretches stopping distance, so the gap needs a longer count.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 73
+      },
+      "tags": [
+        "following-distance",
+        "three-second-rule"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Four or five seconds",
+          "Two seconds",
+          "Three seconds",
+          "Seven or eight seconds"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "conditions-freeways-006",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "What does it mean if your car reaches the marker before the three-second count ends?",
+      "answer": "It means you are following too closely.",
+      "explanation": "Choose a fixed object such as a pole, signpost, or bridge. When the vehicle ahead passes it, start counting; if you get there before the count ends, ease off the accelerator until the gap is wider.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 73
+      },
+      "tags": [
+        "following-distance",
+        "three-second-rule"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "Arriving at the marker early in the three-second count means your following gap is safe.",
+        "answer": false
+      }
+    },
+    {
+      "id": "conditions-freeways-007",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "If another driver is tailgating you, should you speed up to open a gap ahead?",
+      "answer": "No. Slow down slightly and let that driver pass.",
+      "explanation": "Accelerating to escape a tailgater only raises the risk. Easing off encourages the impatient driver to go around, and it also opens more space in front of your own car.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 73
+      },
+      "tags": [
+        "following-distance",
+        "tailgating"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "When another driver is tailgating you, the recommended response is to speed up and open a gap.",
+        "answer": false
+      }
+    },
+    {
+      "id": "conditions-freeways-008",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "About how long does a driver take to go from seeing a danger to pressing the brake?",
+      "answer": "About three-quarters of a second.",
+      "explanation": "Stopping distance includes the time to notice a hazard plus the time to react. That reaction alone consumes roughly 0.75 second before the brakes begin to work.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 73
+      },
+      "tags": [
+        "stopping-distance",
+        "reaction-time"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "About three-quarters of a second",
+          "About one-quarter of a second",
+          "About one and a half seconds",
+          "About three seconds"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "conditions-freeways-009",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "About what portion of Minnesota's fatal traffic crashes happen after dark?",
+      "answer": "Nearly half of them.",
+      "explanation": "Traffic is usually lighter at night, yet the hours after dark still account for close to half of the state's deadly crashes. Preparing your vehicle and route ahead of time matters more in those hours.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 73
+      },
+      "tags": [
+        "night-driving",
+        "statistics"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Nearly half",
+          "About one in ten",
+          "About one in five",
+          "Roughly three in four"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "conditions-freeways-010",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "Are headlights required between sunset and sunrise?",
+      "answer": "Yes. They must be on from sunset until sunrise.",
+      "explanation": "Headlights are also required whenever rain, snow, hail, sleet, fog, or another condition keeps you from clearly seeing 500 feet ahead.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 73
+      },
+      "tags": [
+        "headlights",
+        "night-driving"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "Drivers are required to have their headlights on from sunset through sunrise.",
+        "answer": true
+      }
+    },
+    {
+      "id": "conditions-freeways-011",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "When must your headlights be on low beam?",
+      "answer": "1,000 feet before meeting oncoming traffic, or 200 feet behind the car ahead.",
+      "explanation": "High beams can blind other drivers. Dim them while approaching oncoming traffic at 1,000 feet, and whenever you are following another vehicle at 200 feet or closer.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 73
+      },
+      "tags": [
+        "headlights",
+        "night-driving"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "1,000 feet before meeting oncoming traffic, or 200 feet behind the car ahead",
+          "500 feet before meeting oncoming traffic, or 300 feet behind the car ahead",
+          "200 feet before meeting oncoming traffic, or 1,000 feet behind the car ahead",
+          "Only when rain, snow, or fog cuts visibility"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "conditions-freeways-012",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "When oncoming headlights blind you at night, should you steer by the center line?",
+      "answer": "No. Use the white line at the road's edge as a reference.",
+      "explanation": "Looking toward the center line pulls your car toward oncoming traffic. For glare from lights behind you, switch a day-night mirror or tilt your regular mirror.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 73
+      },
+      "tags": [
+        "night-driving",
+        "glare"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "If oncoming headlights blind you, the center line is the best reference for staying in your lane.",
+        "answer": false
+      }
+    },
+    {
+      "id": "conditions-freeways-013",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "What is the acceleration lane at the end of a freeway entry ramp for?",
+      "answer": "Building speed to match the flow of freeway traffic before merging.",
+      "explanation": "The lane lets you reach traffic speed instead of slowing the freeway down. You must yield to vehicles already on the freeway, so signal and slide into a gap you can take safely.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 74
+      },
+      "tags": [
+        "freeway",
+        "merging"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Building speed to match the flow of freeway traffic before merging",
+          "Waiting until the freeway clears before you move",
+          "Letting freeway traffic slow down to create a gap for you",
+          "Passing slower vehicles before the main lanes begin"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "conditions-freeways-014",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "Must a driver coming off an entry ramp give way to traffic already on the freeway?",
+      "answer": "Yes. Entering drivers must yield to vehicles already on the freeway.",
+      "explanation": "Merging is the responsibility of the driver coming down the ramp. Match the speed of the traffic you are joining, signal your intention, and wait for an opening you can enter without forcing another driver to brake.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 74
+      },
+      "tags": [
+        "freeway",
+        "merging"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "A driver merging from an entry ramp has to yield to traffic already traveling on the freeway.",
+        "answer": true
+      }
+    },
+    {
+      "id": "conditions-freeways-015",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "What speed should you hold on a freeway?",
+      "answer": "The same general speed as surrounding traffic, without ever passing the posted limit.",
+      "explanation": "Driving near the speed of nearby cars reduces the speed differences that cause collisions. The posted maximum still applies even when the traffic around you is moving faster.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 74
+      },
+      "tags": [
+        "freeway",
+        "speed"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "The same general speed as surrounding traffic, without ever passing the posted limit",
+          "Always five miles per hour below the surrounding traffic",
+          "Whatever speed keeps the left lane open",
+          "Ten miles per hour over the limit while passing"
+        ],
+        "correct": 0
+      }
     }
   ]
 }

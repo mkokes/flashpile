@@ -22,7 +22,7 @@
         "timedMinutes": 20
       },
       "live": true,
-      "cardCount": 365,
+      "cardCount": 380,
       "topics": [
         {
           "id": "signs",
@@ -65,6 +65,12 @@
           "name": "Bicyclists, motorcycles, trucks & railroads",
           "pages": "49–55",
           "cards": 45
+        },
+        {
+          "id": "conditions-freeways",
+          "name": "Driving conditions, freeways & winter",
+          "pages": "72–81",
+          "cards": 15
         }
       ]
     }
