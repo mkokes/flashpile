@@ -103,8 +103,10 @@ export const en = {
   "about.title": "About Flashpile",
   "about.about": "About",
   "about.sources": "Sources",
-  "about.sourcesText":
-    "All cards are written from the {primaryLink}, published by {publisher}. A {secondaryLink} is also available. Every card carries a page citation so you can verify any fact. No text is copied from the manual or from any third-party question bank \u2014 every card is original.",
+  "about.sourcesTextBefore": "All cards are written from the ",
+  "about.sourcesTextBetween": ", published by {publisher}. A ",
+  "about.sourcesTextAfter":
+    " is also available. Every card carries a page citation so you can verify any fact. No text is copied from the manual or from any third-party question bank \u2014 every card is original.",
   "about.disclaimer": "Practice format disclaimer",
   "about.disclaimerText":
     "The quiz mode uses a practice format of 40 questions with a pass mark of 80%. The 80% threshold comes from the manual (p.\u00a010) and state administrative rules. The 40-question length follows a 2021 state audit of driver examination stations; it is not a DVS publication. The real test at a DPS exam station has no time limit. The timer is practice realism only.",

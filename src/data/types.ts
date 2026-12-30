@@ -83,4 +83,30 @@ export interface DeckIndex {
     i18n?: ManualI18n;
   };
   decks: DeckIndexEntry[];
+  /** Locales with complete overlay coverage (empty until task 24 flips the gate). */
+  locales?: Locale[];
+}
+
+// ── Deck overlay types (i18n) ──
+
+/** Translates only the text fields of a card; truth/cite/tags/sign.file stay English. */
+export interface OverlayCard {
+  question: string;
+  answer: string;
+  explanation: string;
+  quiz?:
+    | { type: "mc"; options: [string, string, string, string] }
+    | { type: "tf"; statement: string }
+    | null;
+  sign?: { name: string; alt: string };
+}
+
+/** One overlay file = one topic translated into one locale. */
+export interface DeckOverlay {
+  schemaVersion: 1;
+  deckId: string;
+  locale: string;
+  topic: string;
+  sourceHash: string;
+  cards: Record<string, OverlayCard>;
 }

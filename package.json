@@ -15,7 +15,10 @@
     "test": "vitest run --coverage",
     "validate:deck": "tsx scripts/validate-deck.mts",
     "check:colors": "node scripts/check-colors.mjs",
-    "check": "npm run lint && npm run typecheck && npm run test && npm run validate:deck && npm run check:colors"
+    "i18n:hash": "tsx scripts/i18n-hash.mts",
+    "i18n:report": "tsx scripts/i18n-report.mts",
+    "i18n:qa": "npm run i18n:report && tsx scripts/check-glossary.mts",
+    "check": "npm run lint && npm run typecheck && npm run test && npm run validate:deck && npm run check:colors && npm run i18n:qa"
   },
   "dependencies": {
     "react": "^19.0.0",

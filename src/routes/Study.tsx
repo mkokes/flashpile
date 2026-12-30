@@ -4,7 +4,7 @@
 
 import { useState, useEffect, useMemo, useCallback, useRef } from "react";
 import { Link, useRoute } from "../router.tsx";
-import { DECK_INDEX, loadDeck } from "../data/decks.ts";
+import { DECK_INDEX, loadDeckLocale } from "../data/decks.ts";
 import { FlashCard } from "../components/Card.tsx";
 import { SignArt } from "../components/SignArt.tsx";
 import { Citation } from "../components/Citation.tsx";
@@ -62,11 +62,11 @@ export function Study({ deckId }: { deckId: string }) {
 
   const deck = useMemo(() => {
     try {
-      return loadDeck(deckId);
+      return loadDeckLocale(deckId, locale);
     } catch {
       return null;
     }
-  }, [deckId]);
+  }, [deckId, locale]);
 
   const cardMap = useMemo(() => {
     const m = new Map<string, Card>();

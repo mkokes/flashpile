@@ -4,7 +4,7 @@
 
 import { useState, useEffect, useMemo, useCallback, useRef } from "react";
 import { Link } from "../router.tsx";
-import { DECK_INDEX, loadDeck } from "../data/decks.ts";
+import { DECK_INDEX, loadDeckLocale } from "../data/decks.ts";
 import { SignArt } from "../components/SignArt.tsx";
 import { Citation } from "../components/Citation.tsx";
 import { localStorageBackend, readJSON, writeJSON } from "../kernel/storage.ts";
@@ -118,11 +118,11 @@ export function Quiz({ deckId }: { deckId: string }) {
 
   const deck = useMemo(() => {
     try {
-      return loadDeck(deckId);
+      return loadDeckLocale(deckId, locale);
     } catch {
       return null;
     }
-  }, [deckId]);
+  }, [deckId, locale]);
   const entry = DECK_INDEX.decks.find((d) => d.id === deckId);
   const cfg: QuizConfig = entry?.quiz ?? { questionCount: 40, passPercent: 80, timedMinutes: 20 };
 

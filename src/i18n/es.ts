@@ -108,8 +108,10 @@ export const es: Record<MessageKey, string> = {
   "about.title": "Acerca de Flashpile",
   "about.about": "Acerca de",
   "about.sources": "Fuentes",
-  "about.sourcesText":
-    "Todas las tarjetas est\u00e1n escritas a partir del {primaryLink}, publicado por {publisher}. Tambi\u00e9n est\u00e1 disponible el {secondaryLink}. Cada tarjeta incluye una cita de p\u00e1gina para que puedas verificar cualquier dato. No se copia texto del manual ni de ning\u00fan banco de preguntas de terceros \u2014 cada tarjeta es original.",
+  "about.sourcesTextBefore": "Todas las tarjetas est\u00e1n escritas a partir del ",
+  "about.sourcesTextBetween": ", publicado por {publisher}. Tambi\u00e9n est\u00e1 disponible el ",
+  "about.sourcesTextAfter":
+    ". Cada tarjeta incluye una cita de p\u00e1gina para que puedas verificar cualquier dato. No se copia texto del manual ni de ning\u00fan banco de preguntas de terceros \u2014 cada tarjeta es original.",
   "about.disclaimer": "Aviso sobre el formato de pr\u00e1ctica",
   "about.disclaimerText":
     "El modo examen usa un formato de pr\u00e1ctica de 40 preguntas con una nota de aprobaci\u00f3n del 80%. El umbral del 80% proviene del manual (p\u00e1g.\u00a010) y las normas administrativas estatales. Las 40 preguntas siguen una auditor\u00eda estatal de 2021 de las estaciones de examen; no es una publicaci\u00f3n del DVS. El examen real en una estaci\u00f3n del DPS no tiene l\u00edmite de tiempo. El temporizador es solo para realismo de pr\u00e1ctica.",

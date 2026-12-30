@@ -19,9 +19,6 @@ export function About() {
   const secondaryTitle = isEs ? manual.title : (esI18n?.title ?? "Spanish edition");
   const secondaryUrl = isEs ? manual.url : (esI18n?.url ?? "#");
 
-  const primaryLink = `<a href="${primaryManual.url}" target="_blank" rel="noopener noreferrer">${primaryManual.title} (${primaryManual.editionLabel})</a>`;
-  const secondaryLink = `<a href="${secondaryUrl}" target="_blank" rel="noopener noreferrer">${secondaryTitle}</a>`;
-
   return (
     <main className="screen-main">
       <div className="topline">
@@ -35,16 +32,17 @@ export function About() {
 
       <section style={{ marginBottom: "var(--space-5)" }}>
         <h4>{t("about.sources")}</h4>
-        <p
-          style={{ margin: 0 }}
-          dangerouslySetInnerHTML={{
-            __html: t("about.sourcesText", {
-              primaryLink,
-              secondaryLink,
-              publisher: manual.publisher,
-            }),
-          }}
-        />
+        <p style={{ margin: 0 }}>
+          {t("about.sourcesTextBefore")}
+          <a href={primaryManual.url} target="_blank" rel="noopener noreferrer">
+            {primaryManual.title} ({primaryManual.editionLabel})
+          </a>
+          {t("about.sourcesTextBetween", { publisher: manual.publisher })}
+          <a href={secondaryUrl} target="_blank" rel="noopener noreferrer">
+            {secondaryTitle}
+          </a>
+          {t("about.sourcesTextAfter")}
+        </p>
         <p
           style={{
             margin: 0,
