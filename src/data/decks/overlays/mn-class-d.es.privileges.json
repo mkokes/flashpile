@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "deckId": "mn-class-d",
+  "locale": "es",
+  "topic": "privileges",
+  "sourceHash": "2f0d6980",
+  "cards": {
+    "privileges-001": {
+      "question": "¿Cuáles son las tres formas en que DPS puede retirar una licencia de conducir de Minnesota?",
+      "answer": "Suspensión, revocación o cancelación.",
+      "explanation": "Todo retiro de licencia cae en una de estas tres categorías. DPS envía un aviso de retiro que nombra la acción y enumera los requisitos para la reinstalación.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Suspensión, revocación o cancelación",
+          "Advertencia, libertad condicional o decomiso",
+          "Embargo, decomiso o retiro",
+          "Arresto, citación o decomiso"
+        ]
+      }
+    },
+    "privileges-002": {
+      "question": "¿Qué retiro aplica cuando usted no tenía derecho legal a la licencia que DPS le emitió?",
+      "answer": "Cancelación.",
+      "explanation": "La cancelación es distinta de las listas de suspensión y revocación. Cubre casos en que la licencia no debió haberse emitido o usted ya no reúne los requisitos para una.",
+      "quiz": {
+        "type": "mc",
+        "options": ["Cancelación", "Suspensión", "Revocación", "Embargo"]
+      }
+    },
+    "privileges-003": {
+      "question": "¿Cómo se resuelve una suspensión que comenzó porque usted le dio al estado o a un agente de licencias un cheque sin fondos?",
+      "answer": "Pagar el cheque rebotado más los cargos relacionados.",
+      "explanation": "La suspensión sigue vigente hasta que el cheque y los cargos relacionados se paguen por completo, así que un pago parcial no la levanta.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Pagar el cheque rebotado más los cargos relacionados",
+          "Esperar 30 días desde la fecha del cheque",
+          "Volver a tomar el examen escrito de licencia",
+          "Pagar solo el monto original del cheque"
+        ]
+      }
+    },
+    "privileges-004": {
+      "question": "¿Qué incumplimiento figura como razón para que DPS suspenda su licencia?",
+      "answer": "No pagar la manutención de los hijos ordenada por el tribunal.",
+      "explanation": "Las causales de suspensión abarcan varios incumplimientos judiciales y de pago, como faltar a una comparecencia requerida ante el tribunal o dejar sin pagar una multa por vehículo de motor.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "No pagar la manutención de los hijos ordenada por el tribunal",
+          "Olvidar renovar las calcomanías del registro a tiempo",
+          "Conducir con un silenciador ruidoso",
+          "No usar la direccional al cambiar de carril"
+        ]
+      }
+    },
+    "privileges-005": {
+      "question": "¿Qué puede pasar si usted permite que otra persona use su licencia o permiso para comprar alcohol para alguien menor de 21 años?",
+      "answer": "Su licencia puede ser suspendida.",
+      "explanation": "La regla también aplica cuando el documento se presta para comprar tabaco para cualquier persona menor de 18 años. Permitir que otra persona lo use para una compra ilegal es en sí mismo una infracción.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Su licencia puede ser suspendida",
+          "Solo recibe una advertencia por escrito",
+          "Su licencia se cancela por 60 días",
+          "Debe volver a tomar el examen de manejo"
+        ]
+      }
+    },
+    "privileges-006": {
+      "question": "Una infracción por omitir el brazo de parada de un autobús escolar lleva a suspensión cuando ocurre dentro de cuántos años de una condena anterior por la misma falta?",
+      "answer": "Cinco años.",
+      "explanation": "Saltarse un autobús escolar detenido que tiene sus luces rojas parpadeando es causal de suspensión cuando una condena anterior por la misma falta cae dentro del periodo de cinco años.",
+      "quiz": {
+        "type": "mc",
+        "options": ["Cinco años", "Dos años", "Tres años", "Diez años"]
+      }
+    },
+    "privileges-007": {
+      "question": "¿Qué pasa con su licencia si usted toma el examen de licencia en lugar de otra persona, en todo o en parte?",
+      "answer": "Su licencia puede ser suspendida.",
+      "explanation": "La regla abarca tanto tomar el examen por otra persona como permitir que otra persona lo tome por usted. Falsificar una solicitud o dar una identidad falsa a un agente también aparece en la lista de suspensiones.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Su licencia puede ser suspendida",
+          "Recibe una carta de advertencia de DVS",
+          "Solo se cancela el examen de la otra persona",
+          "Su licencia es revocada por 90 días"
+        ]
+      }
+    },
+    "privileges-008": {
+      "question": "¿Qué acción sobre la licencia puede tomar DPS si usted rechaza una prueba de alcohol o sustancias controladas, o falla en ella?",
+      "answer": "Revocación.",
+      "explanation": "Rechazar la prueba y fallar en ella figuran en la misma causal de revocación. La revocación termina solo después de que se cumple el periodo de revocación y cada requisito de reinstalación del aviso.",
+      "quiz": {
+        "type": "mc",
+        "options": ["Revocación", "Suspensión", "Cancelación", "Libertad condicional"]
+      }
+    },
+    "privileges-009": {
+      "question": "¿Cuántas infracciones de tráfico calificadas dentro de un año pueden revocar su licencia si se declara culpable o renuncia a la fianza?",
+      "answer": "Tres.",
+      "explanation": "Deben caer bajo una ley estatal de tráfico que conlleva una pena de cárcel al ser condenado.",
+      "quiz": {
+        "type": "mc",
+        "options": ["Tres", "Dos", "Cuatro", "Cinco"]
+      }
+    },
+    "privileges-010": {
+      "question": "Usted es dueño de un auto sin seguro y sabe que no tiene cobertura de no-fault. ¿Qué acción sobre la licencia puede seguir si lo conduce?",
+      "answer": "Su licencia puede ser revocada.",
+      "explanation": "La causal de revocación abarca tanto conducir usted mismo el vehículo sin seguro como permitir que otros lo conduzcan. Un conductor que opera a sabiendas un vehículo cuyo dueño no tiene cobertura de no-fault puede ser condenado por un delito menor.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Su licencia puede ser revocada",
+          "Su licencia se suspende hasta que compre un seguro",
+          "Solo recibe una multa sin efecto sobre la licencia",
+          "Su licencia se cancela después de 60 días"
+        ]
+      }
+    },
+    "privileges-011": {
+      "question": "¿Qué viaje está permitido con una licencia limitada?",
+      "answer": "Asistir a una cita de dependencia química para tratamiento o asesoramiento.",
+      "explanation": "Una licencia limitada restringe la conducción a propósitos específicos, incluidos el trabajo, el tratamiento, la escuela y el transporte de dependientes del hogar por razones de salud, escuela o nutrición.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Asistir a una cita de dependencia química para tratamiento o asesoramiento",
+          "Un viaje de campamento de fin de semana con amigos",
+          "Un paseo a un cine",
+          "Visitar a familiares en otro estado"
+        ]
+      }
+    },
+    "privileges-012": {
+      "question": "Cuando una solicitud de licencia contiene datos falsos o engañosos, ¿cuánto dura la cancelación?",
+      "answer": "60 días, o hasta que DPS reciba la información precisa, lo que tome más tiempo.",
+      "explanation": "La cancelación está pensada para mantenerse hasta que DPS tenga información precisa, con un mínimo de 60 días en cualquier caso.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "60 días, o hasta que DPS reciba la información precisa, lo que tome más tiempo",
+          "30 días, o hasta que se pague la tarifa de solicitud, lo que tome más tiempo",
+          "60 días exactos, sin forma de terminarla antes",
+          "90 días, o hasta que se presente una nueva solicitud, lo que tome más tiempo"
+        ]
+      }
+    },
+    "privileges-013": {
+      "question": "Después de que termina un periodo de revocación, ¿qué debe presentar en el examen escrito o de manejo?",
+      "answer": "Identificación correcta.",
+      "explanation": "La reinstalación después de una revocación sigue los requisitos del aviso de retiro. Una vez que aprueba los exámenes requeridos, solicita una licencia nueva.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Identificación correcta",
+          "Una impresión de su historial de manejo",
+          "Solo prueba de seguro de no-fault",
+          "Una carta de su empleador"
+        ]
+      }
+    },
+    "privileges-014": {
+      "question": "¿Qué le envía DPS cuando se le retira la licencia?",
+      "answer": "Un aviso de retiro más los pasos que debe completar para recuperarla.",
+      "explanation": "El aviso identifica el retiro y explica lo que debe hacer para recuperar su privilegio de conducir.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Cuando DPS le retira la licencia, le envía por correo un aviso de retiro que explica qué requiere la reinstalación."
+      }
+    },
+    "privileges-015": {
+      "question": "¿Una licencia suspendida se recupera automáticamente cuando termina el periodo de suspensión?",
+      "answer": "No. Cada requisito debe cumplirse, incluido el pago de la tarifa de reinstalación.",
+      "explanation": "También necesita una licencia nueva y la tarifa habitual cuando la anterior venció durante la suspensión o su nombre o dirección cambió.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Cuando termina el periodo de suspensión, su licencia vuelve automáticamente sin ninguna tarifa ni otros pasos."
+      }
+    },
+    "privileges-016": {
+      "question": "¿Qué debe pasar antes de que DPS pueda emitir una licencia limitada?",
+      "answer": "DPS exige que se cumplan ciertas condiciones, como cualquier periodo de espera obligatorio.",
+      "explanation": "Una licencia limitada es una opción para alguien cuyos privilegios de conducción fueron revocados o suspendidos, pero solo después de que se cumplan esas condiciones.",
+      "quiz": {
+        "type": "tf",
+        "statement": "A veces, quienes tuvieron una licencia revocada o suspendida pueden obtener una licencia limitada tras cumplir cualquier espera obligatoria."
+      }
+    },
+    "privileges-017": {
+      "question": "¿Reprobar un examen de manejo que DPS solicitó legalmente es una razón para la cancelación?",
+      "answer": "Sí.",
+      "explanation": "La cancelación aplica cuando usted no reúne los requisitos para una licencia, y reprobar un examen de su capacidad para conducir de forma segura, solicitado por DPS, es una de las causales enumeradas.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Reprobar un examen de su habilidad para conducir que DPS solicitó legalmente es causal de cancelación."
+      }
+    },
+    "privileges-018": {
+      "question": "¿Las infracciones de otro estado forman parte del historial de manejo que DVS mantiene?",
+      "answer": "Sí. El historial incluye infracciones de Minnesota y de otros estados.",
+      "explanation": "Una infracción grave, o varias, puede costarle su privilegio o limitar dónde, cuándo y qué tipos de vehículos puede conducir.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Las infracciones de tránsito que usted recibe en otro estado nunca aparecen en el historial de manejo de Minnesota."
+      }
+    },
+    "privileges-019": {
+      "question": "¿Faltar a una comparecencia ante el tribunal o dejar una multa por vehículo de motor sin pagar puede afectar su licencia?",
+      "answer": "Sí. Cualquiera de los dos incumplimientos puede llevar a una suspensión.",
+      "explanation": "Faltar a una fecha requerida ante el tribunal o dejar una multa de tráfico sin pagar figura entre las causales de suspensión.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Faltar a una comparecencia requerida ante el tribunal por una infracción de vehículo de motor no puede afectar sus privilegios de conducir."
+      }
+    },
+    "privileges-020": {
+      "question": "¿Puede DPS cancelar su licencia si una condición, mental o física, lo deja incapaz de conducir de forma segura?",
+      "answer": "Sí.",
+      "explanation": "La cancelación abarca a los titulares que no tienen derecho legal a la licencia. Otras causales incluyen dar información falsa en la solicitud y no reunir los requisitos para una licencia bajo la ley estatal.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Una condición mental o física que lo deje incapaz de conducir de forma segura puede llevar a la cancelación."
+      }
+    }
+  }
+}
