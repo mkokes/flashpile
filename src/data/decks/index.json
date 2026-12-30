@@ -22,7 +22,7 @@
         "timedMinutes": 20
       },
       "live": true,
-      "cardCount": 148,
+      "cardCount": 197,
       "topics": [
         {
           "id": "signs",
@@ -40,7 +40,7 @@
           "id": "speed-lanes-intersections",
           "name": "Speed limits, lanes & intersections",
           "pages": "26\u201334",
-          "cards": 6
+          "cards": 55
         },
         {
           "id": "school-bus-emergency-pedestrians",

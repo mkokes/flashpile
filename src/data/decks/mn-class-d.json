@@ -3885,6 +3885,1174 @@
         ],
         "correct": 0
       }
+    },
+    {
+      "id": "speed-lanes-intersections-007",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "What is the default speed limit in a Minnesota alley?",
+      "answer": "10 miles per hour.",
+      "explanation": "Unless a sign shows a different speed, the default limit in alleys is 10 mph. The other defaults are 30 mph on urban or town roads and 55 mph in all other locations not specifically listed.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 26
+      },
+      "tags": [
+        "speed-limit",
+        "alley"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "10 mph",
+          "15 mph",
+          "20 mph",
+          "25 mph"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-008",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "What must you do when you see flag persons, barricades, flares, or reflectors on the road?",
+      "answer": "Slow down and be prepared to stop or follow the directions they indicate.",
+      "explanation": "Flag persons, barricades, flares, and reflectors are traffic-control devices that warn of hazards, construction zones, or emergency scenes. Minnesota law requires you to reduce speed and obey their directions. Failure to do so is a traffic violation.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 27
+      },
+      "tags": [
+        "flag-persons",
+        "barricades",
+        "slow-down"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "You must slow down when you see flag persons, barricades, flares, or reflectors on the road.",
+        "answer": true
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-009",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "What is the default speed limit in areas not specified by Minnesota law, including most rural roads?",
+      "answer": "55 miles per hour.",
+      "explanation": "If a road does not fall under the 10 mph alley or 30 mph urban defaults, the speed limit is 55 mph under ideal conditions. Posted signs may set a different limit, and the basic speed law always applies.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 26
+      },
+      "tags": [
+        "speed-limit",
+        "default"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "55 mph",
+          "45 mph",
+          "65 mph",
+          "50 mph"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-010",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "What must you do regarding speed in school zones?",
+      "answer": "Slow down when children are present.",
+      "explanation": "The law requires reduced speed in school zones when children are present, not just during school hours. In work or construction zones, you must also slow down and drive with care regardless of whether workers are visible.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 26
+      },
+      "tags": [
+        "school-zone",
+        "speed"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "You must slow down in a school zone only during school hours.",
+        "answer": false
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-011",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "What extra penalty applies if you drive 20 mph or more over the posted speed limit?",
+      "answer": "Additional fines beyond the standard speeding fine.",
+      "explanation": "Minnesota law adds extra fines for excessive speed. Driving 20 mph or more over the limit triggers surcharges on top of the base fine. If you drive over 100 mph, your driving privileges are revoked for at least six months.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 27
+      },
+      "tags": [
+        "speeding",
+        "fines"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Additional fines on top of the standard speeding fine",
+          "A mandatory 30-day license suspension",
+          "A criminal misdemeanor charge",
+          "Community service hours"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-012",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "What happens to your driving privileges if you are caught driving over 100 mph in Minnesota?",
+      "answer": "Your driving privileges are revoked for at least six months.",
+      "explanation": "Driving over 100 mph triggers an automatic revocation of your license for a minimum of six months. This penalty applies regardless of the posted speed limit. You may also face additional fines and court proceedings.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 27
+      },
+      "tags": [
+        "speeding",
+        "100mph",
+        "revocation"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "If you drive over 100 mph in Minnesota, your license is revoked for at least six months.",
+        "answer": true
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-013",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "What is the minimum surcharge added to a speeding fine if you fail to slow down for a stopped emergency vehicle?",
+      "answer": "At least 25 dollars.",
+      "explanation": "When you pass a stopped emergency vehicle with flashing lights, you must slow down. Breaking this law adds a surcharge of at least $25 to your speeding fine, in addition to any other penalties.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 27
+      },
+      "tags": [
+        "emergency-vehicle",
+        "surcharge"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "At least $25",
+          "At least $50",
+          "At least $100",
+          "At least $10"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-014",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "What happens to your right-of-way privilege if you approach an intersection at an unlawful speed?",
+      "answer": "You lose the right-of-way privilege.",
+      "explanation": "Right-of-way rules only protect you when you are driving lawfully. If you speed through an intersection, you forfeit the right-of-way and can be held at fault even if the other driver was technically required to yield.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 26
+      },
+      "tags": [
+        "right-of-way",
+        "unlawful-speed"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "You keep your right-of-way privilege even if you approach an intersection above the speed limit.",
+        "answer": false
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-015",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "Why must you drive slower on gravel or dirt roads compared to paved roads?",
+      "answer": "It takes longer to stop and it is easier to skid when turning on loose surfaces.",
+      "explanation": "Gravel and dirt roads offer less traction than concrete or asphalt. Your stopping distance increases significantly, and turning can cause a skid. Always reduce speed and increase following distance on unpaved roads.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 27
+      },
+      "tags": [
+        "gravel",
+        "reduced-speed"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Stopping takes longer and skidding is more likely",
+          "The speed limit is automatically 20 mph lower",
+          "Your tires may overheat on loose surfaces",
+          "Visibility is always worse on gravel"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-016",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "What must you slow down for when approaching a curve, hilltop, or railroad crossing?",
+      "answer": "You must reduce your speed because oncoming hazards may be hidden from view.",
+      "explanation": "Curves, hilltops, and railroad crossings all limit your sight distance. You cannot see what is ahead, so you must slow down enough to stop if an obstacle, stopped vehicle, or train appears. The same applies to narrow or winding roads.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 27
+      },
+      "tags": [
+        "reduced-speed",
+        "curves",
+        "hilltops"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "You should slow down when approaching a curve, hilltop, or railroad crossing.",
+        "answer": true
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-017",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "Why does increasing your speed decrease your field of vision?",
+      "answer": "Higher speed narrows your peripheral awareness and reduces the time you have to scan and react to hazards.",
+      "explanation": "As speed increases, your visual field shrinks and your brain processes less of the roadside detail. Combined with longer stopping distances, this makes faster driving more dangerous even on familiar roads.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 27
+      },
+      "tags": [
+        "speed",
+        "field-of-vision"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Your peripheral vision narrows at higher speeds",
+          "Your windshield fogs up at high speed",
+          "Speed limits are lower in rural areas",
+          "Headlights are less effective on highways"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-018",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "How far in advance must you activate your turn signal before turning or changing lanes?",
+      "answer": "At least 100 feet.",
+      "explanation": "Minnesota law requires signaling at least 100 feet before making a turn or lane change. Continue signaling until you have completed the maneuver. This gives drivers and pedestrians behind you adequate warning.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 27
+      },
+      "tags": [
+        "signaling",
+        "distance"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "At least 100 feet",
+          "At least 50 feet",
+          "At least 200 feet",
+          "At least 300 feet"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-019",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "When are hand and arm signals allowed as a substitute for turn signals?",
+      "answer": "During daylight hours only. Do not use hand signals at night.",
+      "explanation": "Hand and arm signals are permitted during the day in addition to or instead of electronic turn signals. At night they cannot be used because other drivers cannot see them. Also avoid hand signals when your vehicle blocks others from seeing your arm.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 27
+      },
+      "tags": [
+        "hand-signals",
+        "daylight"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "You may use hand and arm signals instead of turn signals during daylight hours.",
+        "answer": true
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-020",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "What does extending your left arm straight out horizontally signal to other drivers?",
+      "answer": "A left turn.",
+      "explanation": "Minnesota recognizes three hand signals: left arm straight out for a left turn, left arm bent upward at the elbow for a right turn, and left arm bent downward for stopping. These are the same signals recognized nationally.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 27
+      },
+      "tags": [
+        "hand-signals",
+        "left-turn"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "A left turn",
+          "A right turn",
+          "A stop",
+          "A lane change"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-021",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "On a multilane road with no lane markings, how many lanes should you use at once?",
+      "answer": "Stay within a single lane without weaving or straddling lane positions.",
+      "explanation": "Lanes exist whether they are painted or not. You must keep your vehicle within one traffic lane at a time. Weaving between lanes or straddling the boundary is illegal and dangerous.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 27
+      },
+      "tags": [
+        "lane-discipline",
+        "weaving"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "You must stay within a single lane even when lane markings are not painted on the road.",
+        "answer": true
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-022",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "When are you allowed to drive on the left side of a wide road?",
+      "answer": "When passing, when the right side is closed for construction, on a three-lane road, on a one-way road, or when moving over for a stopped authorized vehicle.",
+      "explanation": "Minnesota law requires driving on the right side of wide roads. The law lists specific exceptions: passing, construction closures, three-lane roads, one-way streets, and compliance with the Move Over Law.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 26
+      },
+      "tags": [
+        "right-side",
+        "exceptions"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Only for the specific exceptions listed in the law",
+          "Whenever the road is empty",
+          "Only on highways with speed limits above 55 mph",
+          "Anytime you feel it is safer"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-023",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "Why should you keep your wheels straight while waiting to turn at an intersection?",
+      "answer": "If your vehicle is struck from behind, you are less likely to be pushed into oncoming traffic.",
+      "explanation": "With wheels pointed straight, a rear-end collision pushes you forward rather than into opposing lanes. Keep your foot on the brake and your wheels straight until you actually begin the turn.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 28
+      },
+      "tags": [
+        "turn",
+        "wheels-straight"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "You are less likely to be pushed into oncoming traffic if hit from behind",
+          "It prevents tire wear on the road surface",
+          "It helps your turn signal stay visible",
+          "It makes steering easier when the light changes"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-024",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "When waiting to make a left turn at a green light with oncoming traffic, where should you position your vehicle?",
+      "answer": "In the intersection with your body even with the curb line. You may need to complete the turn when the light changes to yellow.",
+      "explanation": "Position your car so your body is even with the curb line of the cross street. This places you fully in the intersection and ready to complete the turn when oncoming traffic clears, even if the light turns yellow or red.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 28
+      },
+      "tags": [
+        "left-turn",
+        "positioning"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "When waiting to turn left at a green light, you should position your vehicle with your body even with the curb line.",
+        "answer": true
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-025",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "What three things must you do before making a right turn on a red light?",
+      "answer": "Come to a complete stop, check for a No Turn on Red sign, and check for pedestrians and traffic in all directions.",
+      "explanation": "Right on red is legal at most intersections. Stop fully behind the stop line. Confirm no sign prohibits it. Look for pedestrians, cyclists, and oncoming vehicles making left turns. Proceed only when your path is completely clear.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 28
+      },
+      "tags": [
+        "right-on-red",
+        "procedure"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Stop completely, check for signs, check for pedestrians and traffic",
+          "Slow to 10 mph and proceed if clear",
+          "Stop only if the crosswalk is occupied",
+          "Treat it like a green light after stopping once"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-026",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "When is a left turn on a red light legal in Minnesota?",
+      "answer": "When turning from a one-way street onto another one-way street, after coming to a complete stop and yielding.",
+      "explanation": "Left turns on red are only allowed from one-way streets onto one-way cross streets. The intersection must be clear, you must yield to pedestrians and vehicles, and traffic must be permitted to travel in the direction you are turning.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 28
+      },
+      "tags": [
+        "left-on-red",
+        "one-way"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "You may turn left on a red light from a one-way street onto another one-way street after stopping and yielding.",
+        "answer": true
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-027",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "If there are multiple turn lanes marked at an intersection, what rule must you follow?",
+      "answer": "Stay in your lane throughout the entire turn. Do not drift into the adjacent turn lane.",
+      "explanation": "Multiple turn lanes have signs or pavement markings. Once you enter a turn lane, you must remain in that same lane through the entire turn. Changing lanes mid-turn can cause a collision with the vehicle turning beside you.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 30
+      },
+      "tags": [
+        "multiple-turn-lanes",
+        "stay-in-lane"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Stay in your lane through the entire turn",
+          "You may change lanes during the turn if needed",
+          "Only the inside lane must stay in its lane",
+          "Merge into the farthest lane after completing the turn"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-028",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "What should you do if the car ahead of you is signaling for a left turn?",
+      "answer": "Slow down and prepare to stop.",
+      "explanation": "When the vehicle ahead is waiting to turn left, it must yield to oncoming traffic. You may need to stop behind it. Do not attempt to pass on the right unless there is a full lane and it is safe to do so.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 28
+      },
+      "tags": [
+        "left-turn",
+        "car-ahead"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "If the vehicle ahead signals a left turn, you should slow down and prepare to stop.",
+        "answer": true
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-029",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "What must you do before entering a multi-lane roundabout?",
+      "answer": "Choose the correct lane based on your intended exit, slow down, and yield to vehicles already in the roundabout.",
+      "explanation": "For multi-lane roundabouts, lane choice depends on where you plan to exit. Signs before the roundabout show which lanes serve which exits. Once you choose your lane, you must stay in it throughout the roundabout.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 30
+      },
+      "tags": [
+        "roundabout",
+        "multi-lane"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Choose the correct lane before entering, then stay in it",
+          "Enter any lane and change as needed inside",
+          "Stop and wait for the roundabout to empty",
+          "Use the left lane for any exit"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-030",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "Which direction must you drive within a roundabout?",
+      "answer": "Counterclockwise until you reach your exit.",
+      "explanation": "All vehicles in a roundabout travel counterclockwise around the central island. You must not stop, pass, or change lanes inside the roundabout. When your exit approaches, signal right and exit smoothly.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 30
+      },
+      "tags": [
+        "roundabout",
+        "direction"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "Vehicles in a roundabout must drive counterclockwise.",
+        "answer": true
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-031",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "What should you do if an emergency vehicle approaches while you are inside a roundabout?",
+      "answer": "Exit the roundabout immediately, then pull over and stop.",
+      "explanation": "Do not stop inside the roundabout for an emergency vehicle. Exit at the next available exit, then pull to the side and stop as you normally would. Stopping inside the roundabout blocks traffic and creates a hazard.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 30
+      },
+      "tags": [
+        "roundabout",
+        "emergency-vehicle"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Exit immediately, then pull over and stop",
+          "Stop inside the roundabout",
+          "Speed up to clear the roundabout faster",
+          "Continue to your intended exit at normal speed"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-032",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "What special rule applies to vehicles longer than 40 feet or wider than 10 feet in a roundabout?",
+      "answer": "They may deviate from the marked lane as needed to navigate the roundabout, while exercising caution.",
+      "explanation": "Large vehicles like semi-trucks and buses may need extra space to turn in a roundabout. The law allows them to use more than one lane as needed, but they must watch for other traffic and proceed carefully.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 30
+      },
+      "tags": [
+        "roundabout",
+        "large-vehicles"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "A vehicle longer than 40 feet may cross lane lines within a roundabout to complete its turn.",
+        "answer": true
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-033",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "In a multi-lane roundabout, who yields when two large vehicles approach at the same time?",
+      "answer": "The driver on the right must yield to the vehicle on the left, reducing speed or stopping if necessary.",
+      "explanation": "Large vehicles in roundabouts are given extra maneuvering room. When two large vehicles approach a multi-lane roundabout simultaneously, the normal roundabout yield rule is reversed: the right-hand driver yields to the left-hand driver to avoid collision.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 30
+      },
+      "tags": [
+        "roundabout",
+        "large-vehicles",
+        "yield"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "The driver on the right yields to the left",
+          "The driver on the left yields to the right",
+          "Both stop and take turns",
+          "The larger vehicle always goes first"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-034",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "Why must you yield to pedestrians and bicyclists when approaching a roundabout?",
+      "answer": "They may be crossing the road at the roundabout entry or exit, and you must yield to them.",
+      "explanation": "Roundabouts have crosswalks at each entry and exit point. Pedestrians and bicyclists have the right of way at these crosswalks. Always scan for them before entering and when preparing to exit.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 30
+      },
+      "tags": [
+        "roundabout",
+        "pedestrians"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "You must yield to pedestrians and bicyclists at roundabout crosswalks.",
+        "answer": true
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-035",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "What is the correct procedure at a J-turn intersection on a divided highway?",
+      "answer": "Come to a complete stop, turn right onto the highway, then enter the left-turn lane leading to the median opening and complete a U-turn.",
+      "explanation": "J-turns eliminate dangerous left turns onto divided highways. From the side street, you always turn right first, then use the designated median crossover ahead to make a U-turn and travel in your intended direction.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 32
+      },
+      "tags": [
+        "j-turn",
+        "procedure"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Turn right, then U-turn at the median crossover",
+          "Turn left directly across the highway",
+          "Wait for a green arrow to turn left",
+          "Cross the highway straight across"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-036",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "When making the initial right turn at a J-turn, what maneuver can you do to minimize time in the through lanes?",
+      "answer": "Cross both through lanes and move into the left-turn lane in one motion when it is safe.",
+      "explanation": "After stopping, you may cross all lanes of the divided highway at once and enter the left-turn lane that leads to the median opening. This keeps you from lingering in the through lanes. At the U-turn, you must yield to oncoming traffic.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 32
+      },
+      "tags": [
+        "j-turn",
+        "crossing"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "At a J-turn, you may cross both highway lanes and enter the left-turn lane in one continuous motion.",
+        "answer": true
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-037",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "How should you cross a rural divided highway when there is a wide median between the two roadways?",
+      "answer": "Cross the first half and wait in the median, staying to the right, until it is safe to cross the second half.",
+      "explanation": "Wide medians on rural divided highways provide a waiting area. Cross one direction of traffic, stop in the median to the right of center, and wait for a gap in the opposite direction before completing the crossing. If no traffic is present, you may cross both sides in one motion.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 32
+      },
+      "tags": [
+        "divided-highway",
+        "crossing"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Cross one half, wait in the median, then cross the other half",
+          "Cross all lanes at once regardless of traffic",
+          "Only cross at signalized intersections",
+          "Turn right and make a U-turn downstream"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-038",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "When turning left onto a divided highway, what must you ensure about oncoming traffic?",
+      "answer": "There must be enough space so you do not impede oncoming vehicles as you accelerate up to speed.",
+      "explanation": "After turning left across a divided highway, your vehicle needs time to reach traffic speed. Make sure oncoming vehicles are far enough away that you will not force them to brake or swerve as you accelerate.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 32
+      },
+      "tags": [
+        "divided-highway",
+        "left-turn"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "When turning left onto a divided highway, you must leave enough space for oncoming traffic so you do not impede them.",
+        "answer": true
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-039",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "Where are U-turns absolutely prohibited regardless of visibility?",
+      "answer": "On interstate freeways.",
+      "explanation": "U-turns are never allowed on interstate freeways. They are also illegal near hilltops and on curves where the sight distance is less than 1,000 feet. 'No U-Turn' signs indicate other prohibited locations.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 33
+      },
+      "tags": [
+        "u-turn",
+        "interstate"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "On interstate freeways",
+          "On any road with a speed limit above 45 mph",
+          "Within city limits",
+          "On roads with more than two lanes"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-040",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "On a multi-lane road, what can a driver do if the turning radius is too tight for a standard U-turn?",
+      "answer": "Turn into the farthest lane and temporarily use the shoulder to complete the maneuver.",
+      "explanation": "When a standard U-turn cannot be made from the leftmost lane because the road is too narrow, the law allows using the farthest lane and the shoulder to complete the turn, as long as it is done safely and without disrupting other traffic.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 33
+      },
+      "tags": [
+        "u-turn",
+        "shoulder"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "On a multi-lane road, you may temporarily use the shoulder to complete a U-turn if necessary.",
+        "answer": true
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-041",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "What is the general rule for when you may make a U-turn?",
+      "answer": "Only when you can do so without disrupting other traffic, and not where signs or laws prohibit it.",
+      "explanation": "U-turns are legal by default unless a sign, law, or safety condition prohibits them. You must have adequate sight distance and must not force other drivers to slow down or stop. Never assume a U-turn is safe just because no sign bans it.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 33
+      },
+      "tags": [
+        "u-turn",
+        "general-rule"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Only when you can do so without disrupting traffic",
+          "Anytime, as long as you use your turn signal",
+          "Only at signalized intersections",
+          "Only during daylight hours"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-042",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "When driving slowly enough to create a traffic hazard on a single-lane road, where must you drive?",
+      "answer": "As close as possible to the right-hand curb or edge of the road.",
+      "explanation": "If your speed is so low that other vehicles back up behind you, you must move as far right as practical to allow them to pass. This applies even if you are driving at the minimum speed limit.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 33
+      },
+      "tags": [
+        "right-lane",
+        "slow-vehicles"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "As close as possible to the right curb or edge",
+          "In the center of the lane to discourage passing",
+          "On the shoulder with hazard lights on",
+          "In the left lane to let faster traffic pass on the right"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-043",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "On a multilane highway, which lane should you normally drive in?",
+      "answer": "The right-hand lane, unless you are passing, turning left, or exiting on the left.",
+      "explanation": "Keep-right laws require driving in the right lane when it is available. Move left only to pass, prepare for a left turn or left-side exit, or when directed by an officer or traffic device. Emergency vehicles on duty are also exempt.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 33
+      },
+      "tags": [
+        "right-lane",
+        "keep-right"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "On a multilane highway, you should normally drive in the right-hand lane.",
+        "answer": true
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-044",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "Which of these is NOT a valid exception to the keep-right rule on a multilane highway?",
+      "answer": "Driving at or below the speed limit in the left lane to control the speed of traffic.",
+      "explanation": "The keep-right rule allows left-lane use for passing, left turns, left-side exits, emergency vehicles, and following officer directions. You may not cruise in the left lane, even at the speed limit, if a faster vehicle approaches from behind.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 33
+      },
+      "tags": [
+        "right-lane",
+        "exceptions"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Cruising in the left lane at the speed limit to control traffic",
+          "Preparing for a left turn or left-side exit",
+          "Overtaking and passing another vehicle",
+          "Following a peace officer's direction"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-045",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "After passing another vehicle on a two-lane road, when should you return to the right lane?",
+      "answer": "When you can see the entire vehicle you have just passed in your rearview mirror.",
+      "explanation": "Wait until the passed vehicle fills your rearview mirror before pulling back right. This ensures you have enough clearance. You must also return to the right side before coming within 100 feet of an oncoming vehicle.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 34
+      },
+      "tags": [
+        "passing",
+        "return"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "When the passed vehicle is fully visible in your rearview mirror",
+          "Immediately after your front bumper clears the vehicle",
+          "When the passed driver flashes their headlights",
+          "After counting to three"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-046",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "How close can you be to an oncoming vehicle when returning to the right lane after passing?",
+      "answer": "You must return to the right side before coming within 100 feet of an oncoming vehicle.",
+      "explanation": "This 100-foot rule ensures you are safely back in your lane well before meeting opposing traffic. If you cannot complete the pass and return within this distance, you must not attempt the pass.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 34
+      },
+      "tags": [
+        "passing",
+        "100-feet"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "After passing, you must return to the right lane before coming within 100 feet of oncoming traffic.",
+        "answer": true
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-047",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "What is the minimum sight distance you must have ahead to legally pass on a curve or hill?",
+      "answer": "At least 700 feet.",
+      "explanation": "You must be able to see clearly for 700 feet ahead before passing on a curve or hill. If your view is blocked within this distance, passing is illegal. This is measured from your position when you begin the passing maneuver.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 34
+      },
+      "tags": [
+        "passing",
+        "sight-distance"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "At least 700 feet",
+          "At least 500 feet",
+          "At least 1,000 feet",
+          "At least 300 feet"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-048",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "What should you do if another driver is trying to pass you on a two-lane road?",
+      "answer": "Stay in your own lane and do not increase speed.",
+      "explanation": "When you are being passed, maintain your speed and lane position. Speeding up is illegal and dangerous \u2014 it extends the passing distance and could trap the passing driver in the oncoming lane. Let the driver complete the pass safely.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 34
+      },
+      "tags": [
+        "passing",
+        "being-passed"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "When another driver is passing you, you must stay in your lane and not speed up.",
+        "answer": true
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-049",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "In which of these locations is passing prohibited?",
+      "answer": "Within 100 feet of an intersection, underpass, tunnel, or railroad crossing.",
+      "explanation": "Passing is forbidden within 100 feet of intersections, underpasses, tunnels, and railroad crossings. It is also banned on curves or hills with less than 700 feet of visibility, in no-passing zones marked by signs or solid yellow lines, and when meeting oncoming traffic.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 34
+      },
+      "tags": [
+        "passing",
+        "prohibited"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Within 100 feet of an intersection, tunnel, or railroad crossing",
+          "On any straight, flat section of highway",
+          "When the vehicle ahead is traveling under the speed limit",
+          "On roads with paved shoulders"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-050",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "Under what condition may you pass another vehicle on the right?",
+      "answer": "When the vehicle ahead is making or about to make a left turn, or on a road with two or more lanes in your direction.",
+      "explanation": "Passing on the right is only allowed in specific situations: the vehicle ahead is turning left, the road has multiple lanes in your direction, or you are on a one-way street. You must never pass on the right by driving on the shoulder, in a bicycle lane, or off the pavement.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 34
+      },
+      "tags": [
+        "passing",
+        "on-right"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "You may pass on the right by driving on the paved shoulder of the road.",
+        "answer": false
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-051",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "What signals must you use before and after passing another vehicle?",
+      "answer": "Left turn signal before moving left to pass, and right turn signal before returning to the right lane.",
+      "explanation": "Signal your intention to leave your lane and to return to it. The left signal warns the driver ahead and any following traffic of your lane change. The right signal tells the passed driver it is safe to resume normal speed.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 34
+      },
+      "tags": [
+        "passing",
+        "signals"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Left signal before passing, right signal before returning",
+          "Hazard lights before and after passing",
+          "Right signal before passing, left signal after",
+          "Headlight flash before and horn after"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-052",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "What do double solid yellow lines in the center of the road mean for passing?",
+      "answer": "No passing is allowed from either direction.",
+      "explanation": "Double solid yellow lines mean the no-passing restriction applies to both directions of traffic. You must not cross these lines for any reason except to enter a driveway or to pass a bicyclist when it is safe to do so.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 34
+      },
+      "tags": [
+        "passing",
+        "double-yellow"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "Double solid yellow center lines prohibit passing in both directions.",
+        "answer": true
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-053",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "Where is backing up never permitted except for emergency vehicles on duty?",
+      "answer": "On freeways or expressways.",
+      "explanation": "Backing up on freeways or expressways is strictly prohibited, with the only exception being emergency vehicles actively on duty. Backing up on any public road can result in a charge of reckless or careless driving.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 34
+      },
+      "tags": [
+        "backing-up",
+        "freeway"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "On freeways or expressways",
+          "On residential streets",
+          "In parking lots",
+          "On rural gravel roads"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-054",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "What is the correct procedure when backing out of a driveway onto a public road?",
+      "answer": "Back into the nearest traffic lane and drive forward from there. Never back into or across lanes of traffic unless you are certain it is safe.",
+      "explanation": "When leaving a driveway, back only as far as the nearest lane, then shift to drive and continue forward. Backing across multiple lanes is dangerous because oncoming drivers do not expect a vehicle moving in reverse across their path.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 34
+      },
+      "tags": [
+        "backing-up",
+        "driveway"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "When backing out of a driveway onto a public road, you should back all the way into the farthest lane before driving forward.",
+        "answer": false
+      }
+    },
+    {
+      "id": "speed-lanes-intersections-055",
+      "topic": "speed-lanes-intersections",
+      "kind": "recall",
+      "question": "Before backing up, what should you do to ensure the area behind your vehicle is clear?",
+      "answer": "Walk around your vehicle to check for obstacles, then continue looking out the rear window while backing.",
+      "explanation": "Walk around to check for children, pets, toys, or objects that may not be visible from the driver's seat. While backing, look over your shoulder out the rear window \u2014 do not rely solely on mirrors or a backup camera. Back slowly.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 35
+      },
+      "tags": [
+        "backing-up",
+        "procedure"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Walk around the vehicle first, then look out the rear window while backing",
+          "Check the backup camera only",
+          "Honk twice then back up quickly",
+          "Rely on your side mirrors to scan behind you"
+        ],
+        "correct": 0
+      }
     }
   ]
 }
