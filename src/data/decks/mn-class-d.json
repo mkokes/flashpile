@@ -10326,6 +10326,201 @@
         ],
         "correct": 0
       }
+    },
+    {
+      "id": "privileges-011",
+      "topic": "privileges",
+      "kind": "recall",
+      "question": "Which trip is allowed under a limited license?",
+      "answer": "Attending a chemical dependency appointment for treatment or counseling.",
+      "explanation": "A limited license limits driving to specific purposes, including work, treatment, school and transporting household dependents for health, school or nutrition reasons.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 90
+      },
+      "tags": ["limited-license", "restrictions"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Attending a chemical dependency appointment for treatment or counseling",
+          "A weekend camping trip with friends",
+          "A drive to a movie theater",
+          "Visiting relatives in another state"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "privileges-012",
+      "topic": "privileges",
+      "kind": "recall",
+      "question": "When a license application contains false or misleading details, how long does the cancellation last?",
+      "answer": "60 days, or until DPS receives the accurate information, whichever takes longer.",
+      "explanation": "The cancellation is meant to stand until DPS has accurate information, with a minimum of 60 days either way.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 90
+      },
+      "tags": ["cancellation", "false-information"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "60 days, or until DPS receives the accurate information, whichever takes longer",
+          "30 days, or until the application fee is paid, whichever takes longer",
+          "60 days exactly, with no way to end it early",
+          "90 days, or until a new application is filed, whichever takes longer"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "privileges-013",
+      "topic": "privileges",
+      "kind": "recall",
+      "question": "After a revocation period ends, what must you present at the written or road test?",
+      "answer": "Proper identification.",
+      "explanation": "Reinstatement after revocation follows the requirements on the withdrawal notice. Once you pass the required tests, you file for a fresh license.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 89
+      },
+      "tags": ["revocation", "reinstatement"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Proper identification",
+          "A printout of your driving record",
+          "Proof of no-fault insurance only",
+          "A letter from your employer"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "privileges-014",
+      "topic": "privileges",
+      "kind": "recall",
+      "question": "What does DPS send you when your license is withdrawn?",
+      "answer": "A withdrawal notice plus the steps you must complete to get it back.",
+      "explanation": "The notice identifies the withdrawal and explains what you must do to get your driving privilege back.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 88
+      },
+      "tags": ["withdrawal", "notice"],
+      "quiz": {
+        "type": "tf",
+        "statement": "When DPS withdraws your license, it mails a withdrawal notice that explains what reinstatement requires.",
+        "answer": true
+      }
+    },
+    {
+      "id": "privileges-015",
+      "topic": "privileges",
+      "kind": "recall",
+      "question": "Does a suspended license come back automatically when the suspension period ends?",
+      "answer": "No. Every requirement must be met, including paying the reinstatement fee.",
+      "explanation": "You also need a new license and the usual fee when the old one ran out during the suspension or your name or address changed.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 89
+      },
+      "tags": ["suspension", "reinstatement"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Once the suspension period is over, your license returns automatically without any fee or other steps.",
+        "answer": false
+      }
+    },
+    {
+      "id": "privileges-016",
+      "topic": "privileges",
+      "kind": "recall",
+      "question": "What must happen before DPS can issue a limited license?",
+      "answer": "DPS requires certain conditions to be satisfied, such as any mandatory waiting period.",
+      "explanation": "A limited license is an option for someone whose driving privileges were revoked or suspended, but only after those conditions are met.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 90
+      },
+      "tags": ["limited-license", "eligibility"],
+      "quiz": {
+        "type": "tf",
+        "statement": "People whose licenses were revoked or suspended can sometimes get a limited license once they finish any mandatory waiting period.",
+        "answer": true
+      }
+    },
+    {
+      "id": "privileges-017",
+      "topic": "privileges",
+      "kind": "recall",
+      "question": "Is failing a driving test that DPS legally requested a reason for cancellation?",
+      "answer": "Yes.",
+      "explanation": "Cancellation applies when you do not qualify for a license, and failing a DPS-requested test of your ability to drive safely is one listed ground.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 90
+      },
+      "tags": ["cancellation", "testing"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Failing a test of your driving ability that DPS legally requested is grounds for cancellation.",
+        "answer": true
+      }
+    },
+    {
+      "id": "privileges-018",
+      "topic": "privileges",
+      "kind": "recall",
+      "question": "Are out-of-state violations part of the driving record DVS keeps?",
+      "answer": "Yes. The record includes violations from Minnesota and other states.",
+      "explanation": "Serious or repeated violations on that record can cost you your privilege or restrict where, when and what kinds of vehicles you may drive.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 88
+      },
+      "tags": ["driving-record"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Moving violations you get in another state never appear on the Minnesota driving record.",
+        "answer": false
+      }
+    },
+    {
+      "id": "privileges-019",
+      "topic": "privileges",
+      "kind": "recall",
+      "question": "Can missing a court appearance or leaving a motor vehicle fine unpaid affect your license?",
+      "answer": "Yes. Either failure can lead to suspension.",
+      "explanation": "Skipping a required court date or leaving a traffic fine unpaid is listed among the suspension grounds.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 88
+      },
+      "tags": ["suspension", "court"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Missing a required court appearance for a motor vehicle violation cannot affect your driving privileges.",
+        "answer": false
+      }
+    },
+    {
+      "id": "privileges-020",
+      "topic": "privileges",
+      "kind": "recall",
+      "question": "Can DPS cancel your license if a condition, mental or physical, leaves you unable to drive safely?",
+      "answer": "Yes.",
+      "explanation": "Cancellation covers holders who lack a legal right to the license. Other grounds include giving false application information and not qualifying for a license under state law.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 90
+      },
+      "tags": ["cancellation", "disability"],
+      "quiz": {
+        "type": "tf",
+        "statement": "A mental or physical condition that leaves you unable to drive safely can lead to cancellation.",
+        "answer": true
+      }
     }
   ]
 }

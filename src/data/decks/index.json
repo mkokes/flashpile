@@ -22,7 +22,7 @@
         "timedMinutes": 20
       },
       "live": true,
-      "cardCount": 485,
+      "cardCount": 495,
       "topics": [
         {
           "id": "signs",
@@ -88,7 +88,7 @@
           "id": "privileges",
           "name": "Your driving privileges",
           "pages": "88–90",
-          "cards": 10
+          "cards": 20
         }
       ]
     }
