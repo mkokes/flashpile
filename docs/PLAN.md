@@ -40,7 +40,6 @@ src/
     ProgressBar.tsx        "N of M known"
     PileButtons.tsx        Don't know / Know it
     SignArt.tsx            <img src=/signs/…> with alt, lazy
-    Timer.tsx              countdown or count-up
     IconButton.tsx         lucide icon + label
     Toast.tsx              aria-live announcements, "new version available"
   routes/
@@ -55,7 +54,7 @@ public/
   signs/*.svg              42 originals, named in the deck JSON
 scripts/
   validate-deck.mts        npm run validate:deck
-  extract-manual.mjs       PDF → local page-text files (git-ignored)
+  check-overlap.mjs        npm run check:overlap (6-word manual-overlap gate)
 .github/workflows/
   ci.yml                   format:check + check + build on PRs and pushes to main
   deploy.yml               build + Pages deploy on push to main
@@ -410,7 +409,7 @@ Pages setup (one-time, Marty or the orchestrator with `gh`): `build_type=workflo
 | localStorage cleared / device switch | No accounts in v1; the About page says progress lives in this browser. Export/import is out of scope (revisit). |
 | Pages HTTPS certificate delay | Deploy verification polls the certificate state; HTTP serves meanwhile. |
 
-**Out of scope for v1:** backend, accounts, sync, SRS scheduling or a Leitner box (revisit after v1), any subject other than Minnesota Class D, audio, languages other than English, export/import of progress, analytics, the real DVS question pool (not public).
+**Out of scope for v1:** backend, accounts, sync, SRS scheduling or a Leitner box (revisit after v1), any subject other than Minnesota Class D, audio, export/import of progress, analytics, the real DVS question pool (not public). Spanish localization (EN + ES, UI chrome catalog and all card overlays) **is** in scope — see `docs/plans/i18n.md`.
 
 ---
 
@@ -430,6 +429,7 @@ Pages setup (one-time, Marty or the orchestrator with `gh`): `build_type=workflo
 | D10 | Design tokens live only in `src/styles/tokens.css`; values land after picasso's direction is picked. | Pick a palette now. | Discovery: visual direction not picked; a CI grep blocks hard-coded values meanwhile. |
 | D11 | The plan lives at `docs/PLAN.md` in the repo. | Private plans vault only. | Cody, picasso and mantis read it beside the code; the vault can link to it. |
 | D12 | Topic order for content: signs, then school-bus/emergency/pedestrians, then speed/lanes, then DWI, then the rest. | Numeric order 1–11. | Research report §7 recommendation: visual differentiator and most-repeated content first. |
+| D13 | Localize the app to Spanish (ES) as a second shipped locale — a typed UI chrome catalog plus per-card overlays. | English-only. | `docs/plans/i18n.md` specifies the typed-catalog + overlay approach with a validator/glossary gate; EN + ES both ship at v1. |
 
 ## 13. Open questions (with the default the build uses)
 

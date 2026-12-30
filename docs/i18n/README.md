@@ -8,11 +8,9 @@ Keys are flat dotted namespaces: `app.*`, `nav.*`, `picker.*`, `deck.*`, `study.
 
 Plural keys live in `enPlurals` / `esPlurals` and use `{n}` as the count variable. Only `one` / `other` forms are needed (en + es). The runtime picks the form via `Intl.PluralRules`.
 
-## Freeze rule
+## Staleness gate
 
-Before any deck overlay translation run, record the frozen `mn-class-d.json` blob sha in `FREEZE_SHA` below. Any later English edit that changes a translatable field will trip `overlay-stale` in CI.
-
-**FREEZE_SHA:** *(record after the English rewrite lands)*
+Each overlay carries a per-topic `sourceHash` of its English cards (`npm run i18n:hash -- <topic>`). `validateOverlay` fails with `overlay-stale` when an English edit changes a translatable field after translation, so there is no single `FREEZE_SHA` to maintain.
 
 ## Workflow
 

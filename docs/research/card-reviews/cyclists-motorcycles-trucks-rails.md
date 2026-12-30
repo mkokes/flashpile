@@ -2,9 +2,12 @@
 
 **Reviewed:** 2026-12-30 · **Reviewer:** Sauron (orchestrator spot-check)
 **Scope:** all 45 cards of topic `cyclists-motorcycles-trucks-rails` against the June 2026
-manual text (`.manual/manual-en.md`, printed page = segment index + 2).
+manual text (`.manual/manual-en.md`, printed page p = 0-based segment index − 2; segment = p + 2).
 
 ## Method
+
+> This is a lighter orchestrator spot-check (a 4-card sample), not a card-by-card read of
+> every card in the topic.
 
 1. `node scripts/check-overlap.mjs` at the end of the B1 rewrite pass: **0 cards**
    in this topic had a ≥6-word verbatim run with the manual (this topic was never in the
