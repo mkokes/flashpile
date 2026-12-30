@@ -9405,7 +9405,7 @@
       "kind": "recall",
       "question": "Are headlights required between sunset and sunrise?",
       "answer": "Yes. They must be on from sunset until sunrise.",
-      "explanation": "Headlights are also required whenever rain, snow, hail, sleet, fog, or another condition keeps you from clearly seeing 500 feet ahead.",
+      "explanation": "Headlights are also required in fog, rain, snow, sleet, hail, or any other weather that keeps you from seeing clearly for 500 feet.",
       "cite": {
         "edition": "2026-06",
         "page": 73
@@ -10062,7 +10062,7 @@
       "topic": "conditions-freeways",
       "kind": "recall",
       "question": "Does a trailer weighing 3,000 pounds or more need its own brakes?",
-      "answer": "Yes. Any trailer with a gross vehicle weight of 3,000 pounds or more must have brakes.",
+      "answer": "Yes. A trailer rated at 3,000 pounds gross vehicle weight or more needs its own brakes.",
       "explanation": "The towing vehicle's brakes were probably not built for a heavy load. Braking hard from highway speed can flip the trailer and the car.",
       "cite": {
         "edition": "2026-06",
@@ -10074,7 +10074,7 @@
       ],
       "quiz": {
         "type": "tf",
-        "statement": "A trailer with a gross vehicle weight of 3,000 pounds or more must have brakes.",
+        "statement": "A trailer grossing 3,000 pounds or more has to be equipped with brakes.",
         "answer": true
       }
     },
@@ -10082,7 +10082,7 @@
       "id": "conditions-freeways-038",
       "topic": "conditions-freeways",
       "kind": "recall",
-      "question": "What is the minimum age to drive a recreational vehicle combination?",
+      "question": "How old must you be to operate a recreational vehicle combination?",
       "answer": "18 years old.",
       "explanation": "A combination pairs a pickup or recreational truck-tractor with a camper trailer, possibly with a second trailer behind it. The pickup's towing rating must equal or exceed the weight of everything being towed.",
       "cite": {
@@ -10156,7 +10156,7 @@
       "topic": "conditions-freeways",
       "kind": "recall",
       "question": "When may you pass a snowplow on a snowy road?",
-      "answer": "Only when you can see the entire plow.",
+      "answer": "Only once the whole plow is in view.",
       "explanation": "Plows throw clouds of blowing snow that can hide the road and other hazards, so passing before the whole vehicle is visible is risky. Stay well back to avoid sand, ice, and snow cast off the blade.",
       "cite": {
         "edition": "2026-06",
@@ -10183,7 +10183,7 @@
       "kind": "recall",
       "question": "Can a city declare a snow emergency that restricts where you may park?",
       "answer": "Yes. Parking rules may take effect while streets are cleared, and violators can be fined or towed.",
-      "explanation": "When a heavy snowfall arrives, city officials may declare a snow emergency. Following the temporary parking rules keeps plows able to clear the streets and avoids a ticket or a tow.",
+      "explanation": "A heavy snowfall can prompt a city to declare a snow emergency. Following the temporary parking rules keeps plows able to clear the streets and avoids a ticket or a tow.",
       "cite": {
         "edition": "2026-06",
         "page": 81
@@ -10230,7 +10230,7 @@
       "topic": "conditions-freeways",
       "kind": "recall",
       "question": "If you are stranded in cold weather, why should you stay with your vehicle?",
-      "answer": "Most deaths happen when people leave, get lost, and are exposed to the cold.",
+      "answer": "Because most deaths involve people who left the car, got lost, and were exposed to cold.",
       "explanation": "Your car is shelter, and it is easier for rescuers to find than a person on foot. Staying inside also keeps you near the supplies you packed.",
       "cite": {
         "edition": "2026-06",
@@ -10257,7 +10257,7 @@
       "kind": "recall",
       "question": "While stranded, how long does Minnesota suggest running the engine each hour?",
       "answer": "About 10 minutes.",
-      "explanation": "Run the engine and heater until the car warms up, then shut it off and repeat while fuel lasts. Ten minutes an hour is about right, and at least one window should stay partly open so carbon monoxide cannot build up.",
+      "explanation": "Warm the interior with the engine and heater, then switch it off and repeat as long as fuel holds out. Ten minutes an hour is about right, and at least one window should stay partly open so carbon monoxide cannot build up.",
       "cite": {
         "edition": "2026-06",
         "page": 82
