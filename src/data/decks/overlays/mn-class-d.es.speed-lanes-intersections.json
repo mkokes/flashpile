@@ -1,0 +1,646 @@
+{
+  "schemaVersion": 1,
+  "deckId": "mn-class-d",
+  "locale": "es",
+  "topic": "speed-lanes-intersections",
+  "sourceHash": "04176913",
+  "cards": {
+    "speed-lanes-intersections-001": {
+      "question": "¿Qué exige la ley básica de velocidad de Minnesota a todo conductor?",
+      "answer": "Elija una velocidad que se ajuste al clima, al tráfico y a la superficie de la carretera.",
+      "explanation": "La ley básica de velocidad significa que usted no puede conducir más rápido de lo que es seguro para el clima, el tráfico, la superficie de la carretera y la visibilidad, aunque circule por debajo del límite publicado.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Una velocidad adecuada a las condiciones actuales",
+          "Nunca conducir por debajo del límite publicado",
+          "Conducir siempre a la velocidad máxima publicada",
+          "Conducir al menos 5 mph por debajo del límite cuando llueve"
+        ]
+      }
+    },
+    "speed-lanes-intersections-002": {
+      "question": "Al rebasar a otro vehículo en una carretera de dos carriles, ¿cuánto puede exceder legalmente el límite de velocidad?",
+      "answer": "Hasta 10 millas por hora por encima del límite publicado, cuando es legal rebasar.",
+      "explanation": "La ley de Minnesota permite que un conductor circule brevemente 10 mph por encima del límite para rebasar a otro vehículo en una carretera de dos carriles, pero solo donde se permite rebasar y las condiciones lo permiten.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Cuando rebasa en una carretera de dos carriles, puede conducir hasta 10 mph por encima del límite de velocidad publicado."
+      }
+    },
+    "speed-lanes-intersections-003": {
+      "question": "¿Cuál es el límite de velocidad predeterminado en una calle de una zona urbana de Minnesota, a menos que se indique otra cosa?",
+      "answer": "30 millas por hora.",
+      "explanation": "A menos que un letrero indique un límite diferente, la velocidad predeterminada en una ciudad o pueblo es de 30 mph. En los callejones el límite baja a 10 mph y, en la mayoría de las carreteras, el valor predeterminado fuera de las zonas urbanas es de 55 mph.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "30 millas por hora",
+          "25 millas por hora",
+          "35 millas por hora",
+          "20 millas por hora"
+        ]
+      }
+    },
+    "speed-lanes-intersections-004": {
+      "question": "En una intersección sin letreros ni semáforos, ¿qué conductor debe ceder el paso?",
+      "answer": "El conductor de la izquierda cede el paso al conductor de la derecha.",
+      "explanation": "Cuando dos vehículos llegan casi al mismo tiempo a una intersección sin señales, el conductor de la izquierda cede el paso al de la derecha.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "El conductor de la izquierda",
+          "El conductor de la derecha",
+          "El conductor que va de frente",
+          "El conductor que llegó primero"
+        ]
+      }
+    },
+    "speed-lanes-intersections-005": {
+      "question": "¿A qué distancia debe estar un vehículo que se acerca para que una vuelta en U sea legal?",
+      "answer": "A al menos 1,000 pies de distancia, para que los conductores que se acercan puedan verlo.",
+      "explanation": "Las vueltas en U no se permiten cerca de las cumbres ni en las curvas donde un conductor a 1,000 pies de distancia no puede verlo. Esa distancia da tiempo a los vehículos que se acercan para reaccionar.",
+      "quiz": {
+        "type": "mc",
+        "options": ["1,000 pies", "500 pies", "750 pies", "1,500 pies"]
+      }
+    },
+    "speed-lanes-intersections-006": {
+      "question": "¿Qué es la incorporación en cremallera y cuándo debe usarla?",
+      "answer": "Use ambos carriles hasta el punto de unión y luego alterne un vehículo de cada carril.",
+      "explanation": "La incorporación en cremallera reduce los atascos en los cierres de carriles al mantener el tráfico fluyendo por ambos carriles hasta el punto real de unión. Los conductores se turnan, como los dientes de una cremallera, en lugar de incorporarse antes y formar una sola fila larga.",
+      "quiz": null
+    },
+    "speed-lanes-intersections-007": {
+      "question": "¿Cuál es el límite de velocidad predeterminado en un callejón de Minnesota?",
+      "answer": "10 millas por hora.",
+      "explanation": "A menos que un letrero indique otra velocidad, el límite predeterminado en los callejones es de 10 mph. Fuera de eso, los valores predeterminados son 30 mph dentro de ciudades y pueblos, y 55 mph en cualquier lugar que la lista no mencione.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "10 millas por hora",
+          "15 millas por hora",
+          "20 millas por hora",
+          "25 millas por hora"
+        ]
+      }
+    },
+    "speed-lanes-intersections-008": {
+      "question": "¿Qué debe hacer cuando aparecen adelante banderilleros, barricadas, bengalas o reflectores?",
+      "answer": "Reduzca la velocidad, esté listo para detenerse o siga las indicaciones que le den.",
+      "explanation": "Los banderilleros, las barricadas, las bengalas y los reflectores son dispositivos de control del tráfico que advierten sobre peligros, zonas de obras o escenas de emergencia. La ley de Minnesota exige que reduzca la velocidad y obedezca sus indicaciones. No hacerlo es una infracción de tránsito.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Debe reducir la velocidad cuando aparecen banderilleros, barricadas, bengalas o reflectores en la carretera."
+      }
+    },
+    "speed-lanes-intersections-009": {
+      "question": "¿Cuál es el límite de velocidad predeterminado en las zonas que la ley de Minnesota no especifica, incluidas la mayoría de las carreteras rurales?",
+      "answer": "55 millas por hora.",
+      "explanation": "Si una carretera no entra en los valores predeterminados de 10 mph para callejones o 30 mph para zonas urbanas, el límite de velocidad es de 55 mph en condiciones ideales. Los letreros publicados pueden fijar un límite distinto y la ley básica de velocidad siempre se aplica.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "55 millas por hora",
+          "45 millas por hora",
+          "65 millas por hora",
+          "50 millas por hora"
+        ]
+      }
+    },
+    "speed-lanes-intersections-010": {
+      "question": "¿Qué debe hacer con la velocidad en las zonas escolares?",
+      "answer": "Reduzca la velocidad siempre que haya niños cerca.",
+      "explanation": "La ley exige reducir la velocidad en las zonas escolares cuando hay niños presentes, no solo durante el horario escolar. Las zonas de obras tienen el mismo deber: reduzca la velocidad y preste atención aunque no se vea ninguna cuadrilla.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Solo debe reducir la velocidad en una zona escolar durante el horario escolar."
+      }
+    },
+    "speed-lanes-intersections-011": {
+      "question": "¿Qué penalidad adicional se aplica cuando un conductor va 20 mph o más por encima del límite publicado?",
+      "answer": "Multas adicionales además de la multa estándar por exceso de velocidad.",
+      "explanation": "La ley de Minnesota añade multas adicionales por exceso de velocidad. Ir 20 mph o más por encima del límite conlleva recargos además de la multa base. Por encima de 100 mph, el estado le retira la licencia por un mínimo de seis meses.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Multas adicionales además de la multa estándar por exceso de velocidad",
+          "Una suspensión obligatoria de la licencia de 30 días",
+          "Un cargo de delito menor",
+          "Horas de servicio comunitario"
+        ]
+      }
+    },
+    "speed-lanes-intersections-012": {
+      "question": "¿Qué pasa con sus privilegios de conducir si lo sorprenden conduciendo a más de 100 mph en Minnesota?",
+      "answer": "Pierde la licencia por un mínimo de seis meses.",
+      "explanation": "Conducir a más de 100 mph provoca una revocación automática de la licencia por un mínimo de seis meses. Esta penalidad se aplica sin importar el límite de velocidad publicado. También podría enfrentar multas adicionales y procesos judiciales.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Conducir a más de 100 mph en Minnesota le cuesta la licencia por al menos seis meses."
+      }
+    },
+    "speed-lanes-intersections-013": {
+      "question": "¿Cuál es el recargo mínimo que se añade a una multa por exceso de velocidad si no reduce la velocidad al pasar junto a un vehículo de emergencia detenido?",
+      "answer": "Al menos 25 dólares.",
+      "explanation": "Debe reducir la velocidad al pasar junto a un vehículo de emergencia detenido con sus luces parpadeantes. Ignorar esa regla añade un recargo de $25 o más a cualquier multa por exceso de velocidad, además de otras penalidades.",
+      "quiz": {
+        "type": "mc",
+        "options": ["Al menos $25", "Al menos $50", "Al menos $100", "Al menos $10"]
+      }
+    },
+    "speed-lanes-intersections-014": {
+      "question": "¿Qué pasa con su privilegio de derecho de paso cuando entra en una intersección demasiado rápido?",
+      "answer": "Pierde el derecho de paso.",
+      "explanation": "Las reglas de derecho de paso solo lo protegen cuando conduce de forma legal. Si cruza una intersección a exceso de velocidad, pierde el derecho de paso y se le puede considerar responsable aunque el otro conductor tuviera técnicamente la obligación de ceder el paso.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Conserva su privilegio de derecho de paso aunque se acerque a una intersección por encima del límite de velocidad."
+      }
+    },
+    "speed-lanes-intersections-015": {
+      "question": "¿Por qué debe conducir más despacio en carreteras de grava o tierra en comparación con las pavimentadas?",
+      "answer": "Las superficies sueltas aumentan su distancia de frenado y girar en ellas hace más probable un derrape.",
+      "explanation": "Las carreteras de grava y tierra ofrecen menos tracción que el concreto o el asfalto. Su distancia de frenado aumenta considerablemente y girar puede causar un derrape. Reduzca siempre la velocidad y aumente la distancia de seguimiento en carreteras sin pavimentar.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Frenar tarda más y es más probable derrapar",
+          "El límite de velocidad baja automáticamente a 20 mph",
+          "Los neumáticos pueden sobrecalentarse en superficies sueltas",
+          "La visibilidad siempre es peor en la grava"
+        ]
+      }
+    },
+    "speed-lanes-intersections-016": {
+      "question": "¿Qué debe hacer al acercarse a una curva, una cumbre o unas vías del tren?",
+      "answer": "Debe reducir la velocidad porque los peligros que vienen de frente pueden estar ocultos.",
+      "explanation": "Las curvas, las cumbres y los cruces de vías del tren limitan su distancia de visibilidad. No puede ver lo que hay más adelante, así que debe reducir la velocidad lo suficiente para detenerse si aparece un obstáculo, un vehículo detenido o un tren. Lo mismo se aplica a las carreteras estrechas o sinuosas.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Debe reducir la velocidad al acercarse a una curva, una cumbre o un cruce de vías del tren."
+      }
+    },
+    "speed-lanes-intersections-017": {
+      "question": "¿Por qué aumentar la velocidad reduce su campo de visión?",
+      "answer": "La velocidad más alta estrecha su conciencia periférica y reduce el tiempo que tiene para observar y reaccionar ante peligros.",
+      "explanation": "A medida que aumenta la velocidad, su campo visual se reduce y su cerebro procesa menos detalles del borde de la carretera. Combinado con distancias de frenado más largas, esto hace que conducir más rápido sea más peligroso incluso en carreteras conocidas.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Su visión periférica se estrecha a velocidades más altas",
+          "El parabrisas se empaña a alta velocidad",
+          "Los límites de velocidad son más bajos en zonas rurales",
+          "Los faros son menos eficaces en las autopistas"
+        ]
+      }
+    },
+    "speed-lanes-intersections-018": {
+      "question": "¿Con cuánta anticipación debe activar su direccional antes de girar o cambiar de carril?",
+      "answer": "Al menos 100 pies.",
+      "explanation": "La ley de Minnesota exige señalizar al menos 100 pies antes de hacer un giro o cambiar de carril. Mantenga la direccional encendida durante todo el giro o cambio de carril. Eso da a los conductores y peatones detrás de usted un aviso adecuado.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Al menos 100 pies",
+          "Al menos 50 pies",
+          "Al menos 200 pies",
+          "Al menos 300 pies"
+        ]
+      }
+    },
+    "speed-lanes-intersections-019": {
+      "question": "¿Cuándo se permiten señales con la mano y el brazo como sustituto de las direccionales?",
+      "answer": "Solo durante las horas de luz; no se permiten después de anochecer.",
+      "explanation": "Las señales con la mano y el brazo pueden usarse durante el día, junto con las direccionales o en lugar de ellas. Después de anochecer no sirven porque otros conductores no pueden verlas. Tampoco las use si su vehículo impide a los demás ver su brazo.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Puede usar señales con la mano y el brazo en lugar de las direccionales durante las horas de luz."
+      }
+    },
+    "speed-lanes-intersections-020": {
+      "question": "¿Qué indica a los demás conductores extender el brazo izquierdo recto hacia afuera en posición horizontal?",
+      "answer": "Un giro a la izquierda.",
+      "explanation": "Minnesota reconoce tres señales con la mano: el brazo izquierdo extendido para un giro a la izquierda, el brazo izquierdo doblado hacia arriba por el codo para un giro a la derecha y el brazo izquierdo doblado hacia abajo para detenerse. Son las mismas señales reconocidas en todo el país.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Un giro a la izquierda",
+          "Un giro a la derecha",
+          "Una detención",
+          "Un cambio de carril"
+        ]
+      }
+    },
+    "speed-lanes-intersections-021": {
+      "question": "En una carretera de varios carriles sin líneas pintadas, ¿cuántos carriles debe usar a la vez?",
+      "answer": "Manténgase dentro de un solo carril sin zigzaguear ni invadir las posiciones de otros carriles.",
+      "explanation": "Los carriles existen aunque no estén pintados. Debe mantener su vehículo dentro de un carril de tránsito a la vez. Zigzaguear entre carriles o invadir el límite es ilegal y peligroso.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Debe mantenerse en un solo carril aunque no haya líneas pintadas."
+      }
+    },
+    "speed-lanes-intersections-022": {
+      "question": "¿Cuándo puede circular por la mitad izquierda de una carretera ancha?",
+      "answer": "Al rebasar, cuando el lado derecho está cerrado por obras, en una carretera de tres carriles, en una carretera de un solo sentido o al moverse por un vehículo autorizado detenido.",
+      "explanation": "La ley de Minnesota exige conducir por el lado derecho de las carreteras anchas. La ley enumera excepciones específicas: rebasar, cierres por obras, carreteras de tres carriles, calles de un solo sentido y cumplir con la Ley Move-Over.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Solo por las excepciones específicas que enumera la ley",
+          "Siempre que la carretera esté vacía",
+          "Solo en carreteras con un límite de velocidad superior a 55 mph",
+          "En cualquier momento en que le parezca más seguro"
+        ]
+      }
+    },
+    "speed-lanes-intersections-023": {
+      "question": "¿Por qué debe mantener las ruedas rectas mientras espera para girar en una intersección?",
+      "answer": "Un choque por detrás lo empujará hacia adelante y no hacia el tráfico que viene de frente.",
+      "explanation": "Con las ruedas apuntando hacia adelante, una colisión por detrás lo empuja hacia adelante en lugar de hacia los carriles opuestos. Mantenga el pie en el freno y las ruedas rectas hasta que realmente comience el giro.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Un choque por detrás lo empuja hacia adelante y no hacia carriles opuestos",
+          "Evita el desgaste de los neumáticos en la superficie de la carretera",
+          "Ayuda a que su direccional siga visible",
+          "Facilita la dirección cuando cambia la luz"
+        ]
+      }
+    },
+    "speed-lanes-intersections-024": {
+      "question": "En un semáforo en verde con vehículos que vienen en sentido contrario, ¿dónde debe colocarse mientras espera para girar a la izquierda?",
+      "answer": "Avance hacia la intersección hasta alinearse con el bordillo de la calle transversal. La luz puede cambiar a amarillo antes de que pueda terminar el giro.",
+      "explanation": "Coloque su vehículo de modo que quede a la altura del bordillo de la calle transversal. Eso lo sitúa dentro de la intersección y listo para completar el giro cuando se despeje el tráfico opuesto, aunque el semáforo ya esté en amarillo o rojo.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Cuando espera para girar a la izquierda en un semáforo en verde, debe colocar su vehículo con su cuerpo a la altura de la línea del bordillo."
+      }
+    },
+    "speed-lanes-intersections-025": {
+      "question": "¿Qué tres cosas debe hacer antes de girar a la derecha con luz roja?",
+      "answer": "Detenerse por completo, buscar letreros que prohíban el giro y revisar si vienen personas y vehículos de todas las direcciones.",
+      "explanation": "Girar a la derecha en rojo es legal en la mayoría de las intersecciones. Deténgase por completo detrás de la línea de detención. Confirme que ningún letrero lo prohíba. Busque peatones, ciclistas y vehículos que vengan de frente y giren a la izquierda. Avance solo cuando su camino esté completamente despejado.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Detenerse por completo, revisar los letreros y revisar si hay peatones y tráfico",
+          "Reducir a 10 mph y avanzar si está despejado",
+          "Detenerse solo si el cruce peatonal está ocupado",
+          "Tratarlo como luz verde después de detenerse una vez"
+        ]
+      }
+    },
+    "speed-lanes-intersections-026": {
+      "question": "¿Cuándo es legal un giro a la izquierda con luz roja en Minnesota?",
+      "answer": "Solo cuando ambas calles son de un solo sentido, y después de detenerse por completo y ceder el paso.",
+      "explanation": "Los giros a la izquierda en rojo solo se permiten desde calles de un solo sentido hacia calles transversales de un solo sentido. La intersección debe estar despejada, debe ceder el paso a los peatones y vehículos, y la calle transversal debe estar abierta al tráfico que avanza en su misma dirección.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un giro a la izquierda en rojo es legal solo cuando ambas calles son de un solo sentido, después de detenerse y ceder el paso."
+      }
+    },
+    "speed-lanes-intersections-027": {
+      "question": "Si hay varios carriles de giro marcados en una intersección, ¿qué regla debe seguir?",
+      "answer": "Manténgase en su carril durante todo el giro. No se desplace al carril de giro adyacente.",
+      "explanation": "Los carriles de giro múltiples tienen letreros o marcas en el pavimento. Una vez que entra en un carril de giro, debe permanecer en ese mismo carril durante todo el giro. Cambiar de carril a mitad del giro puede causar una colisión con el vehículo que gira a su lado.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Manténgase en su carril durante todo el giro",
+          "Puede cambiar de carril durante el giro si es necesario",
+          "Solo el carril interior debe mantenerse en su carril",
+          "Incorpórese al carril más lejano después de completar el giro"
+        ]
+      }
+    },
+    "speed-lanes-intersections-028": {
+      "question": "El vehículo frente a usted tiene la direccional puesta para girar a la izquierda. ¿Qué debe hacer?",
+      "answer": "Reduzca la velocidad y prepárese para detenerse.",
+      "explanation": "Cuando el vehículo de adelante espera para girar a la izquierda, debe ceder el paso al tráfico que viene de frente. Es posible que tenga que detenerse detrás de él. No intente rebasar por la derecha a menos que exista un carril completo y las condiciones lo permitan.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Si el vehículo de adelante indica un giro a la izquierda, debe reducir la velocidad y prepararse para detenerse."
+      }
+    },
+    "speed-lanes-intersections-029": {
+      "question": "¿Qué debe hacer antes de entrar en una glorieta de varios carriles?",
+      "answer": "Elija el carril que corresponda a su salida, reduzca la velocidad y ceda el paso al tráfico que ya circula en la glorieta.",
+      "explanation": "En las glorietas de varios carriles, la elección del carril depende de dónde piensa salir. Los letreros antes de la glorieta muestran qué carriles sirven a cada salida. Una vez que elige su carril, debe permanecer en él durante toda la glorieta.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Elija su carril al acercarse y luego manténgalo durante toda la glorieta",
+          "Entre por cualquier carril y cambie según sea necesario adentro",
+          "Deténgase y espere a que la glorieta se vacíe",
+          "Use el carril izquierdo para cualquier salida"
+        ]
+      }
+    },
+    "speed-lanes-intersections-030": {
+      "question": "¿En qué dirección debe conducir dentro de una glorieta?",
+      "answer": "En sentido antihorario, manteniéndose en el círculo hasta llegar a su salida.",
+      "explanation": "Todos los vehículos en una glorieta circulan en sentido antihorario alrededor de la isleta central. Nunca se detenga, rebase ni cambie de carril una vez dentro del círculo. Cuando se acerque su salida, ponga la direccional a la derecha y salga con suavidad.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Los vehículos en una glorieta deben conducir en sentido antihorario."
+      }
+    },
+    "speed-lanes-intersections-031": {
+      "question": "¿Qué debe hacer si un vehículo de emergencia se acerca mientras usted está dentro de una glorieta?",
+      "answer": "Salga de la glorieta de inmediato, luego orillese y deténgase.",
+      "explanation": "No se detenga dentro de la glorieta para un vehículo de emergencia. Salga por la siguiente salida disponible, luego hágase a un lado y deténgase como lo haría normalmente. Detenerse dentro de la glorieta bloquea el tráfico y crea un peligro.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Salir de inmediato y luego orillarse y detenerse",
+          "Detenerse dentro de la glorieta",
+          "Acelerar para despejar la glorieta más rápido",
+          "Continuar hasta su salida prevista a velocidad normal"
+        ]
+      }
+    },
+    "speed-lanes-intersections-032": {
+      "question": "¿Qué regla aplica dentro de una glorieta a un vehículo de más de 40 pies de largo o más de 10 pies de ancho?",
+      "answer": "Puede desviarse del carril marcado según sea necesario para recorrer la glorieta, con precaución.",
+      "explanation": "Los vehículos grandes, como los semirremolques y los autobuses, pueden necesitar más espacio para girar en una glorieta. La ley les permite usar más de un carril según sea necesario, pero deben estar atentos al resto del tráfico y avanzar con cuidado.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un vehículo de más de 40 pies de largo puede cruzar las líneas de carril dentro de una glorieta para completar su giro."
+      }
+    },
+    "speed-lanes-intersections-033": {
+      "question": "En una glorieta de varios carriles, ¿quién cede el paso cuando dos vehículos grandes se acercan al mismo tiempo?",
+      "answer": "El de la derecha cede el paso al de la izquierda, reduciendo la velocidad o deteniéndose si es necesario.",
+      "explanation": "Los vehículos grandes en las glorietas reciben espacio adicional de maniobra. Cuando dos vehículos grandes se acercan al mismo tiempo a una glorieta de varios carriles, la regla normal de derecho de paso en la glorieta se invierte: el conductor de la derecha cede el paso al de la izquierda para evitar una colisión.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "El de la derecha cede el paso al de la izquierda",
+          "El conductor de la izquierda cede el paso al de la derecha",
+          "Ambos se detienen y se turnan",
+          "El vehículo más grande siempre pasa primero"
+        ]
+      }
+    },
+    "speed-lanes-intersections-034": {
+      "question": "¿Por qué debe ceder el paso a los peatones y ciclistas al acercarse a una glorieta?",
+      "answer": "Pueden estar cruzando la carretera en la entrada o la salida de la glorieta y usted debe cederles el paso.",
+      "explanation": "Las glorietas tienen cruces peatonales en cada entrada y salida. Los peatones y ciclistas tienen el derecho de paso en esos cruces peatonales. Siempre revíselos antes de entrar y cuando se prepare para salir.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Debe ceder el paso a peatones y ciclistas en los cruces peatonales de la glorieta."
+      }
+    },
+    "speed-lanes-intersections-035": {
+      "question": "¿Cuál es el procedimiento correcto en una intersección en J de una carretera dividida?",
+      "answer": "Deténgase por completo, gire a la derecha hacia la carretera y luego tome el carril de giro a la izquierda que lleva al espacio del camellón y dé toda la vuelta.",
+      "explanation": "Las intersecciones en J eliminan los giros a la izquierda peligrosos hacia carreteras divididas. Desde la calle secundaria, siempre gira primero a la derecha y luego usa el cruce designado del camellón más adelante para hacer una vuelta en U y viajar en la dirección que quería.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Girar a la derecha y luego hacer una vuelta en U en el cruce del camellón",
+          "Girar a la izquierda directamente a través de la carretera",
+          "Esperar una flecha verde para girar a la izquierda",
+          "Cruzar la carretera en línea recta"
+        ]
+      }
+    },
+    "speed-lanes-intersections-036": {
+      "question": "Al hacer el giro inicial a la derecha en una intersección en J, ¿qué maniobra puede hacer para reducir al mínimo el tiempo en los carriles principales?",
+      "answer": "Cruzar ambos carriles principales y tomar el carril de giro a la izquierda en un solo movimiento si el camino está despejado.",
+      "explanation": "Después de detenerse, puede cruzar todos los carriles de la carretera dividida a la vez y tomar el carril de giro a la izquierda que lleva al espacio del camellón. Esto evita que se quede en los carriles principales. Al salir de la vuelta en U, ceda el paso al tráfico que viene de frente.",
+      "quiz": {
+        "type": "tf",
+        "statement": "En una intersección en J, puede cruzar ambos carriles de la carretera y llegar al carril de giro a la izquierda en un solo movimiento."
+      }
+    },
+    "speed-lanes-intersections-037": {
+      "question": "¿Cómo debe cruzar una carretera dividida rural cuando hay un camellón ancho entre las dos calzadas?",
+      "answer": "Cruce la primera calzada, deténgase en el camellón a su lado derecho y espere un espacio antes de cruzar la segunda.",
+      "explanation": "Los camellones anchos en las carreteras divididas rurales ofrecen un área de espera. Cruce un sentido del tráfico, deténgase en el camellón a la derecha del centro y espere un espacio en el sentido opuesto antes de completar el cruce. Si no hay tráfico, puede cruzar ambos lados en un solo movimiento.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Cruzar una mitad, esperar en el camellón y luego cruzar la otra mitad",
+          "Cruzar todos los carriles a la vez sin importar el tráfico",
+          "Cruzar solo en intersecciones con semáforo",
+          "Girar a la derecha y hacer una vuelta en U más adelante"
+        ]
+      }
+    },
+    "speed-lanes-intersections-038": {
+      "question": "Al girar a la izquierda hacia una carretera dividida, ¿qué debe asegurarse sobre los vehículos que vienen hacia usted?",
+      "answer": "Debe haber suficiente espacio para no estorbar a los vehículos que vienen de frente mientras acelera hasta la velocidad de circulación.",
+      "explanation": "Después de girar a la izquierda a través de una carretera dividida, su vehículo necesita tiempo para alcanzar la velocidad del tráfico. Asegúrese de que los vehículos que vienen de frente estén lo bastante lejos para que usted no los obligue a frenar o desviarse mientras acelera.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Al girar a la izquierda hacia una carretera dividida, deje espacio suficiente para que los vehículos que vienen hacia usted no deban frenar."
+      }
+    },
+    "speed-lanes-intersections-039": {
+      "question": "¿Dónde están prohibidas por completo las vueltas en U, independientemente de la visibilidad?",
+      "answer": "En las autopistas interestatales.",
+      "explanation": "Las vueltas en U nunca se permiten en las autopistas interestatales. Las curvas con menos de 1,000 pies de línea de visibilidad y las cumbres también están prohibidas. Los letreros de NO U-TURN indican otros lugares prohibidos.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "En las autopistas interestatales",
+          "En cualquier carretera con un límite de velocidad superior a 45 mph",
+          "Dentro de los límites de la ciudad",
+          "En carreteras con más de dos carriles"
+        ]
+      }
+    },
+    "speed-lanes-intersections-040": {
+      "question": "En una carretera de varios carriles, ¿qué puede hacer un conductor si el radio de giro es demasiado cerrado para una vuelta en U estándar?",
+      "answer": "Abrirse ampliamente hacia el carril más exterior y usar el acotamiento por un momento para completar el giro.",
+      "explanation": "Cuando no se puede hacer una vuelta en U estándar desde el carril más a la izquierda porque la carretera es demasiado estrecha, la ley permite usar el carril más alejado y el acotamiento para completar el giro, siempre que se haga con seguridad y sin interrumpir el tráfico.",
+      "quiz": {
+        "type": "tf",
+        "statement": "En una carretera de varios carriles, puede usar temporalmente el acotamiento para completar una vuelta en U si es necesario."
+      }
+    },
+    "speed-lanes-intersections-041": {
+      "question": "¿Cuál es la regla general sobre cuándo puede hacer una vuelta en U?",
+      "answer": "Solo si puede completarla sin estorbar a nadie, y nunca donde un letrero o la ley lo prohíba.",
+      "explanation": "Las vueltas en U son legales por defecto a menos que un letrero, la ley o una condición de seguridad las prohíba. Debe tener una distancia de visibilidad adecuada y no debe obligar a otros conductores a reducir la velocidad o detenerse. Nunca suponga que una vuelta en U es segura solo porque ningún letrero la prohíbe.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Solo cuando puede hacerla sin obligar a nadie más a reducir la velocidad",
+          "En cualquier momento, siempre que use su direccional",
+          "Solo en intersecciones con semáforo",
+          "Solo durante las horas de luz"
+        ]
+      }
+    },
+    "speed-lanes-intersections-042": {
+      "question": "Si conduce tan despacio por una carretera de un carril que se convierte en un peligro, ¿por dónde debe conducir?",
+      "answer": "Péguese al bordillo derecho o al borde derecho del pavimento.",
+      "explanation": "Si su velocidad es tan baja que otros vehículos se acumulan detrás de usted, debe moverse lo más a la derecha que sea posible para permitir que lo rebasen. Esto se aplica aunque conduzca en el límite de velocidad mínimo.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Pegarse al bordillo derecho o al borde del pavimento",
+          "Ir por el centro del carril para desalentar que lo rebasen",
+          "Ir por el acotamiento con las luces de emergencia encendidas",
+          "Ir por el carril izquierdo para que el tráfico más rápido rebase por la derecha"
+        ]
+      }
+    },
+    "speed-lanes-intersections-043": {
+      "question": "En una autopista de varios carriles, ¿por qué carril debe conducir normalmente?",
+      "answer": "Manténgase en el carril derecho, a menos que esté rebasando, girando a la izquierda o saliendo hacia la izquierda.",
+      "explanation": "Las leyes de mantenerse a la derecha exigen conducir por el carril derecho cuando está disponible. Muévase a la izquierda solo para rebasar, prepararse para un giro o una salida a la izquierda, o cuando lo indique un agente del orden o un dispositivo de tráfico. Los vehículos de emergencia en servicio también están exentos.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Cuando una autopista tiene varios carriles en su dirección, manténgase en el derecho cuando esté libre."
+      }
+    },
+    "speed-lanes-intersections-044": {
+      "question": "¿Cuál de estas NO es una excepción válida a la regla de mantenerse a la derecha en una autopista de varios carriles?",
+      "answer": "Conducir a la velocidad permitida o por debajo del límite de velocidad por el carril izquierdo para controlar la velocidad del tráfico.",
+      "explanation": "La regla de mantenerse a la derecha permite usar el carril izquierdo para rebasar, girar a la izquierda, salir hacia la izquierda, para vehículos de emergencia y para seguir las indicaciones de un agente del orden. No puede circular por el carril izquierdo, ni siquiera a la velocidad permitida, si un vehículo más rápido se acerca por detrás.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Circular por el carril izquierdo a la velocidad permitida para controlar el tráfico",
+          "Prepararse para un giro o una salida a la izquierda",
+          "Adelantar y rebasar a otro vehículo",
+          "Seguir las indicaciones de un agente del orden"
+        ]
+      }
+    },
+    "speed-lanes-intersections-045": {
+      "question": "Después de rebasar a otro vehículo en una carretera de dos carriles, ¿cuándo debe volver al carril derecho?",
+      "answer": "Cuando vea todo el vehículo que rebasó en su espejo central.",
+      "explanation": "Espere hasta que el vehículo rebasado se vea completo en su espejo retrovisor antes de volver a la derecha. Esto asegura que tenga suficiente espacio de separación. Además, termine de volver a la derecha antes de que un vehículo que venga de frente llegue a menos de 100 pies de usted.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Cuando el vehículo rebasado se vea completo en su espejo retrovisor",
+          "Inmediatamente después de que su parachoques delantero pase el vehículo",
+          "Cuando el conductor rebasado haga destellos con los faros",
+          "Después de contar hasta tres"
+        ]
+      }
+    },
+    "speed-lanes-intersections-046": {
+      "question": "¿Qué tan cerca puede estar de un vehículo que viene de frente al volver al carril derecho después de rebasar?",
+      "answer": "Regrese al lado derecho antes de que cualquier vehículo que venga en sentido contrario esté a menos de 100 pies.",
+      "explanation": "Esta regla de 100 pies asegura que vuelva a su carril de forma segura mucho antes de encontrarse con el tráfico opuesto. Si no puede completar el rebase y regresar dentro de esta distancia, no debe intentar el rebase.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Después de un rebase, vuelva al carril derecho mientras el vehículo más cercano que viene hacia usted siga a más de 100 pies de distancia."
+      }
+    },
+    "speed-lanes-intersections-047": {
+      "question": "¿Hasta dónde debe poder ver hacia adelante antes de rebasar cerca de una curva o la cima de una colina?",
+      "answer": "Al menos 700 pies.",
+      "explanation": "Debe poder ver con claridad 700 pies hacia adelante antes de rebasar en una curva o una colina. Si su vista está bloqueada dentro de esa distancia, rebasar es ilegal. Esto se mide desde su posición cuando comienza la maniobra de rebase.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Al menos 700 pies",
+          "Al menos 500 pies",
+          "Al menos 1,000 pies",
+          "Al menos 300 pies"
+        ]
+      }
+    },
+    "speed-lanes-intersections-048": {
+      "question": "¿Qué debe hacer cuando un conductor detrás de usted ha comenzado a rebasarlo en una carretera de dos carriles?",
+      "answer": "Manténgase en su carril y no acelere.",
+      "explanation": "Cuando lo están rebasando, mantenga su velocidad y su posición en el carril. Acelerar es ilegal y peligroso: alarga la distancia de rebase y podría dejar atrapado al conductor que rebasa en el carril contrario. Deje que el conductor complete el rebase con seguridad.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Cuando otro conductor lo está rebasando, debe permanecer en su carril y no acelerar."
+      }
+    },
+    "speed-lanes-intersections-049": {
+      "question": "¿En cuál de estos lugares está prohibido rebasar?",
+      "answer": "A menos de 100 pies de una intersección, un paso a desnivel, un paso subterráneo o unas vías del tren.",
+      "explanation": "Está prohibido rebasar a menos de 100 pies de intersecciones, pasos a desnivel, pasos subterráneos y cruces de vías del tren. También se prohíbe en curvas o colinas con menos de 700 pies de visibilidad, en zonas de no rebasar marcadas con letreros o líneas amarillas continuas y al encontrarse con tráfico que viene de frente.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "A menos de 100 pies de una intersección, un paso subterráneo o un cruce de vías del tren",
+          "En cualquier tramo recto y plano de la carretera",
+          "Cuando el vehículo de adelante circula por debajo del límite de velocidad",
+          "En carreteras con acotamientos pavimentados"
+        ]
+      }
+    },
+    "speed-lanes-intersections-050": {
+      "question": "¿En qué condición puede rebasar a otro vehículo por la derecha?",
+      "answer": "Cuando el vehículo de adelante gira o está a punto de girar a la izquierda, o en una calle que tiene dos o más carriles en su dirección.",
+      "explanation": "Rebasar por la derecha solo se permite en situaciones específicas: el vehículo de adelante está girando a la izquierda, la carretera tiene varios carriles en su dirección o usted está en una calle de un solo sentido. Nunca debe rebasar por la derecha conduciendo por el acotamiento, por un carril para bicicletas ni fuera del pavimento.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Puede rebasar por la derecha conduciendo por el acotamiento pavimentado de la carretera."
+      }
+    },
+    "speed-lanes-intersections-051": {
+      "question": "¿Qué señales debe usar antes y después de rebasar a otro vehículo?",
+      "answer": "La direccional izquierda antes de salir a rebasar y la direccional derecha antes de volver a su carril.",
+      "explanation": "Indique su intención de salir de su carril y de regresar a él. La direccional izquierda avisa al conductor de adelante y al tráfico que lo sigue sobre su cambio de carril. La direccional derecha le dice al conductor rebasado que puede reanudar su velocidad normal.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "La direccional izquierda antes de rebasar y la derecha antes de regresar",
+          "Las luces de emergencia antes y después de rebasar",
+          "La direccional derecha antes de rebasar y la izquierda después",
+          "Un destello de los faros antes y el claxon después"
+        ]
+      }
+    },
+    "speed-lanes-intersections-052": {
+      "question": "¿Qué significan las líneas amarillas continuas dobles en el centro de la carretera para rebasar?",
+      "answer": "No se permite rebasar en ninguna de las dos direcciones.",
+      "explanation": "Las líneas amarillas continuas dobles significan que la restricción de no rebasar se aplica a ambos sentidos del tráfico. No debe cruzar estas líneas por ningún motivo, excepto para entrar en una entrada de vehículos o para esquivar a un ciclista, y solo si puede hacerlo con seguridad.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Las líneas centrales amarillas continuas dobles prohíben rebasar en ambos sentidos."
+      }
+    },
+    "speed-lanes-intersections-053": {
+      "question": "¿Dónde está prohibido del todo dar marcha atrás, aparte de los vehículos de emergencia en servicio?",
+      "answer": "En autopistas o carreteras expresas.",
+      "explanation": "Retroceder en autopistas o carreteras expresas está estrictamente prohibido, con la única excepción de los vehículos de emergencia en servicio activo. Dar marcha atrás en cualquier punto de una carretera pública puede acarrear un cargo por conducción descuidada o imprudente.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "En autopistas o carreteras expresas",
+          "En calles residenciales",
+          "En estacionamientos",
+          "En carreteras rurales de grava"
+        ]
+      }
+    },
+    "speed-lanes-intersections-054": {
+      "question": "¿Cuál es la forma correcta de retroceder desde una entrada de vehículos hacia una calle pública?",
+      "answer": "Retroceda solo hasta el carril más cercano y luego avance. No retroceda hacia los carriles de circulación ni los cruce a menos que sepa que el camino está despejado.",
+      "explanation": "Al salir de una entrada de vehículos, retroceda solo hasta el carril más cercano, luego cambie a conducción y siga hacia adelante. Retroceder a través de varios carriles es peligroso porque los conductores que vienen de frente no esperan un vehículo que se mueva en reversa por su camino.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Al salir de una entrada de vehículos hacia una calle pública, debe retroceder completamente hasta el carril más lejano antes de seguir."
+      }
+    },
+    "speed-lanes-intersections-055": {
+      "question": "Antes de retroceder, ¿qué debe hacer para asegurarse de que el área detrás de su vehículo esté despejada?",
+      "answer": "Rodee el vehículo primero para buscar obstáculos, luego siga mirando por la ventana trasera mientras retrocede.",
+      "explanation": "Rodee el vehículo para revisar si hay niños, mascotas, juguetes u objetos que no se vean desde el asiento del conductor. Mientras retrocede, mire hacia atrás por la ventana trasera; no dependa solo de los espejos ni de la cámara de reversa. Retroceda despacio.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Rodear el vehículo primero y luego mirar por la ventana trasera mientras retrocede",
+          "Revisar solo la cámara de reversa",
+          "Tocar el claxon dos veces y luego retroceder rápido",
+          "Confiar en los espejos laterales para revisar detrás de usted"
+        ]
+      }
+    }
+  }
+}
