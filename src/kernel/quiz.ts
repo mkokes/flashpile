@@ -201,17 +201,17 @@ export interface TimerState {
   kind: "countdown" | "countup";
   startedAt: number;
   totalSeconds: number;
-  elapsedMs: number;
 }
 
-export function tick(state: TimerState, now: number): TimerState {
-  const elapsed = now - state.startedAt + state.elapsedMs;
-  return { ...state, elapsedMs: elapsed };
+export function tick(state: TimerState, now: number): number {
+  // Returns elapsed ms as a pure function of startedAt and now
+  return Math.max(0, now - state.startedAt);
 }
 
-export function timerRemaining(state: TimerState): number {
+export function timerRemaining(state: TimerState, now: number): number {
+  const elapsed = now - state.startedAt;
   if (state.kind === "countdown") {
-    return Math.max(0, state.totalSeconds * 1000 - state.elapsedMs);
+    return Math.max(0, state.totalSeconds * 1000 - elapsed);
   }
-  return state.elapsedMs;
+  return Math.max(0, elapsed);
 }

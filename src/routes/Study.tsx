@@ -47,6 +47,8 @@ export function Study({ deckId }: { deckId: string }) {
   const [sessionDontKnowCount, setSessionDontKnowCount] = useState(0);
   const [sessionSeen, setSessionSeen] = useState(0);
   const initializedRef = useRef(false);
+  const prevModeRef = useRef<StudyMode>("normal");
+  const prevIdsRef = useRef<string | undefined>(undefined);
 
   const queryPile = params.pile as string | undefined;
   const queryIds = params.ids as string | undefined;
@@ -84,7 +86,13 @@ export function Study({ deckId }: { deckId: string }) {
     `Minnesota Driver's Manual (${DECK_INDEX.manual.editionLabel}), p. ${card.cite.page}`;
 
   useEffect(() => {
-    if (initializedRef.current || !deck) return;
+    if (!deck) return;
+    // FP-9-06: re-initialise when mode/ids change (hash-only query change)
+    if (initializedRef.current && prevModeRef.current === mode && prevIdsRef.current === queryIds) {
+      return;
+    }
+    prevModeRef.current = mode;
+    prevIdsRef.current = queryIds;
     initializedRef.current = true;
 
     const storedProgress = loadProgress(storage, deckId);
@@ -94,8 +102,9 @@ export function Study({ deckId }: { deckId: string }) {
     const sid = newSess || !meta.sessionId ? newSessionId() : meta.sessionId;
     const seed = parseInt(sid.replace(/\D/g, "").slice(-8) || "0", 10) || 1;
 
+    const deckCardIds = deck.cards.map((c) => c.id);
     const resume = !!meta.queue && meta.queue.length > 0 && mode === "normal";
-    const q = resume ? meta.queue! : buildQueue(storedProgress, seed, mode, idsList);
+    const q = resume ? meta.queue! : buildQueue(storedProgress, deckCardIds, seed, mode, idsList);
     const startCursor = resume ? (meta.cursor ?? 0) : 0;
 
     setProgress(storedProgress);
@@ -168,7 +177,9 @@ export function Study({ deckId }: { deckId: string }) {
   const handleKnow = useCallback(() => {
     if (!currentCardId) return;
     const prev = currentProgress;
-    const updated = applyKnow(prev, Date.now(), true);
+    const meta = loadMeta(storage, deckId);
+    const sessionIsNew = isNewSession(meta, Date.now());
+    const updated = applyKnow(prev, Date.now(), sessionIsNew);
     setSessionKnowCount((c) => c + 1);
     setSessionSeen((c) => c + 1);
     advance({ ...progress, [currentCardId]: updated }, { cardId: currentCardId, previous: prev });
@@ -218,7 +229,8 @@ export function Study({ deckId }: { deckId: string }) {
 
   const restart = useCallback(() => {
     const seed = parseInt(sessionId.replace(/\D/g, "").slice(-8) || "0", 10) || 1;
-    const q = buildQueue(progress, seed, mode, idsList);
+    const deckCardIds = deck?.cards.map((c) => c.id) ?? [];
+    const q = buildQueue(progress, deckCardIds, seed, mode, idsList);
     setQueue(q);
     setCursor(0);
     setPhase("running");
@@ -388,7 +400,7 @@ function SessionSummary({
               className="icon-btn icon-btn-primary"
               style={{ textDecoration: "none", justifyContent: "center" }}
             >
-              Still learning ({learningCount} cards)
+              Still learning ({learningCount} card{learningCount === 1 ? "" : "s"})
             </Link>
           )}
           <button

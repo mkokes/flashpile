@@ -140,7 +140,9 @@ export function DeckHome({ deckId }: { deckId: string }) {
             }}
           >
             <span className="icon-btn-label">Still learning</span>
-            <span className="icon-btn-sub">{learningCount} cards</span>
+            <span className="icon-btn-sub">
+              {learningCount} card{learningCount === 1 ? "" : "s"}
+            </span>
           </Link>
         ) : (
           <button

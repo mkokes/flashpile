@@ -47,11 +47,12 @@ export function FlashCard({
     setFace((f) => {
       const next = f === "front" ? "back" : "front";
       if (next === "back") {
-        setAnnouncement("Answer: flip card back");
+        // FP-9-11: announce the actual answer text
+        setAnnouncement(`Answer: ${typeof answer === "string" ? answer : "see card"}`);
       }
       return next;
     });
-  }, []);
+  }, [answer]);
 
   // focus visible face after flip
   useEffect(() => {

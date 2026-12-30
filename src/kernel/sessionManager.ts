@@ -66,6 +66,7 @@ export function resetDeck(storage: StorageBackend, deckId: string): void {
 
 export function buildQueue(
   progress: Record<string, CardProgress>,
+  deckCardIds: string[],
   seed: number,
   mode: "normal" | "learning" | "ids",
   ids?: string[],
@@ -76,9 +77,9 @@ export function buildQueue(
   }
   if (mode === "ids" && ids) {
     // keep the specified order (shuffled by caller if desired)
-    return ids.filter((id) => id in progress || true);
+    return ids.filter((id) => deckCardIds.includes(id));
   }
-  return nextStudyQueue(progress, rng);
+  return nextStudyQueue(progress, deckCardIds, rng);
 }
 
 export function resurfaceRetired(

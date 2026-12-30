@@ -40,7 +40,8 @@ describe("nextStudyQueue", () => {
       },
     };
     const rng = mulberry32(123);
-    const queue = nextStudyQueue(cards, rng);
+    const deckCardIds = ["a", "b", "c", "d"];
+    const queue = nextStudyQueue(cards, deckCardIds, rng);
     // learning cards (a) come before unseen+know (b, c)
     expect(queue.indexOf("a")).toBeLessThan(queue.indexOf("b"));
     expect(queue.indexOf("a")).toBeLessThan(queue.indexOf("c"));
@@ -60,9 +61,23 @@ describe("nextStudyQueue", () => {
         lastSeenAt: null,
       };
     }
-    const q1 = nextStudyQueue(cards, mulberry32(42));
-    const q2 = nextStudyQueue(cards, mulberry32(42));
+    const deckCardIds = Object.keys(cards);
+    const q1 = nextStudyQueue(cards, deckCardIds, mulberry32(42));
+    const q2 = nextStudyQueue(cards, deckCardIds, mulberry32(42));
     expect(q1).toEqual(q2);
+  });
+
+  it("FP-9-01: empty progress produces queue from deck card IDs", () => {
+    const cards: Record<string, CardProgress> = {};
+    const deckCardIds = ["a", "b", "c", "d", "e"];
+    const rng = mulberry32(1);
+    const queue = nextStudyQueue(cards, deckCardIds, rng);
+    expect(queue.length).toBe(5);
+    expect(queue).toContain("a");
+    expect(queue).toContain("b");
+    expect(queue).toContain("c");
+    expect(queue).toContain("d");
+    expect(queue).toContain("e");
   });
 });
 

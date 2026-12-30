@@ -76,7 +76,7 @@ describe("buildQueue", () => {
         lastSeenAt: null,
       },
     };
-    const q = buildQueue(progress, 42, "normal");
+    const q = buildQueue(progress, ["a", "b"], 42, "normal");
     expect(q.length).toBe(2);
     expect(q).toContain("a");
     expect(q).toContain("b");
@@ -99,14 +99,14 @@ describe("buildQueue", () => {
         lastSeenAt: null,
       },
     };
-    const q = buildQueue(progress, 1, "learning");
+    const q = buildQueue(progress, ["a", "b"], 1, "learning");
     expect(q).toContain("a");
     expect(q).not.toContain("b");
   });
 
   it("builds ids queue", () => {
     const progress: Record<string, CardProgress> = {};
-    const q = buildQueue(progress, 1, "ids", ["x", "y", "z"]);
+    const q = buildQueue(progress, ["x", "y", "z"], 1, "ids", ["x", "y", "z"]);
     expect(q).toEqual(["x", "y", "z"]);
   });
 });

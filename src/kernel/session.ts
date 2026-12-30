@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 import type { CardProgress } from "./progress.ts";
+import { defaultProgress } from "./progress.ts";
 import type { RNG } from "./rng.ts";
 import { shuffleInPlace } from "./rng.ts";
 
@@ -11,11 +12,16 @@ export interface Snapshot {
   previous: CardProgress;
 }
 
-export function nextStudyQueue(cards: Record<string, CardProgress>, rng: RNG): string[] {
+export function nextStudyQueue(
+  progress: Record<string, CardProgress>,
+  deckCardIds: string[],
+  rng: RNG,
+): string[] {
   const learning: string[] = [];
   const rest: string[] = [];
 
-  for (const [id, p] of Object.entries(cards)) {
+  for (const id of deckCardIds) {
+    const p = progress[id] ?? defaultProgress();
     if (p.status === "learning") {
       learning.push(id);
     } else if (p.status === "unseen" || p.status === "know") {

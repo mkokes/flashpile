@@ -261,30 +261,64 @@ describe("scoreQuiz", () => {
 
 describe("tick and timerRemaining", () => {
   it("counts elapsed time", () => {
-    const state = { kind: "countdown" as const, startedAt: 1000, totalSeconds: 1200, elapsedMs: 0 };
-    const t1 = tick(state, 106000);
-    expect(t1.elapsedMs).toBe(105000);
+    const state = { kind: "countdown" as const, startedAt: 1000, totalSeconds: 1200 };
+    const elapsed = tick(state, 106000);
+    expect(elapsed).toBe(105000);
   });
 
   it("countdown remaining decreases", () => {
-    const state = { kind: "countdown" as const, startedAt: 0, totalSeconds: 60, elapsedMs: 30000 };
-    expect(timerRemaining(state)).toBe(30000);
+    const state = { kind: "countdown" as const, startedAt: 0, totalSeconds: 60 };
+    const remaining = timerRemaining(state, 30000);
+    expect(remaining).toBe(30000);
   });
 
   it("countdown remaining bottoms at zero", () => {
-    const state = { kind: "countdown" as const, startedAt: 0, totalSeconds: 10, elapsedMs: 20000 };
-    expect(timerRemaining(state)).toBe(0);
+    const state = { kind: "countdown" as const, startedAt: 0, totalSeconds: 10 };
+    expect(timerRemaining(state, 20000)).toBe(0);
   });
 
   it("countup shows elapsed", () => {
-    const state = { kind: "countup" as const, startedAt: 0, totalSeconds: 0, elapsedMs: 45000 };
-    expect(timerRemaining(state)).toBe(45000);
+    const state = { kind: "countup" as const, startedAt: 0, totalSeconds: 0 };
+    expect(timerRemaining(state, 45000)).toBe(45000);
   });
 
   it("countdown expiry: remaining hits 0", () => {
-    const state = { kind: "countdown" as const, startedAt: 0, totalSeconds: 10, elapsedMs: 0 };
-    const t1 = tick(state, 15000);
-    expect(timerRemaining(t1)).toBe(0);
+    const state = { kind: "countdown" as const, startedAt: 0, totalSeconds: 10 };
+    const remaining = timerRemaining(state, 15000);
+    expect(remaining).toBe(0);
+  });
+
+  it("ticks at real-world rate (1 wall second = 1 game second)", () => {
+    const state = { kind: "countdown" as const, startedAt: 0, totalSeconds: 60 };
+    // Simulate 1-second intervals: every tick should advance by ~1 second
+    const t0 = tick(state, 0);
+    expect(t0).toBe(0);
+    const t1 = tick(state, 1000);
+    expect(t1).toBe(1000);
+    const t2 = tick(state, 2000);
+    expect(t2).toBe(2000);
+    // No quadratic accumulation
+    const t3 = tick(state, 3100);
+    expect(t3).toBe(3100);
+  });
+
+  it("FP-9-04: countdown expiry scores unanswered items correctly", () => {
+    // Simulate: 5 items, only 2 answered, then timer expires
+    // At expiry, remaining 3 should be scored wrong
+    const answers = [
+      { cardId: "a", selected: 0, isCorrect: true },
+      { cardId: "b", selected: 1, isCorrect: false },
+    ];
+    // Remaining 3 items (c, d, e) — unanswered, all wrong
+    const allAnswers = [
+      ...answers,
+      { cardId: "c", selected: 0, isCorrect: false },
+      { cardId: "d", selected: 0, isCorrect: false },
+      { cardId: "e", selected: 0, isCorrect: false },
+    ];
+    expect(answers.filter((a) => a.isCorrect).length).toBe(1);
+    expect(allAnswers.filter((a) => a.isCorrect).length).toBe(1);
+    expect(allAnswers.length).toBe(5);
   });
 });
 

@@ -13,13 +13,13 @@ import {
   type DrawnItem,
   type QuizConfig,
   type TimerState,
-  tick,
   timerRemaining,
 } from "../kernel/quiz.ts";
 import { mulberry32 } from "../kernel/rng.ts";
 import type { CardProgress } from "../kernel/progress.ts";
-import { applyDontKnow, defaultProgress } from "../kernel/progress.ts";
+import { applyDontKnow, applyKnow, defaultProgress } from "../kernel/progress.ts";
 import type { Card } from "../data/types.ts";
+import { shuffleQuizItem } from "../data/quizItem.ts";
 
 type Phase = "setup" | "running" | "feedback" | "results";
 
@@ -96,7 +96,6 @@ export function Quiz({ deckId }: { deckId: string }) {
     kind: "countdown",
     startedAt: 0,
     totalSeconds: 20 * 60,
-    elapsedMs: 0,
   });
   const [timeExpired, setTimeExpired] = useState(false);
   const [progress, setProgress] = useState<Record<string, CardProgress>>({});
@@ -123,30 +122,102 @@ export function Quiz({ deckId }: { deckId: string }) {
   const drawCount = Math.min(cfg.questionCount, poolSize);
   const passThreshold = Math.ceil((cfg.passPercent / 100) * drawCount);
 
-  // Timer tick
+  // Timer tick — just force re-renders; display computes from Date.now()
   useEffect(() => {
     if (phase !== "running") return;
     timerRef.current = setInterval(() => {
-      setTimerState((s) => {
-        const next = tick(s, Date.now());
-        if (s.kind === "countdown" && timerRemaining(next) <= 0) {
-          setTimeExpired(true);
-          // auto-end
-        }
-        return next;
-      });
+      const now = Date.now();
+      // Force re-render
+      setTimerState((s) => ({ ...s }));
+      // FP-9-04: check for expiry
+      if (timerState.kind === "countdown" && timerRemaining(timerState, now) <= 0) {
+        setTimeExpired(true);
+      }
     }, 200);
     return () => {
       if (timerRef.current) clearInterval(timerRef.current);
     };
-  }, [phase]);
+  }, [phase, timerState.kind]);
+
+  // FP-9-04: time expired — score remaining as wrong and go to results
+  const handleTimeExpired = useCallback(() => {
+    if (phase !== "running") return;
+    // Stop the timer
+    if (timerRef.current) clearInterval(timerRef.current);
+
+    const now = Date.now();
+    const totalTime = now - timerState.startedAt;
+
+    // Build records for unanswered items — scored wrong
+    const remainingAnswers: AnswerRecord[] = [];
+    let nextProgress = { ...progress };
+
+    for (let i = cursor; i < drawn.length; i++) {
+      const item = drawn[i]!;
+      const card = cardMap.get(item.cardId);
+      if (answers.some((a) => a.cardId === item.cardId)) continue; // already answered
+      remainingAnswers.push({
+        cardId: item.cardId,
+        selected: -1 as unknown as number, // unanswered
+        correctCard: card ?? null,
+        isCorrect: false,
+      });
+      // Apply dontKnow for unanswered cards
+      if (card) {
+        const prev = nextProgress[card.id] ?? defaultProgress();
+        nextProgress = { ...nextProgress, [card.id]: applyDontKnow(prev) };
+      }
+    }
+
+    setProgress(nextProgress);
+    saveProgress(storage, deckId, nextProgress);
+
+    const allAnswers = [...answers, ...remainingAnswers];
+    setAnswers(allAnswers);
+
+    const finalCorrect = allAnswers.filter((a) => a.isCorrect).length;
+
+    const perTopic = new Map<string, { correct: number; asked: number }>();
+    for (const a of allAnswers) {
+      const topic = drawn.find((d) => d.cardId === a.cardId)?.topic ?? "unknown";
+      const prev = perTopic.get(topic) ?? { correct: 0, asked: 0 };
+      prev.asked++;
+      if (a.isCorrect) prev.correct++;
+      perTopic.set(topic, prev);
+    }
+
+    const history = loadHistory(storage, deckId);
+    history.push({
+      date: now,
+      correct: finalCorrect,
+      total: allAnswers.length,
+      percent: allAnswers.length === 0 ? 0 : Math.round((finalCorrect / allAnswers.length) * 100),
+      passed: finalCorrect >= passThreshold,
+      timeMs: totalTime,
+      perTopic: [...perTopic.entries()].map(([topic, v]) => ({ topic, ...v })),
+      missed: allAnswers.filter((a) => !a.isCorrect).map((a) => a.cardId),
+    });
+    saveHistory(storage, deckId, history);
+    setPhase("results");
+  }, [
+    phase,
+    drawn,
+    cursor,
+    answers,
+    progress,
+    cardMap,
+    storage,
+    deckId,
+    timerState,
+    passThreshold,
+  ]);
 
   // Time expired effect
   useEffect(() => {
     if (timeExpired && phase === "running") {
-      handleSubmit();
+      handleTimeExpired();
     }
-  }, [timeExpired]);
+  }, [timeExpired, phase, handleTimeExpired]);
 
   const startQuiz = useCallback(() => {
     if (!deck) return;
@@ -155,7 +226,13 @@ export function Quiz({ deckId }: { deckId: string }) {
     const seed = Date.now();
     const rng = mulberry32(seed);
     const items = drawQuiz(deck.cards, storedProgress, cfg, rng);
-    setDrawn(items);
+    // FP-9-05: shuffle MC item options so correct answer is not always A
+    const shuffled = items.map((d) =>
+      d.item.type === "mc"
+        ? { ...d, item: shuffleQuizItem(d.item, mulberry32(seed + d.cardId.length)) }
+        : d,
+    );
+    setDrawn(shuffled);
     setCursor(0);
     setAnswers([]);
     setSelected(null);
@@ -165,40 +242,50 @@ export function Quiz({ deckId }: { deckId: string }) {
       kind: timerMode === "timed" ? "countdown" : "countup",
       startedAt: Date.now(),
       totalSeconds: cfg.timedMinutes * 60,
-      elapsedMs: 0,
     });
     setPhase("running");
   }, [deck, storage, deckId, cfg, timerMode]);
 
-  const handleSubmit = useCallback(() => {
-    if (!locked || !drawn[cursor]) return;
-    const item = drawn[cursor]!;
-    const card = cardMap.get(item.cardId);
-    const spec = item.item;
-    let isCorrect = false;
-    if (spec.type === "mc") {
-      isCorrect = (selected as number) === spec.correct;
-    } else {
-      isCorrect = (selected as boolean) === spec.answer;
-    }
+  const handleSubmit = useCallback(
+    (selection: number | boolean) => {
+      if (!drawn[cursor]) return;
+      const item = drawn[cursor]!;
+      const card = cardMap.get(item.cardId);
+      const spec = item.item;
+      let isCorrect = false;
+      if (spec.type === "mc") {
+        isCorrect = (selection as number) === spec.correct;
+      } else {
+        isCorrect = (selection as boolean) === spec.answer;
+      }
 
-    // Update card progress on miss
-    if (!isCorrect && card) {
-      const prev = progress[card.id] ?? defaultProgress();
-      const next = { ...progress, [card.id]: applyDontKnow(prev) };
-      setProgress(next);
-      saveProgress(storage, deckId, next);
-    }
+      // FP-9-08: update card progress on correct and incorrect answers
+      if (card) {
+        const prev = progress[card.id] ?? defaultProgress();
+        if (isCorrect) {
+          const updated = applyKnow(prev, Date.now(), false);
+          const next = { ...progress, [card.id]: updated };
+          setProgress(next);
+          saveProgress(storage, deckId, next);
+        } else {
+          const updated = applyDontKnow(prev);
+          const next = { ...progress, [card.id]: updated };
+          setProgress(next);
+          saveProgress(storage, deckId, next);
+        }
+      }
 
-    const record: AnswerRecord = {
-      cardId: item.cardId,
-      selected: selected!,
-      correctCard: card ?? null,
-      isCorrect,
-    };
-    setAnswers((a) => [...a, record]);
-    setPhase("feedback");
-  }, [locked, drawn, cursor, cardMap, selected, progress, storage, deckId]);
+      const record: AnswerRecord = {
+        cardId: item.cardId,
+        selected: selection,
+        correctCard: card ?? null,
+        isCorrect,
+      };
+      setAnswers((a) => [...a, record]);
+      setPhase("feedback");
+    },
+    [drawn, cursor, cardMap, progress, storage, deckId],
+  );
 
   const advance = useCallback(() => {
     setSelected(null);
@@ -210,7 +297,7 @@ export function Quiz({ deckId }: { deckId: string }) {
       // Recalculate after final answer has been added
       const allAnswers = answers.length > cursor ? answers : [...answers]; // answers is already updated
       const finalCorrect = allAnswers.filter((a) => a.isCorrect).length;
-      const totalTime = timerState.elapsedMs + (Date.now() - timerState.startedAt);
+      const totalTime = Date.now() - timerState.startedAt;
 
       const perTopic = new Map<string, { correct: number; asked: number }>();
       for (const a of allAnswers) {
@@ -225,10 +312,7 @@ export function Quiz({ deckId }: { deckId: string }) {
         date: Date.now(),
         correct: finalCorrect,
         total: allAnswers.length,
-        percent:
-          allAnswers.length === 0
-            ? 0
-            : Math.round((finalCorrect / allAnswers.length) * 10000) / 100,
+        percent: allAnswers.length === 0 ? 0 : Math.round((finalCorrect / allAnswers.length) * 100),
         passed: finalCorrect >= passThreshold,
         timeMs: totalTime,
         perTopic: [...perTopic.entries()].map(([topic, v]) => ({ topic, ...v })),
@@ -346,7 +430,7 @@ export function Quiz({ deckId }: { deckId: string }) {
         <div className="quiz-timer-row">
           <span>{timerMode === "timed" ? "Practice timer" : "Elapsed"}</span>
           <strong className="quiz-timer-value mono">
-            {formatTimer(timerRemaining(tick(timerState, Date.now())))}
+            {formatTimer(timerRemaining(timerState, Date.now()))}
           </strong>
         </div>
         <div className="quiz-progress-track">
@@ -369,17 +453,10 @@ export function Quiz({ deckId }: { deckId: string }) {
             />
             <h2 className="quiz-question">{currentCard.question}</h2>
           </div>
+        ) : spec.type === "tf" ? (
+          <h2 className="quiz-question">{(spec as { statement: string }).statement}</h2>
         ) : (
-          <h2 className="quiz-question">
-            {(currentCard?.question ?? spec.type === "tf")
-              ? (spec as { statement: string }).statement
-              : ""}
-          </h2>
-        )}
-
-        {/* TF question shows statement as prompt */}
-        {spec.type === "tf" && currentCard?.kind !== "sign" && (
-          <p className="quiz-tf-statement">{(spec as { statement: string }).statement}</p>
+          <h2 className="quiz-question">{currentCard?.question ?? ""}</h2>
         )}
 
         {/* MC options */}
@@ -393,10 +470,10 @@ export function Quiz({ deckId }: { deckId: string }) {
                 onClick={() => {
                   if (!locked) setSelected(i);
                 }}
-                // auto-lock option on second tap
+                // FP-9-09: double-click or Enter submits immediately
                 onDoubleClick={() => {
                   if (selected === i && !locked) {
-                    setLocked(true);
+                    handleSubmit(i);
                   }
                 }}
                 aria-pressed={selected === i}
@@ -408,7 +485,7 @@ export function Quiz({ deckId }: { deckId: string }) {
           </div>
         )}
 
-        {/* TF options */}
+        {/* TF options — clicking True/False submits immediately */}
         {spec.type === "tf" && (
           <div className="quiz-tf-grid" role="radiogroup" aria-label="True or false">
             <button
@@ -418,6 +495,7 @@ export function Quiz({ deckId }: { deckId: string }) {
                 if (!locked) {
                   setSelected(true);
                   setLocked(true);
+                  handleSubmit(true);
                 }
               }}
               aria-pressed={selected === true}
@@ -431,6 +509,7 @@ export function Quiz({ deckId }: { deckId: string }) {
                 if (!locked) {
                   setSelected(false);
                   setLocked(true);
+                  handleSubmit(false);
                 }
               }}
               aria-pressed={selected === false}
@@ -440,29 +519,19 @@ export function Quiz({ deckId }: { deckId: string }) {
           </div>
         )}
 
-        {/* TF auto-lock on selection; MC needs Submit */}
+        {/* MC Submit — grades immediately (FP-9-09: single step) */}
         {spec.type === "mc" && selected !== null && !locked && (
           <div style={{ marginTop: "var(--space-4)" }}>
             <button
               type="button"
               className="icon-btn icon-btn-primary"
               style={{ justifyContent: "center", width: "100%" }}
-              onClick={() => setLocked(true)}
+              onClick={() => {
+                setLocked(true);
+                handleSubmit(selected as number);
+              }}
             >
               Submit
-            </button>
-          </div>
-        )}
-
-        {locked && phase === "running" && (
-          <div style={{ marginTop: "var(--space-4)" }}>
-            <button
-              type="button"
-              className="icon-btn icon-btn-primary"
-              style={{ justifyContent: "center", width: "100%" }}
-              onClick={handleSubmit}
-            >
-              Confirm
             </button>
           </div>
         )}
@@ -518,7 +587,7 @@ export function Quiz({ deckId }: { deckId: string }) {
 
   // ---- RESULTS ----
   const correctCount = answers.filter((a) => a.isCorrect).length;
-  const totalTimeMs = timerState.elapsedMs;
+  const totalTimeMs = Date.now() - timerState.startedAt;
   const scorePercent = answers.length === 0 ? 0 : Math.round((correctCount / answers.length) * 100);
   const passed = correctCount >= passThreshold;
 

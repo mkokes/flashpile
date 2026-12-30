@@ -327,7 +327,12 @@
   margin-bottom: var(--space-5);
 }
 
+.topline a,
 .topline-back {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--touch-target);
+  text-decoration: none;
   color: var(--color-text-muted);
 }
 
@@ -732,6 +737,7 @@
   padding: var(--space-2) 0;
   font-size: var(--text-base);
   cursor: pointer;
+  min-height: var(--touch-target);
 }
 
 .quiz-timer-label input {
