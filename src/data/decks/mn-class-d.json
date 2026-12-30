@@ -1439,8 +1439,8 @@
       "topic": "signs",
       "kind": "sign",
       "question": "You see a rectangular red sign with the words WRONG WAY in white letters. What does it mean?",
-      "answer": "You have entered a lane of oncoming traffic and are traveling in the wrong direction.",
-      "explanation": "The WRONG WAY sign is placed on the far side of an entrance ramp or one-way street exit to alert drivers who have turned the wrong way. You must pull over and turn around as soon as it is safe.",
+      "answer": "You are headed against traffic on a one-way road, going the wrong way.",
+      "explanation": "The WRONG WAY sign hangs on the far side of an entrance ramp or one-way street exit to alert drivers who turned onto the wrong ramp. Pull onto the shoulder and turn around at the first safe opportunity.",
       "cite": {
         "edition": "2026-06",
         "page": 57
@@ -1449,7 +1449,7 @@
       "quiz": {
         "type": "mc",
         "options": [
-          "You are traveling in the wrong direction on a one-way road",
+          "You are heading the wrong way down a one-way road",
           "The road ahead is closed to through traffic",
           "You must make a U-turn at the next intersection",
           "The lane ahead is reserved for buses only"
@@ -1663,8 +1663,8 @@
       "topic": "signs",
       "kind": "sign",
       "question": "You see a sign that reads NO TURN ON RED. What must you do at a red light here?",
-      "answer": "Wait for the traffic signal to turn green before making your turn.",
-      "explanation": "The No Turn on Red sign overrides the general rule that right turns are allowed on red after stopping. When this sign is posted, you must remain stopped until the light turns green.",
+      "answer": "Remain stopped until the light turns green, then you may turn.",
+      "explanation": "The No Turn on Red sign overrides the general rule that right turns are allowed on red after stopping. When this sign is posted, stay put at the red light until it changes to green.",
       "cite": {
         "edition": "2026-06",
         "page": 58
@@ -1803,8 +1803,8 @@
       "topic": "signs",
       "kind": "sign",
       "question": "You encounter a yellow pentagon-shaped sign that reads SCHOOL CROSSING. What must you do?",
-      "answer": "Watch for children in the crosswalk and be prepared to stop.",
-      "explanation": "The School Crossing sign marks a designated crosswalk near a school. Drivers must yield to all pedestrians in crosswalks. Children may cross unpredictably, so slow down and be ready to brake.",
+      "answer": "Look out for children using the crosswalk and be ready to brake.",
+      "explanation": "The School Crossing sign marks a designated crosswalk near a school. Drivers have to give way to every pedestrian inside a crosswalk. Children may cross unpredictably, so slow down and be ready to brake.",
       "cite": {
         "edition": "2026-06",
         "page": 60
@@ -1831,8 +1831,8 @@
       "topic": "signs",
       "kind": "sign",
       "question": "You see a yellow diamond-shaped sign with a walking figure. What does it tell you to do?",
-      "answer": "Watch for pedestrians crossing the road and be prepared to stop.",
-      "explanation": "The Pedestrian Crossing sign warns that pedestrians may be crossing the road ahead. You must yield the right of way to pedestrians at intersections and crosswalks, whether marked or unmarked.",
+      "answer": "Look out for pedestrians who may be crossing, and be ready to stop.",
+      "explanation": "The Pedestrian Crossing sign warns that people may be walking across the road ahead. Give them priority at intersections and crosswalks.",
       "cite": {
         "edition": "2026-06",
         "page": 60
@@ -1841,7 +1841,7 @@
       "quiz": {
         "type": "mc",
         "options": [
-          "Watch for pedestrians and yield to them at crosswalks",
+          "Be ready for people on foot and yield at crosswalks",
           "Only pedestrians with a walk signal may cross here",
           "Pedestrians must yield to vehicles at this location",
           "This area is for pedestrian traffic only"
@@ -2111,7 +2111,7 @@
       "topic": "signs",
       "kind": "sign",
       "question": "You see a yellow diamond sign showing two lanes converging together. What does this sign warn?",
-      "answer": "The divided highway ends ahead. Two-way traffic will no longer be separated by a median.",
+      "answer": "The divided highway ends ahead. From that point, opposing lanes share one road without a median separating them.",
       "explanation": "The divided highway ends sign warns that the physical barrier or median separating opposite directions of travel is about to end. Be alert for oncoming traffic in the lane to your left.",
       "cite": {
         "edition": "2026-06",
@@ -2223,7 +2223,7 @@
       "topic": "signs",
       "kind": "sign",
       "question": "A yellow diamond shows two lanes where the right lane tapers away. What does this sign tell you?",
-      "answer": "The right lane ends. Vehicles in the right lane must merge into the left lane.",
+      "answer": "The right lane ends ahead. Cars in that lane have to merge left.",
       "explanation": "The lane ends sign warns that two lanes will become one. Drivers in the lane that is ending must yield to traffic in the continuing lane and merge when safe. Use the zipper merge technique near the merge point.",
       "cite": {
         "edition": "2026-06",
@@ -2335,7 +2335,7 @@
       "topic": "signs",
       "kind": "sign",
       "question": "A yellow diamond sign shows the road narrowing with side barriers. What does this sign warn about?",
-      "answer": "The bridge ahead is narrower than the roadway. Proceed with caution.",
+      "answer": "The bridge you are approaching is narrower than the road. Drive carefully.",
       "explanation": "The narrow bridge sign warns that the bridge you are approaching is not as wide as the road you are currently on. Reduce speed and watch for oncoming traffic that may need extra space.",
       "cite": {
         "edition": "2026-06",
@@ -2345,7 +2345,7 @@
       "quiz": {
         "type": "mc",
         "options": [
-          "The bridge ahead is narrower than the road",
+          "The upcoming bridge is narrower than the current road",
           "The bridge ahead is closed",
           "Weight limits apply on the bridge",
           "One lane of the bridge is closed"
@@ -2910,8 +2910,8 @@
       "topic": "signs",
       "kind": "recall",
       "question": "How should you treat a flashing red traffic light?",
-      "answer": "Treat it like a stop sign. Come to a complete stop, yield, then proceed when the intersection is clear.",
-      "explanation": "A flashing red light means the same as a STOP sign. Come to a full stop, yield to vehicles and pedestrians who arrived first, and go only when the intersection is clear.",
+      "answer": "Respond the same way you would to a STOP sign: halt, let those who arrived first go, and move only once the way is clear.",
+      "explanation": "A flashing red behaves like a STOP sign. Halt completely, give way to anyone who got there before you, and continue only once the crossing is empty.",
       "cite": {
         "edition": "2026-06",
         "page": 66
@@ -2919,7 +2919,7 @@
       "tags": ["flashing-red", "signal"],
       "quiz": {
         "type": "tf",
-        "statement": "A flashing red traffic light means you must stop completely and then proceed when the intersection is clear.",
+        "statement": "When a traffic light flashes red, you stop fully and wait until the crossing is empty before going on.",
         "answer": true
       }
     },
@@ -3015,7 +3015,7 @@
       "topic": "signs",
       "kind": "recall",
       "question": "What should a pedestrian do when the Walk signal is visible?",
-      "answer": "Look to see if it is safe to cross, then proceed across the road.",
+      "answer": "Check for any danger first, then walk across the street.",
       "explanation": "Pedestrians must obey pedestrian signals. The Walk signal means the pedestrian may cross, but they should still check for turning vehicles before entering the roadway. Once in the intersection, a pedestrian may continue to the other side.",
       "cite": {
         "edition": "2026-06",
@@ -3143,8 +3143,8 @@
       "topic": "signs",
       "kind": "recall",
       "question": "What are ramp meters and what do they do?",
-      "answer": "Signal lights on freeway entrance ramps that control how many vehicles merge onto the highway at a time.",
-      "explanation": "Ramp meters use red, yellow, and green lights like traffic signals. Only one car may proceed each time the light turns green. They help prevent congestion by spacing out vehicles entering the freeway.",
+      "answer": "Lights on highway on-ramps that regulate the pace of merging and ease congestion.",
+      "explanation": "Ramp meters use red, yellow, and green lights like traffic signals. A single vehicle goes through on each green. They help prevent congestion by spacing out vehicles entering the freeway.",
       "cite": {
         "edition": "2026-06",
         "page": 68
