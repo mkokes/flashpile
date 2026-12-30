@@ -22,7 +22,7 @@
         "timedMinutes": 20
       },
       "live": true,
-      "cardCount": 395,
+      "cardCount": 410,
       "topics": [
         {
           "id": "signs",
@@ -70,7 +70,7 @@
           "id": "conditions-freeways",
           "name": "Driving conditions, freeways & winter",
           "pages": "72–81",
-          "cards": 30
+          "cards": 45
         }
       ]
     }

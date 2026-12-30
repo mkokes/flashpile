@@ -9910,6 +9910,372 @@
         ],
         "correct": 0
       }
+    },
+    {
+      "id": "conditions-freeways-031",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "When an aggressive driver confronts you, is it wise to meet their stare?",
+      "answer": "No. Avoid eye contact, stay out of their way, and do not challenge them.",
+      "explanation": "Retaliating or holding a stare can escalate a tense encounter. Letting the other driver go and refusing to engage keeps a bad moment from turning into a crash.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 79
+      },
+      "tags": [
+        "aggressive-driving",
+        "road-rage"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "If an aggressive driver confronts you, it is best to avoid eye contact and let the situation go.",
+        "answer": true
+      }
+    },
+    {
+      "id": "conditions-freeways-032",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "Is it legal in Minnesota to drive with four people in the front seat?",
+      "answer": "No. Crowding more than three people into the front, or a load that blocks your view, obstructs the view.",
+      "explanation": "Passengers or cargo that hide the windshield or the sides of the car, or get in the way of the controls, amount to an obstructed view and break the law.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 79
+      },
+      "tags": [
+        "obstructed-view",
+        "illegal-behaviors"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "Driving with four people in the front seat is illegal in Minnesota because it obstructs your view.",
+        "answer": true
+      }
+    },
+    {
+      "id": "conditions-freeways-033",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "When a load sticks out four feet or more beyond the back of a vehicle, what warning must be attached?",
+      "answer": "A 16-inch-square flag in red, yellow, or orange at the load's end.",
+      "explanation": "At night, the load also needs a red lantern or lamp that can be seen from at least 500 feet. The marker warns drivers behind to give the overhang room.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 79
+      },
+      "tags": [
+        "projecting-load",
+        "trailers"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "A 16-inch-square flag in red, yellow, or orange",
+          "A 24-inch-square flag in red or orange",
+          "A 12-inch-square flag in white or amber",
+          "A four-inch red reflector"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "conditions-freeways-034",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "How much space must you leave behind other vehicles when pulling a camper or trailer?",
+      "answer": "At least 500 feet.",
+      "explanation": "Extra weight and length make a sudden stop dangerous. A gap of 500 feet lets you avoid the hard braking that could flip the trailer and the towing vehicle.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 79
+      },
+      "tags": [
+        "trailers",
+        "following-distance"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "At least 500 feet",
+          "At least 100 feet",
+          "At least 200 feet",
+          "At least 50 feet"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "conditions-freeways-035",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "When a trailer is loaded, how much of its weight should rest on the hitch?",
+      "answer": "Between 10 and 15 percent.",
+      "explanation": "Proper weight on the hitch keeps a trailer from swaying. With the load balanced, the trailer floor should also sit level.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 79
+      },
+      "tags": [
+        "trailers",
+        "hitch"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "10 to 15 percent",
+          "2 to 6 percent",
+          "20 to 25 percent",
+          "35 to 40 percent"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "conditions-freeways-036",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "What is the maximum length allowed for a trailer in Minnesota?",
+      "answer": "45 feet.",
+      "explanation": "The same 45-foot cap applies to Type A, B, and C motor homes, while single-unit vehicles generally top out at 40 feet.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 80
+      },
+      "tags": [
+        "trailers",
+        "length-limits"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "45 feet",
+          "40 feet",
+          "53 feet",
+          "60 feet"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "conditions-freeways-037",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "Does a trailer weighing 3,000 pounds or more need its own brakes?",
+      "answer": "Yes. Any trailer with a gross vehicle weight of 3,000 pounds or more must have brakes.",
+      "explanation": "The towing vehicle's brakes were probably not built for a heavy load. Braking hard from highway speed can flip the trailer and the car.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 80
+      },
+      "tags": [
+        "trailers",
+        "brakes"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "A trailer with a gross vehicle weight of 3,000 pounds or more must have brakes.",
+        "answer": true
+      }
+    },
+    {
+      "id": "conditions-freeways-038",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "What is the minimum age to drive a recreational vehicle combination?",
+      "answer": "18 years old.",
+      "explanation": "A combination pairs a pickup or recreational truck-tractor with a camper trailer, possibly with a second trailer behind it. The pickup's towing rating must equal or exceed the weight of everything being towed.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 80
+      },
+      "tags": [
+        "recreational-vehicle",
+        "age"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "18 years old",
+          "16 years old",
+          "21 years old",
+          "25 years old"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "conditions-freeways-039",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "Before driving in winter weather, what should you clear from your vehicle?",
+      "answer": "Snow and ice from the hood, windows, and lights.",
+      "explanation": "Leftover snow can slide onto the windshield or fly into traffic behind you, and blocked lights cut how well others see you. Winter prep also means wiper fluid with antifreeze and a gentle brake test on the road.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 81
+      },
+      "tags": [
+        "winter",
+        "vehicle-prep"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Snow and ice from the hood, windows, and lights",
+          "Snow from the roof only",
+          "Ice from the windshield and mirrors only",
+          "Snow from the lights and license plate only"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "conditions-freeways-040",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "Is cruise control a good idea on a slippery winter road?",
+      "answer": "No. Avoid cruise control when the road is icy or snow-covered.",
+      "explanation": "Cruise control keeps feeding power when a tire loses grip, which makes a slide harder to control. Drivers should also test the surface by braking gently while moving slowly.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 81
+      },
+      "tags": [
+        "winter",
+        "cruise-control"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "Cruise control helps a driver stay steady on icy roads.",
+        "answer": false
+      }
+    },
+    {
+      "id": "conditions-freeways-041",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "When may you pass a snowplow on a snowy road?",
+      "answer": "Only when you can see the entire plow.",
+      "explanation": "Plows throw clouds of blowing snow that can hide the road and other hazards, so passing before the whole vehicle is visible is risky. Stay well back to avoid sand, ice, and snow cast off the blade.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 81
+      },
+      "tags": [
+        "winter",
+        "snowplows"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Only when the whole plow is visible",
+          "Whenever the plow's lights are flashing",
+          "As soon as the center line allows it",
+          "Only when the plow pulls onto the shoulder"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "conditions-freeways-042",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "Can a city declare a snow emergency that restricts where you may park?",
+      "answer": "Yes. Parking rules may take effect while streets are cleared, and violators can be fined or towed.",
+      "explanation": "When a heavy snowfall arrives, city officials may declare a snow emergency. Following the temporary parking rules keeps plows able to clear the streets and avoids a ticket or a tow.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 81
+      },
+      "tags": [
+        "winter",
+        "snow-emergency",
+        "parking"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "During a declared snow emergency, parking rules can change and drivers who ignore them face fines or towing.",
+        "answer": true
+      }
+    },
+    {
+      "id": "conditions-freeways-043",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "Which item does Minnesota recommend for a winter survival kit?",
+      "answer": "A red flag to attach to your vehicle's antenna.",
+      "explanation": "A kit should also hold a shovel, sand or salt, warm clothing, a blanket, food and water, jumper cables, flares, and a first aid kit. The flag makes a stranded car easier to spot.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 81
+      },
+      "tags": [
+        "winter",
+        "survival-kit"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "A red flag for the antenna",
+          "A can of tire sealant",
+          "A folding step stool",
+          "A portable jump starter"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "conditions-freeways-044",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "If you are stranded in cold weather, why should you stay with your vehicle?",
+      "answer": "Most deaths happen when people leave, get lost, and are exposed to the cold.",
+      "explanation": "Your car is shelter, and it is easier for rescuers to find than a person on foot. Staying inside also keeps you near the supplies you packed.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 82
+      },
+      "tags": [
+        "winter",
+        "stranded"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Leaving it is how most stranded people die",
+          "It is the only place to charge a phone",
+          "Walking warms you faster than waiting",
+          "Fuel runs out sooner if you stay"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "conditions-freeways-045",
+      "topic": "conditions-freeways",
+      "kind": "recall",
+      "question": "While stranded, how long does Minnesota suggest running the engine each hour?",
+      "answer": "About 10 minutes.",
+      "explanation": "Run the engine and heater until the car warms up, then shut it off and repeat while fuel lasts. Ten minutes an hour is about right, and at least one window should stay partly open so carbon monoxide cannot build up.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 82
+      },
+      "tags": [
+        "winter",
+        "stranded"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "About 10 minutes",
+          "About 30 minutes",
+          "About 45 minutes",
+          "About 60 minutes"
+        ],
+        "correct": 0
+      }
     }
   ]
 }
