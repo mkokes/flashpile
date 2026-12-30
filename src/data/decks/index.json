@@ -22,7 +22,7 @@
         "timedMinutes": 20
       },
       "live": true,
-      "cardCount": 296,
+      "cardCount": 312,
       "topics": [
         {
           "id": "signs",
@@ -46,7 +46,7 @@
           "id": "parking-passengers",
           "name": "Parking, seat belts & passengers",
           "pages": "35–40",
-          "cards": 16
+          "cards": 32
         },
         {
           "id": "school-bus-emergency-pedestrians",

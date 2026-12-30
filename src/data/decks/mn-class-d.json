@@ -6409,6 +6409,319 @@
         ],
         "correct": 0
       }
+    },
+    {
+      "id": "parking-passengers-017",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "How far away must the lights on a night-parked highway vehicle be visible?",
+      "answer": "At least 500 feet.",
+      "explanation": "The 500-foot minimum gives drivers time to see the parked vehicle and change lanes or stop.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 37
+      },
+      "tags": ["parking", "highway", "lights", "distance"],
+      "quiz": {
+        "type": "tf",
+        "statement": "A vehicle left on a highway at night needs front and rear lamps that drivers can see from 500 feet away.",
+        "answer": true
+      }
+    },
+    {
+      "id": "parking-passengers-018",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "When you leave a vehicle parked on a highway at night, which headlight setting should you use?",
+      "answer": "Low beams.",
+      "explanation": "High beams would glare at oncoming traffic, so parked headlights must be dimmed; parking lights or hazard lights also alert drivers.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 37
+      },
+      "tags": ["parking", "highway", "lights"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Set the headlights on a vehicle parked on a highway at night to high beam so other drivers notice it.",
+        "answer": false
+      }
+    },
+    {
+      "id": "parking-passengers-019",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "Who is responsible for the safety of the passengers riding with you?",
+      "answer": "You, the driver.",
+      "explanation": "That duty means insisting everyone buckles up and making sure children ride in an age-appropriate child restraint.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 37
+      },
+      "tags": ["passengers", "driver-duty"],
+      "quiz": {
+        "type": "tf",
+        "statement": "The driver is responsible for ensuring the safety of everyone riding in the vehicle.",
+        "answer": true
+      }
+    },
+    {
+      "id": "parking-passengers-020",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "Who has to buckle up when riding in a Minnesota passenger vehicle?",
+      "answer": "The driver and every passenger, back-seat riders included.",
+      "explanation": "The law covers everyone in the vehicle, front and back, and each belt must fit snugly to do its job.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 37
+      },
+      "tags": ["seat-belts", "passengers"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "The driver and all passengers, including back-seat riders",
+          "Only the driver and the front-seat passenger",
+          "Only children under 16",
+          "Only the driver"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "parking-passengers-021",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "Can police pull you over just because someone in the car is not wearing a seat belt?",
+      "answer": "Yes. A seat belt violation alone justifies a traffic stop.",
+      "explanation": "Minnesota treats an unbuckled occupant as a primary offense, so an officer needs no other reason to stop the vehicle.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 37
+      },
+      "tags": ["seat-belts", "enforcement"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Law enforcement officers may stop a motorist solely because an occupant is not wearing a seat belt.",
+        "answer": true
+      }
+    },
+    {
+      "id": "parking-passengers-022",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "At what low speed can an unbelted occupant still be killed in a crash?",
+      "answer": "12 mph.",
+      "explanation": "Crash forces build fast, so even a low-speed impact can be fatal when nobody is restrained.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 37
+      },
+      "tags": ["seat-belts", "risk"],
+      "quiz": {
+        "type": "mc",
+        "options": ["12 mph", "25 mph", "35 mph", "5 mph"],
+        "correct": 0
+      }
+    },
+    {
+      "id": "parking-passengers-023",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "Which worker is excused from the seat belt requirement while doing the job?",
+      "answer": "A rural mail carrier on a USPS mail route.",
+      "explanation": "The exemption recognizes the constant stop-and-reach of a mail route and is written narrowly for that duty.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 37
+      },
+      "tags": ["seat-belts", "exemptions"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "A rural mail carrier on a USPS mail route",
+          "A city bus driver on a scheduled route",
+          "A pizza delivery driver in a neighborhood",
+          "A taxi driver between fares"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "parking-passengers-024",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "What written proof excuses an occupant from the seat belt law for a medical reason?",
+      "answer": "A certificate from a physician.",
+      "explanation": "The exception is narrow: the note must come from a doctor and serves as the occupant's proof.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 37
+      },
+      "tags": ["seat-belts", "exemptions", "medical"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "A doctor's written certificate",
+          "A note from any family member",
+          "A pharmacy receipt for medicine",
+          "A verbal explanation to the officer"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "parking-passengers-025",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "Does the frequent-stop work exemption let a driver skip the seat belt at highway speed?",
+      "answer": "No. That exemption applies only up to 25 mph.",
+      "explanation": "Workers who get in and out of the vehicle often may go without a belt only while they stay at or below 25 mph.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 37
+      },
+      "tags": ["seat-belts", "exemptions"],
+      "quiz": {
+        "type": "tf",
+        "statement": "A driver whose job involves frequent getting in and out of the vehicle may go without a seat belt at any speed.",
+        "answer": false
+      }
+    },
+    {
+      "id": "parking-passengers-026",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "Where must a child under 13 ride when a back seat is available?",
+      "answer": "In the back seat.",
+      "explanation": "Riding in back is safer in most vehicles and keeps small riders away from front airbags.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 38
+      },
+      "tags": ["child-seats", "passengers"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "In the back seat",
+          "In the front passenger seat",
+          "In the middle of the front seat",
+          "Any seat the child chooses"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "parking-passengers-027",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "How should a child younger than 2 be seated in a vehicle?",
+      "answer": "In a rear-facing seat until the child outgrows its height or weight limit.",
+      "explanation": "Rear-facing seats protect an infant's head and neck; only after outgrowing the seat's limits may the child move to a forward-facing one.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 38
+      },
+      "tags": ["child-seats", "age"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Children younger than 2 belong in a rear-facing seat until they outgrow its height or weight allowance.",
+        "answer": true
+      }
+    },
+    {
+      "id": "parking-passengers-028",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "After a child outgrows a rear-facing seat, what is the next step?",
+      "answer": "A forward-facing car seat, used until the child outgrows it, usually around 40 to 60 pounds.",
+      "explanation": "A child past 2 who is over the rear-facing limits moves to a forward-facing seat first; a booster comes later, usually between 4 and 9.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 38
+      },
+      "tags": ["child-seats", "age"],
+      "quiz": {
+        "type": "tf",
+        "statement": "A child older than 2 who outgrows a rear-facing car seat moves straight into a booster seat.",
+        "answer": false
+      }
+    },
+    {
+      "id": "parking-passengers-029",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "When does a child aged 4 to 9 need a booster seat?",
+      "answer": "When the child has outgrown the car seat by height or weight.",
+      "explanation": "A booster raises the child so the vehicle's lap and shoulder belt fits properly, which it would not for a small frame.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 38
+      },
+      "tags": ["child-seats", "booster"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "When the child outgrows the car seat's height or weight limit",
+          "Until the child turns 9 no matter the size",
+          "Only on highway trips",
+          "Only in the front passenger seat"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "parking-passengers-030",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "How long can a child safety seat be used from the date it was manufactured?",
+      "answer": "Six years.",
+      "explanation": "Some seats stamp a specific expiration date; where none is printed, the six-year rule from the build date applies.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 38
+      },
+      "tags": ["child-seats", "expiration"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Child restraint systems expire ten years after the date they were manufactured.",
+        "answer": false
+      }
+    },
+    {
+      "id": "parking-passengers-031",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "Is it safe to put a rear-facing infant seat where an active front airbag could deploy?",
+      "answer": "No. That placement is never allowed.",
+      "explanation": "A front airbag inflating into the back of a rear-facing seat can injure or kill the infant, so keep such seats out of that spot.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 38
+      },
+      "tags": ["child-seats", "airbags"],
+      "quiz": {
+        "type": "tf",
+        "statement": "A rear-facing infant seat should never be placed where an active airbag can deploy into it.",
+        "answer": true
+      }
+    },
+    {
+      "id": "parking-passengers-032",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "Should children or vulnerable adults be left unattended in a vehicle?",
+      "answer": "No. Never leave them alone in one, even briefly.",
+      "explanation": "Dangers include a child putting the car in gear, extreme heat or cold inside, theft of the vehicle, and abduction.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 38
+      },
+      "tags": ["children", "unattended"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Children and vulnerable adults should never be left alone in a motor vehicle.",
+        "answer": true
+      }
     }
   ]
 }
