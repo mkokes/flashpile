@@ -8454,6 +8454,370 @@
         ],
         "correct": 0
       }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-016",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "How fast may a motorcycle travel when filtering past stopped traffic?",
+      "answer": "By no more than 15 mph above the pace of those lanes.",
+      "explanation": "Lane filtering has a single speed condition: the rider cannot go more than 15 mph faster than the pace of the lanes being used. A 25 mph figure belongs to lane splitting, not filtering.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 50
+      },
+      "tags": [
+        "motorcycle",
+        "lane-filtering"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "A motorcycle that is lane filtering may travel up to 25 mph faster than the stopped traffic.",
+        "answer": false
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-017",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "Where and how do most car-motorcycle crashes happen?",
+      "answer": "At urban intersections, often when a driver turns left across an oncoming motorcycle.",
+      "explanation": "Motorcycles give far less crash protection than cars or trucks. The most common car-motorcycle collision is at a city intersection, and many occur when a driver fails to yield and turns left in front of the rider.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 50
+      },
+      "tags": [
+        "motorcycle",
+        "crashes"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "At urban intersections, when a car turns left in front of the bike",
+          "On rural freeways during lane changes",
+          "In parking lots while backing up",
+          "At railroad crossings during rush hour"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-018",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "May a motorcyclist use a high-occupancy vehicle lane?",
+      "answer": "Yes. Motorcycles are allowed in HOV lanes.",
+      "explanation": "Right-of-way laws cover motorcyclists just as they do other drivers, and high-occupancy vehicle lanes are open to riders as well. Expect to see motorcycles there.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 50
+      },
+      "tags": [
+        "motorcycle",
+        "hov-lane"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "Motorcyclists are allowed to ride in high-occupancy vehicle lanes.",
+        "answer": true
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-019",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "Which travelers are counted as vulnerable road users?",
+      "answer": "Riders of two- or three-wheeled vehicles, electric mobility device users, horseback riders, walkers, and motorized scooter users.",
+      "explanation": "These travelers use highways, bike paths, sidewalks, or trails and have no seat belts or airbags, so a crash is more likely to injure them. Drivers must look out for them and for anyone riding with them.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 51
+      },
+      "tags": [
+        "vulnerable-road-users"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Riders of two- or three-wheeled vehicles, electric mobility device users, horseback riders, and motorized scooter users",
+          "Only pedestrians and bicyclists",
+          "Only children and elderly pedestrians",
+          "Only motorcycle riders and bus passengers"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-020",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "What is a Neighborhood Electric Vehicle (NEV)?",
+      "answer": "A low-speed electric car with three or four wheels, capable of 20 to 25 mph.",
+      "explanation": "NEVs are small electric vehicles limited to low speeds. They carry a title and registration from Driver and Vehicle Services, and they cannot be used for a road test.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 51
+      },
+      "tags": [
+        "nev",
+        "definition"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "An electric three- or four-wheeled vehicle reaching 20 to 25 mph",
+          "An electric car capable of highway speeds",
+          "A gas-powered three-wheeled scooter",
+          "A low-speed motorcycle with two wheels"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-021",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "Where may a driver with a Class D license operate a Neighborhood Electric Vehicle?",
+      "answer": "Just on roads posted at 35 mph or below.",
+      "explanation": "An NEV is limited to roads posted at 35 mph or lower. Any driver holding a Class D license may operate one, but NEVs are not permitted during the road test.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 51
+      },
+      "tags": [
+        "nev",
+        "where-allowed"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Streets posted at 35 mph or less",
+          "Any street, including freeways",
+          "Streets posted at 25 mph or less",
+          "Only private roads and driveways"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-022",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "Which vehicles fall under the commercial vehicle definition?",
+      "answer": "Any vehicle or combination over 26,000 pounds carrying passengers or property, plus buses and vehicles with hazardous-materials placards.",
+      "explanation": "The weight threshold is more than 26,000 pounds for a vehicle or combination used to transport people or goods. Buses, including school buses of every size, and smaller vehicles displaying hazardous-materials placards also count as commercial.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 51
+      },
+      "tags": [
+        "commercial-vehicle",
+        "definition"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Over 26,000 pounds carrying passengers or property, plus buses and hazmat-placard vehicles",
+          "Any truck or van used for business deliveries",
+          "Vehicles over 10,000 pounds carrying freight",
+          "Only tractor-trailers and city buses"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-023",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "On flat ground, how much longer does it take to get past a truck or bus than past a car?",
+      "answer": "Three to five seconds longer.",
+      "explanation": "A truck or bus is long, so passing it takes longer than a car. Plan ahead so you can return to the right lane while still more than 100 feet from approaching vehicles.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 51
+      },
+      "tags": [
+        "commercial-vehicle",
+        "passing"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Three to five seconds longer",
+          "One to two seconds longer",
+          "Six to eight seconds longer",
+          "Ten to fifteen seconds longer"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-024",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "Is a commercial vehicle easier or harder to pass on an uphill grade?",
+      "answer": "Easier, because trucks often lose speed climbing a grade.",
+      "explanation": "On an upgrade a loaded truck can slow down, which shortens the time you need to get around it. On a downgrade the opposite happens, so allow extra distance.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 51
+      },
+      "tags": [
+        "commercial-vehicle",
+        "passing"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "Climbing a hill can slow a truck down, which makes it simpler to get past than a car.",
+        "answer": true
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-025",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "After you pass a commercial vehicle, how do you know when you have room to return to your lane?",
+      "answer": "When the entire front of the truck or bus is visible in your rearview mirror.",
+      "explanation": "The vehicle is much longer than a car, so wait until its whole front shows in your mirror before moving back over. Keep your speed up after the pass instead of lingering alongside.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 51
+      },
+      "tags": [
+        "commercial-vehicle",
+        "passing"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "When the full front of the commercial vehicle shows in your rearview mirror",
+          "As soon as your rear bumper clears its front bumper",
+          "When the driver flashes their headlights",
+          "Once you have counted three seconds"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-026",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "What should you do if a commercial vehicle is passing you?",
+      "answer": "Move toward the outer edge of your lane and ease off the gas; do not accelerate.",
+      "explanation": "Slowing a little and drifting away from a truck or bus while it goes by shortens the time you spend beside it and leaves room for wind effects. Accelerating would only prolong the pass.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 51
+      },
+      "tags": [
+        "commercial-vehicle",
+        "passing"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "If a commercial vehicle is passing you, speeding up helps it get by faster.",
+        "answer": false
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-027",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "At 55 mph, within what distance can an average passenger car stop?",
+      "answer": "130 to 140 feet.",
+      "explanation": "A car at 55 mph can halt in roughly 130 to 140 feet. A loaded semi, by contrast, may take over 400 feet to stop completely.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 52
+      },
+      "tags": [
+        "commercial-vehicle",
+        "stopping-distance"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "130 to 140 feet",
+          "60 to 70 feet",
+          "200 to 220 feet",
+          "300 to 320 feet"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-028",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "At 55 mph, how much room may a fully loaded tractor-trailer need to stop?",
+      "answer": "More than 400 feet.",
+      "explanation": "Trucks need far more stopping distance than cars. A loaded tractor-trailer may take over 400 feet to stop completely, so never cut in front of one and expect it to slow quickly.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 52
+      },
+      "tags": [
+        "commercial-vehicle",
+        "stopping-distance"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "More than 400 feet",
+          "About 150 feet",
+          "About 250 feet",
+          "About 90 feet"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-029",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "Why is tailgating a truck or bus a bad idea?",
+      "answer": "It blocks your view of what is ahead and leaves little time to react if the truck stops suddenly.",
+      "explanation": "Riding right behind a truck hides the road in front of you and shrinks your margin for a sudden stop. Leave a safe gap and stay where the truck driver can find you in the side mirrors; at night, dim your lights.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 52
+      },
+      "tags": [
+        "commercial-vehicle",
+        "following-distance"
+      ],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "It hides the road ahead and cuts your reaction time",
+          "It triggers the truck's speed limiter",
+          "It makes the truck's mirrors harder to adjust",
+          "It is only a problem in wet weather"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "cyclists-motorcycles-trucks-rails-030",
+      "topic": "cyclists-motorcycles-trucks-rails",
+      "kind": "recall",
+      "question": "What headlight setting should you use behind a truck or bus after dark?",
+      "answer": "Low beams, so the glare in the truck's big mirrors does not blind its driver.",
+      "explanation": "Commercial vehicles carry large side mirrors that bounce light back. Use low beams behind one after dark instead of high beams, which would shine into the driver's mirrors.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 52
+      },
+      "tags": [
+        "commercial-vehicle",
+        "night-driving"
+      ],
+      "quiz": {
+        "type": "tf",
+        "statement": "When following a commercial vehicle after dark, turn on your high beams for a better view.",
+        "answer": false
+      }
     }
   ]
 }

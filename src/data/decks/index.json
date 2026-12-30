@@ -22,7 +22,7 @@
         "timedMinutes": 20
       },
       "live": true,
-      "cardCount": 335,
+      "cardCount": 350,
       "topics": [
         {
           "id": "signs",
@@ -64,7 +64,7 @@
           "id": "cyclists-motorcycles-trucks-rails",
           "name": "Bicyclists, motorcycles, trucks & railroads",
           "pages": "49–55",
-          "cards": 15
+          "cards": 30
         }
       ]
     }
