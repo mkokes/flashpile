@@ -67,7 +67,8 @@ for (const card of cards) {
       i = j;
     } else i++;
   }
-  if (best >= MIN) findings.push({ id: card.id, topic: card.topic, words: best, phrase: bestPhrase });
+  if (best >= MIN)
+    findings.push({ id: card.id, topic: card.topic, words: best, phrase: bestPhrase });
 }
 
 findings.sort((a, b) => b.words - a.words || a.id.localeCompare(b.id));

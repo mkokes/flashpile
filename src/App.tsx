@@ -1,4 +1,4 @@
-// Flashpile — app shell with error boundary, theme, toasts
+// Flashpile — app shell with error boundary, theme, toasts, i18n
 // Copyright (C) 2026 Marty Kokes
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -12,9 +12,14 @@ import { About } from "./routes/About.tsx";
 import { NotFound } from "./routes/NotFound.tsx";
 import { ToastProvider } from "./components/Toast.tsx";
 import { ThemeToggle } from "./components/ThemeToggle.tsx";
+import { LocaleToggle } from "./components/LocaleToggle.tsx";
+import { I18nProvider, useI18n } from "./i18n/I18nProvider.tsx";
+import type { MessageKey } from "./i18n/en.ts";
 
-class ErrorBoundary extends Component<{ children: ReactNode }, { error: Error | null }> {
-  constructor(props: { children: ReactNode }) {
+type TFunc = (key: MessageKey, vars?: Record<string, string | number>) => string;
+
+class ErrorBoundary extends Component<{ children: ReactNode; t: TFunc }, { error: Error | null }> {
+  constructor(props: { children: ReactNode; t: TFunc }) {
     super(props);
     this.state = { error: null };
   }
@@ -27,9 +32,11 @@ class ErrorBoundary extends Component<{ children: ReactNode }, { error: Error | 
     if (this.state.error) {
       return (
         <div style={{ padding: "var(--space-5)", textAlign: "center" }}>
-          <h1>Something went wrong</h1>
+          <h1>{this.props.t("app.error.title")}</h1>
           <p style={{ color: "var(--color-text-muted)" }}>{this.state.error.message}</p>
-          <button onClick={() => this.setState({ error: null })}>Try again</button>
+          <button onClick={() => this.setState({ error: null })}>
+            {this.props.t("app.error.retry")}
+          </button>
         </div>
       );
     }
@@ -46,8 +53,11 @@ function Shell({ children }: { children: ReactNode }) {
           top: "var(--space-2)",
           right: "var(--space-2)",
           zIndex: 10,
+          display: "flex",
+          gap: "var(--space-2)",
         }}
       >
+        <LocaleToggle />
         <ThemeToggle />
       </div>
       {children}
@@ -76,14 +86,23 @@ function Routes() {
   return <NotFound />;
 }
 
-export default function App() {
+function AppShell() {
+  const { t } = useI18n() as { t: TFunc };
   return (
-    <ErrorBoundary>
+    <ErrorBoundary t={t}>
       <ToastProvider>
         <Shell>
           <Routes />
         </Shell>
       </ToastProvider>
     </ErrorBoundary>
+  );
+}
+
+export default function App() {
+  return (
+    <I18nProvider>
+      <AppShell />
+    </I18nProvider>
   );
 }

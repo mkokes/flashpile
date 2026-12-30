@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 import { useState, useEffect, useCallback } from "react";
+import { useI18n } from "../i18n/I18nProvider.tsx";
 
 const KEY = "flashpile-c-theme";
 
@@ -36,6 +37,7 @@ export function useTheme(): ["dark" | "light", () => void] {
 }
 
 export function ThemeToggle() {
+  const { t } = useI18n();
   const [theme, toggle] = useTheme();
 
   return (
@@ -43,9 +45,9 @@ export function ThemeToggle() {
       type="button"
       className="theme-toggle"
       onClick={toggle}
-      aria-label={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"}
+      aria-label={theme === "dark" ? t("a11y.switchToLight") : t("a11y.switchToDark")}
     >
-      {theme === "dark" ? "Light" : "Dark"}
+      {theme === "dark" ? t("theme.light") : t("theme.dark")}
     </button>
   );
 }

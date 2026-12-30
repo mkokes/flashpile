@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 import { useState, useRef, useEffect, useCallback, type ReactNode } from "react";
+import { useI18n } from "../i18n/I18nProvider.tsx";
 
 export interface CardProps {
   question: ReactNode;
@@ -33,6 +34,7 @@ export function FlashCard({
   onUndo,
   canUndo,
 }: CardProps) {
+  const { t } = useI18n();
   const [face, setFace] = useState<Face>("front");
   const [announcement, setAnnouncement] = useState("");
   const frontRef = useRef<HTMLDivElement>(null);
@@ -48,11 +50,15 @@ export function FlashCard({
       const next = f === "front" ? "back" : "front";
       if (next === "back") {
         // FP-9-11: announce the actual answer text
-        setAnnouncement(`Answer: ${typeof answer === "string" ? answer : "see card"}`);
+        setAnnouncement(
+          t("card.ariaAnswer", {
+            answer: typeof answer === "string" ? answer : t("card.seeCard"),
+          }),
+        );
       }
       return next;
     });
-  }, [answer]);
+  }, [answer, t]);
 
   // focus visible face after flip
   useEffect(() => {
@@ -150,7 +156,7 @@ export function FlashCard({
     >
       <div className="flash-card-header">
         <span className="flash-card-counter">
-          {cardIndex + 1} of {totalCards}
+          {t("card.counter", { n: String(cardIndex + 1), m: String(totalCards) })}
         </span>
         <span className="flash-card-topic">{topic}</span>
       </div>
@@ -170,7 +176,7 @@ export function FlashCard({
       >
         <div className="flash-card-question">{question}</div>
         <div className="flash-card-front-hint">
-          <kbd>Space</kbd> or tap to flip
+          <kbd>{t("card.keySpace")}</kbd> {t("card.orTapToFlip")}
         </div>
       </div>
 
@@ -192,24 +198,24 @@ export function FlashCard({
               className="flash-card-btn flash-card-btn-dont"
               onClick={handleDontKnow}
             >
-              Don&rsquo;t know
+              {t("card.dontKnow")}
             </button>
             <button
               type="button"
               className="flash-card-btn flash-card-btn-know"
               onClick={handleKnow}
             >
-              Know it
+              {t("card.knowIt")}
             </button>
           </div>
           {canUndo && (
             <button type="button" className="flash-card-btn flash-card-btn-undo" onClick={onUndo}>
-              Undo
+              {t("card.undo")}
             </button>
           )}
           <div className="flash-card-key-hints">
-            <span>&larr; Don&rsquo;t know</span>
-            <span>Know it &rarr;</span>
+            <span>{t("card.keyDontKnow")}</span>
+            <span>{t("card.keyKnowIt")}</span>
           </div>
         </div>
       </div>

@@ -2,6 +2,8 @@
 // Copyright (C) 2026 Marty Kokes
 // SPDX-License-Identifier: GPL-3.0-or-later
 
+import { useI18n } from "../i18n/I18nProvider.tsx";
+
 interface ProgressBarProps {
   known: number;
   total: number;
@@ -9,18 +11,21 @@ interface ProgressBarProps {
 }
 
 export function ProgressBar({ known, total, label }: ProgressBarProps) {
+  const { t } = useI18n();
   const pct = total === 0 ? 0 : Math.round((known / total) * 100);
 
   return (
     <div className="progress-bar">
       <div className="progress-bar-label">
-        <span>{label ?? `${known} of ${total} known`}</span>
-        {label && <span>{`${known} of ${total} known`}</span>}
+        <span>{label ?? t("deck.knownCount", { known: String(known), total: String(total) })}</span>
+        {label && (
+          <span>{t("deck.knownCount", { known: String(known), total: String(total) })}</span>
+        )}
       </div>
       <div
         className="progress-bar-track"
         role="progressbar"
-        aria-label={`${known} of ${total} cards known`}
+        aria-label={t("a11y.cardsKnown", { known: String(known), total: String(total) })}
         aria-valuemin={0}
         aria-valuemax={total}
         aria-valuenow={known}

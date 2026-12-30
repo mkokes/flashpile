@@ -3,14 +3,17 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 import { Link } from "../router.tsx";
+import { useI18n } from "../i18n/I18nProvider.tsx";
 
 export function NotFound() {
+  const { t } = useI18n();
+
   return (
     <main style={{ padding: "var(--space-5)" }}>
-      <h1>Page not found</h1>
-      <p>The page you are looking for does not exist.</p>
+      <h1>{t("notFound.title")}</h1>
+      <p>{t("notFound.body")}</p>
       <p>
-        <Link to="/">Go home</Link>
+        <Link to="/">{t("nav.goHome")}</Link>
       </p>
     </main>
   );
