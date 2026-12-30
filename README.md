@@ -23,19 +23,21 @@ The full 495-card, 11-topic deck validates in CI (incl. the Spanish coverage gat
 
 ## Commands
 
-| Command                 | What it does                                           |
-| ----------------------- | ------------------------------------------------------ |
-| `npm run dev`           | Start the Vite dev server                              |
-| `npm run build`         | Production build → `dist/`                             |
-| `npm run preview`       | Preview the production build                           |
-| `npm run format`        | Format with oxfmt                                      |
-| `npm run format:check`  | Check formatting (CI)                                  |
-| `npm run lint`          | Lint with oxlint                                       |
-| `npm run typecheck`     | TypeScript check (`tsc --noEmit`)                      |
-| `npm run test`          | Run Vitest with coverage                               |
-| `npm run validate:deck` | Validate every live deck                               |
-| `npm run check:colors`  | Gate: no hard-coded colours                            |
-| `npm run check`         | lint + typecheck + test + validate:deck + check:colors |
+| Command                 | What it does                                                                     |
+| ----------------------- | -------------------------------------------------------------------------------- |
+| `npm run dev`           | Start the Vite dev server                                                        |
+| `npm run build`         | Production build → `dist/`                                                       |
+| `npm run preview`       | Preview the production build                                                     |
+| `npm run format`        | Format with oxfmt                                                                |
+| `npm run format:check`  | Check formatting (CI)                                                            |
+| `npm run lint`          | Lint with oxlint                                                                 |
+| `npm run typecheck`     | TypeScript check (`tsc --noEmit`)                                                |
+| `npm run test`          | Run Vitest with coverage                                                         |
+| `npm run validate:deck` | Validate every live deck                                                         |
+| `npm run check:colors`  | Gate: no hard-coded colours                                                      |
+| `npm run i18n:qa`       | Spanish overlay + glossary banned-variant scan                                   |
+| `npm run check:overlap` | Gate: no ≥6-word verbatim manual runs (skips if manual text is absent)           |
+| `npm run check`         | lint + typecheck + test + validate:deck + check:colors + i18n:qa + check:overlap |
 
 ## File layout
 
