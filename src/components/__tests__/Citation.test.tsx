@@ -53,7 +53,7 @@ describe("Citation", () => {
     renderCitation(56, storage);
     const link = screen.getByRole("link");
     expect(link.textContent).toBe(
-      "Manual del conductor de Minnesota (junio de 2026), pág. 56 del manual en inglés",
+      "Manual del conductor de Minnesota (junio de 2026), pág. 56 (numeración del manual en inglés)",
     );
     expect(link.getAttribute("href")).toBe(SPANISH_URL);
     expect(link.getAttribute("title")).toBe("Abrir el manual en español (PDF)");
@@ -71,7 +71,7 @@ describe("Citation", () => {
     renderCitation(1, storage);
     const link = screen.getByRole("link");
     expect(link.textContent).toBe(
-      "Manual del conductor de Minnesota (junio de 2026), pág. 1 del manual en inglés",
+      "Manual del conductor de Minnesota (junio de 2026), pág. 1 (numeración del manual en inglés)",
     );
   });
 
@@ -80,7 +80,7 @@ describe("Citation", () => {
       renderCitationWithLocale(56, "es");
       const link = screen.getByRole("link");
       expect(link.textContent).toBe(
-        "Manual del conductor de Minnesota (junio de 2026), pág. 56 del manual en inglés",
+        "Manual del conductor de Minnesota (junio de 2026), pág. 56 (numeración del manual en inglés)",
       );
       expect(link.getAttribute("href")).toBe(SPANISH_URL);
     });

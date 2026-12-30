@@ -18,7 +18,7 @@ export const es: Record<MessageKey, string> = {
 
   // ── DeckPicker ──
   "picker.tagline": "Estudia una cosa.",
-  "picker.sub": "Tu mazo est\u00e1 listo cuando t\u00fa lo est\u00e9s.",
+  "picker.sub": "Su mazo est\u00e1 listo cuando usted lo est\u00e9.",
   "picker.meta": "{cards} tarjetas \u00b7 {topics} temas",
   "picker.whatsInside": "Qu\u00e9 incluye",
   "picker.blurb":
@@ -55,10 +55,8 @@ export const es: Record<MessageKey, string> = {
   "study.sessionComplete": "Sesi\u00f3n completa",
   "study.dontKnowCleared": "Pila de No lo s\u00e9 vaciada",
   "study.nothingToReview": "Nada que repasar",
-  "study.cardsReviewed": "{n} tarjeta{s} repasada{s}",
   "study.knowIt": "Lo s\u00e9",
   "study.dontKnow": "No lo s\u00e9",
-  "study.stillLearningWithCount": "A\u00fan aprendiendo ({count} tarjeta{plural})",
   "study.studyAgain": "Estudiar de nuevo",
   "study.backToDeck": "Volver al mazo",
   "study.progressSaveError": "No se pudo guardar el progreso en este navegador.",
@@ -156,7 +154,8 @@ export const es: Record<MessageKey, string> = {
   "toast.progressNotSaved": "No se pudo guardar el progreso en este navegador.",
 
   // ── Citation ──
-  "citation.full": "{manual} ({edition}), p\u00e1g. {page} del manual en ingl\u00e9s",
+  "citation.full":
+    "{manual} ({edition}), p\u00e1g. {page} (numeraci\u00f3n del manual en ingl\u00e9s)",
   "citation.link": "Abrir el manual en espa\u00f1ol (PDF)",
 
   // ── Meta ──

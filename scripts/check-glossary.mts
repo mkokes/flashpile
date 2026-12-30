@@ -6,6 +6,7 @@ import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import type { DeckOverlay } from "../src/data/types.ts";
+import { es } from "../src/i18n/es.ts";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const repoRoot = resolve(__dirname, "..");
@@ -100,6 +101,19 @@ for (const filename of overlayFiles) {
           exitCode = 1;
         }
       }
+    }
+  }
+}
+
+// a3: scan the UI chrome catalog (src/i18n/es.ts) too, not just card overlays.
+for (const [key, value] of Object.entries(es)) {
+  for (const { pattern, label } of BANNED) {
+    pattern.lastIndex = 0;
+    const match = pattern.exec(value);
+    if (match) {
+      const ctx = value.slice(Math.max(0, match.index - 20), match.index + match[0].length + 20);
+      console.error(`src/i18n/es.ts [${key}]: ${label} — context: "...${ctx}..."`);
+      exitCode = 1;
     }
   }
 }
