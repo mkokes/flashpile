@@ -6086,6 +6086,329 @@
         ],
         "correct": 0
       }
+    },
+    {
+      "id": "parking-passengers-001",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "What is the closest you may legally park to a crosswalk at an intersection?",
+      "answer": "20 feet.",
+      "explanation": "The no-parking zone reaches 20 feet back from the crosswalk, so a parked car does not block people crossing or screen them from turning drivers.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 35
+      },
+      "tags": ["parking", "crosswalk", "distance"],
+      "quiz": {
+        "type": "mc",
+        "options": ["20 feet", "10 feet", "30 feet", "50 feet"],
+        "correct": 0
+      }
+    },
+    {
+      "id": "parking-passengers-002",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "How far from a stop sign, flashing light or traffic signal must a parked vehicle stay?",
+      "answer": "At least 30 feet.",
+      "explanation": "That 30-foot buffer applies to those devices beside a public road, and it keeps a parked car from hiding the sign or signal from approaching drivers.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 35
+      },
+      "tags": ["parking", "signals", "distance"],
+      "quiz": {
+        "type": "mc",
+        "options": ["30 feet", "20 feet", "50 feet", "10 feet"],
+        "correct": 0
+      }
+    },
+    {
+      "id": "parking-passengers-003",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "What parking distance is required near a railroad crossing?",
+      "answer": "Keep the vehicle at least 50 feet from the nearest rail.",
+      "explanation": "A car parked closer to the tracks could be struck by a train or block the view at the crossing.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 35
+      },
+      "tags": ["parking", "railroad", "distance"],
+      "quiz": {
+        "type": "mc",
+        "options": ["50 feet", "25 feet", "30 feet", "100 feet"],
+        "correct": 0
+      }
+    },
+    {
+      "id": "parking-passengers-004",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "How close to a fire hydrant may you park?",
+      "answer": "No closer than 10 feet.",
+      "explanation": "Firefighters need clearance to attach hoses, so the law keeps parked vehicles 10 feet away from the hydrant.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 35
+      },
+      "tags": ["parking", "hydrant", "distance"],
+      "quiz": {
+        "type": "mc",
+        "options": ["10 feet", "20 feet", "30 feet", "15 feet"],
+        "correct": 0
+      }
+    },
+    {
+      "id": "parking-passengers-005",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "May you park beside a curb painted yellow?",
+      "answer": "No. Parking beside a yellow curb is prohibited.",
+      "explanation": "The manual lists yellow-painted curbs alongside official No Parking signs as spots where a vehicle may not be left.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 35
+      },
+      "tags": ["parking", "curb"],
+      "quiz": {
+        "type": "tf",
+        "statement": "You may park beside a curb painted yellow for up to 15 minutes.",
+        "answer": false
+      }
+    },
+    {
+      "id": "parking-passengers-006",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "What is double parking?",
+      "answer": "Stopping on the traffic side of a vehicle already parked at a curb or road edge.",
+      "explanation": "Occupying the lane beside a parked car forces passing traffic to swing around you and can block buses or cyclists.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 35
+      },
+      "tags": ["parking", "double-parking"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Parking on the traffic side of a car already parked at the curb",
+          "Parking across two marked spaces at once",
+          "Parking with two wheels up on the curb",
+          "Parking on both sides of a divided street"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "parking-passengers-007",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "Is parking allowed on a bridge?",
+      "answer": "No. Parking on any bridge is prohibited.",
+      "explanation": "Bridges carry narrow lanes with little shoulder, so a stopped car there endangers both its occupants and passing traffic.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 35
+      },
+      "tags": ["parking", "bridge"],
+      "quiz": {
+        "type": "tf",
+        "statement": "Parking on a bridge is allowed if one lane stays open for traffic.",
+        "answer": false
+      }
+    },
+    {
+      "id": "parking-passengers-008",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "After parallel parking, how far from the curb should the wheels nearest the road be?",
+      "answer": "Within 12 inches of the curb.",
+      "explanation": "Keep the wheels nearest traffic within a foot of the curb to hold your car out of the travel lane, then angle the front tires toward the curb and set the parking brake.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 35
+      },
+      "tags": ["parking", "parallel-parking", "distance"],
+      "quiz": {
+        "type": "mc",
+        "options": ["12 inches", "6 inches", "18 inches", "24 inches"],
+        "correct": 0
+      }
+    },
+    {
+      "id": "parking-passengers-009",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "In parallel parking, where do you line up your car before backing into the space?",
+      "answer": "Even with the car ahead, about 1.5 feet to the side.",
+      "explanation": "Starting alongside the front car with roughly a foot and a half of gap gives room to swing the wheel right and back in without clipping it.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 36
+      },
+      "tags": ["parking", "parallel-parking"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Even with the car ahead, about 1.5 feet away",
+          "Even with the car ahead, about 3 feet away",
+          "About one car length behind the car ahead",
+          "Bumper to bumper behind the car ahead"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "parking-passengers-010",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "During parallel parking, what is the first wheel move after you line up beside the car ahead?",
+      "answer": "Turn the wheel sharply to the right, then back up slowly.",
+      "explanation": "Backing with the wheel hard right swings your rear toward the curb and opens the angle needed to slide into the space.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 36
+      },
+      "tags": ["parking", "parallel-parking"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Turn the wheel sharply right and back up slowly",
+          "Turn the wheel sharply left and back up slowly",
+          "Keep the wheel straight and back up quickly",
+          "Turn the wheel sharply right and back up quickly"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "parking-passengers-011",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "In parallel parking, once your car has cleared the vehicle ahead, what do you do?",
+      "answer": "Turn the wheel hard left and keep backing slowly.",
+      "explanation": "That left turn brings the rear of your car toward the curb while the front swings out, straightening you into the space.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 36
+      },
+      "tags": ["parking", "parallel-parking"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Turn the wheel hard left and continue backing slowly",
+          "Turn the wheel hard right and continue backing slowly",
+          "Straighten the wheel and pull forward",
+          "Turn the wheel hard left and back up faster"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "parking-passengers-012",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "What finishes a parallel parking maneuver?",
+      "answer": "Turn the wheel sharply right and pull forward toward the curb until centered in the space.",
+      "explanation": "The final right turn lets the front of the car swing in so it settles midway between the two parked vehicles.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 36
+      },
+      "tags": ["parking", "parallel-parking"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Turn the wheel sharply right and pull forward to the center of the space",
+          "Turn the wheel sharply left and pull forward to the curb",
+          "Leave the wheel straight and stop where you are",
+          "Turn the wheel sharply right and keep backing up"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "parking-passengers-013",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "Which way should the front wheels point when your car is parked facing downhill?",
+      "answer": "Toward the curb or the shoulder.",
+      "explanation": "If the brakes let go, wheels aimed toward the curb or shoulder steer the car off the road instead of into a lane.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 36
+      },
+      "tags": ["parking", "hill"],
+      "quiz": {
+        "type": "tf",
+        "statement": "A car parked with its front pointing downhill should have its front tires angled toward the curb or shoulder.",
+        "answer": true
+      }
+    },
+    {
+      "id": "parking-passengers-014",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "When you park facing uphill at a curb, which way should the front wheels point?",
+      "answer": "Away from the curb.",
+      "explanation": "Turning them away lets the curb block the car from rolling backward into the street if it slips out of park.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 36
+      },
+      "tags": ["parking", "hill"],
+      "quiz": {
+        "type": "tf",
+        "statement": "With the car facing uphill beside a curb, the front tires should be angled toward that curb.",
+        "answer": false
+      }
+    },
+    {
+      "id": "parking-passengers-015",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "If you cannot move your vehicle off the main part of a state highway or freeway, what must you do?",
+      "answer": "Set out visible markers or signals so other drivers notice it.",
+      "explanation": "Markers and signals warn approaching traffic and prevent damage or harm when a vehicle has to stay near the roadway.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 37
+      },
+      "tags": ["parking", "highway"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Put out markers or signals other drivers can see",
+          "Leave it and rely on other drivers to see it",
+          "Turn on the interior dome light only",
+          "Stand behind the car and wave traffic around"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "parking-passengers-016",
+      "topic": "parking-passengers",
+      "kind": "recall",
+      "question": "When parking on a highway at night, which lights must your vehicle show?",
+      "answer": "One white or amber light at the front and one red light at the back.",
+      "explanation": "Those lamps, along with parking or hazard lights, mark the car's position and width for approaching drivers in the dark.",
+      "cite": {
+        "edition": "2026-06",
+        "page": 37
+      },
+      "tags": ["parking", "highway", "lights"],
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "A white or amber lamp in front and a red lamp in back",
+          "A red lamp in front and a white lamp in back",
+          "Hazard lights only, with all other lamps off",
+          "High-beam headlights and no tail lights"
+        ],
+        "correct": 0
+      }
     }
   ]
 }

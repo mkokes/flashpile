@@ -22,7 +22,7 @@
         "timedMinutes": 20
       },
       "live": true,
-      "cardCount": 280,
+      "cardCount": 296,
       "topics": [
         {
           "id": "signs",
@@ -41,6 +41,12 @@
           "name": "Speed limits, lanes & intersections",
           "pages": "26–34",
           "cards": 55
+        },
+        {
+          "id": "parking-passengers",
+          "name": "Parking, seat belts & passengers",
+          "pages": "35–40",
+          "cards": 16
         },
         {
           "id": "school-bus-emergency-pedestrians",
