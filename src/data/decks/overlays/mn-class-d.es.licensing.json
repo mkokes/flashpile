@@ -1,0 +1,594 @@
+{
+  "schemaVersion": 1,
+  "deckId": "mn-class-d",
+  "locale": "es",
+  "topic": "licensing",
+  "sourceHash": "439d0b36",
+  "cards": {
+    "licensing-001": {
+      "question": "¿Cuál es la edad mínima para solicitar un permiso de instrucción en Minnesota si usted es menor de 18 años?",
+      "answer": "15 años, con un formulario de inscripción en educación vial completado.",
+      "explanation": "Minnesota permite que los jóvenes de 15 años inicien el trámite del permiso si están inscritos en un curso de educación vial aprobado por el estado y cuentan con la firma de un padre, madre o tutor.",
+      "quiz": {
+        "type": "mc",
+        "options": ["15 años", "14 años", "16 años", "15 años y medio"]
+      }
+    },
+    "licensing-002": {
+      "question": "¿Puede tomar el examen escrito de conocimientos más de una vez en un mismo día?",
+      "answer": "No. Solo se permite un intento escrito cada día.",
+      "explanation": "Las reglas estatales limitan los intentos del examen a uno por día, sin importar el resultado. Si no aprueba, debe regresar en una fecha posterior para repetir el examen.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Minnesota limita a un examen escrito de conocimientos por día."
+      }
+    },
+    "licensing-003": {
+      "question": "¿Qué puntaje debe obtener para aprobar el examen escrito de conocimientos de Minnesota?",
+      "answer": "80 por ciento o más.",
+      "explanation": "El puntaje para aprobar es de 80 por ciento de respuestas correctas. Si el examen tiene 40 preguntas, eso significa que al menos 32 deben responderse correctamente. Este umbral lo establecen tanto el manual como las reglas administrativas estatales.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Debe obtener 70 por ciento para aprobar el examen escrito de conocimientos de Minnesota."
+      }
+    },
+    "licensing-004": {
+      "question": "¿Qué sucede en Minnesota después de reprobar el examen escrito dos veces seguidas?",
+      "answer": "Usted paga 10 dólares por el tercer intento y por cada uno posterior.",
+      "explanation": "Los dos primeros intentos del examen son gratuitos. Después de dos reprobaciones consecutivas, cada intento posterior cuesta una tarifa de 10 dólares. Los sitios de pruebas de terceros también pueden cobrar su propia tarifa.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Una tarifa de 10 dólares por el tercer intento y los posteriores",
+          "Un período de espera de 30 días",
+          "Una tarifa de 25 dólares por el tercer intento",
+          "Debe repetir la educación vial"
+        ]
+      }
+    },
+    "licensing-005": {
+      "question": "¿Cuánto tiempo debe tener un permiso de instrucción una persona de 19 años antes de presentar el examen de manejo?",
+      "answer": "Al menos tres meses (90 días).",
+      "explanation": "Los conductores de 19 años o más deben conservar su permiso de instrucción un mínimo de tres meses. Los conductores de 18 años deben conservarlo seis meses. Estos períodos garantizan una práctica supervisada adecuada.",
+      "quiz": {
+        "type": "mc",
+        "options": ["Tres meses", "Seis meses", "Un mes", "Doce meses"]
+      }
+    },
+    "licensing-006": {
+      "question": "¿Cuántos pasajeros menores de 20 años puede llevar durante los primeros seis meses con una licencia provisional?",
+      "answer": "Solo uno, a menos que lo acompañe un padre, madre o tutor.",
+      "explanation": "La ley de licencia gradual de Minnesota restringe a los conductores nuevos llevar varios pasajeros adolescentes durante los primeros seis meses. Después de seis meses, el límite sube a tres pasajeros menores de 20 años.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Un pasajero menor de 20 años",
+          "Ningún pasajero menor de 20 años",
+          "Dos pasajeros menores de 20 años",
+          "Tres pasajeros menores de 20 años"
+        ]
+      }
+    },
+    "licensing-007": {
+      "question": "Según la regla de Minnesota sobre compartir el carril, ¿qué pueden hacer las motocicletas en el tráfico?",
+      "answer": "Circular o rebasar en el espacio entre dos carriles de tráfico.",
+      "explanation": "La ley más reciente sobre compartir el carril permite que una motocicleta se desplace entre los carriles, a menudo cuando el motociclista se coloca al frente en un semáforo en rojo. Usted no puede bloquear su paso ni interferir con la maniobra.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Circular o rebasar en el espacio entre dos carriles de tráfico",
+          "Usar el acotamiento para pasar el tráfico lento por la derecha",
+          "Esperar en una caja para bicicletas pintada en el pavimento, delante de los autos en un semáforo en rojo",
+          "Circular lado a lado con un auto en el mismo carril de la autopista"
+        ]
+      }
+    },
+    "licensing-008": {
+      "question": "¿Hay servicio acelerado disponible si usted solicita una licencia de Minnesota por primera vez?",
+      "answer": "No. El servicio acelerado no se ofrece a solicitantes de primera vez, solicitantes de tarjetas mejoradas ni conductores que actualizan su licencia.",
+      "explanation": "La opción de servicio acelerado de 20 dólares tiene límites: el DVS la excluye para solicitudes de primera vez, tarjetas mejoradas y actualizaciones de licencia.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un solicitante de licencia de Minnesota de primera vez es elegible para el servicio acelerado."
+      }
+    },
+    "licensing-009": {
+      "question": "¿Con cuánta anticipación a la visita a la oficina puede completar la solicitud previa en línea del DVS?",
+      "answer": "Dentro de los 30 días anteriores a la visita a la oficina.",
+      "explanation": "Completar la solicitud previa en línea acorta la visita al mostrador, pero no es válida indefinidamente. Complétela dentro del período de 30 días y lleve la página de confirmación junto con los documentos que se indican en ella.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Dentro de los 30 días anteriores a la visita a la oficina",
+          "Dentro de los 60 días anteriores a la visita a la oficina",
+          "Dentro de los 14 días anteriores a la visita a la oficina",
+          "Al menos 90 días antes de la visita a la oficina"
+        ]
+      }
+    },
+    "licensing-010": {
+      "question": "¿Debe ir con usted un conductor con licencia a su cita de examen de manejo?",
+      "answer": "Sí. Un conductor con licencia debe acompañarlo o el examen de manejo puede cancelarse.",
+      "explanation": "La lista de verificación del examen de manejo le pide llevar un conductor con licencia. Presentarse sin acompañante puede costarle el cupo de la cita.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Si ningún conductor con licencia lo acompaña al examen de manejo, la cita puede cancelarse."
+      }
+    },
+    "licensing-011": {
+      "question": "Una persona de 17 años que llega al examen de manejo, ¿qué documentos debe llevar además del permiso y el seguro?",
+      "answer": "Un registro de conducción supervisada firmado y una Tarjeta Blanca que muestre que completó el curso de educación vial.",
+      "explanation": "Si es menor de 18 años, el examinador verifica que usted completó un curso aprobado y anotó su práctica supervisada. Las Tarjetas Azul y Rosada pertenecen a la etapa anterior del permiso de instrucción, no al examen de manejo.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Un registro de conducción supervisada firmado y una Tarjeta Blanca que muestre que completó el curso de educación vial",
+          "Una Tarjeta Azul y una copia del programa de clases",
+          "Una Tarjeta Rosada y una nota de la escuela de manejo",
+          "Una carta de exención de los padres y un certificado de nacimiento certificado"
+        ]
+      }
+    },
+    "licensing-012": {
+      "question": "¿Dentro de cuántos días debe obtener una licencia de Minnesota un nuevo residente después de establecer su residencia?",
+      "answer": "60 días.",
+      "explanation": "Quienes se mudan aquí pueden conducir con la licencia de su estado anterior durante dos meses. Los conductores comerciales tienen un plazo más corto de 30 días, y los conductores de fuera de EE. UU. o Canadá empiezan de nuevo con toda la serie de exámenes.",
+      "quiz": {
+        "type": "mc",
+        "options": ["60 días", "30 días", "90 días", "45 días"]
+      }
+    },
+    "licensing-013": {
+      "question": "¿Cuánto tiempo tiene un conductor comercial con licencia de otro estado para cambiarla por una licencia de Minnesota después de mudarse aquí?",
+      "answer": "30 días, la mitad del plazo otorgado a otros nuevos residentes.",
+      "explanation": "El período de gracia estándar para una licencia regular es de 60 días, pero un conductor comercial debe convertirla dentro de los 30 días posteriores a convertirse en residente.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un conductor comercial que se muda a Minnesota tiene 30 días para obtener una CDL de Minnesota."
+      }
+    },
+    "licensing-014": {
+      "question": "Un adulto se muda a Minnesota desde Alemania con una licencia de conducir alemana. ¿Qué exige el DVS?",
+      "answer": "Aprobar el examen escrito, la evaluación de la visión y el examen de manejo.",
+      "explanation": "Las licencias de otros estados, territorios o Canadá se transfieren con muchos menos exámenes, pero una licencia emitida fuera de EE. UU. o Canadá no. Incluso un historial limpio en el extranjero debe superar las tres verificaciones.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Aprobar el examen escrito, la evaluación de la visión y el examen de manejo",
+          "Hacerse una evaluación de la visión y presentar una solicitud",
+          "Aprobar solo los exámenes escrito y de visión",
+          "Nada, porque la licencia alemana se transfiere directamente"
+        ]
+      }
+    },
+    "licensing-015": {
+      "question": "¿Puede obtener una licencia de Minnesota después de tres años de vencida pagando solo la tarifa de renovación?",
+      "answer": "No. Con entre uno y cinco años de vencimiento, se requieren de nuevo un examen escrito y una evaluación de la visión.",
+      "explanation": "Los períodos breves de vencimiento también le cuestan exámenes, no solo dinero. Cuando la tarjeta lleva más de un año vencida pero menos de cinco, el DVS exige un examen escrito nuevo y una evaluación de la visión antes de emitir una nueva licencia.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Usted puede obtener una licencia de Minnesota después de tres años de vencida simplemente pagando la tarifa de renovación."
+      }
+    },
+    "licensing-016": {
+      "question": "¿Cuántos documentos deben comprobar su residencia en Minnesota cuando solicita una REAL ID?",
+      "answer": "Dos documentos que muestren su residencia actual en Minnesota.",
+      "explanation": "La REAL ID también exige un documento que muestre identidad, fecha de nacimiento y presencia legal, además de su número de Seguro Social. Una tarjeta estándar necesita dos documentos, uno de los cuales lleva su nombre completo y su fecha de nacimiento.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Dos documentos que muestren su residencia actual en Minnesota",
+          "Un documento que muestre su residencia actual en Minnesota",
+          "Tres documentos que muestren su residencia actual en Minnesota",
+          "Cuatro documentos que muestren su residencia actual en Minnesota"
+        ]
+      }
+    },
+    "licensing-017": {
+      "question": "¿Un solicitante de primera vez de una licencia estándar que nunca tuvo una tarjeta de Minnesota necesita solo un documento?",
+      "answer": "No. Se requieren dos documentos y uno debe mostrar su nombre completo y su fecha de nacimiento.",
+      "explanation": "Quienes ya tienen una licencia, permiso o identificación de Minnesota pueden reutilizarla. En cambio, los solicitantes nuevos llevan dos documentos, uno primario y uno secundario, elegidos entre opciones como un pasaporte, un certificado de nacimiento o una tarjeta de Seguro Social.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un solicitante de primera vez de licencia estándar que nunca tuvo tarjeta de Minnesota necesita un solo documento con su fecha de nacimiento."
+      }
+    },
+    "licensing-018": {
+      "question": "¿Qué niveles de visión debe cumplir para obtener una licencia en Minnesota?",
+      "answer": "20/40 o mejor en visión normal o corregida, y al menos 105 grados de visión periférica.",
+      "explanation": "El DVS evalúa la vista en cada solicitud y renovación de permiso o licencia. Estar por debajo de cualquiera de los dos estándares lo envía a un oculista, cuyo informe decide si necesita corrección u otras restricciones.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "20/40 o mejor en visión normal o corregida, y al menos 105 grados de visión periférica",
+          "20/50 o mejor en visión normal o corregida, y al menos 120 grados de visión periférica",
+          "20/30 o mejor en visión normal o corregida, y al menos 90 grados de visión periférica",
+          "20/60 o mejor en visión normal o corregida, y al menos 140 grados de visión periférica"
+        ]
+      }
+    },
+    "licensing-019": {
+      "question": "¿Qué formatos de preguntas pueden aparecer en el examen escrito de Clase D de Minnesota?",
+      "answer": "Preguntas de opción múltiple y preguntas de verdadero o falso.",
+      "explanation": "El DVS aplica el examen de conocimientos en papel o en pantalla. Quienes presentan el examen de Clase D necesitan una cita, y las preguntas cubren las leyes de tránsito estatales y los letreros de tránsito.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Preguntas de opción múltiple y preguntas de verdadero o falso",
+          "Solo preguntas de opción múltiple",
+          "Ensayos escritos y preguntas de opción múltiple",
+          "Preguntas de opción múltiple y preguntas de completar espacios en blanco"
+        ]
+      }
+    },
+    "licensing-020": {
+      "question": "¿Se puede tomar la versión computarizada del examen escrito en ASL, con las preguntas leídas en voz alta por audífonos?",
+      "answer": "Sí. Las estaciones de computadora ofrecen inglés, varios idiomas más y ASL, con audífonos para escuchar cada pregunta.",
+      "explanation": "Los exámenes por computadora amplían el acceso: una persona puede escuchar cada pregunta leída en voz alta mientras la ve en la pantalla. También se pueden solicitar adaptaciones especiales en la estación de exámenes.",
+      "quiz": {
+        "type": "tf",
+        "statement": "En algunas estaciones de exámenes se puede tomar el examen escrito en lengua de señas americana, con audífonos para escuchar las preguntas."
+      }
+    },
+    "licensing-021": {
+      "question": "¿Un adulto que solicita un permiso de instrucción debe completar educación vial en el aula?",
+      "answer": "No. Cuando cumple 18 años, ya no se exige instrucción en el aula ni práctica detrás del volante.",
+      "explanation": "La certificación de educación vial, sea con Tarjeta Azul, Rosada o Blanca, existe para que los conductores menores de 18 años completen un curso. Los adultos solo realizan la evaluación de la visión, el examen escrito y los pasos de la solicitud.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Los solicitantes de 18 años o más todavía deben completar educación vial en el aula antes de obtener un permiso de instrucción."
+      }
+    },
+    "licensing-022": {
+      "question": "¿Qué tres partes componen el examen de manejo de Minnesota?",
+      "answer": "Una demostración del equipo de seguridad, una revisión de habilidades de control del vehículo y una prueba de conducción.",
+      "explanation": "Los examinadores primero verifican el equipo de su vehículo y cómo lo maneja; después observan su conducción en tráfico normal y califican su observación, el uso del carril y sus respuestas en las intersecciones.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Una demostración del equipo de seguridad, una revisión de habilidades de control del vehículo y una prueba de conducción",
+          "Un cuestionario escrito, una revisión de estacionamiento y un recorrido por carretera",
+          "Un examen de la vista, una inspección del vehículo y un recorrido en carretera",
+          "Un curso de habilidades, un recorrido nocturno y una prueba de conducción"
+        ]
+      }
+    },
+    "licensing-023": {
+      "question": "¿Un conductor diagnosticado con epilepsia tiene solo 10 días para enviar al DVS una declaración médica?",
+      "answer": "No. Usted tiene 30 días desde el diagnóstico para presentar la declaración.",
+      "explanation": "Toda persona que tenga un permiso o una licencia y sea diagnosticada con un trastorno convulsivo u otra afección que pueda causar pérdida del conocimiento debe presentar una declaración de un médico. El documento indica si la afección interfiere con la conducción segura.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Después de ser diagnosticado con epilepsia, un conductor tiene 10 días para enviar una declaración médica al DVS."
+      }
+    },
+    "licensing-024": {
+      "question": "¿Qué debe hacer un conductor después de reprobar el examen de manejo por cuarta vez?",
+      "answer": "Tomar al menos seis horas de instrucción de manejo con un instructor con licencia.",
+      "explanation": "La capacitación adicional solo se exige después de reprobaciones repetidas. Las reprobaciones anteriores conllevan un período de práctica asignado, y se aplica una tarifa de 20 dólares a cada examen después de dos reprobaciones consecutivas.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Tomar al menos seis horas de instrucción de manejo con un instructor con licencia",
+          "Tomar al menos tres horas de instrucción de manejo con un instructor con licencia",
+          "Tomar al menos seis horas de clase en una escuela de manejo",
+          "Tomar al menos diez horas de práctica de manejo con un padre o madre"
+        ]
+      }
+    },
+    "licensing-025": {
+      "question": "Después de reprobar dos exámenes de manejo consecutivos, ¿cuánto cuesta cada examen posterior?",
+      "answer": "20 dólares por examen.",
+      "explanation": "Las tarifas de repetición se cobran además de la tarifa de solicitud de la licencia. El cargo se aplica al tercer examen de manejo y a cada intento posterior.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "20 dólares por examen",
+          "10 dólares por examen",
+          "15 dólares por examen",
+          "25 dólares por examen"
+        ]
+      }
+    },
+    "licensing-026": {
+      "question": "¿Puede alguien ir como pasajero en el asiento trasero durante su examen de manejo?",
+      "answer": "No. No se permiten pasajeros, incluidas mascotas, niños e intérpretes, durante el examen.",
+      "explanation": "El examinador necesita una cabina sin distracciones y una vista despejada. Otras reglas del día del examen prohíben fumar, usar el teléfono y dejar objetos sueltos que puedan salir volando o romperse.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Usted puede llevar a un amigo para que se siente en el asiento trasero y lo apoye durante su examen de manejo."
+      }
+    },
+    "licensing-027": {
+      "question": "¿Puede la función de asistencia de estacionamiento de un auto encargarse de la parte de estacionamiento en paralelo del examen de manejo?",
+      "answer": "No. Usted debe estacionarse en paralelo por su cuenta, sin usar la función de asistencia de estacionamiento.",
+      "explanation": "El estacionamiento automatizado no está permitido durante el examen, aunque sí se permiten otras ayudas del conductor, como una cámara de reversa. La cámara se puede usar, pero nunca como la única forma de verificar detrás del auto.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Los vehículos con asistencia de estacionamiento pueden usar la función para completar la parte de estacionamiento en paralelo del examen de manejo."
+      }
+    },
+    "licensing-028": {
+      "question": "Durante el examen de manejo usted provoca un choque que el examinador cree que pudo haber evitado. ¿Qué sucede?",
+      "answer": "El examen de manejo termina con una reprobación inmediata.",
+      "explanation": "La culpa no decide el resultado del examen de manejo. Provocar un choque que tenía espacio para evitar, desobedecer una ley de tránsito o necesitar ayuda del examinador para controlar el auto hacen reprobar la prueba en el acto.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "El examen de manejo termina con una reprobación inmediata",
+          "Pierde puntos, pero puede terminar el examen",
+          "Se le permite un reintento de esa maniobra",
+          "El choque se justifica a menos que usted tenga la culpa legal"
+        ]
+      }
+    },
+    "licensing-029": {
+      "question": "¿Qué maniobra de retroceso debe realizar en el ejercicio de retroceso en ángulo de 90 grados del examen de manejo?",
+      "answer": "Retroceder en un espacio de aproximadamente 10 pies de ancho, como una entrada de auto o un lugar de estacionamiento.",
+      "explanation": "El ejercicio imita una maniobra común de la vida real: retroceder hacia una entrada de auto o un espacio de estacionamiento desde la calle. El examinador observa si usted puede guiar el auto en línea recta sin tocar los bordes.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Retroceder en un espacio de unos 10 pies de ancho, como una entrada de auto o un lugar de estacionamiento",
+          "Retroceder en un espacio de unos 8 pies de ancho, como un cajón de estacionamiento individual",
+          "Retroceder alrededor de una esquina hacia un callejón de 12 pies de ancho",
+          "Retroceder a lo largo de un bordillo durante 90 pies sin detenerse"
+        ]
+      }
+    },
+    "licensing-030": {
+      "question": "¿Cuánto tiempo es válido un permiso de instrucción para practicar la conducción?",
+      "answer": "Dos años.",
+      "explanation": "El plazo empieza cuando se emite el permiso. Si vence antes de su examen de manejo, usted puede solicitarlo de nuevo, y el permiso de reemplazo dura dos años desde la fecha de la nueva solicitud.",
+      "quiz": {
+        "type": "mc",
+        "options": ["Dos años", "Un año", "Tres años", "Seis meses"]
+      }
+    },
+    "licensing-031": {
+      "question": "Una persona de 16 años se inscribe en un curso concurrente de educación vial. ¿Cuántas horas de aula necesita antes del permiso de instrucción?",
+      "answer": "Las primeras 15 horas de aula.",
+      "explanation": "La ruta tradicional exige 30 horas de clase más la inscripción en lecciones detrás del volante. Un curso concurrente permite que el estudiante empiece a practicar después de completar la primera mitad del currículo en el aula.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Las primeras 15 horas de aula",
+          "Las 30 horas completas de aula",
+          "Las primeras 10 horas de aula",
+          "Las primeras 20 horas de aula"
+        ]
+      }
+    },
+    "licensing-032": {
+      "question": "¿Qué edad debe tener el conductor supervisor cuando una persona de 16 años con permiso de instrucción practica?",
+      "answer": "Al menos 21 años y con licencia.",
+      "explanation": "La supervisión es más estricta para los menores: un adolescente debe sentarse junto a un adulto con licencia de 21 años o más en el asiento del pasajero delantero. Cuando el titular del permiso cumple 18 años, basta con un supervisor con licencia de 18 años o más.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Al menos 21 años y con licencia",
+          "Al menos 18 años y con licencia",
+          "Al menos 25 años y con licencia",
+          "Cualquier conductor con licencia y dos años de experiencia"
+        ]
+      }
+    },
+    "licensing-033": {
+      "question": "¿Puede una persona de 16 años con permiso de instrucción hablar por teléfono con manos libres mientras practica?",
+      "answer": "No. Los conductores menores de 18 años no pueden hablar por teléfono en absoluto, ni siquiera con manos libres.",
+      "explanation": "La regla de no usar el teléfono cubre todas las llamadas, ya sea que el dispositivo sea de mano o con manos libres. Además, todos los ocupantes del vehículo deben llevar puesto el cinturón de seguridad o estar sujetos en un sistema de retención infantil.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Una persona de 16 años que tiene un permiso de instrucción puede hablar por teléfono con manos libres mientras practica la conducción."
+      }
+    },
+    "licensing-034": {
+      "question": "Cuando los padres no toman la clase para padres, ¿cuántas horas de conducción supervisada debe mostrar el registro para una licencia provisional?",
+      "answer": "Al menos 50 horas, incluidas 15 horas nocturnas.",
+      "explanation": "Las familias pueden reducir el total a 40 horas si asisten a una clase para padres aprobada, pero las 15 horas nocturnas nunca cambian. Un padre, madre o tutor firma el registro completado.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Al menos 50 horas, incluidas 15 horas nocturnas",
+          "Al menos 40 horas, incluidas 15 horas nocturnas",
+          "Al menos 50 horas, incluidas 10 horas nocturnas",
+          "Al menos 60 horas, incluidas 20 horas nocturnas"
+        ]
+      }
+    },
+    "licensing-035": {
+      "question": "¿Pueden los padres que asisten a una clase para padres aprobada presentar un registro con menos horas de conducción supervisada?",
+      "answer": "Sí. La clase para padres reduce el registro de 50 horas a 40, y aún se exigen 15 horas nocturnas.",
+      "explanation": "La clase cubre técnicas de instrucción para el adulto que viaja en el asiento del pasajero. No tomarla es permitido, pero entonces el adolescente anota diez horas más al volante.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Los padres que asisten a una clase para padres aprobada pueden presentar un registro de 40 horas de conducción supervisada, 15 de ellas nocturnas."
+      }
+    },
+    "licensing-036": {
+      "question": "Durante los primeros seis meses con una licencia provisional, ¿qué horario está prohibido para conducir?",
+      "answer": "De medianoche a 5 a. m., con algunas excepciones.",
+      "explanation": "La restricción nocturna solo aplica a los titulares nuevos de una licencia provisional durante seis meses. Cuando ese período termina, se levanta la limitación nocturna, mientras que los límites de pasajeros siguen su propio calendario de seis meses.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "De medianoche a 5 a. m., con algunas excepciones",
+          "De 10 p. m. a 6 a. m., con algunas excepciones",
+          "De 11 p. m. a 5 a. m., con algunas excepciones",
+          "De 1 a. m. a 4 a. m., con algunas excepciones"
+        ]
+      }
+    },
+    "licensing-037": {
+      "question": "¿La restricción nocturna de la licencia provisional permite conducir hacia o desde el trabajo?",
+      "answer": "Sí. Los viajes por trabajo, y conducir entre el hogar y el trabajo, son excepciones a la restricción nocturna de los primeros seis meses.",
+      "explanation": "Además de los traslados al trabajo, las excepciones cubren un evento escolar al que el distrito no transporta a los estudiantes, y cualquier momento en que un conductor con licencia de al menos 25 años viaje a su lado en el asiento delantero.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un conductor con licencia provisional puede conducir entre la medianoche y las 5 a. m. cuando viaja por motivos de empleo."
+      }
+    },
+    "licensing-038": {
+      "question": "¿Puede un conductor con licencia provisional llevar a sus hermanos menores durante los primeros seis meses?",
+      "answer": "Sí. Los familiares inmediatos menores de 20 años están exentos del límite de pasajeros.",
+      "explanation": "Los límites de pasajeros están dirigidos a los pasajeros de la misma edad. Los familiares inmediatos menores de 20 años siguen exentos tanto en los primeros como en los segundos seis meses, y si un padre, madre o tutor viaja con usted, el límite también se levanta.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Sí. Los familiares inmediatos menores de 20 años están exentos del límite de pasajeros",
+          "No. Solo se permite un pasajero menor de 20 años, sin excepción familiar",
+          "Sí, pero solo después de que hayan pasado los primeros seis meses",
+          "No. Los hermanos menores de 20 años necesitan a un padre, madre o tutor en el auto"
+        ]
+      }
+    },
+    "licensing-039": {
+      "question": "¿Puede obtener una licencia antes de los 18 años un adolescente que conducía sin licencia y fue condenado por una infracción de tránsito en movimiento que causó un choque?",
+      "answer": "No. El adolescente debe esperar hasta los 18 años y luego cumplir con el restablecimiento, el examen escrito y un período con el permiso.",
+      "explanation": "La Ley de Vanessa abarca los delitos de conducir bajo influencia y las infracciones de tránsito en movimiento relacionadas con un choque. Para los adolescentes sin licencia, la barrera es la edad de 18 años y, aun así, el período de espera del permiso vuelve a correr antes de un examen de manejo.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un adolescente sin licencia condenado por una infracción de tránsito relacionada con un choque debe esperar hasta los 18 años para obtener licencia."
+      }
+    },
+    "licensing-040": {
+      "question": "Según la Ley de Vanessa, ¿qué tarifa de restablecimiento debe pagar un titular de licencia provisional después de una infracción de tránsito en movimiento relacionada con un choque?",
+      "answer": "680 dólares.",
+      "explanation": "El restablecimiento después de una infracción grave es costoso y lento. Junto con la tarifa vienen un nuevo examen escrito, un curso de 30 horas en el aula y otro período con el permiso antes de un examen de manejo.",
+      "quiz": {
+        "type": "mc",
+        "options": ["680 dólares", "180 dólares", "280 dólares", "480 dólares"]
+      }
+    },
+    "licensing-041": {
+      "question": "¿Puede un adolescente restablecido cumplir en línea con el curso de 30 horas en el aula?",
+      "answer": "No. Un curso por computadora en línea no es aceptable.",
+      "explanation": "El curso de restablecimiento está establecido únicamente como instrucción en el aula, así que un programa por internet no cumple el requisito. Después del restablecimiento, el conductor mantiene un permiso durante 90 días y completa seis horas de lecciones de conducción supervisada.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un adolescente restablecido bajo la Ley de Vanessa puede tomar en línea el curso requerido de 30 horas en el aula."
+      }
+    },
+    "licensing-042": {
+      "question": "¿Cuándo vence una licencia marcada “Under-21”?",
+      "answer": "El día en que el titular cumple 21 años.",
+      "explanation": "Una actualización de la licencia provisional antes de los 21 años se emite como una tarjeta para menores de 21. Después de ese cumpleaños, la licencia se renueva en el cumpleaños del titular en ciclos de cuatro años, igual que las demás licencias de adultos.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "El día en que el titular cumple 21 años",
+          "Cuatro años después de su emisión",
+          "El día en que el titular cumple 18 años",
+          "El día en que el titular cumple 25 años"
+        ]
+      }
+    },
+    "licensing-043": {
+      "question": "Con una licencia restringida para trabajo agrícola, ¿qué distancia puede conducir solo una persona de 15 años para trabajar en una granja?",
+      "answer": "Hasta 40 millas desde la granja, durante el día.",
+      "explanation": "La licencia agrícola restringida permite que una persona de 15 años ayude en una granja sin la espera habitual de seis meses. Un padre, madre o tutor firma el formulario y entrega la declaración del impuesto a la propiedad agrícola.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Hasta 40 millas desde la granja, durante el día",
+          "Hasta 25 millas desde la granja, durante el día",
+          "Hasta 50 millas desde la granja, a cualquier hora",
+          "Hasta 100 millas desde la granja, durante el día"
+        ]
+      }
+    },
+    "licensing-044": {
+      "question": "¿Qué debe hacer una persona de 15 años para obtener un permiso de ciclomotor o bicicleta motorizada?",
+      "answer": "Completar un curso de seguridad para ciclomotores y luego aprobar los exámenes escrito, de visión y de manejo.",
+      "explanation": "El permiso de ciclomotor es una de las pocas formas en que una persona de 15 años puede obtener licencia. Una bicicleta con asistencia eléctrica se trata de otra manera: no necesita permiso ni examen, aunque quienes la usan deben tener al menos 15 años.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Completar un curso de seguridad para ciclomotores y luego aprobar los exámenes escrito, de visión y de manejo",
+          "Aprobar solo un examen escrito y luego pagar la tarifa del permiso",
+          "Completar educación vial y luego aprobar el examen de manejo",
+          "Completar un curso de seguridad y luego aprobar solo la evaluación de la visión"
+        ]
+      }
+    },
+    "licensing-045": {
+      "question": "¿Cuál es el vehículo de una sola unidad más pesado que puede cubrir una licencia de Clase D?",
+      "answer": "Uno con un peso bruto del vehículo inferior a 26,001 libras.",
+      "explanation": "La Clase D, la licencia estándar, cubre autos, camionetas pickup y camiones pequeños. Los vehículos que pesan 26,001 libras o más, o que están diseñados para llevar más de 15 personas contando al conductor, quedan fuera de la Clase D.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Uno con un peso bruto del vehículo inferior a 26,001 libras",
+          "Uno con un peso bruto del vehículo inferior a 16,001 libras",
+          "Uno con un peso bruto del vehículo inferior a 10,000 libras",
+          "Uno con un peso bruto del vehículo inferior a 36,001 libras"
+        ]
+      }
+    },
+    "licensing-046": {
+      "question": "Un conductor de Clase D quiere remolcar un remolque de más de 10,000 libras. ¿Qué se le permite?",
+      "answer": "Solo si el peso total del conjunto se mantiene en 26,000 libras o menos.",
+      "explanation": "Un conductor de Clase D puede remolcar un remolque clasificado para hasta 10,000 libras, o uno más pesado siempre que la combinación no supere las 26,000 libras.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Solo si el peso total del conjunto se mantiene en 26,000 libras o menos",
+          "Solo si el peso total del conjunto se mantiene en 30,000 libras o menos",
+          "El remolque por sí solo debe pesar 10,000 libras o menos",
+          "Ningún conductor de Clase D puede remolcar un remolque de más de 10,000 libras"
+        ]
+      }
+    },
+    "licensing-047": {
+      "question": "¿Qué endosos exigen un examen de manejo especial además de los exámenes escritos?",
+      "answer": "Los endosos para autobús, autobús escolar y motocicleta.",
+      "explanation": "Cada endoso añade su propio examen escrito, pero solo tres añaden una prueba de habilidades: autobús, autobús escolar y motocicleta. Los demás cubren tanques, materiales peligrosos y remolques dobles o triples.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Los endosos para autobús, autobús escolar y motocicleta",
+          "Los endosos de materiales peligrosos y de tanque",
+          "Los endosos de remolque doble y triple",
+          "Los endosos de motocicleta y de tanque"
+        ]
+      }
+    },
+    "licensing-048": {
+      "question": "¿Con qué frecuencia debe renovar una licencia de Minnesota un conductor después de cumplir 21 años?",
+      "answer": "Cada cuatro años, en el cumpleaños del conductor.",
+      "explanation": "El cumpleaños es la referencia: las licencias vencen en esa fecha. Se requiere una evaluación de la visión en cada renovación, y las tarjetas perdidas o dañadas se reemplazan mediante una solicitud de duplicado.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Cada cuatro años, en el cumpleaños del conductor",
+          "Cada cinco años, en el cumpleaños del conductor",
+          "Cada cuatro años, el 1 de enero",
+          "Cada dos años, en el cumpleaños del conductor"
+        ]
+      }
+    },
+    "licensing-049": {
+      "question": "¿Debe informar al DVS sobre una nueva dirección antes de que venza su licencia?",
+      "answer": "Sí. Una nueva dirección o un cambio de nombre implica una tarjeta duplicada dentro de 30 días.",
+      "explanation": "Mantener la tarjeta actualizada importa porque la dirección que figura en el registro determina los avisos oficiales. La misma regla cubre un cambio legal de nombre, y la reposición de un permiso de instrucción se tramita como una renovación.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Una nueva dirección significa que usted tiene 30 días para obtener una licencia duplicada."
+      }
+    },
+    "licensing-050": {
+      "question": "¿Qué cargo adicional cobra el DVS para tramitar con servicio acelerado una licencia o tarjeta de identificación?",
+      "answer": "20 dólares, agregados a la tarifa regular.",
+      "explanation": "El servicio acelerado reduce el procesamiento a tres días hábiles, y la tarjeta llega por UPS en un plazo aproximado de diez días hábiles. Un adulto debe firmar al recibir la entrega.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "20 dólares, agregados a la tarifa regular",
+          "15 dólares, agregados a la tarifa regular",
+          "25 dólares, agregados a la tarifa regular",
+          "10 dólares, agregados a la tarifa regular"
+        ]
+      }
+    }
+  }
+}
