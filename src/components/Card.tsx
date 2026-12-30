@@ -126,16 +126,15 @@ export function FlashCard({
       touchStart.current = null;
 
       const threshold = 60;
-      if (Math.abs(dx) > Math.abs(dy) && Math.abs(dx) > threshold) {
+      // Only act on a real horizontal swipe — sort left/right.
+      // Taps (no movement) flip via onClick. Vertical drags (scrolling)
+      // are handled by the browser; do nothing here.
+      if (Math.abs(dx) >= threshold && Math.abs(dx) > Math.abs(dy)) {
         if (dx > 0) handleKnow();
         else handleDontKnow();
-      } else if (Math.abs(dy) > threshold) {
-        flip();
-      } else {
-        flip();
       }
     },
-    [flip, handleKnow, handleDontKnow],
+    [handleKnow, handleDontKnow],
   );
 
   const isFront = face === "front";
