@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "deckId": "mn-class-d",
+  "locale": "es",
+  "topic": "vehicle-equipment",
+  "sourceHash": "dad51fe6",
+  "cards": {
+    "vehicle-equipment-001": {
+      "question": "¿Cuál artículo de la lista de equipo obligatorio describe el vidrio que debe tener su auto?",
+      "answer": "Vidrio de seguridad.",
+      "explanation": "La lista de equipo que un auto debe llevar antes de salir a una carretera pública incluye vidrio de seguridad, espejo retrovisor, faros, limpiaparabrisas, claxon, luces traseras y reflectores rojos, direccionales, placa iluminada, silenciador, parachoques y cinturones de seguridad.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Vidrio de seguridad",
+          "Vidrio plano común",
+          "Lámina de acrílico transparente",
+          "Vidrio con malla de alambre"
+        ]
+      }
+    },
+    "vehicle-equipment-002": {
+      "question": "¿Cuántos sistemas de frenos separados debe tener cada auto y camión?",
+      "answer": "Al menos dos, como un freno de pie y un freno de estacionamiento.",
+      "explanation": "Dos sistemas independientes se respaldan entre sí: si uno falla, el otro aún puede reducir la velocidad del vehículo. La pareja habitual es un freno de pie más un freno de estacionamiento o de emergencia.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Al menos dos",
+          "Uno, si tiene asistencia de potencia",
+          "Tres, incluido un freno de estacionamiento",
+          "Uno por cada eje"
+        ]
+      }
+    },
+    "vehicle-equipment-003": {
+      "question": "Una camioneta pickup o una van debe tener un parachoques delantero. ¿Qué se exige en la parte trasera?",
+      "answer": "Un parachoques trasero o reflectores.",
+      "explanation": "Los autos particulares de pasajeros necesitan parachoques en ambos extremos, pero las pickup y las van tienen una alternativa: los reflectores pueden sustituir al parachoques trasero.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Un parachoques trasero o reflectores",
+          "Solo un parachoques trasero; no se permiten reflectores",
+          "Nada más allá del parachoques delantero",
+          "Una luz estroboscópica orientada hacia atrás"
+        ]
+      }
+    },
+    "vehicle-equipment-004": {
+      "question": "¿Cuál es el uso correcto de su claxon?",
+      "answer": "Usarlo para evitar una colisión, no para anunciar que ha llegado.",
+      "explanation": "Se desaconseja tocar el claxon sin motivo o como saludo. Las campanas, sirenas y silbatos no cuentan como claxon; solo los vehículos de emergencia pueden usarlos.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Tocar el claxon para avisar a alguien que ha llegado es un uso correcto del claxon."
+      }
+    },
+    "vehicle-equipment-005": {
+      "question": "¿Qué configuración de faros debe tener un vehículo de motor que no sea una motocicleta?",
+      "answer": "Un par de faros blancos, cada uno con luz alta y luz baja.",
+      "explanation": "La regla fija la cantidad, el color y las dos intensidades. Las motocicletas son la única excepción al requisito de faros en par.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Dos faros blancos con luz alta y luz baja",
+          "Un faro blanco solo con luz alta",
+          "Dos faros ámbar con una sola intensidad",
+          "Cuatro faros blancos, solo con luz baja"
+        ]
+      }
+    },
+    "vehicle-equipment-006": {
+      "question": "¿A qué distancia debe iluminar la luz alta los objetos delante del vehículo?",
+      "answer": "Al menos 350 pies.",
+      "explanation": "Ese alcance es el estándar para la luz alta. También es la razón por la que sirve en tramos abiertos y oscuros y debe bajarse antes de que se acerque el tráfico.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Al menos 350 pies",
+          "Al menos 150 pies",
+          "Al menos 500 pies",
+          "Al menos 250 pies"
+        ]
+      }
+    },
+    "vehicle-equipment-007": {
+      "question": "Uno de los lentes de sus faros tiene una grieta, pero el bombillo aún alumbra. ¿Qué debe hacer?",
+      "answer": "Reemplazar el faro dañado.",
+      "explanation": "Un lente agrietado deja entrar polvo y humedad, así que la lámpara emite menos luz y produce más deslumbramiento a otros conductores.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Un lente de faro agrietado se puede seguir usando mientras el bombillo aún encienda."
+      }
+    },
+    "vehicle-equipment-008": {
+      "question": "¿Cuánta luz pueden costarle los faros sucios?",
+      "answer": "Hasta 75 por ciento.",
+      "explanation": "La mugre se acumula en los lentes como se acumula en el vidrio, así que limpie los faros cada vez que limpie el parabrisas. Un lente sucio puede desperdiciar la mayor parte de la luz que usted pagó.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Hasta 75 por ciento",
+          "Hasta 25 por ciento",
+          "Hasta 50 por ciento",
+          "Hasta 10 por ciento"
+        ]
+      }
+    },
+    "vehicle-equipment-009": {
+      "question": "¿Con qué frecuencia deben revisarse los faros para verificar su orientación?",
+      "answer": "Al menos una vez al año.",
+      "explanation": "La orientación importa tanto como el brillo. Las lámparas dirigidas demasiado alto deslumbran a otros conductores, y las dirigidas demasiado bajo dejan oscuro el camino. Algunos vehículos necesitan un adaptador o una configuración especial que el manual del propietario describe.",
+      "quiz": {
+        "type": "tf",
+        "statement": "La revisión de la orientación de los faros debe hacerse al menos una vez al año."
+      }
+    },
+    "vehicle-equipment-010": {
+      "question": "¿Se encienden solas las luces de estacionamiento y las luces traseras junto con las luces diurnas?",
+      "answer": "No. Solo las luces diurnas se encienden automáticamente.",
+      "explanation": "Las luces diurnas están conectadas para encenderse y dar visibilidad durante las horas de luz, pero el conductor todavía tiene que encender las luces de estacionamiento y las traseras.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Las luces diurnas pueden encenderse solas, pero las luces de estacionamiento y las traseras no."
+      }
+    },
+    "vehicle-equipment-011": {
+      "question": "¿Qué debe hacer la luz blanca en la parte trasera de su vehículo?",
+      "answer": "Iluminar la placa trasera para que se pueda leer el número cuando oscurece.",
+      "explanation": "Una lámpara blanca debe alumbrar la placa de atrás para que sus caracteres se lean cuando anochezca. La placa también debe estar montada donde se pueda ver.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Iluminar la placa trasera para que sea legible cuando oscurece",
+          "Avisar a los conductores de atrás que usted está frenando",
+          "Marcar el ancho del vehículo para el tráfico en sentido contrario",
+          "Parpadear siempre que la direccional esté encendida"
+        ]
+      }
+    },
+    "vehicle-equipment-012": {
+      "question": "¿Puede conducir con una direccional fundida si las demás aún funcionan?",
+      "answer": "No. Toda direccional del vehículo tiene que funcionar.",
+      "explanation": "Los conductores detrás y a su lado leen esas lámparas para prever un cambio de carril o una vuelta, así que la regla abarca todas, no solo el lado que usted usa más.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Una direccional fundida es aceptable siempre que las demás aún parpadeen."
+      }
+    },
+    "vehicle-equipment-013": {
+      "question": "¿Qué vehículos tienen permitido llevar luces azules?",
+      "answer": "Vehículos de emergencia autorizados, quitanieves y equipo de mantenimiento de caminos.",
+      "explanation": "El azul está reservado para una lista corta: vehículos de emergencia autorizados, quitanieves y cuadrillas que hacen mantenimiento de caminos. Los autos particulares, las grúas y los carteros no califican.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Vehículos de emergencia autorizados, quitanieves y equipo de mantenimiento de caminos",
+          "Cualquier vehículo que trabaje junto a un camino",
+          "Grúas, equipo agrícola y vehículos de servicio",
+          "Carteros rurales y autobuses escolares"
+        ]
+      }
+    },
+    "vehicle-equipment-014": {
+      "question": "¿Qué vehículos pueden estar equipados con luces parpadeantes?",
+      "answer": "Autobuses escolares, vehículos de emergencia autorizados, grúas, vehículos de servicio, equipo agrícola y cuadrillas de mantenimiento de caminos.",
+      "explanation": "Esa lista es más larga que la de las luces azules, pero los autos particulares comunes todavía quedan fuera de ella.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Autobuses escolares, vehículos de emergencia autorizados, grúas, vehículos de servicio, equipo agrícola y cuadrillas de mantenimiento de caminos",
+          "Autos particulares con un permiso por escrito",
+          "Bicicletas y ciclomotores usados para entregas",
+          "Cualquier vehículo que viaje por una carretera cuando oscurece"
+        ]
+      }
+    },
+    "vehicle-equipment-015": {
+      "question": "¿Quién puede usar lámparas estroboscópicas en un vehículo?",
+      "answer": "Carteros rurales, autobuses escolares y equipo usado para retirar nieve.",
+      "explanation": "Las lámparas estroboscópicas se limitan a esos tres usos. Los quitanieves y el equipo de mantenimiento de caminos aparecen en otras listas de luces, pero eso es para luces azules.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Carteros rurales, autobuses escolares y equipo usado para retirar nieve",
+          "Solo vehículos de emergencia autorizados",
+          "Grúas y vehículos de servicio",
+          "Cualquier vehículo que se detenga a menudo en una carretera"
+        ]
+      }
+    },
+    "vehicle-equipment-016": {
+      "question": "¿Por qué necesita un silenciador todo vehículo de motor?",
+      "answer": "Para evitar que el ruido del escape sea repentino o prolongado y fuerte.",
+      "explanation": "Los estallidos o chasquidos agudos son el sonido al que apunta la regla del silenciador. El sistema de escape también necesita revisiones periódicas por fugas de monóxido de carbono hacia la cabina.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Se exige un silenciador para evitar que el ruido del escape sea repentinamente fuerte o lo sea de forma continua."
+      }
+    },
+    "vehicle-equipment-017": {
+      "question": "¿Qué espejo adicional debe llevar una camioneta pickup?",
+      "answer": "Un espejo lateral adicional.",
+      "explanation": "La carga en la caja puede bloquear la vista por la ventana trasera, así que las pickup necesitan también un espejo lateral. Los camiones de mudanza rentados y otros vehículos sin vista por detrás también necesitan uno.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Un espejo lateral adicional",
+          "Un espejo montado en el portón trasero",
+          "Un segundo espejo retrovisor en la visera del pasajero",
+          "Ninguno, si la ventana trasera queda despejada"
+        ]
+      }
+    },
+    "vehicle-equipment-018": {
+      "question": "¿Qué deben evitar los guardafangos o protectores de ruedas en un vehículo de pasajeros?",
+      "answer": "Salpicaduras, gravilla y otros desechos que las llantas podrían lanzar.",
+      "explanation": "Los protectores están sobre las ruedas para que las salpicaduras y los desechos de las bandas de rodadura no lleguen a los vehículos ni a las personas detrás de usted.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Agua, tierra y desechos lanzados por las llantas",
+          "Que las ruedas giren sobre gravilla",
+          "El resplandor del sol en el parabrisas",
+          "Que el escape llegue a la cabina"
+        ]
+      }
+    },
+    "vehicle-equipment-019": {
+      "question": "¿Cuándo es el momento correcto para revisar la presión de sus llantas?",
+      "answer": "Antes de salir, o tres o más horas después de un viaje.",
+      "explanation": "Las llantas se calientan en el camino y marcan más cuando están calientes. La lectura en frío es la que se puede comparar con la presión recomendada.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Antes de salir, o tres o más horas después de un viaje",
+          "Justo después de un viaje largo, mientras las llantas están calientes",
+          "Solo cuando una llanta parece baja",
+          "Una vez por temporada, inmediatamente después de conducir"
+        ]
+      }
+    },
+    "vehicle-equipment-020": {
+      "question": "¿Qué número de presión debe usar al inflar sus llantas?",
+      "answer": "La cifra en la etiqueta de la puerta del conductor o en el manual del propietario, no la moldeada en el costado de la llanta.",
+      "explanation": "La cifra del costado es un límite para la llanta misma, no la configuración de su vehículo. La etiqueta de la puerta o el manual del propietario da la presión recomendada.",
+      "quiz": {
+        "type": "tf",
+        "statement": "La presión impresa en el costado de la llanta es el número al que se debe inflar."
+      }
+    },
+    "vehicle-equipment-021": {
+      "question": "¿Una llanta es ilegal cuando su banda de rodadura es más delgada que qué profundidad?",
+      "answer": "Una dieciseisava parte de pulgada.",
+      "explanation": "La prueba del centavo muestra en qué punto está: ponga la cabeza de Lincoln en la ranura más baja, y si cualquier parte de su cabeza queda visible, la llanta se ha desgastado demasiado. El agarre en condiciones adversas cae bruscamente más allá de ese punto.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Una dieciseisava parte de pulgada",
+          "Una octava parte de pulgada",
+          "Tres dieciseisavas partes de pulgada",
+          "Una cuarta parte de pulgada"
+        ]
+      }
+    },
+    "vehicle-equipment-022": {
+      "question": "¿Dónde se puede usar tinte que transmite menos de 50 por ciento de luz o refleja más de 20 por ciento?",
+      "answer": "Solo en la ventana trasera de la pickup, o en el vidrio de atrás y los laterales de una van, limusina o vehículo de funeraria.",
+      "explanation": "El tinte aplicado después del 1 de agosto de 1985 tiene que mostrar sus porcentajes transmitido y reflejado. El tinte fuera de esos límites se limita a esas ventanas y vehículos.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Solo en la ventana trasera de la pickup, o en el vidrio de atrás y los laterales de una van, limusina o vehículo de funeraria",
+          "Cualquier ventana lateral o trasera de un auto de pasajeros",
+          "El parabrisas de cualquier vehículo, si el tinte está etiquetado",
+          "La ventana trasera de cualquier auto, camión o SUV"
+        ]
+      }
+    },
+    "vehicle-equipment-023": {
+      "question": "¿Para qué sirven los limpiaparabrisas y el desempañador de un parabrisas de vidrio?",
+      "answer": "Mantener el vidrio libre de lluvia, nieve, vapor y escarcha.",
+      "explanation": "Los limpiaparabrisas deben funcionar en cualquier auto cuyo parabrisas sea de vidrio, y los desempañadores lo mantienen libre de vapor y escarcha. La vista también debe quedar libre de grietas, hielo, nieve y decoloración.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Los autos cuyo parabrisas es de vidrio deben tener limpiaparabrisas que funcionen."
+      }
+    },
+    "vehicle-equipment-024": {
+      "question": "¿Necesita revisar la presión de la llanta de repuesto que lleva?",
+      "answer": "Sí. Lleve un repuesto en buen estado y revise su presión con frecuencia.",
+      "explanation": "Una llanta de repuesto que ha estado meses en la cajuela puede estar demasiado baja para llevarlo a casa. Inspeccionar las llantas en busca de cortes, grietas, abultamientos, zonas lisas y pinchazos pertenece a la misma rutina.",
+      "quiz": {
+        "type": "tf",
+        "statement": "Basta con llevar una llanta de repuesto; no hace falta revisar su presión."
+      }
+    },
+    "vehicle-equipment-025": {
+      "question": "¿Cuál de estas opciones figura como una forma de ahorrar combustible mientras conduce?",
+      "answer": "Usar el control automático de velocidad en la carretera.",
+      "explanation": "Los hábitos suaves ahorran gasolina: el control automático de velocidad, las marchas de sobremarcha, la velocidad constante y sin arranques bruscos. Un motor afinado, llantas con la presión correcta, el grado de aceite adecuado y menos peso en el auto también ayudan.",
+      "quiz": {
+        "type": "mc",
+        "options": [
+          "Usar el control automático de velocidad en la carretera",
+          "Dejar el motor encendido en ralentí para calentarse",
+          "Llevar peso extra en la cajuela para tracción",
+          "Cambiar a una marcha más baja a velocidad de carretera"
+        ]
+      }
+    }
+  }
+}
