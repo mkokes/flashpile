@@ -158,7 +158,7 @@ Sign cards in the quiz: the item shows the sign image as the prompt with the car
 
 - Files: `public/signs/<slug>.svg`, one SVG per sign, slug = the card's `sign.file` (for example `stop.svg`, `merge.svg`). Path is resolved as `/signs/<file>` — served as a static asset, not imported, so it is addressable by the service worker precache list and by the `<img>` alt.
 - Drawn from the federal MUTCD designs only (public domain, 11th ed. §1D.06). **Excluded:** Interstate shield, 511 pictograph, National Scenic Byway graphic, any MnDOT-specific design. A route-marker card uses a generic state/US route shield.
-- Each SVG: `viewBox="0 0 200 200"`, no embedded text as plain font glyphs where a legend is needed is acceptable (MUTCD series letters approximated with a sans-serif stack is fine); no scripts, no external references, no `<image>`.
+- Each SVG: `viewBox="0 0 200 200"`; legend text as SVG `<text>` in a sans-serif stack approximating the MUTCD series letters is fine; no scripts, no external references, no `<image>`.
 - `sign.alt` describes the sign for screen readers ("Eight-sided red sign with white letters: STOP") and is also shown as a caption under reduced-motion/failed-image conditions.
 - `sign.name` is the short back-face name ("Stop").
 
@@ -326,7 +326,7 @@ Hash routes (`/#/…`) — no server rewrite file needed on Pages, and the app o
 }
 ```
 
-Components use `var(--…) only. Semantic names (`good`, `bad`, `surface`) rather than literal names (`green`, `gray`) so a second palette can be dropped in. The token values are **not chosen in this plan**; until picasso's direction is picked the build runs with placeholder values and M2's "done" includes a check that no component hard-codes a style value (`oxlint` rule plus a grep gate in CI: no `#hex` or `rgb(` in `src/components` or `src/routes`).
+Components use `var(--…)` only. Semantic names (`good`, `bad`, `surface`) rather than literal names (`green`, `gray`) so a second palette can be dropped in. The token values are **not chosen in this plan**; until picasso's direction is picked the build runs with placeholder values and M2's "done" includes a check that no component hard-codes a style value (`oxlint` rule plus a grep gate in CI: no `#hex` or `rgb(` in `src/components` or `src/routes`).
 
 ---
 
