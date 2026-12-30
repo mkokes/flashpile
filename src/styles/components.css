@@ -332,6 +332,7 @@
   display: inline-flex;
   align-items: center;
   min-height: var(--touch-target);
+  min-width: var(--touch-target);
   text-decoration: none;
   color: var(--color-text-muted);
 }

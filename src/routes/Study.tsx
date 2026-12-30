@@ -112,6 +112,12 @@ export function Study({ deckId }: { deckId: string }) {
     setSessionId(sid);
     setSessionStartedAt(now);
     setCursor(startCursor);
+    // NEW-1: explicitly set phase + reset session counters when re-initialising
+    setPhase(q.length > 0 ? "running" : "summary");
+    setUndoStack([]);
+    setSessionKnowCount(0);
+    setSessionDontKnowCount(0);
+    setSessionSeen(0);
 
     saveMeta(storage, deckId, {
       sessionId: sid,
@@ -177,9 +183,8 @@ export function Study({ deckId }: { deckId: string }) {
   const handleKnow = useCallback(() => {
     if (!currentCardId) return;
     const prev = currentProgress;
-    const meta = loadMeta(storage, deckId);
-    const sessionIsNew = isNewSession(meta, Date.now());
-    const updated = applyKnow(prev, Date.now(), sessionIsNew);
+    // NEW-2: pass sessionId so sessionCount bumps once per distinct session
+    const updated = applyKnow(prev, Date.now(), sessionId);
     setSessionKnowCount((c) => c + 1);
     setSessionSeen((c) => c + 1);
     advance({ ...progress, [currentCardId]: updated }, { cardId: currentCardId, previous: prev });
@@ -288,6 +293,7 @@ export function Study({ deckId }: { deckId: string }) {
       {currentCard && (
         <div className="study-card-area">
           <FlashCard
+            key={currentCardId}
             question={
               currentCard.kind === "sign" && currentCard.sign ? (
                 <div>

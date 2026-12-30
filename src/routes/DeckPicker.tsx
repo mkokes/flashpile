@@ -91,15 +91,7 @@ export function DeckPicker() {
       )}
 
       <div className="deck-picker-disabled" aria-disabled="true">
-        <span>Second subject slot</span>
-        <span
-          style={{
-            fontSize: "var(--text-xs)",
-            color: "var(--color-text-faint)",
-          }}
-        >
-          More soon
-        </span>
+        <span>More subjects soon</span>
       </div>
 
       {/* Subtle update toast handler */}

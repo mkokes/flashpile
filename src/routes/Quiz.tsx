@@ -265,7 +265,7 @@ export function Quiz({ deckId }: { deckId: string }) {
       if (card) {
         const prev = progress[card.id] ?? defaultProgress();
         if (isCorrect) {
-          const updated = applyKnow(prev, Date.now(), false);
+          const updated = applyKnow(prev, Date.now(), null);
           const next = { ...progress, [card.id]: updated };
           setProgress(next);
           saveProgress(storage, deckId, next);

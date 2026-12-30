@@ -10,6 +10,9 @@ export interface CardProgress {
   sessionCount: number;
   lastResult: "know" | "dontknow" | null;
   lastSeenAt: number | null;
+  /** Set to the sessionId that last bumped sessionCount.  Used so a
+   *  card only counts once per distinct session (NEW-2). */
+  lastSessionId?: string;
 }
 
 export function defaultProgress(): CardProgress {
@@ -22,13 +25,18 @@ export function defaultProgress(): CardProgress {
   };
 }
 
-export function applyKnow(p: CardProgress, now: number, sessionIsNew: boolean): CardProgress {
+export function applyKnow(p: CardProgress, now: number, sessionId: string | null): CardProgress {
   const next = { ...p };
   next.correctRecalls += 1;
   next.lastResult = "know";
   next.lastSeenAt = now;
+
+  // NEW-2: sessionCount bumps only once per distinct session,
+  // keyed by sessionId rather than a continuously-refreshed timestamp.
+  const sessionIsNew = sessionId !== null && p.lastSessionId !== sessionId;
   if (sessionIsNew) {
     next.sessionCount += 1;
+    next.lastSessionId = sessionId;
   }
 
   if (next.status === "unseen" || next.status === "learning") {

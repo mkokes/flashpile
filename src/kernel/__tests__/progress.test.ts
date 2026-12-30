@@ -10,10 +10,11 @@ describe("applyKnow", () => {
   it("moves unseen to know and increments", () => {
     const p = defaultProgress();
     const now = Date.now();
-    const result = applyKnow(p, now, true);
+    const result = applyKnow(p, now, "s1");
     expect(result.status).toBe("know");
     expect(result.correctRecalls).toBe(1);
     expect(result.sessionCount).toBe(1);
+    expect(result.lastSessionId).toBe("s1");
     expect(result.lastResult).toBe("know");
     expect(result.lastSeenAt).toBe(now);
   });
@@ -26,7 +27,7 @@ describe("applyKnow", () => {
       lastResult: "dontknow",
       lastSeenAt: null,
     };
-    const result = applyKnow(p, 1000, true);
+    const result = applyKnow(p, 1000, "s1");
     expect(result.status).toBe("know");
     expect(result.correctRecalls).toBe(1);
   });
@@ -38,8 +39,9 @@ describe("applyKnow", () => {
       sessionCount: 1,
       lastResult: "know",
       lastSeenAt: 1000,
+      lastSessionId: "s1",
     };
-    const result = applyKnow(p, 2000, false);
+    const result = applyKnow(p, 2000, null);
     expect(result.status).toBe("know");
     expect(result.correctRecalls).toBe(2);
   });
@@ -53,18 +55,20 @@ describe("applyKnow", () => {
       lastSeenAt: null,
     };
     // Session 1: two recalls
-    p = applyKnow(p, 1000, true);
+    p = applyKnow(p, 1000, "s1");
     expect(p.correctRecalls).toBe(1);
     expect(p.sessionCount).toBe(1);
-    p = applyKnow(p, 2000, false);
+    expect(p.lastSessionId).toBe("s1");
+    p = applyKnow(p, 2000, "s1");
     expect(p.correctRecalls).toBe(2);
     expect(p.sessionCount).toBe(1);
     expect(p.status).toBe("know");
 
     // Session 2: third recall
-    p = applyKnow(p, 3000, true);
+    p = applyKnow(p, 3000, "s2");
     expect(p.correctRecalls).toBe(3);
     expect(p.sessionCount).toBe(2);
+    expect(p.lastSessionId).toBe("s2");
     expect(p.status).toBe("retired");
   });
 
@@ -76,9 +80,9 @@ describe("applyKnow", () => {
       lastResult: null,
       lastSeenAt: null,
     };
-    p = applyKnow(p, 1000, true); // session 1, recall 1
-    p = applyKnow(p, 2000, false); // same session, recall 2
-    p = applyKnow(p, 3000, false); // same session, recall 3
+    p = applyKnow(p, 1000, "s1"); // session 1, recall 1
+    p = applyKnow(p, 2000, "s1"); // same session, recall 2
+    p = applyKnow(p, 3000, "s1"); // same session, recall 3
     expect(p.correctRecalls).toBe(3);
     expect(p.sessionCount).toBe(1);
     expect(p.status).toBe("know"); // not retired — only 1 session
@@ -92,14 +96,14 @@ describe("applyKnow", () => {
       lastResult: null,
       lastSeenAt: null,
     };
-    p = applyKnow(p, 1000, true); // session 1
-    p = applyKnow(p, 2000, true); // session 2, recall 2
+    p = applyKnow(p, 1000, "s1"); // session 1
+    p = applyKnow(p, 2000, "s2"); // session 2, recall 2
     expect(p.correctRecalls).toBe(2);
     expect(p.sessionCount).toBe(2);
     expect(p.status).toBe("know");
   });
 
-  it("does not increment sessionCount when sessionIsNew is false", () => {
+  it("does not increment sessionCount when sessionId is null", () => {
     const p: CardProgress = {
       status: "unseen",
       correctRecalls: 0,
@@ -107,10 +111,46 @@ describe("applyKnow", () => {
       lastResult: null,
       lastSeenAt: null,
     };
-    const r1 = applyKnow(p, 1000, true);
+    const r1 = applyKnow(p, 1000, "s1");
     expect(r1.sessionCount).toBe(1);
-    const r2 = applyKnow(r1, 2000, false);
+    const r2 = applyKnow(r1, 2000, null);
     expect(r2.sessionCount).toBe(1);
+  });
+
+  // NEW-2 regression: sessionCount bumps only once per distinct sessionId
+  it("NEW-2: sessionCount increments once per distinct sessionId", () => {
+    let p: CardProgress = {
+      status: "unseen",
+      correctRecalls: 0,
+      sessionCount: 0,
+      lastResult: null,
+      lastSeenAt: null,
+    };
+    // First session — bumps
+    p = applyKnow(p, 1000, "abc-123");
+    expect(p.sessionCount).toBe(1);
+    expect(p.lastSessionId).toBe("abc-123");
+    // Same session again — no bump
+    p = applyKnow(p, 2000, "abc-123");
+    expect(p.sessionCount).toBe(1);
+    // Different session — bumps
+    p = applyKnow(p, 3000, "def-456");
+    expect(p.sessionCount).toBe(2);
+    expect(p.lastSessionId).toBe("def-456");
+  });
+
+  it("NEW-2: old records without lastSessionId count as new session", () => {
+    const p: CardProgress = {
+      status: "unseen",
+      correctRecalls: 0,
+      sessionCount: 0,
+      lastResult: null,
+      lastSeenAt: null,
+      // no lastSessionId — migrated record
+    };
+    const result = applyKnow(p, 1000, "s1");
+    expect(result.sessionCount).toBe(1);
+    expect(result.lastSessionId).toBe("s1");
   });
 });
 
